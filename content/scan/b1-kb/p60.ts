@@ -9,7 +9,7 @@ export const p60: ScanPage = {
   height: 1753,
   words: [
     { id: 'b1', x: 232, y: 48, w: 233, h: 23, text: "über das Wetter sprechen", ar: "الكلام عن الجو" },
-    { id: 'b3', x: 230, y: 131, w: 933, h: 50, text: "Das Wetter in D-A-CH", ar: "الجو في ألمانيا والنمسا وسويسرا" },
+    { id: 'b3', x: 230, y: 131, w: 400, h: 50, text: "Das Wetter in D-A-CH", ar: "الجو في ألمانيا والنمسا وسويسرا" },
     { id: 'b4', x: 229, y: 176, w: 782, h: 42, text: "Sehen Sie die Fotos an und beschreiben Sie das Wetter.", ar: "بصوا على الصور وصفوا الجو." },
     { id: 'b6', x: 228, y: 210, w: 578, h: 21, text: "Was kann man bei diesem Wetter machen?", ar: "إيه اللي ممكن يتعمل في الجو ده؟" },
     { id: 'b7', x: 911, y: 237, w: 256, h: 21, text: "Bei dem Regen möchte man", ar: "في المطرية دي الواحد" },
@@ -43,7 +43,7 @@ export const p60: ScanPage = {
     { id: 'b37', x: 172, y: 1479, w: 15, h: 21, text: "b", ar: "ب" },
     { id: 'b38', x: 214, y: 1484, w: 935, h: 29, text: "Wie ist das Wetter in Ihrem Land? Welches Wetter mögen Sie besonders gern? Warum? Erzählen Sie.", ar: "الجو إيه في بلدكم؟ أنهي جو بتحبوه أكتر؟ ليه؟ احكوا." },
     { id: 'b39', x: 352, y: 1532, w: 645, h: 36, text: "Bei uns oft ... Ich mag ... besonders gern, weil", ar: "عندنا غالبًا ... أنا بحب ... جامد، لأن" },
-    { id: 'b41', x: 645, y: 97, w: 351, h: 75, text: "Gut gesagt: Small Talk über das Wetter", ar: "كلام حلو: هزار خفيف عن الجو" },
+    { id: 'b41', x: 895, y: 170, w: 300, h: 42, text: "Gut gesagt: Small Talk über das Wetter", ar: "كلام حلو: هزار خفيف عن الجو" },
     { id: 'b42', x: 909, y: 210, w: 256, h: 25, text: "Was für ein Wetter heute!", ar: "يا لهوي على الجو النهارده!" },
     { id: 'b43', x: 219, y: 1072, w: 400, h: 24, text: "Wetterbesserung ab: ________", ar: "تحسن الجو ابتداءً من: __" },
   ],

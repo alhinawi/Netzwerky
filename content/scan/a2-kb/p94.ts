@@ -10,7 +10,7 @@ export const p94: ScanPage = {
   words: [
     { id: 'w1', x: 199, y: 38, w: 388, h: 36, text: 'Berichte über den Berufsalltag verstehen', ar: 'نفهم تقارير عن يوم الشغل' },
     { id: 'w2', x: 194, y: 131, w: 290, h: 44, text: 'Beruf Sprache', ar: 'مهنة اللغة' },
-    { id: 'w3', x: 131, y: 148, w: 960, h: 76, text: '6a In welchen Berufen arbeitet man mit Sprache? Sammeln Sie im Kurs. Benutzen Sie auch ein Wörterbuch.', ar: '٦أ في أنهي مهن بيشتغل الواحد باللغة؟ اجمعوها في الكورس. استعملوا كمان قاموس.' },
+    { id: 'w3', x: 131, y: 192, w: 960, h: 30, text: '6a In welchen Berufen arbeitet man mit Sprache? Sammeln Sie im Kurs. Benutzen Sie auch ein Wörterbuch.', ar: '٦أ في أنهي مهن بيشتغل الواحد باللغة؟ اجمعوها في الكورس. استعملوا كمان قاموس.' },
     { id: 'w4', x: 131, y: 230, w: 950, h: 52, text: 'b Arbeiten Sie zu dritt. Jede/r wählt eine Person und liest den Text dazu. Machen Sie Notizen in der Tabelle.', ar: 'ب اشتغلوا في مجموعات تلاتة. كل واحد يختار شخص ويقرا النص بتاعه. اعملوا نوتس في الجدول.' },
     { id: 'w5', x: 446, y: 300, w: 422, h: 66, text: 'Mit Sprache arbeiten', ar: 'الشغل باللغة' },
     { id: 'w6', x: 205, y: 350, w: 815, h: 95, text: 'Sprachen faszinieren. Viele Menschen lernen in ihrer Freizeit eine neue Sprache, andere machen die Sprache zu ihrem Beruf. Wir stellen Ihnen drei Personen und Berufe vor.', ar: 'اللغات حاجة مبهرة. ناس كتير بتتعلم لغة جديدة في وقت فراغها، وناس تانية خدت اللغة كمهنة. هنعرفكم على تلات أشخاص ومهن.' },

@@ -1,11 +1,9 @@
-// Scan-overlap validator: fails (exit 1) when a small marker box (digit,
-// letter, exercise marker - text of 3 chars or less) has its CENTER covered
+// Scan-overlap validator: fails (exit 1) when ANY box has its CENTER covered
 // by a box that renders LATER in the same page's words list. The later box
-// wins the tap at that point, so the marker shows the neighbour's popup
-// (reviewer class "wrong popup": a2-kb/61 '8'->'a', b1-kb/24 'b'->'Sehen').
-// Large text-text overlaps are authoring style and stay legal; only small
-// markers are gated, because their tap target is tiny and their gloss is
-// unambiguous. Fix by shrinking or moving the covering box off the marker.
+// wins the tap at that point, so the covered box shows the neighbour's popup
+// (reviewer class "wrong popup": a2-kb/61 '8'->'a', b1-kb/24 'b'->'Sehen',
+// a2-kb/10 'Julia'->'habe'). Fix by moving/shrinking the covering box to its
+// printed text bounds.
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -24,7 +22,6 @@ for (const dir of roots) {
     let m
     while ((m = re.exec(wm))) boxes.push({ id: m[1], x: +m[2], y: +m[3], w: +m[4], h: +m[5], text: m[6] })
     boxes.forEach((small, i) => {
-      if (small.text.trim().length > 3) return
       const cx = small.x + small.w / 2
       const cy = small.y + small.h / 2
       for (let j = i + 1; j < boxes.length; j++) {
