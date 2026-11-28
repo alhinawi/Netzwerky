@@ -414,6 +414,18 @@ export default function ScanReader({
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
   })
+  // Text inputs get a 22px floor for tap-ability, but on dense rows that floor
+  // makes each input cover its neighbour's centre (a1-kb/130 f-an2..f-an6,
+  // p118 f6a/f7a, p140 7c). Drop the floor to the data height only when a
+  // neighbouring field is close enough that the floor would overlap it.
+  const fieldMinHeight = (f: { x: number; y: number; w: number; h: number }) => {
+    const sc = sheetW / W
+    if (!sc) return 22
+    const scaled = f.h * sc
+    if (scaled >= 22) return 22
+    const collide = page.fields.some((o) => o !== f && o.x < f.x + f.w && f.x < o.x + o.w && Math.abs(o.y - f.y) * sc < 22)
+    return collide ? Math.max(6, Math.round(scaled)) : 22
+  }
 
   const word = page.words.find((w) => w.id === activeWord)
   const boxWordCount = word ? word.text.trim().split(/\s+/).length : 0
@@ -630,7 +642,7 @@ export default function ScanReader({
                   onClick={(e) => { e.stopPropagation(); save(f.id, on ? '' : 'x') }}
                   aria-label={f.label || f.id}
                   aria-pressed={on}
-                  className={`absolute grid place-items-center rounded-sm border-2 ${
+                  className={`absolute z-10 grid place-items-center rounded-sm border-2 ${
                     status === undefined
                       ? 'border-neutral-400 bg-white/70'
                       : status
@@ -651,14 +663,14 @@ export default function ScanReader({
                   onChange={(e) => save(f.id, e.target.value)}
                   onClick={(e) => e.stopPropagation()}
                   aria-label={f.label || f.id}
-                  className={`absolute rounded-sm bg-white/90 px-0.5 text-center text-[clamp(9px,1.35vw,17px)] outline-none focus:z-20 ${
+                  className={`absolute z-10 rounded-sm bg-white/90 px-0.5 text-center text-[clamp(9px,1.35vw,17px)] outline-none focus:z-20 ${
                     status === undefined
                       ? 'border-b-2 border-dashed border-nw/60'
                       : status
                         ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
                         : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
                   }`}
-                  style={{ ...boxStyle(f), minHeight: 22 }}
+                  style={{ ...boxStyle(f), minHeight: fieldMinHeight(f) }}
                 >
                   <option value="">—</option>
                   {f.options.map((o) => (<option key={o} value={o}>{o}</option>))}
@@ -674,14 +686,14 @@ export default function ScanReader({
                 aria-label={f.label || f.id}
                 autoComplete="off"
                 spellCheck={false}
-                className={`absolute rounded-sm bg-white/85 px-1 text-center text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
+                className={`absolute z-10 rounded-sm bg-white/85 px-1 text-center text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
                   status === undefined
                     ? 'border-b-2 border-dashed border-nw/60 focus:border-nw focus:bg-white'
                     : status
                       ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
                       : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
                 }`}
-                style={{ ...boxStyle(f), minHeight: 22 }}
+                style={{ ...boxStyle(f), minHeight: fieldMinHeight(f) }}
               />
             )
           })}
