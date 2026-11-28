@@ -267,13 +267,13 @@ export default function ScanReader({
   const ensureGloss = () => {
     if (gloss) return Promise.resolve(gloss)
     try {
-      const cached = localStorage.getItem('nw-gloss-v33')
+      const cached = localStorage.getItem('nw-gloss-v36')
       if (cached) { const g = JSON.parse(cached); setGloss(g); return Promise.resolve(g) }
     } catch {}
     if (!glossReq.current) {
       glossReq.current = fetch('/glossary.json').then((r) => r.json()).then((g) => {
         setGloss(g)
-        try { localStorage.setItem('nw-gloss-v33', JSON.stringify(g)) } catch {}
+        try { localStorage.setItem('nw-gloss-v36', JSON.stringify(g)) } catch {}
         return g as Record<string, string>
       }).catch(() => ({}))
     }
@@ -576,11 +576,10 @@ export default function ScanReader({
             const sc = scores[g.key]
             const done = sc && sc.answered > 0
             const good = done && sc.ok === sc.answered
-            // the check button never sits on text: if its right-margin zone
-            // touches a word box, it moves to the left margin
-            const zone = { x: W - 72, y: g.y - 6, w: 64, h: 64 }
-            const onWord = page.words.some((w) => zone.x < w.x + w.w && zone.x + zone.w > w.x && zone.y < w.y + w.h && zone.y + zone.h > w.y)
-            const bx = onWord ? 8 : W - 72
+            // check button always in the right margin (pre-#215 position);
+            // word boxes are never shrunk; accepted overlaps: button over the
+            // last letters of a box (a1-kb p118 g3b, p130 g8b, p131 g10a)
+            const bx = W - 72
             return (
               <button
                 key={'chk-' + g.key}
@@ -597,13 +596,11 @@ export default function ScanReader({
             const sc = scores[g.key]
             if (!sc || sc.answered === 0) return null
             const good = sc.ok === sc.answered
-            const zone = { x: W - 72, y: g.y - 6, w: 64, h: 64 }
-            const onWord = page.words.some((w) => zone.x < w.x + w.w && zone.x + zone.w > w.x && zone.y < w.y + w.h && zone.y + zone.h > w.y)
             return (
               <span
                 key={'sc-' + g.key}
                 className={`pointer-events-none absolute z-20 rounded px-1 font-bold ${good ? 'bg-emerald-600 text-white' : 'bg-nw text-white'}`}
-                style={{ left: pct(onWord ? 84 : W - 140, W), top: pct(g.y + 12, H), fontSize: pct(30, W), lineHeight: 1.1 }}
+                style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: pct(30, W), lineHeight: 1.1 }}
               >
                 {sc.ok}/{sc.answered}
               </span>

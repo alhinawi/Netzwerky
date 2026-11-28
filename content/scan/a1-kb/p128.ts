@@ -61,7 +61,7 @@ export const p128: ScanPage = {
     { id: 'f-andreas', x: 323, y: 641, w: 839, h: 30, kind: 'text', group: 'g3c' },
     { id: 'f-jana', x: 275, y: 682, w: 887, h: 30, kind: 'text', group: 'g3c' },
     { id: 'f-mantel-nom', x: 805, y: 981, w: 179, h: 33, kind: 'text', group: 'g4a' },
-    { id: 'f-mantel-akk', x: 1098, y: 981, w: 103, h: 33, kind: 'text', group: 'g4a' },
+    { id: 'f-mantel-akk', x: 1098, y: 981, w: 66, h: 33, kind: 'text', group: 'g4a' },
     { id: 'f-jacke-akk', x: 1025, y: 1068, w: 176, h: 33, kind: 'text', group: 'g4a' },
   ],
   matchings: [],

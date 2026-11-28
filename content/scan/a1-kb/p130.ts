@@ -29,7 +29,7 @@ export const p130: ScanPage = {
     { id: 'an6', x: 255, y: 762, w: 234, h: 28, text: '6. Oh ja, der ist gut.', ar: '٦. أوه أيوه، ده حلو.' },
     { id: 'an7', x: 255, y: 820, w: 371, h: 28, text: '7. Ja, bitte. Ich suche einen Pullover.', ar: '٧. أيوه، لو سمحت. أنا بدور على بلوفر.' },
     { id: 'an8', x: 255, y: 859, w: 358, h: 28, text: '8. Ja, ich hole ihn. Hier, bitte!', ar: '٨. أيوه، هجيبه. اتفضل!' },
-    { id: 'g-h', x: 933, y: 663, w: 268, h: 30, text: 'Personalpronomen im Dativ', ar: 'ضمائر المفعول غير المباشر' },
+    { id: 'g-h', x: 933, y: 663, w: 268, h: 30, text: 'Personalpronomen im Dativ', ar: 'ضمائر في الـ Dativ (المفعول غير المباشر)' },
     { id: 'g-t', x: 933, y: 699, w: 268, h: 138, text: 'ich mir · wir uns · du dir · ihr euch · er ihm · sie ihnen · es ihm · sie ihr · Sie Ihnen', ar: 'أنا ليا · احنا لينا · إنت ليك · انتوا ليكوا · هو ليه · هما ليهم · هو (لشيء) ليه · هي ليها · حضرتك لحضرتك' },
     { id: 'g-ex', x: 933, y: 853, w: 275, h: 121, text: 'Kann ich Ihnen helfen? Der Pullover passt mir nicht. Gefällt dir die Jacke? Nein, sie steht mir nicht.', ar: 'أقدر أساعد حضرتك؟ البلوفر مش مظبوط عليا. الجاكيتة عجباك؟ لأ، مش رايحة لي.' },
     { id: 'i8c', x: 138, y: 952, w: 640, h: 55, text: 'c · Lesen Sie die Sätze aus 8a und 8b noch einmal. Markieren Sie die Personalpronomen im Dativ und unterstreichen Sie die Verben mit Dativ.', ar: 'ج · اقرا الجمل اللي في ٨أ و٨ب تاني. علّم على ضمائر المفعول وحط خط تحت الأفعال اللي بتاخد مفعول غير مباشر.' },
