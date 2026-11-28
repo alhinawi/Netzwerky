@@ -26,7 +26,6 @@ export const p118: ScanPage = {
     { id: 'q1', x: 222, y: 676, w: 524, h: 14, text: '2. Herr Olsen findet die laute Musik nicht in Ordnung.', ar: '2. أستاذ أولسن شايف إن الموسيقى العالية مش مظبوطة.' },
     { id: 'q2', x: 222, y: 703, w: 712, h: 14, text: '3. Herr Wolny gießt die Blumen von Frau Gromer, wenn sie im Urlaub ist.', ar: '3. أستاذ فولني بيسقي ورد مدام جرومر لما تكون في إجازة.' },
     { id: 'q3', x: 222, y: 732, w: 604, h: 14, text: '4. Frau Gromer bringt ihre Blumen in Herrn Wolnys Wohnung.', ar: '4. مدام جرومر بتودّي ورودها لشقة أستاذ فولني.' },
-    { id: 'v26', x: 92, y: 801, w: 24, h: 28, text: '▶', ar: '26–27' },
     { id: 'v26l', x: 112, y: 811, w: 44, h: 13, text: '26–27', ar: '٢٦–٢٧' },
     { id: 'n4a', x: 158, y: 802, w: 44, h: 28, text: '4 a', ar: '٤ أ' },
     { id: 'd1', x: 225, y: 808, w: 954, h: 16, text: 'Um einen Gefallen bitten oder sich beschweren. Welche Reaktionen passen wo? Ordnen Sie zu.', ar: 'نطلب خدمة أو نشتكي. أنهي ردود بتناسب فين؟ رتّبوا.' },
