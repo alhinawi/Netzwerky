@@ -414,6 +414,68 @@ export default function ScanReader({
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
   })
+  // Text inputs get a 22px floor for tap-ability, but on dense stacked rows
+  // (a1-kb/130 f-an*, p118 f2..f7b, p140 7c, a2-kb/13/16/108/117/128/133/134)
+  // the pitch between blanks is only ~10-14 rendered px, so any floor taller
+  // than the pitch makes one input cover its neighbour. Stacked blanks instead
+  // get a 12-16px box centred on the printed blank, spread apart just enough
+  // that no two boxes overlap, with a font size that fits the box. Isolated
+  // blanks keep the 22px floor; selects follow the same rule (only shrinking
+  // when a same-column neighbour is actually close).
+  const fieldBoxes = useMemo(() => {
+    const map = new Map<string, { dy: number; h: number; font: number }>()
+    const sc = sheetW / W
+    if (!sc) return map
+    type F = (typeof page.fields)[number]
+    const fs = page.fields.filter((f) => f.kind !== 'check')
+    const cy = (f: F) => (f.y + f.h / 2) * sc
+    const xHit = (a: F, b: F) => a.x < b.x + b.w && b.x < a.x + a.w
+    const info = new Map<string, { f: F; c: number; h: number }>(fs.map((f) => {
+      let pitch = Infinity
+      for (const o of fs) {
+        if (o === f || !xHit(f, o)) continue
+        const d = Math.abs(cy(o) - cy(f))
+        if (d < 22) pitch = Math.min(pitch, d)
+      }
+      const sh = f.h * sc
+      const h = sh >= 22 ? sh : pitch === Infinity ? 22 : Math.min(16, Math.max(12, pitch - 1))
+      return [f.id, { f, c: cy(f), h }]
+    }))
+    // spread any still-overlapping stacked boxes apart, nudging each pair
+    // symmetrically so the stack stays centred on the printed blanks
+    for (let pass = 0; pass < 8; pass++) {
+      let moved = false
+      const arr = [...info.values()].sort((a, b) => a.c - b.c)
+      for (let i = 0; i < arr.length; i++) {
+        for (let j = i + 1; j < arr.length; j++) {
+          const a = arr[i], b = arr[j]
+          if (!xHit(a.f, b.f)) continue
+          const overlap = a.c + a.h / 2 - (b.c - b.h / 2)
+          if (overlap > 0) { a.c -= overlap / 2; b.c += overlap / 2; moved = true }
+        }
+      }
+      if (!moved) break
+    }
+    for (const { f, c, h } of info.values()) {
+      map.set(f.id, {
+        dy: c - cy(f) + (f.h * sc - h) / 2,
+        h,
+        font: h < 16 ? Math.max(9, Math.floor(h) - 2) : 0,
+      })
+    }
+    return map
+  }, [page.fields, sheetW, W])
+  const fieldStyle = (f: { id: string; x: number; y: number; w: number; h: number }) => {
+    const fb = fieldBoxes.get(f.id)
+    if (!fb) return { ...boxStyle(f), minHeight: 22 }
+    return {
+      left: pct(f.x, W),
+      width: pct(f.w, W),
+      top: `calc(${pct(f.y, H)} + ${fb.dy.toFixed(1)}px)`,
+      height: `${fb.h}px`,
+      ...(fb.font ? { fontSize: `${fb.font}px`, lineHeight: 1, paddingTop: 0, paddingBottom: 0 } : {}),
+    }
+  }
 
   const word = page.words.find((w) => w.id === activeWord)
   const boxWordCount = word ? word.text.trim().split(/\s+/).length : 0
@@ -630,7 +692,7 @@ export default function ScanReader({
                   onClick={(e) => { e.stopPropagation(); save(f.id, on ? '' : 'x') }}
                   aria-label={f.label || f.id}
                   aria-pressed={on}
-                  className={`absolute grid place-items-center rounded-sm border-2 ${
+                  className={`absolute z-10 grid place-items-center rounded-sm border-2 ${
                     status === undefined
                       ? 'border-neutral-400 bg-white/70'
                       : status
@@ -651,14 +713,14 @@ export default function ScanReader({
                   onChange={(e) => save(f.id, e.target.value)}
                   onClick={(e) => e.stopPropagation()}
                   aria-label={f.label || f.id}
-                  className={`absolute rounded-sm bg-white/90 px-0.5 text-center text-[clamp(9px,1.35vw,17px)] outline-none focus:z-20 ${
+                  className={`absolute z-10 rounded-sm bg-white/90 px-0.5 text-center text-[clamp(9px,1.35vw,17px)] outline-none focus:z-20 ${
                     status === undefined
                       ? 'border-b-2 border-dashed border-nw/60'
                       : status
                         ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
                         : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
                   }`}
-                  style={{ ...boxStyle(f), minHeight: 22 }}
+                  style={fieldStyle(f) as React.CSSProperties}
                 >
                   <option value="">—</option>
                   {f.options.map((o) => (<option key={o} value={o}>{o}</option>))}
@@ -674,14 +736,14 @@ export default function ScanReader({
                 aria-label={f.label || f.id}
                 autoComplete="off"
                 spellCheck={false}
-                className={`absolute rounded-sm bg-white/85 px-1 text-center text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
+                className={`absolute z-10 rounded-sm bg-white/85 px-1 text-center text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
                   status === undefined
                     ? 'border-b-2 border-dashed border-nw/60 focus:border-nw focus:bg-white'
                     : status
                       ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
                       : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
                 }`}
-                style={{ ...boxStyle(f), minHeight: 22 }}
+                style={fieldStyle(f) as React.CSSProperties}
               />
             )
           })}
