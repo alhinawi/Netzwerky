@@ -8,6 +8,13 @@ import './premium-cover.css'
 
 const STORE_KEY = 'nw-book'
 
+// Netzwerk neu identity: level colors sampled from the real covers
+const LEVEL: Record<string, { lvl: string; deep: string }> = {
+  A1: { lvl: '#d63f59', deep: '#b32c49' },
+  A2: { lvl: '#7fb352', deep: '#527f30' },
+  B1: { lvl: '#2e6e97', deep: '#245d81' },
+}
+
 export default function PremiumCover() {
   const router = useRouter()
   const [bookId, setBookId] = useState('a1-kb')
@@ -37,7 +44,11 @@ export default function PremiumCover() {
 
   return (
     <div className="coverScreen">
-      <section className="premiumCover" aria-label={`${book.kind} ${book.level} cover`}>
+      <section
+        className="premiumCover"
+        aria-label={`${book.kind} ${book.level} cover`}
+        style={{ ['--lvl' as string]: LEVEL[book.level].lvl, ['--lvl-deep' as string]: LEVEL[book.level].deep } as React.CSSProperties}
+      >
         <div className="premiumCoverMasthead">
           <button type="button" className="coverLibrary" onClick={() => setLibOpen(true)}>☰ المكتبة</button>
           <span className="premiumCoverLevel">{book.level}</span>
@@ -97,9 +108,9 @@ export default function PremiumCover() {
                     {b.cover ? <img src={b.cover} alt="" loading="lazy" /> : <span className="coverLibNoArt">{b.level}</span>}
                   </span>
                   <span className="coverLibMeta">
-                    <span className="knd">{b.kind}</span><br />
-                    <span className="lvl">{b.level}</span>
-                    <span className="stt">{b.ready ? (b.id === book.id ? 'الكتاب الحالي' : 'جاهز') : 'قريبًا'}</span>
+                    <span className="knd" lang="de">{b.kind}</span>
+                    <span className="lvl" lang="de">{b.level}</span>
+                    <span className="stt" lang="ar">{b.ready ? (b.id === book.id ? 'الكتاب الحالي' : 'جاهز') : 'قريبًا'}</span>
                   </span>
                 </button>
               ))}
