@@ -17,7 +17,12 @@ export type ScanField = Box & {
   kind?: 'text' | 'select' | 'check'
   options?: string[]
 }
-export type ScanMatchItem = Box & { text: string }
+export type ScanMatchItem = Box & {
+  text: string
+  /** when the row also carries tappable text, the matching control shrinks to this rect
+      (the printed badge/icon zone) so the word box underneath keeps its gloss */
+  control?: Box
+}
 export type ScanMatching = {
   id: string
   group: string

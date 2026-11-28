@@ -575,13 +575,18 @@ export default function ScanReader({
             const sc = scores[g.key]
             const done = sc && sc.answered > 0
             const good = done && sc.ok === sc.answered
+            // the check button never sits on text: if its right-margin zone
+            // touches a word box, it moves to the left margin
+            const zone = { x: W - 72, y: g.y - 6, w: 64, h: 64 }
+            const onWord = page.words.some((w) => zone.x < w.x + w.w && zone.x + zone.w > w.x && zone.y < w.y + w.h && zone.y + zone.h > w.y)
+            const bx = onWord ? 8 : W - 72
             return (
               <button
                 key={'chk-' + g.key}
                 onClick={(e) => { e.stopPropagation(); checkGroup(g.key, g.fields, g.matchings) }}
                 aria-label={`Aufgabe ${g.key} prüfen`}
                 className={`absolute z-20 grid place-items-center rounded-full border-2 ${done ? (good ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-nw bg-nw text-white') : 'border-nw bg-white/95 text-nw'}`}
-                style={{ left: pct(W - 72, W), top: pct(g.y - 6, H), width: pct(64, W), height: pct(64, W) }}
+                style={{ left: pct(bx, W), top: pct(g.y - 6, H), width: pct(64, W), height: pct(64, W) }}
               >
                 <svg viewBox="0 0 24 24" className="h-[64%] w-[64%]" fill="none" stroke="currentColor" strokeWidth="3.4"><path d="M4.5 12.5l5 5 10-11" strokeLinecap="round" strokeLinejoin="round" /></svg>
               </button>
@@ -591,11 +596,13 @@ export default function ScanReader({
             const sc = scores[g.key]
             if (!sc || sc.answered === 0) return null
             const good = sc.ok === sc.answered
+            const zone = { x: W - 72, y: g.y - 6, w: 64, h: 64 }
+            const onWord = page.words.some((w) => zone.x < w.x + w.w && zone.x + zone.w > w.x && zone.y < w.y + w.h && zone.y + zone.h > w.y)
             return (
               <span
                 key={'sc-' + g.key}
                 className={`pointer-events-none absolute z-20 rounded px-1 font-bold ${good ? 'bg-emerald-600 text-white' : 'bg-nw text-white'}`}
-                style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: pct(30, W), lineHeight: 1.1 }}
+                style={{ left: pct(onWord ? 84 : W - 140, W), top: pct(g.y + 12, H), fontSize: pct(30, W), lineHeight: 1.1 }}
               >
                 {sc.ok}/{sc.answered}
               </span>
@@ -612,6 +619,7 @@ export default function ScanReader({
               {page.audio.map((a) => (<div key={'da'+a.id} className="absolute border border-sky-500" style={boxStyle(a)} />))}
               {page.fields.map((f) => (<div key={'df'+f.id} className="absolute border border-emerald-500" style={boxStyle(f)} />))}
               {page.matchings.flatMap((m) => m.left.map((it,i)=>(<div key={'dl'+m.id+i} className="absolute border border-violet-500" style={boxStyle(it)} />)))}
+              {page.matchings.flatMap((m) => [...m.left, ...m.right].map((it,i)=>(it.control ? <div key={'dc'+m.id+i} className="absolute border-2 border-orange-500" style={boxStyle(it.control)} /> : null)))}
             </>
           )}
           {page.fields.map((f) => {
@@ -1153,20 +1161,28 @@ function MatchLayer({
         })}
       </svg>
       {matching.left.map((it, i) => (
-        <button
-          key={`l-${i}`}
-          onClick={(e) => { e.stopPropagation(); setActive(i); playTap() }}
-          className={`absolute rounded ${active === i ? 'bg-sky-200/50 ring-2 ring-sky-400' : 'hover:bg-sky-100/50'}`}
-          style={{ left: pct(it.x, W), top: pct(it.y, H), width: pct(it.w, W), height: pct(it.h, H) }}
-          aria-label={`Frage ${it.text}`}
-        />
+        <span key={`l-${i}`}>
+          {it.control && active === i && (
+            <span className="pointer-events-none absolute rounded bg-sky-200/50 ring-2 ring-sky-400" style={{ left: pct(it.x, W), top: pct(it.y, H), width: pct(it.w, W), height: pct(it.h, H) }} />
+          )}
+          <button
+            onClick={(e) => { e.stopPropagation(); setActive(i); playTap() }}
+            className={`absolute rounded ${!it.control && active === i ? 'bg-sky-200/50 ring-2 ring-sky-400' : 'hover:bg-sky-100/50'}`}
+            style={it.control
+              ? { left: pct(it.control.x, W), top: pct(it.control.y, H), width: pct(it.control.w, W), height: pct(it.control.h, H) }
+              : { left: pct(it.x, W), top: pct(it.y, H), width: pct(it.w, W), height: pct(it.h, H) }}
+            aria-label={`Frage ${it.text}`}
+          />
+        </span>
       ))}
       {matching.right.map((it, r) => (
         <button
           key={`r-${r}`}
           onClick={(e) => { e.stopPropagation(); if (active !== null) { onPair(active, it.text); setActive(null) } }}
           className="absolute rounded hover:bg-sky-100/50"
-          style={{ left: pct(it.x, W), top: pct(it.y, H), width: pct(it.w, W), height: pct(it.h, H) }}
+          style={it.control
+            ? { left: pct(it.control.x, W), top: pct(it.control.y, H), width: pct(it.control.w, W), height: pct(it.control.h, H) }
+            : { left: pct(it.x, W), top: pct(it.y, H), width: pct(it.w, W), height: pct(it.h, H) }}
           aria-label={`Antwort ${it.text}`}
         />
       ))}
