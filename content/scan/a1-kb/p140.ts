@@ -37,7 +37,8 @@ export const p140: ScanPage = {
     { id: 'q4', x: 392, y: 1492, w: 337, h: 30, text: 'sind sie nicht in Hannover ausgestiegen?', ar: 'ليه مانزلوش في هانوفر؟' },
     { id: 'q5', x: 392, y: 1533, w: 151, h: 30, text: 'hat sie geweckt?', ar: 'مين صحاهم؟' },
     { id: 'q6', x: 392, y: 1574, w: 255, h: 30, text: 'haben sie in Kassel getroffen?', ar: 'قابلوا مين في كاسل؟' },
-    { id: 'gbox', x: 908, y: 1293, w: 256, h: 296, text: 'Fragewörter: Person/Sache – Nominativ: Wer?/Was?, Akkusativ: Wen?/Was?, Dativ: Wem? | Weitere Fragewörter: Wo? Wohin? Woher? (Ort), Wann? Wie lange? (Zeit), Wie? (Art und Weise), Warum? (Grund)', ar: 'أدوات الاستفهام: شخص/حاجة – الفاعل: مين؟/إيه؟، المفعول: مين؟/إيه؟، المضاف إليه: لمين؟ | أدوات زيادة: فين؟ لفين؟ منين؟ (مكان)، امتى؟ قد إيه؟ (وقت)، إزاي؟ (طريقة)، ليه؟ (سبب)' },
+    { id: 'gbox', x: 908, y: 1293, w: 253, h: 296, text: 'Fragewörter: Person/Sache – Nominativ: Wer?/Was?, Akkusativ: Wen?/Was?, Dativ: Wem? | Weitere Fragewörter: Wo? Wohin? Woher? (Ort), Wann? Wie lange?', ar: 'أدوات الاستفهام: شخص/حاجة – الفاعل: مين؟/إيه؟، المفعول: مين؟/إيه؟، المضاف إليه: لمين؟ | أدوات زيادة: فين؟ لفين؟ منين؟ (مكان)، امتى؟' },
+    { id: 'gboxr', x: 1161, y: 1293, w: 77, h: 296, text: '(Zeit), Wie? (Art und Weise), Warum? (Grund)', ar: 'قد إيه؟ (وقت)، إزاي؟ (طريقة)، ليه؟ (سبب)' },
   ],
   audio: [],
   fields: [
