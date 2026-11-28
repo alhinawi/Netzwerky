@@ -541,6 +541,8 @@ const { execFileSync } = await import('node:child_process')
 try {
   const out = execFileSync('node', ['scripts/validate-glossary.mjs'], { encoding: 'utf8' })
   console.log(out.trim())
+  const out2 = execFileSync('node', ['scripts/validate-scan-overlaps.mjs'], { encoding: 'utf8' })
+  console.log(out2.trim())
 } catch (e) {
   console.error(e.stdout || e.message)
   process.exit(1)

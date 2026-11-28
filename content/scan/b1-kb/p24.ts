@@ -14,7 +14,7 @@ export const p24: ScanPage = {
     { id: 'b4', x: 217, y: 219, w: 225, h: 34, text: 'wo? im Radio …', ar: 'فين؟ في الراديو ...' },
     { id: 'b5', x: 230, y: 250, w: 256, h: 24, text: 'wofür? Lebensmittel …', ar: 'لإيه؟ أكل ...' },
     { id: 'b6', x: 181, y: 304, w: 14, h: 30, text: 'b', ar: 'ب' },
-    { id: 'b7', x: 188, y: 304, w: 571, h: 30, text: 'Sehen Sie die Werbeanzeigen an. Wofür ist die Werbung?', ar: 'بصوا على الإعلانات. الإعلان عن إيه؟' },
+    { id: 'b7', x: 202, y: 304, w: 557, h: 30, text: 'Sehen Sie die Werbeanzeigen an. Wofür ist die Werbung?', ar: 'بصوا على الإعلانات. الإعلان عن إيه؟' },
     { id: 'b8', x: 295, y: 395, w: 45, h: 22, text: 'MVG', ar: 'MVG' },
     { id: 'b9', x: 302, y: 715, w: 62, h: 22, text: 'WEISE,', ar: 'حكيم،' },
     { id: 'b10', x: 302, y: 742, w: 62, h: 22, text: 'DASS DU', ar: 'إنك' },
