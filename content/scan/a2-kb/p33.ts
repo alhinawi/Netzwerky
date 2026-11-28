@@ -157,7 +157,6 @@ export const p33: ScanPage = {
     { id: 's-w47', text: 'Privates zeigen ｜ nicht reale Welt sein ｜ …', ar: 'حاجات خاصة يعرضها ｜ مش العالم الحقيقي ｜ …', words: ['w47'] },
     { id: 's-w48', text: 'Ich finde, dass das Posten praktisch ist. Man kann …', ar: 'أنا شايف إن النشر عملي. الواحد يقدر …', words: ['w48'] },
     { id: 's-w49', text: 'Ich glaube/denke/finde/meine', ar: 'أنا أعتقد/أفكر/أشوف/أرى', words: ['w49'] },
-    { id: 's-w50', text: '(nicht), dass …', ar: '(مش) إن …', words: ['w50'] },
     { id: 's-w51', text: 'Ich finde es (nicht) gut/wichtig/', ar: 'أنا شايف إنه (مش) كويس/مهم/', words: ['w51'] },
     { id: 's-w52', text: 'interessant, dass …', ar: 'مثير للاهتمام، إن …', words: ['w52'] },
     { id: 's-w53', text: 'Ich bin (nicht) froh/glücklich/…, dass …', ar: 'أنا (مش) مبسوط/سعيد/…، إن …', words: ['w53'] },

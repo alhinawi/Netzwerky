@@ -84,7 +84,7 @@ export const p92: ScanPage = {
     { id: 's-g1', text: 'Ich kapier das nicht.', ar: 'أنا مش فاهم ده.', words: ['g1'] },
     { id: 's-g2', text: "Ich check's nicht.", ar: 'أنا مش فاهم/مش واخد بالي.', words: ['g2'] },
     { id: 's-g3', text: "Ich blick's nicht.", ar: 'أنا مش فاهم حاجة.', words: ['g3'] },
-    { id: 's-t3c', text: 'Beschreiben Sie ein Lernproblem in einem Forumsbeitrag. Sammeln Sie die Beiträge ein. Sie arbeiten später damit weiter.', ar: 'وصف مشكلة تعلّم في مشاركة بالمنتدى. اجمعوا المشاركات. هتكملوا الشغل بيها بعدين.', words: ['t3c1', 't3c2', 't3c3'] },
+    { id: 's-t3c', text: 'Beschreiben Sie ein Lernproblem in einem Forumsbeitrag. Sammeln Sie die Beiträge ein. Sie arbeiten später damit weiter.', ar: 'وصف مشكلة تعلّم في مشاركة بالمنتدى. اجمعوا المشاركات. هتكملوا الشغل بيها بعدين.', words: ['t3c1', 't3c2'] },
     { id: 's-q0', text: 'Was müssen Sie machen?', ar: 'إيه اللي لازم تعمله؟', words: ['q0'] },
     { id: 's-q1', text: 'Was ist das Lernproblem?', ar: 'إيه هي مشكلة التعلّم؟', words: ['q1'] },
     { id: 's-q2', text: 'Wie fühlen Sie sich?', ar: 'حاسس بإيه؟', words: ['q2'] },
