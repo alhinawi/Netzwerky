@@ -22,7 +22,6 @@ export const p80: ScanPage = {
     { id: 'w12', x: 773, y: 1333, w: 215, h: 68, text: 'Ja, gerne! Kaufst du die Karten?', ar: 'أيوه، يعجبني! هتشتري التذاكر؟' },
     { id: 'w13', x: 170, y: 1415, w: 465, h: 45, text: 'b Sehen Sie die Fotos an. Was ist das Problem?', ar: 'ب بصّ على الصور. إيه المشكلة؟' },
     { id: 'w14', x: 170, y: 1480, w: 550, h: 48, text: 'c Hören Sie die Szenen und ordnen Sie sie den Fotos zu.', ar: 'ج اسمع المشاهد ووصّلها بالصور.' },
-    { id: 'au', x: 83, y: 1480, w: 28, h: 24, text: '🔊', ar: 'صوت' },
   ],
   audio: [],
   fields: [

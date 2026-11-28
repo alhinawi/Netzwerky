@@ -37,11 +37,11 @@ export const p144: ScanPage = {
       id: 'm15a',
       group: 'g15a',
       left: [
-        { x: 197, y: 605, w: 330, h: 28, text: 'A' },
-        { x: 541, y: 605, w: 433, h: 28, text: 'B' },
-        { x: 197, y: 636, w: 399, h: 28, text: 'C' },
-        { x: 603, y: 636, w: 509, h: 62, text: 'D' },
-        { x: 197, y: 667, w: 234, h: 28, text: 'E' },
+        { x: 197, y: 605, w: 330, h: 28, text: 'A', control: { x: 197, y: 605, w: 30, h: 28 } },
+        { x: 541, y: 605, w: 433, h: 28, text: 'B', control: { x: 541, y: 605, w: 30, h: 28 } },
+        { x: 197, y: 636, w: 399, h: 28, text: 'C', control: { x: 197, y: 636, w: 30, h: 28 } },
+        { x: 603, y: 636, w: 509, h: 62, text: 'D', control: { x: 603, y: 636, w: 30, h: 28 } },
+        { x: 197, y: 667, w: 234, h: 28, text: 'E', control: { x: 197, y: 667, w: 30, h: 28 } },
       ],
       right: [
         { x: 213, y: 699, w: 323, h: 175, text: 'Dialog A' },
