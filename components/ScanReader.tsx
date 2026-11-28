@@ -267,13 +267,13 @@ export default function ScanReader({
   const ensureGloss = () => {
     if (gloss) return Promise.resolve(gloss)
     try {
-      const cached = localStorage.getItem('nw-gloss-v35')
+      const cached = localStorage.getItem('nw-gloss-v36')
       if (cached) { const g = JSON.parse(cached); setGloss(g); return Promise.resolve(g) }
     } catch {}
     if (!glossReq.current) {
       glossReq.current = fetch('/glossary.json').then((r) => r.json()).then((g) => {
         setGloss(g)
-        try { localStorage.setItem('nw-gloss-v35', JSON.stringify(g)) } catch {}
+        try { localStorage.setItem('nw-gloss-v36', JSON.stringify(g)) } catch {}
         return g as Record<string, string>
       }).catch(() => ({}))
     }
@@ -577,7 +577,8 @@ export default function ScanReader({
             const done = sc && sc.answered > 0
             const good = done && sc.ok === sc.answered
             // check button always in the right margin (pre-#215 position);
-            // word boxes that would meet its zone are shrunk in the page data
+            // word boxes are never shrunk; accepted overlaps: button over the
+            // last letters of a box (a1-kb p118 g3b, p130 g8b, p131 g10a)
             const bx = W - 72
             return (
               <button

@@ -23,7 +23,7 @@ export const p121: ScanPage = {
     { id: 'Br', x: 1071, y: 225, w: 105, h: 19, text: 'gefunden.', ar: 'لقته' },
     { id: 'C', x: 768, y: 258, w: 321, h: 16, text: 'C hatte sie früher oft Probleme.', ar: 'ج كان عندها زمان مشاكل كتير.' },
     { id: 'D', x: 768, y: 286, w: 311, h: 16, text: 'D und sich von ihren Freunden', ar: 'د وودّعت صحابها' },
-    { id: 'D2', x: 793, y: 319, w: 148, h: 13, text: 'verabschiedet.', ar: '.' },
+    { id: 'D2', x: 793, y: 319, w: 148, h: 13, text: 'verabschiedet.', ar: 'ودّعت' },
     { id: 'E', x: 768, y: 343, w: 331, h: 18, text: 'E helfen ihr andere Studierende.', ar: 'هـ بيساعدها طلبة تانيين.' },
     { id: 'n7a', x: 62, y: 426, w: 60, h: 28, text: '7 a', ar: '٧ أ' },
     { id: 'i7', x: 123, y: 433, w: 561, h: 16, text: 'als oder wenn? Lesen Sie die Sätze und kreuzen Sie an.', ar: 'als ولا wenn؟ اقرا الجمل وعلّم.' },
