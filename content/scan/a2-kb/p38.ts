@@ -11,9 +11,9 @@ export const p38: ScanPage = {
   words: [
     { id: 'n1', x: 48, y: 40, w: 36, h: 52, text: '1', ar: '١' },
     { id: 't1', x: 205, y: 40, w: 187, h: 42, text: 'Plattform', ar: 'منصّة' },
-    { id: 'h1', x: 205, y: 143, w: 405, h: 45, text: 'Wiederholungsspiel', ar: 'لعبة مراجعة' },
+    { id: 'h1', x: 205, y: 141, w: 405, h: 44, text: 'Wiederholungsspiel', ar: 'لعبة مراجعة' },
     { id: 'a1', x: 160, y: 203, w: 24, h: 25, text: '1', ar: '١' },
-    { id: 'i1', x: 205, y: 168, w: 1033, h: 60, text: 'Spielen Sie zu zweit oder in zwei Paaren. Sie brauchen zwei Spielfiguren und einen Würfel. Sammeln Sie', ar: 'العبوا اتنين اتنين أو في زوجين. محتاجين قطعتين لعب وزهرة نرد. اجمعوا' },
+    { id: 'i1', x: 205, y: 189, w: 1033, h: 50, text: 'Spielen Sie zu zweit oder in zwei Paaren. Sie brauchen zwei Spielfiguren und einen Würfel. Sammeln Sie', ar: 'العبوا اتنين اتنين أو في زوجين. محتاجين قطعتين لعب وزهرة نرد. اجمعوا' },
     { id: 'i2', x: 205, y: 230, w: 290, h: 30, text: 'so viele Punkte wie möglich.', ar: 'أكبر عدد نقاط ممكن.' },
     { id: 'l1', x: 48, y: 333, w: 274, h: 27, text: 'Sie beginnen bei „Start“.', ar: 'بتبدأوا من «Start».' },
     { id: 'l2', x: 48, y: 363, w: 274, h: 30, text: 'Würfeln Sie und ziehen Sie', ar: 'ارموا النرد وحرّكوا' },

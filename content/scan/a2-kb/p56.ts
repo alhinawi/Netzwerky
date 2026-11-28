@@ -82,9 +82,9 @@ export const p56: ScanPage = {
     { id: 'w72', x: 215, y: 1622, w: 236, h: 23, text: '4. Valentina arbeitet', ar: '٤. فالنتينا هتشتغل' },
     { id: 'w73', x: 398, y: 1605, w: 367, h: 26, text: 'nächsten Donnerstag im Restaurant.', ar: 'الخميس الجاي في المطعم.' },
     { id: 'w74', x: 214, y: 1650, w: 193, h: 22, text: '5. Valentina darf', ar: '٥. فالنتينا مسموحلها' },
-    { id: 'w75', x: 357, y: 1635, w: 240, h: 26, text: 'bunte Kleidung tragen.', ar: 'تلبس هدوم ملونة.' },
+    { id: 'w75', x: 357, y: 1625, w: 240, h: 23, text: 'bunte Kleidung tragen.', ar: 'تلبس هدوم ملونة.' },
     { id: 'w76', x: 208, y: 1695, w: 76, h: 20, text: '6. Valentina findet', ar: '٦. فالنتينا شايفة' },
-    { id: 'w77', x: 375, y: 1650, w: 211, h: 35, text: 'die Bezahlung okay.', ar: 'إن المرتب كويس.' },
+    { id: 'w77', x: 375, y: 1652, w: 211, h: 23, text: 'die Bezahlung okay.', ar: 'إن المرتب كويس.' },
   ],
   audio: [
     { id: 'a1043', x: 80, y: 1265, w: 36, h: 36, src: ['NWn_A2_KB_Audio_1-043.mp3'], label: 'Aufgabe 3b (1.43)' },

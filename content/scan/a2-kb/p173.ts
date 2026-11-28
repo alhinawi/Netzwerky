@@ -10,8 +10,8 @@ export const p173: ScanPage = {
   words: [
     { id: 'w1', x: 807, y: 53, w: 236, h: 31, text: 'alphabetische Wortliste', ar: 'قايمة الكلمات الأبجدية' },
     { id: 'w3', x: 21, y: 159, w: 369, h: 25, text: 'Studierende, der/die, -n 3/6a', ar: 'طالب جامعي' },
-    { id: 'w4', x: 21, y: 185, w: 369, h: 25, text: 'Stummfilm, der, -e 8/7a', ar: 'فيلم صامت' },
-    { id: 'w5', x: 21, y: 200, w: 369, h: 25, text: 'Stundenplan, der, ¨e 2/12a', ar: 'جدول الحصص' },
+    { id: 'w4', x: 21, y: 177, w: 369, h: 19, text: 'Stummfilm, der, -e 8/7a', ar: 'فيلم صامت' },
+    { id: 'w5', x: 21, y: 197, w: 369, h: 19, text: 'Stundenplan, der, ¨e 2/12a', ar: 'جدول الحصص' },
     { id: 'w6', x: 21, y: 227, w: 369, h: 25, text: 'stundenweise 8/6b', ar: 'بالساعة' },
     { id: 'w7', x: 21, y: 257, w: 369, h: 25, text: 'Süd- 2/1c', ar: 'جنوب' },
     { id: 'w8', x: 21, y: 284, w: 369, h: 25, text: 'super (Sie sind super aktiv.) 3/8b', ar: 'ممتاز' },
