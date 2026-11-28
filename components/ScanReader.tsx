@@ -614,6 +614,72 @@ export default function ScanReader({
               {page.matchings.flatMap((m) => m.left.map((it,i)=>(<div key={'dl'+m.id+i} className="absolute border border-violet-500" style={boxStyle(it)} />)))}
             </>
           )}
+          {page.fields.map((f) => {
+            const status = results[f.id]
+            if (f.kind === 'check') {
+              const on = (answers[f.id] || '') === 'x'
+              return (
+                <button
+                  key={f.id}
+                  onClick={(e) => { e.stopPropagation(); save(f.id, on ? '' : 'x') }}
+                  aria-label={f.label || f.id}
+                  aria-pressed={on}
+                  className={`absolute grid place-items-center rounded-sm border-2 ${
+                    status === undefined
+                      ? 'border-neutral-400 bg-white/70'
+                      : status
+                        ? 'border-emerald-600 bg-emerald-100 text-emerald-700'
+                        : 'border-rose-600 bg-rose-100 text-rose-700'
+                  }`}
+                  style={boxStyle(f)}
+                >
+                  {on && <svg viewBox="0 0 24 24" className="h-full w-full" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" /></svg>}
+                </button>
+              )
+            }
+            if (f.kind === 'select' && f.options?.length) {
+              return (
+                <select
+                  key={f.id}
+                  value={answers[f.id] || ''}
+                  onChange={(e) => save(f.id, e.target.value)}
+                  onClick={(e) => e.stopPropagation()}
+                  aria-label={f.label || f.id}
+                  className={`absolute rounded-sm bg-white/90 px-0.5 text-center text-[clamp(9px,1.35vw,17px)] outline-none focus:z-20 ${
+                    status === undefined
+                      ? 'border-b-2 border-dashed border-nw/60'
+                      : status
+                        ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
+                        : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
+                  }`}
+                  style={{ ...boxStyle(f), minHeight: 22 }}
+                >
+                  <option value="">—</option>
+                  {f.options.map((o) => (<option key={o} value={o}>{o}</option>))}
+                </select>
+              )
+            }
+            return (
+              <input
+                key={f.id}
+                value={answers[f.id] || ''}
+                onChange={(e) => save(f.id, e.target.value)}
+                onClick={(e) => e.stopPropagation()}
+                aria-label={f.label || f.id}
+                autoComplete="off"
+                spellCheck={false}
+                className={`absolute rounded-sm bg-white/85 px-1 text-center text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
+                  status === undefined
+                    ? 'border-b-2 border-dashed border-nw/60 focus:border-nw focus:bg-white'
+                    : status
+                      ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
+                      : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
+                }`}
+                style={{ ...boxStyle(f), minHeight: 22 }}
+              />
+            )
+          })}
+
           {showWords && page.words.map((w) => (
             <button
               key={w.id}
@@ -768,71 +834,6 @@ export default function ScanReader({
             </button>
           ))}
 
-          {page.fields.map((f) => {
-            const status = results[f.id]
-            if (f.kind === 'check') {
-              const on = (answers[f.id] || '') === 'x'
-              return (
-                <button
-                  key={f.id}
-                  onClick={(e) => { e.stopPropagation(); save(f.id, on ? '' : 'x') }}
-                  aria-label={f.label || f.id}
-                  aria-pressed={on}
-                  className={`absolute grid place-items-center rounded-sm border-2 ${
-                    status === undefined
-                      ? 'border-neutral-400 bg-white/70'
-                      : status
-                        ? 'border-emerald-600 bg-emerald-100 text-emerald-700'
-                        : 'border-rose-600 bg-rose-100 text-rose-700'
-                  }`}
-                  style={boxStyle(f)}
-                >
-                  {on && <svg viewBox="0 0 24 24" className="h-full w-full" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" /></svg>}
-                </button>
-              )
-            }
-            if (f.kind === 'select' && f.options?.length) {
-              return (
-                <select
-                  key={f.id}
-                  value={answers[f.id] || ''}
-                  onChange={(e) => save(f.id, e.target.value)}
-                  onClick={(e) => e.stopPropagation()}
-                  aria-label={f.label || f.id}
-                  className={`absolute rounded-sm bg-white/90 px-0.5 text-center text-[clamp(9px,1.35vw,17px)] outline-none focus:z-20 ${
-                    status === undefined
-                      ? 'border-b-2 border-dashed border-nw/60'
-                      : status
-                        ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
-                        : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
-                  }`}
-                  style={{ ...boxStyle(f), minHeight: 22 }}
-                >
-                  <option value="">—</option>
-                  {f.options.map((o) => (<option key={o} value={o}>{o}</option>))}
-                </select>
-              )
-            }
-            return (
-              <input
-                key={f.id}
-                value={answers[f.id] || ''}
-                onChange={(e) => save(f.id, e.target.value)}
-                onClick={(e) => e.stopPropagation()}
-                aria-label={f.label || f.id}
-                autoComplete="off"
-                spellCheck={false}
-                className={`absolute rounded-sm bg-white/85 px-1 text-center text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
-                  status === undefined
-                    ? 'border-b-2 border-dashed border-nw/60 focus:border-nw focus:bg-white'
-                    : status
-                      ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
-                      : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
-                }`}
-                style={{ ...boxStyle(f), minHeight: 22 }}
-              />
-            )
-          })}
 
           {page.matchings.map((m) => (
             <MatchLayer
