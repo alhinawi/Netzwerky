@@ -19,7 +19,7 @@ for (const dir of roots) {
     const wi = src.indexOf('words:')
     if (wi < 0) continue
     const wm = src.slice(wi).split('],')[0]
-    const re = /\{ id: '([^']+)', x: (\d+), y: (\d+), w: (\d+), h: (\d+), text: '((?:[^'\\]|\\.)*)'/g
+    const re = /\{ id: ["']([^"']+)["'], x: (\d+), y: (\d+), w: (\d+), h: (\d+), text: ["']((?:[^"'\\]|\\.)*)["']/g
     const boxes = []
     let m
     while ((m = re.exec(wm))) boxes.push({ id: m[1], x: +m[2], y: +m[3], w: +m[4], h: +m[5], text: m[6] })
