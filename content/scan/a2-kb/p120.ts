@@ -18,8 +18,6 @@ export const p120: ScanPage = {
     { id: 'um', x: 918, y: 207, w: 78, h: 13, text: 'Umzug', ar: 'انتقال' },
     { id: 'mm1', x: 965, y: 85, w: 179, h: 18, text: 'sich anmelden', ar: 'يسجّل نفسه' },
     { id: 'mm2', x: 748, y: 319, w: 173, h: 20, text: 'Kisten packen', ar: 'يعبّي صناديق' },
-    { id: 'v28', x: 90, y: 392, w: 36, h: 28, text: '▶', ar: '28' },
-    { id: 't28', x: 104, y: 401, w: 26, h: 13, text: '28', ar: '٢٨' },
     { id: 'n6b', x: 180, y: 391, w: 26, h: 28, text: 'b', ar: 'ب' },
     { id: 'b1', x: 218, y: 378, w: 1038, h: 36, text: 'Lesen Sie die Anzeige von Vera. Was hat sie vor? Welche Antwort ist für Vera interessant? Kreuzen Sie an.', ar: 'اقرا إعلان فيرا. ناوية تعمل إيه؟ أنهي رد يهم فيرا؟ علّم.' },
     { id: 'ad1', x: 165, y: 438, w: 759, h: 38, text: 'Voll möbliertes Zimmer, 18 qm in 3er-WG, 380 € / Monat (+ 80 € Nebenkosten).', ar: 'أوضة مفروشة بالكامل، 18 م² في سكن مشترك لتلاتة، 380 يورو في الشهر (+ 80 يورو مصاريف).' },
