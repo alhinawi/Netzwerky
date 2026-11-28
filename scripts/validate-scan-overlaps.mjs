@@ -1,9 +1,13 @@
-// Scan-overlap validator: fails (exit 1) when ANY box has its CENTER covered
-// by a box that renders LATER in the same page's words list. The later box
-// wins the tap at that point, so the covered box shows the neighbour's popup
-// (reviewer class "wrong popup": a2-kb/61 '8'->'a', b1-kb/24 'b'->'Sehen',
-// a2-kb/10 'Julia'->'habe'). Fix by moving/shrinking the covering box to its
-// printed text bounds.
+// Scan-overlap validator: fails (exit 1) on two tap-shadowing defects:
+//  1. ANY box whose CENTER is covered by a box that renders LATER in the same
+//     page's words list. The later box wins the tap at that point, so the
+//     covered box shows the neighbour's popup (reviewer class "wrong popup":
+//     a2-kb/61 '8'->'a', b1-kb/24 'b'->'Sehen', a2-kb/10 'Julia'->'habe').
+//  2. Any pair of OVERLAPPING boxes where the earlier box's center clears the
+//     later box by less than 4 page-px: at phone scale a page-px is ~0.3 CSS
+//     px, so subpixel rounding lands the center tap inside the neighbour
+//     (a2-kb/54 'der Pass'->'Beamtin'). Fix by separating the boxes onto
+//     their printed lines.
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -27,7 +31,14 @@ for (const dir of roots) {
       for (let j = i + 1; j < boxes.length; j++) {
         const big = boxes[j]
         if (cx >= big.x && cx <= big.x + big.w && cy >= big.y && cy <= big.y + big.h) {
-          violations.push({ page: path.join(dir, f), marker: small, coveredBy: big })
+          violations.push({ page: path.join(dir, f), marker: small, coveredBy: big, kind: 'center-covered' })
+          continue
+        }
+        const overlap = small.x < big.x + big.w && big.x < small.x + small.w && small.y < big.y + big.h && big.y < small.y + small.h
+        if (overlap) {
+          const dx = Math.max(big.x - cx, 0, cx - (big.x + big.w))
+          const dy = Math.max(big.y - cy, 0, cy - (big.y + big.h))
+          if (Math.hypot(dx, dy) < 4) violations.push({ page: path.join(dir, f), marker: small, coveredBy: big, kind: 'near-touch' })
         }
       }
     })
@@ -36,7 +47,7 @@ for (const dir of roots) {
 if (violations.length) {
   console.error(`scan overlap violations: ${violations.length}`)
   for (const v of violations) {
-    console.error(`  [marker-center-covered] ${v.page} "${v.marker.text}" (${v.marker.id}) center covered by "${v.coveredBy.text.slice(0, 30)}" (${v.coveredBy.id})`)
+    console.error(`  [${v.kind}] ${v.page} "${v.marker.text}" (${v.marker.id}) vs later "${v.coveredBy.text.slice(0, 30)}" (${v.coveredBy.id})`)
   }
   process.exit(1)
 }

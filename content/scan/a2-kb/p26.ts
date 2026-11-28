@@ -13,7 +13,7 @@ export const p26: ScanPage = {
     { id: 'ti', x: 190, y: 148, w: 369, h: 44, text: 'Die Netzwerk-WG', ar: 'شقة الـNetzwerk المشتركة' },
     { id: 'a13', x: 105, y: 203, w: 38, h: 31, text: '13', ar: '١٣' },
     { id: 'a13a', x: 148, y: 205, w: 21, h: 29, text: 'a', ar: 'أ' },
-    { id: 't1', x: 193, y: 172, w: 965, h: 64, text: 'Das Schulprojekt. Sehen Sie die Fotos an. Was machen Luca und Max? Ordnen Sie die Sätze den', ar: 'مشروع المدرسة. بصّوا على الصور. لوكا وماكس بيعملوا إيه؟ رتّبوا الجمل على' },
+    { id: 't1', x: 193, y: 201, w: 965, h: 58, text: 'Das Schulprojekt. Sehen Sie die Fotos an. Was machen Luca und Max? Ordnen Sie die Sätze den', ar: 'مشروع المدرسة. بصّوا على الصور. لوكا وماكس بيعملوا إيه؟ رتّبوا الجمل على' },
     { id: 't2', x: 193, y: 240, w: 95, h: 27, text: 'Fotos zu.', ar: 'الصور.' },
     { id: 's1', x: 197, y: 288, w: 277, h: 29, text: 'Luca fragt: Was hast du vor?', ar: 'لوكا بيسأل: ناوي تعمل إيه؟' },
     { id: 's2', x: 558, y: 262, w: 476, h: 54, text: 'Max muss früh am Morgen in die Schule fahren.', ar: 'ماكس لازم يروح المدرسة بدري الصبح.' },

@@ -10,10 +10,10 @@ export const p44: ScanPage = {
   words: [
     { id: 't1', x: 75, y: 65, w: 223, h: 30, text: 'über Gefühle sprechen', ar: 'الكلام عن المشاعر' },
     { id: 't2', x: 328, y: 55, w: 252, h: 37, text: 'Glückwünsche ausdrücken', ar: 'التعبير عن التهاني' },
-    { id: 't3', x: 608, y: 42, w: 142, h: 36, text: 'sich bedanken', ar: 'الشكر' },
+    { id: 't3', x: 608, y: 40, w: 142, h: 26, text: 'sich bedanken', ar: 'الشكر' },
     { id: 't4', x: 780, y: 18, w: 355, h: 44, text: 'Freude oder Bedauern ausdrücken', ar: 'التعبير عن الفرحة أو الأسف' },
     { id: 't5', x: 75, y: 88, w: 465, h: 34, text: 'über ein Ereignis / eine Veranstaltung sprechen', ar: 'الكلام عن حدث / فعالية' },
-    { id: 't6', x: 568, y: 62, w: 310, h: 48, text: 'Blogs verstehen und schreiben', ar: 'فهم المدونات وكتابتها' },
+    { id: 't6', x: 568, y: 70, w: 310, h: 26, text: 'Blogs verstehen und schreiben', ar: 'فهم المدونات وكتابتها' },
     { id: 'title', x: 78, y: 165, w: 1127, h: 110, text: 'Große und kleine Gefühle', ar: 'مشاعر كبيرة وصغيرة' },
     { id: 'B', x: 748, y: 708, w: 32, h: 26, text: 'B', ar: 'ب' },
     { id: 'b1', x: 800, y: 722, w: 410, h: 38, text: 'die Firma | die Getränke | die Kollegen | الشركة | المشروبات', ar: 'الزملاء' },
