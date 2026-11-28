@@ -30,7 +30,7 @@ export const p118: ScanPage = {
     { id: 'hw-hat', x: 427, y: 1284, w: 62, h: 33, text: 'hat', ar: 'ـ (فعل مساعد)' },
     { id: 'g-title', x: 761, y: 1276, w: 275, h: 30, text: 'Perfekt: Satzklammer', ar: 'الماضي التام: إطار الجملة' },
     { id: 'g1', x: 761, y: 1304, w: 330, h: 30, text: 'Der Professor hat immer', ar: 'البروفيسور كان بيتكلم طول' },
-    { id: 'g1r', x: 1091, y: 1304, w: 124, h: 30, text: 'geredet.', ar: 'تحدّث' },
+    { id: 'g1r', x: 1091, y: 1304, w: 124, h: 30, text: 'geredet.', ar: 'اتكلم' },
     { id: 'g2', x: 761, y: 1351, w: 304, h: 30, text: 'Daniel hat sechs Stunden', ar: 'دانيال ذاكر ست' },
     { id: 'g2r', x: 1065, y: 1351, w: 109, h: 30, text: 'gelernt.', ar: 'ذاكر / تعلّم' },
     { id: 'g3', x: 892, y: 1392, w: 96, h: 28, text: 'haben', ar: 'عندك / عندكم' },
