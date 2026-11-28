@@ -44,8 +44,8 @@ export const p144: ScanPage = {
         { x: 197, y: 667, w: 234, h: 28, text: 'E' },
       ],
       right: [
-        { x: 213, y: 699, w: 323, h: 200, text: 'Dialog A' },
-        { x: 674, y: 699, w: 323, h: 200, text: 'Dialog B' },
+        { x: 213, y: 699, w: 323, h: 175, text: 'Dialog A' },
+        { x: 674, y: 699, w: 323, h: 175, text: 'Dialog B' },
       ],
       answers: ['Dialog A', 'Dialog B', 'Dialog A', 'Dialog B', 'Dialog B'],
     },

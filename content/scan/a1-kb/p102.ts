@@ -52,11 +52,11 @@ export const p102: ScanPage = {
     { id: 'a3c', x: 72, y: 911, w: 76, h: 76, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-024.mp3'], label: '3c' },
   ],
   fields: [
-    { id: 'f3b-zimmer', group: 'g3b', x: 344, y: 600, w: 323, h: 25, kind: 'text' },
+    { id: 'f3b-zimmer', group: 'g3b', x: 440, y: 600, w: 227, h: 25, kind: 'text' },
     { id: 'f3b-groesse', group: 'g3b', x: 330, y: 649, w: 337, h: 25, kind: 'text' },
     { id: 'f3b-miete', group: 'g3b', x: 413, y: 691, w: 261, h: 25, kind: 'text' },
     { id: 'f3b-ort', group: 'g3b', x: 296, y: 732, w: 371, h: 25, kind: 'text' },
-    { id: 'f3b-wuensche', group: 'g3b', x: 461, y: 757, w: 213, h: 25, kind: 'text' },
+    { id: 'f3b-wuensche', group: 'g3b', x: 510, y: 757, w: 164, h: 25, kind: 'text' },
   ],
   matchings: [],
   groups: [],
