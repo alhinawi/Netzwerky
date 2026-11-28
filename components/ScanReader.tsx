@@ -5,6 +5,7 @@ import type { ScanPage } from '@/content/scan/types'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback } from '@/lib/sound'
 import { pronounceUrl } from '@/lib/pronounce'
+import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 
 type LibBook = {
   id: string
@@ -266,13 +267,13 @@ export default function ScanReader({
   const ensureGloss = () => {
     if (gloss) return Promise.resolve(gloss)
     try {
-      const cached = localStorage.getItem('nw-gloss-v32')
+      const cached = localStorage.getItem('nw-gloss-v33')
       if (cached) { const g = JSON.parse(cached); setGloss(g); return Promise.resolve(g) }
     } catch {}
     if (!glossReq.current) {
       glossReq.current = fetch('/glossary.json').then((r) => r.json()).then((g) => {
         setGloss(g)
-        try { localStorage.setItem('nw-gloss-v32', JSON.stringify(g)) } catch {}
+        try { localStorage.setItem('nw-gloss-v33', JSON.stringify(g)) } catch {}
         return g as Record<string, string>
       }).catch(() => ({}))
     }
@@ -747,12 +748,11 @@ export default function ScanReader({
                   const sepPrefix = !!res && res.tokens.length > 1 && res.idx === res.tokens.length - 1 && /^(ein|an|auf|aus|mit|zu|vor|zurück|weg|daher|her)$/i.test(bareTok)
                   // "ist" as a perfect-tense auxiliary ("ist gefahren") is not هو / ده
                   const istAux = bareTok === 'ist' && !!res && !!res.tokens[res.idx + 1] && /^ge/i.test(bareKey(res.tokens[res.idx + 1]))
-                  // "als" right after a comparative ("mehr als", "älter als") is
-                  // "than" = من, not the conjunction لما (reviewer, b1-kb/55)
-                  const prevRaw = res && res.idx > 0 ? res.tokens[res.idx - 1].replace(/[^A-Za-zÄÖÜäöüß]/g, '') : ''
-                  const alsThan = bareTok === 'als' && !!prevRaw && prevRaw[0] === prevRaw[0].toLowerCase()
-                    && !/^(immer|oder|aber|wieder|hier|tagsüber|bisher|daher|weder|einer)$/i.test(prevRaw)
-                    && (/er$/.test(prevRaw) || /^(mehr|weniger)$/.test(prevRaw))
+                  // sentence-audited glosses (reviewer): every lowercase "als" on all
+                  // 481 pages is classified from its full sentence — comparison = من,
+                  // role = كـ, "anders als" = من / عن, temporal stays لما (glossary
+                  // default); "über" + topic = عن (b1-kb/58). Keyed page/box/token.
+                  const auditOv = (ALS_OVERRIDES as Record<string, string>)[`${page.book}/${page.printed}:${w.id}:${res ? res.idx : 0}`]
                   const isPrefix = /^(ein|an|auf|aus|mit|zu|vor|zurück|weg|daher|her)$/i.test(bareTok)
                   // a separable prefix inside a conjugation list ("ein|laden, er lädt ein, hat eingeladen")
                   // gets the verb's gloss from the piped headword, else no word gloss
@@ -766,8 +766,8 @@ export default function ScanReader({
                     ? glossExact(gg, listVerb) || glossStem(gg, listVerb) || ''
                     // a number box whose own ar is the digit form wins over the
                     // global glossary ("(ein)hundert" -> ١٠٠ here, مية in the Wortliste)
-                    : alsThan
-                    ? 'من'
+                    : auditOv
+                    ? auditOv
                     : (shortBox && /^[0-9٠-٩.,]+$/.test(boxAr) ? shortBox : '') || glossExact(gg, tok) || glossStem(gg, tok) || shortBox || ''
                   // "es" alone is هو / ده; only "es gibt" means فيه
                   const arCtx = !skipWord && bareTok === 'es' ? (/es gibt|gibt es/i.test(w.text) ? 'فيه' : 'هو / ده') : arRaw
