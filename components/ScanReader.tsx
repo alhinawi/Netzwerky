@@ -758,6 +758,11 @@ export default function ScanReader({
                   // stray list separators from the scan never leak into a gloss
                   const ar = arCtx.replace(/^[\s|｜]+/, '').replace(/[\s|｜]+$/, '')
                   if (!ar) {
+                    // a parenthesized number like "(4)" shows its own number
+                    // gloss, never a surrounding sentence that happens to
+                    // contain the same "(4)" gap marker (a2-kb/132 reviewer)
+                    const parenNum = /^[([]\s*[0-9]+\s*[)\]]$/.test(tok)
+                    if (parenNum && boxAr) { setWordHit({ text: tok, ar: boxAr }); setForceSent(false); return true }
                     // no word-level gloss: open the box as a labeled sentence, never the word popup
                     setWordHit(null)
                     if (boxAr || hasSentence) { setForceSent(true); return true } // labeled sentence view, global mode untouched
