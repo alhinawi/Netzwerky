@@ -12,7 +12,7 @@ export const p120: ScanPage = {
     { id: 'title', x: 204, y: 162, w: 344, h: 47, text: 'Der Weg zum Job', ar: 'الطريق للشغل' },
     { id: 'i7a', x: 204, y: 220, w: 881, h: 33, text: 'Lesen Sie. Was sind die Personen von Beruf? Wie haben sie die Stelle gefunden? Sprechen Sie zu zweit.', ar: 'اقروا. الأشخاص دول شغلتهم إيه؟ لقوا الشغل إزاي؟ اتكلموا في إثنين.' },
     { id: 'felix-n', x: 300, y: 344, w: 151, h: 28, text: 'FELIX M., 25', ar: 'فيليكس م.، 25' },
-    { id: 'felix-t1', x: 300, y: 351, w: 336, h: 76, text: 'Ich habe eine Anzeige im Internet gelesen und gleich meine Bewerbung geschickt. Vier', ar: 'قريت إعلان على الإنترنت وبعت على طول طلب التقديم. بعد أربع' },
+    { id: 'felix-t1', x: 435, y: 346, w: 375, h: 76, text: 'Ich habe eine Anzeige im Internet gelesen und gleich meine Bewerbung geschickt. Vier', ar: 'قريت إعلان على الإنترنت وبعت على طول طلب التقديم. بعد أربع' },
     { id: 'felix-t2', x: 138, y: 431, w: 498, h: 103, text: 'Wochen später bin ich nach Berlin gekommen und arbeite jetzt hier als Krankenpfleger. Das Krankenhaus ist gut und die Kollegen sind nett und freundlich. Meine Ehefrau habe ich auch hier kennengelernt.', ar: 'أسابيع جيت برلين وبدأت أشتغل هنا كممرض. المستشفى كويسة والزمايل لطاف وودودين. ومراتي كمان اتعرفت عليها هنا.' },
     { id: 'claudia-n', x: 919, y: 293, w: 165, h: 28, text: 'CLAUDIA L., 41', ar: 'كلوديا ل.، 41' },
     { id: 'claudia-t1', x: 919, y: 319, w: 237, h: 110, text: 'Früher bin ich jeden Tag zwei Stunden zum Büro gefahren. Und abends dann wieder zwei Stunden zurück. Das', ar: 'الأول كنت بسافر ساعتين للمكتب كل يوم. وبالليل ساعتين رجوع. ده' },
