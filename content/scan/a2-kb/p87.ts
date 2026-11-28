@@ -26,7 +26,6 @@ export const p87: ScanPage = {
     { id: 'w16', x: 507, y: 1230, w: 370, h: 21, text: '- Finden Sie eine passende Reihenfolge.', ar: '- لاقوا ترتيب مناسب.' },
     { id: 'w17', x: 507, y: 1257, w: 634, h: 22, text: '- Überlegen Sie einen Anfang und einen Schluss für Ihre Geschichte.', ar: '- فكروا في بداية ونهاية لقصتكم.' },
     { id: 'w18', x: 118, y: 1550, w: 860, h: 36, text: 'e Schreiben Sie Ihre Geschichte. Lesen Sie die Geschichte dann den anderen Gruppen vor.', ar: 'ه اكتبوا قصتكم. اقراوها بعدين للمجموعات التانية.' },
-    { id: 'au', x: 40, y: 905, w: 30, h: 26, text: '🔊', ar: 'صوت' },
   ],
   audio: [
   ],
