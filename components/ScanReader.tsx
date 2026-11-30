@@ -112,6 +112,54 @@ export default function ScanReader({
     return () => window.removeEventListener('resize', measure)
   }, [zoom, layout])
 
+  // pinch-to-zoom applies to the book page only: the header and the bottom bar keep their size
+  const zoomRef = useRef(1)
+  const pinchFocus = useRef<{ fx: number; fy: number; cx: number; cy: number } | null>(null)
+  useEffect(() => { zoomRef.current = zoom }, [zoom])
+  useEffect(() => {
+    const el = wrap.current
+    if (!el) return
+    let start: { d: number; z: number } | null = null
+    const dist = (t: TouchList) => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY)
+    const onStart = (e: TouchEvent) => {
+      if (e.touches.length === 2) start = { d: dist(e.touches), z: zoomRef.current }
+    }
+    const onMove = (e: TouchEvent) => {
+      if (!start || e.touches.length !== 2) return
+      e.preventDefault()
+      const next = Math.min(4, Math.max(1, Math.round(start.z * (dist(e.touches) / start.d) * 100) / 100))
+      if (next === zoomRef.current) return
+      const sheet = el.firstElementChild as HTMLElement | null
+      const r = sheet?.getBoundingClientRect()
+      const cx = (e.touches[0].clientX + e.touches[1].clientX) / 2
+      const cy = (e.touches[0].clientY + e.touches[1].clientY) / 2
+      if (r) pinchFocus.current = { fx: (cx - r.left) / r.width, fy: (cy - r.top) / r.height, cx, cy }
+      zoomRef.current = next
+      setZoom(next)
+    }
+    const onEnd = (e: TouchEvent) => { if (e.touches.length < 2) start = null }
+    el.addEventListener('touchstart', onStart, { passive: true })
+    el.addEventListener('touchmove', onMove, { passive: false })
+    el.addEventListener('touchend', onEnd, { passive: true })
+    el.addEventListener('touchcancel', onEnd, { passive: true })
+    return () => {
+      el.removeEventListener('touchstart', onStart)
+      el.removeEventListener('touchmove', onMove)
+      el.removeEventListener('touchend', onEnd)
+      el.removeEventListener('touchcancel', onEnd)
+    }
+  }, [layout])
+  // keep the point between the fingers under the fingers while the page grows or shrinks
+  useLayoutEffect(() => {
+    const f = pinchFocus.current
+    const el = wrap.current
+    const sheet = el?.firstElementChild as HTMLElement | null
+    if (!f || !el || !sheet) return
+    const r = sheet.getBoundingClientRect()
+    el.scrollLeft += r.left + f.fx * r.width - f.cx
+    window.scrollBy(0, r.top + f.fy * r.height - f.cy)
+  }, [zoom])
+
   const audio = useRef<HTMLAudioElement | null>(null)
   const pron = useRef<HTMLAudioElement | null>(null)
   const pendingText = useRef('')
@@ -693,7 +741,7 @@ export default function ScanReader({
           ))}
         </div>
       ) : (
-      <div className="overflow-auto bg-[#f0eeec] paper" ref={wrap}>
+      <div className="overflow-x-auto bg-[#f0eeec] paper" style={{ touchAction: 'pan-x pan-y' }} ref={wrap}>
         <div
           ref={sheetRef}
           className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : ''} ${flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : 'fade-in'}`}
