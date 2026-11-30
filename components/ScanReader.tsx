@@ -275,9 +275,12 @@ export default function ScanReader({
   }
 
   const reset = () => {
+    // current page only: answers (and their saved copy), marks, scores and the result line
     setAnswers({})
     setResults({})
+    setScores({})
     setMsg(null)
+    setActiveWord(null)
     setAskClear(false)
     playTap()
   }
@@ -1091,7 +1094,7 @@ export default function ScanReader({
             <button onClick={() => { setShowWords(true); setTab(tab === 'word' ? 'sentence' : 'word'); setActiveWord(null) }}
               aria-pressed={tab === 'sentence'} aria-label={tab === 'word' ? 'وضع الكلمة، اضغط للجملة' : 'وضع الجملة، اضغط للكلمة'}
               className={`h-9 min-w-0 flex-1 rounded-md border text-[13px] font-semibold ${tab === 'word' ? 'border-nw bg-nw text-white' : 'border-neutral-300 bg-white text-neutral-700'}`}>{tab === 'word' ? 'كلمة' : 'جملة'}</button>
-            <button onClick={() => { setAnswers({}); setResults({}); setAskClear(false) }} aria-label="Zurücksetzen" className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500">
+            <button onClick={reset} aria-label="Zurücksetzen" className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M4 10a8 8 0 1 1 2.3 6.3" strokeLinecap="round" /><path d="M4 5v5h5" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
           </div>
