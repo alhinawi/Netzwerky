@@ -1,7 +1,8 @@
 'use client'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
+import { celebrate } from '@/lib/celebrate'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback } from '@/lib/sound'
 import { pronounceUrl } from '@/lib/pronounce'
@@ -87,6 +88,11 @@ export default function ScanReader({
   const currentPageRef = useRef<HTMLButtonElement | null>(null)
   const touch = useRef<{ x: number; y: number } | null>(null)
   const wrap = useRef<HTMLDivElement | null>(null)
+  const sheetRef = useRef<HTMLDivElement | null>(null)
+  const barRef = useRef<HTMLDivElement | null>(null)
+  const popupRef = useRef<HTMLDivElement | null>(null)
+  const [popupH, setPopupH] = useState(0)
+  const [, setPopupTick] = useState(0)
 
   useEffect(() => {
     if (pagesOpen && currentPageRef.current) currentPageRef.current.scrollIntoView({ block: 'center' })
@@ -240,18 +246,32 @@ export default function ScanReader({
   /** 3 -> ٣, so the Arabic half of a message reads naturally */
   const arNum = (n: number) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)])
 
+  const shakeTimer = useRef<number | undefined>(undefined)
+  const doShake = () => {
+    if (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    window.clearTimeout(shakeTimer.current)
+    setShake(false)
+    // restart the animation when a previous shake is still running
+    window.requestAnimationFrame(() => {
+      setShake(true)
+      shakeTimer.current = window.setTimeout(() => setShake(false), 420)
+    })
+  }
+  useEffect(() => () => window.clearTimeout(shakeTimer.current), [])
+
   const checkGroup = (key: string, fields: typeof page.fields, matchings: typeof page.matchings) => {
     const { res, ok, answered, open } = grade(fields, matchings)
     setResults((prev) => ({ ...prev, ...res }))
     setScores((prev) => ({ ...prev, [key]: { ok, answered, open } }))
     if (answered === 0) {
       setMsg({ text: 'Noch nichts eingetragen', ar: 'لسه مكتبتش حاجة', ok: false })
+      doShake()
       return
     }
     const good = ok === answered
     setMsg({ text: `${ok} von ${answered} richtig`, ar: `${arNum(ok)} من ${arNum(answered)} صح`, ok: good })
-    if (good) playCorrect()
-    else playWrong()
+    if (good) { playCorrect(); celebrate() }
+    else { playWrong(); doShake() }
   }
 
   const reset = () => {
@@ -506,12 +526,63 @@ export default function ScanReader({
     : (wordHit?.ar ?? (word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar : '') ?? '')
 
   /** keep the popup inside the page: shift it left when the word sits near an edge */
-  const popupStyle = (w: { x: number; y: number; w: number; h: number }) => {
-    const cardW = Math.min(300, sheetW || 300)
-    const centre = ((w.x + w.w / 2) / W) * (sheetW || 300)
-    const left = Math.max(4, Math.min(centre - cardW / 2, (sheetW || cardW) - cardW - 4))
-    return { left: `${left}px`, top: pct(Math.max(w.y - 6, 30), H), width: `${cardW}px` }
+  const popupStyle = (w: { x: number; y: number; w: number; h: number }): React.CSSProperties => {
+    const sheetPx = sheetRef.current?.clientWidth || sheetW || 300
+    const cardW = Math.min(300, sheetPx - 8)
+    const centre = ((w.x + w.w / 2) / W) * sheetPx
+    const left = Math.max(4, Math.min(centre - cardW / 2, sheetPx - cardW - 4))
+    const sc = sheetPx / W
+    const style: React.CSSProperties = { left: `${left}px`, top: `${Math.max(w.y - 6, 30) * sc}px`, width: `${cardW}px` }
+    // until the popup's height is measured, keep it hidden (measured in a layout effect below)
+    if (!popupH || !sheetRef.current || !wrap.current) { style.visibility = 'hidden'; return style }
+    const sheetRect = sheetRef.current.getBoundingClientRect()
+    const wrapRect = wrap.current.getBoundingClientRect()
+    const barH = barRef.current?.offsetHeight ?? 0
+    const wordVpTop = sheetRect.top + w.y * sc
+    const wordVpBot = sheetRect.top + (w.y + w.h) * sc
+    // lowest visible point: the scroll container's bottom, never under the fixed bottom bar,
+    // and never past the sheet's own bottom edge (the sheet clips overflow)
+    const visibleBot = Math.min(wrapRect.bottom, window.innerHeight - barH, sheetRect.bottom)
+    const visibleTop = Math.max(wrapRect.top, sheetRect.top)
+    const spaceBelow = visibleBot - wordVpBot - 8
+    const spaceAbove = wordVpTop - visibleTop - 8
+    if (popupH <= spaceBelow) return style // default: opens over the word, downward
+    if (popupH <= spaceAbove) {
+      // flip: popup bottom sits just above the tapped word
+      style.top = `${Math.max(w.y * sc - popupH - 6, 4)}px`
+      return style
+    }
+    // neither side fits: use the roomier side and let the content scroll inside
+    if (spaceBelow >= spaceAbove) {
+      style.maxHeight = `${Math.max(spaceBelow, 96)}px`
+      style.overflowY = 'auto'
+    } else {
+      const h = Math.min(popupH, Math.max(spaceAbove, 96))
+      style.top = `${Math.max(w.y * sc - h - 6, 4)}px`
+      style.maxHeight = `${h}px`
+      style.overflowY = 'auto'
+    }
+    return style
   }
+
+  // measure the popup once it renders so popupStyle can flip/clamp it
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useLayoutEffect(() => { setPopupH(0) }, [activeWord])
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useLayoutEffect(() => {
+    if (!word || !popupRef.current) return
+    const h = popupRef.current.offsetHeight
+    if (h && h !== popupH) setPopupH(h)
+  })
+  // re-evaluate the fit while the sheet scrolls or the window resizes
+  useEffect(() => {
+    if (!activeWord) return
+    const el = wrap.current
+    const on = () => setPopupTick((t) => t + 1)
+    el?.addEventListener('scroll', on, { passive: true })
+    window.addEventListener('resize', on)
+    return () => { el?.removeEventListener('scroll', on); window.removeEventListener('resize', on) }
+  }, [activeWord])
 
   const pageSrc = (n: number) => `/pages/${page.book}/${String(n).padStart(3, '0')}.jpg?v=2`
   const gridPages = useMemo(() => {
@@ -599,6 +670,7 @@ export default function ScanReader({
       ) : (
       <div className="overflow-auto bg-[#f0eeec] paper" ref={wrap}>
         <div
+          ref={sheetRef}
           className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : ''} ${flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : 'fade-in'}`}
           style={{ width: `${zoom * 100}%`, aspectRatio: `${W} / ${H}` }}
           onClick={() => setActiveWord(null)}
@@ -753,6 +825,9 @@ export default function ScanReader({
               key={w.id}
               onClick={(e) => {
                 e.stopPropagation()
+                // one translation popup at a time: while one is open, taps on other
+                // words do nothing until it is closed (x, or a tap outside / same word)
+                if (activeWord && activeWord !== w.id) return
                 // boxes holding only separators (a bare hyphen, pipe, dashes) open
                 // nothing — unless the box itself carries a real gloss to show
                 if (!/[a-zäöüßA-ZÄÖÜ0-9]/.test(w.text)) {
@@ -861,7 +936,8 @@ export default function ScanReader({
 
           {word && (
             <div
-              className="absolute z-30 rounded-lg bg-neutral-900/95 px-3 py-2 text-white shadow-xl"
+              ref={popupRef}
+              className="absolute z-30 rounded-lg bg-neutral-900 px-3 py-2 text-white shadow-xl ring-1 ring-white/10"
               style={popupStyle(word)}
               onClick={(e) => e.stopPropagation()}
             >
@@ -943,7 +1019,7 @@ export default function ScanReader({
       />
       <audio ref={pron} preload="none" onEnded={() => setSpoken(null)} className="hidden" />
 
-      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-neutral-200 bg-white">
+      <div ref={barRef} className="fixed inset-x-0 bottom-0 z-30 border-t border-neutral-200 bg-white">
         {msg && (
           <div className={`flex items-center justify-center gap-1.5 border-b px-3 py-1.5 text-[12px] font-semibold ${msg.ok ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-nw/20 bg-nw-soft text-nw-dark'}`}>
             {msg.ok ? (
