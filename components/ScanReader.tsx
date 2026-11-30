@@ -114,6 +114,8 @@ export default function ScanReader({
 
   const audio = useRef<HTMLAudioElement | null>(null)
   const pron = useRef<HTMLAudioElement | null>(null)
+  const pendingText = useRef('')
+  const fellBack = useRef(false)
   const queue = useRef<string[]>([])
   const storageKey = `netzwerky-${page.book}-${page.printed}`
 
@@ -174,14 +176,34 @@ export default function ScanReader({
     }
   }
 
-  /** German pronunciation for a word or a whole sentence, pre-generated as mp3. */
+  /** device German voice, used only when no pre-generated clip exists or it fails to play */
+  const speakFallback = (text: string) => {
+    if (fellBack.current) return // the play() rejection and the audio error event both land here
+    fellBack.current = true
+    try {
+      const u = new SpeechSynthesisUtterance(text.replace(/\s*\|\s*/g, ', ').replace(/\s+/g, ' ').trim())
+      u.lang = 'de-DE'
+      u.rate = 0.9
+      u.onend = () => setSpoken((cur) => (cur === text ? null : cur))
+      u.onerror = u.onend
+      window.speechSynthesis.cancel()
+      window.speechSynthesis.speak(u)
+    } catch {
+      setSpoken(null)
+    }
+  }
+
+  /** German pronunciation for a word or a whole sentence: the pre-generated mp3, else the device voice. */
   const speak = (text: string) => {
     const el = pron.current
     if (!el) return
     setSpoken(text)
+    try { window.speechSynthesis.cancel() } catch {}
+    pendingText.current = text
+    fellBack.current = false
     el.src = pronounceUrl(text)
     el.currentTime = 0
-    void el.play().catch(() => setSpoken(null))
+    void el.play().catch(() => speakFallback(text))
   }
 
   const graded = useMemo(() => {
@@ -1017,7 +1039,7 @@ export default function ScanReader({
         }}
         className="hidden"
       />
-      <audio ref={pron} preload="none" onEnded={() => setSpoken(null)} className="hidden" />
+      <audio ref={pron} preload="none" onEnded={() => setSpoken(null)} onError={() => { if (pendingText.current) speakFallback(pendingText.current) }} className="hidden" />
 
       <div ref={barRef} className="fixed inset-x-0 bottom-0 z-30 border-t border-neutral-200 bg-white">
         {msg && (
