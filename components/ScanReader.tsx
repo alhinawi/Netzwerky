@@ -601,9 +601,13 @@ export default function ScanReader({
   /** keep the popup inside the page: shift it left when the word sits near an edge */
   const popupStyle = (w: { x: number; y: number; w: number; h: number }): React.CSSProperties => {
     const sheetPx = sheetRef.current?.clientWidth || sheetW || 300
-    const cardW = Math.min(300, sheetPx - 8)
+    // when the page is zoomed the sheet is wider than the screen: keep the card inside the
+    // part of the sheet that is on screen (the wrapper's horizontal scroll window)
+    const viewW = wrap.current?.clientWidth || sheetPx
+    const visL = Math.min(wrap.current?.scrollLeft ?? 0, Math.max(0, sheetPx - viewW))
+    const cardW = Math.min(300, viewW - 8, sheetPx - 8)
     const centre = ((w.x + w.w / 2) / W) * sheetPx
-    const left = Math.max(4, Math.min(centre - cardW / 2, sheetPx - cardW - 4))
+    const left = Math.max(visL + 4, Math.min(centre - cardW / 2, visL + viewW - cardW - 4))
     const sc = sheetPx / W
     const style: React.CSSProperties = { left: `${left}px`, top: `${Math.max(w.y - 6, 30) * sc}px`, width: `${cardW}px` }
     // until the popup's height is measured, keep it hidden (measured in a layout effect below)
