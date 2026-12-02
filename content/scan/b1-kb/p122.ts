@@ -10,7 +10,7 @@ export const p122: ScanPage = {
   words: [
     { id: 'b1', x: 224, y: 52, w: 340, h: 22, text: 'Informationen über die EU verstehen', ar: 'فهم معلومات عن الاتحاد الأوروبي' },
     { id: 'b2', x: 80, y: 28, w: 70, h: 55, text: '10', ar: '١٠' },
-    { id: 'b3', x: 223, y: 136, w: 134, h: 29, text: 'Europa', ar: 'أوروبا' },
+    { id: 'b3', x: 223, y: 136, w: 134, h: 38, text: 'Europa', ar: 'أوروبا' },
     { id: 'b4', x: 142, y: 182, w: 57, h: 24, text: '10 a', ar: '١٠ أ' },
     { id: 'b5', x: 221, y: 188, w: 447, h: 22, text: 'Was fällt Ihnen zu Europa und zur Europäischen', ar: 'إيه اللي بييجي في بالكم عن أوروبا وعن' },
     { id: 'b6', x: 222, y: 215, w: 354, h: 20, text: 'Union (EU) ein? Sammeln Sie im Kurs.', ar: 'الاتحاد الأوروبي (EU)؟ اجمعوا أفكاركم في الكورس.' },
