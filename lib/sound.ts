@@ -1,16 +1,23 @@
 // Two user settings gate every sound: master switch and answer feedback.
 let master = true
 let feedback = true
+let autoplay = true
 if (typeof window !== 'undefined') {
   try {
     master = localStorage.getItem('nw-sound') !== 'off'
     feedback = localStorage.getItem('nw-feedback') !== 'off'
+    autoplay = localStorage.getItem('nw-autoplay') !== 'off'
   } catch {}
 }
-export const soundState = () => ({ master, feedback })
+export const soundState = () => ({ master, feedback, autoplay })
 export const setSound = (on: boolean) => {
   master = on
   try { localStorage.setItem('nw-sound', on ? 'on' : 'off') } catch {}
+}
+/** Auto-play of a tapped word or sentence. Governs playback only, never the translation popup. */
+export const setAutoplay = (on: boolean) => {
+  autoplay = on
+  try { localStorage.setItem('nw-autoplay', on ? 'on' : 'off') } catch {}
 }
 export const setFeedback = (on: boolean) => {
   feedback = on

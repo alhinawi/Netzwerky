@@ -5,7 +5,7 @@ import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
-import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback } from '@/lib/sound'
+import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
 import { pronounceUrl } from '@/lib/pronounce'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 
@@ -86,6 +86,7 @@ export default function ScanReader({
   const [profileOpen, setProfileOpen] = useState(false)
   const [sound, setSoundOn] = useState(true)
   const [fb, setFb] = useState(true)
+  const [ap, setAp] = useState(true) // auto-play on tap (settings toggle)
   const currentPageRef = useRef<HTMLButtonElement | null>(null)
   const touch = useRef<{ x: number; y: number } | null>(null)
   const wrap = useRef<HTMLDivElement | null>(null)
@@ -165,6 +166,16 @@ export default function ScanReader({
   const pron = useRef<HTMLAudioElement | null>(null)
   const pendingText = useRef('')
   const fellBack = useRef(false)
+  const unlocked = useRef(false)
+  /** iOS only lets an <audio> element play from code after it has been started by a tap.
+   *  The first word tap (a real gesture) primes the pronunciation element with a silent clip. */
+  const unlockPron = () => {
+    const el = pron.current
+    if (!el || unlocked.current) return
+    unlocked.current = true
+    el.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA='
+    void el.play().catch(() => {})
+  }
   const queue = useRef<string[]>([])
   const storageKey = `netzwerky-${page.book}-${page.printed}`
 
@@ -397,7 +408,7 @@ export default function ScanReader({
 
   /** pronounce a tapped word: the book's own word audio first, then German TTS */
   const speakWord = (text: string, boxText: string) => {
-    if (!sound) return
+    if (!sound || !ap) return
     const slug = (w: string) => w.toLowerCase().replace(/[^a-zäöüß0-9]+/g, '-').replace(/^-+|-+$/g, '')
     const urls = [audioUrl(`/audio/de/${slug(text)}.mp3`), audioUrl(`/audio/de/${slug(boxText)}.mp3`)]
     const say = () => {
@@ -435,6 +446,7 @@ export default function ScanReader({
     const st = soundState()
     setSoundOn(st.master)
     setFb(st.feedback)
+    setAp(st.autoplay)
   }, [])
 
   // Clear the turn class once the animation has played.
@@ -599,6 +611,15 @@ export default function ScanReader({
   const popupAr = effectiveTab === 'sentence' && sentence
     ? sentence.ar
     : (wordHit?.ar ?? (word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar : '') ?? '')
+
+  // auto-play: a sentence popup that opens (or changes to another sentence) plays its clip,
+  // same path as the speaker button, so the clip-or-device-voice fallback is shared.
+  // Word taps are played by speakWord in the tap handler. The popup itself is never gated.
+  useEffect(() => {
+    if (!ap || !sound || !activeWord || effectiveTab !== 'sentence' || !popupText) return
+    speak(popupText)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeWord, effectiveTab, popupText])
 
   /** keep the popup inside the page: shift it left when the word sits near an edge */
   const popupStyle = (w: { x: number; y: number; w: number; h: number }): React.CSSProperties => {
@@ -904,6 +925,7 @@ export default function ScanReader({
               key={w.id}
               onClick={(e) => {
                 e.stopPropagation()
+                if (ap && sound) unlockPron()
                 // one translation popup at a time: while one is open, taps on other
                 // words do nothing until it is closed (x, or a tap outside / same word)
                 if (activeWord && activeWord !== w.id) return
@@ -1277,6 +1299,17 @@ export default function ScanReader({
                   className={`relative h-6 w-11 rounded-full transition-colors ${sound ? 'bg-nw' : 'bg-neutral-300'}`}
                 >
                   <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white transition-all ${sound ? 'left-[22px]' : 'left-0.5'}`} />
+                </button>
+              </div>
+              <div className="flex items-center justify-between py-2">
+                <span className="text-[13px] text-neutral-700">تشغيل النطق تلقائيًا عند الضغط</span>
+                <button
+                  onClick={() => { const on = !ap; setAutoplay(on); setAp(on); if (!on) { try { pron.current?.pause() } catch {} } }}
+                  aria-label="Automatisch abspielen"
+                  aria-pressed={ap}
+                  className={`relative h-6 w-11 rounded-full transition-colors ${ap ? 'bg-nw' : 'bg-neutral-300'}`}
+                >
+                  <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white transition-all ${ap ? 'left-[22px]' : 'left-0.5'}`} />
                 </button>
               </div>
               <div className="flex items-center justify-between py-2">
