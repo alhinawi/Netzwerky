@@ -34,7 +34,7 @@ export const p87: ScanPage = {
     { id: 'i12c3', x: 193, y: 837, w: 418, h: 26, text: 'Sie in Gruppen und begründen Sie Ihre Wahl.', ar: 'في مجموعات وفسّروا اختياركم.' },
     { id: 'p0', x: 710, y: 804, w: 234, h: 26, text: 'Gut gesagt: Sprichwörter', ar: 'قول حلو: أمثال' },
     { id: 'p1', x: 710, y: 830, w: 416, h: 26, text: 'Wenn zwei sich streiten, freut sich der Dritte.', ar: 'لما اتنين يتخانقوا، التالت بيفرح.' },
-    { id: 'p2', x: 710, y: 858, w: 322, h: 26, text: 'Wer zuletzt lacht, lacht am besten.', ar: 'اللي يضحك أخيراً يضحك كتير (اللي يضحك أخر واحد يضحك أحسن).' },
+    { id: 'p2', x: 710, y: 858, w: 322, h: 26, text: 'Wer zuletzt lacht, lacht am besten.', ar: 'اللي يضحك في الآخر يضحك أحسن.' },
     { id: 'p3', x: 710, y: 885, w: 244, h: 26, text: 'Der/Die Klügere gibt nach.', ar: 'الأذكى هو اللي بيتنازل.' },
     { id: 'f2', x: 190, y: 906, w: 432, h: 40, text: 'Der Rabe und der Fuchs', ar: 'الغراب والثعلب' },
     { id: 'n1', x: 190, y: 958, w: 466, h: 26, text: 'Ein Rabe hatte einen Käse gestohlen, flog damit', ar: 'غراب سرق جبنة، وطار بيها' },

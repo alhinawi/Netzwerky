@@ -38,7 +38,7 @@ export const p86: ScanPage = {
     { id: 's11', x: 78, y: 879, w: 318, h: 26, text: 'Schumann wollte zuerst nicht, dass', ar: 'شومان في الأول ماكانش عايز' },
     { id: 's12', x: 78, y: 906, w: 328, h: 26, text: 'seine Frau weiter Konzerte gab, aber', ar: 'مراته تكمّل حفلات، بس' },
     { id: 's13', x: 78, y: 933, w: 326, h: 26, text: 'die finanzielle Situation der Familie', ar: 'الوضع المالي للعيلة' },
-    { id: 's14', x: 78, y: 961, w: 323, h: 26, text: 'zwang sie dazu. Er komponierte und', ar: 'أجبرها على كدههو كان بيألّف و' },
+    { id: 's14', x: 78, y: 961, w: 323, h: 26, text: 'zwang sie dazu. Er komponierte und', ar: 'أجبرها على كده. هو كان بيألّف و' },
     { id: 's15', x: 78, y: 987, w: 206, h: 26, text: 'sie spielte seine Musik.', ar: 'هي بتعزف موسيقاه.' },
     { id: 't1', x: 845, y: 753, w: 334, h: 26, text: 'Anna Loos und Jan Josef Liefers sind', ar: 'آنا لوس ويان يوزيف ليفرز' },
     { id: 't2', x: 845, y: 779, w: 341, h: 26, text: 'seit 2004 verheiratet und gehören zu', ar: 'متجوزين من ٢٠٠٤ ومن' },
