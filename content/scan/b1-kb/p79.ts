@@ -35,7 +35,7 @@ export const p79: ScanPage = {
     { id: 'w24', x: 524, y: 348, w: 621, h: 27, text: 'Die Gegend liegt etwa 100 km südlich von Berlin. Dort gibt es viele', ar: 'المنطقة على بعد حوالي ١٠٠ كم جنوب برلين. فيه هناك قنوات كتير' },
     { id: 'w25', x: 524, y: 376, w: 658, h: 26, text: 'Kanäle (Wasserstraßen) und kaum Straßen. Motorboote sind verboten,', ar: '(مجاري مائية) وبالكاد شوارع. المراكب بالموتور ممنوعة،' },
     { id: 'w26', x: 524, y: 403, w: 589, h: 24, text: 'deswegen fährt sie mit einem speziellen Boot ohne Motor. Das', ar: 'عشان كده بتركب مركب مخصوص من غير موتور.' },
-    { id: 'w27', x: 524, y: 431, w: 583, h: 22, text: 'machen die Postboten dort schon seit über hundert Jahren so.', ar: 'السعاة بيعملوا كده هناك من أكتر من مية سنة.' },
+    { id: 'w27', x: 528, y: 431, w: 579, h: 22, text: 'machen die Postboten dort schon seit über hundert Jahren so.', ar: 'السعاة بيعملوا كده هناك من أكتر من مية سنة.' },
     { id: 'w28', x: 524, y: 483, w: 620, h: 21, text: 'h Die Deutschen sind zu Hause am liebsten in ihrem Wohnzimmer.', ar: 'ح الألمان في البيت بيحبوا أكتر يقعدوا في أوضة المعيشة.' },
     { id: 'w29', x: 524, y: 509, w: 641, h: 22, text: 'Auch die Küche und das Arbeitszimmer sind beliebt, aber der Favorit', ar: 'المطبخ وأوضة المكتب محبوبين كمان، لكن المفضلة' },
     { id: 'w30', x: 524, y: 538, w: 592, h: 20, text: 'von 70 Prozent der Deutschen ist das gemütliche Wohnzimmer.', ar: 'عند ٧٠ في المية من الألمان هي أوضة المعيشة المريحة.' },

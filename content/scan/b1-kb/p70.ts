@@ -30,7 +30,7 @@ export const p70: ScanPage = {
     { id: 'w20', x: 242, y: 596, w: 231, h: 28, text: 'Kaum erwarten', ar: 'مش قادر أستنى' },
     { id: 'w21', x: 244, y: 647, w: 497, h: 25, text: 'Die Klamotten, die sich stapeln, die können heute warten', ar: 'الهدوم اللي بتتكوّم، تقدر تستنى النهارده' },
     { id: 'w22', x: 245, y: 677, w: 520, h: 17, text: 'Die Termine, die noch kommen, die sollen sich selber planen', ar: 'المواعيد اللي لسه جاية، تخطّط نفسها بنفسها' },
-    { id: 'w23', x: 246, y: 702, w: 738, h: 28, text: 'Alle Fragen, die ich hab\', kann ich zu den Sorgen packen', ar: 'كل الأسئلة اللي عندي، أحطها مع الهموم' },
+    { id: 'w23', x: 246, y: 702, w: 600, h: 28, text: 'Alle Fragen, die ich hab\', kann ich zu den Sorgen packen', ar: 'كل الأسئلة اللي عندي، أحطها مع الهموم' },
     { id: 'w24', x: 245, y: 734, w: 602, h: 24, text: 'Hab\' hier alles, was ich brauch\': mein Haus, mein Kind, meinen Garten', ar: 'عندي هنا كل اللي محتاجه: بيتي وابني وجنينتي' },
     { id: 'w25', x: 246, y: 774, w: 276, h: 24, text: 'Auch wenn es noch nicht so ist,', ar: 'حتى لو لسه مش كده،' },
     { id: 'w26', x: 248, y: 798, w: 289, h: 24, text: 'Dann vielleicht in ein paar Jahren', ar: 'يمكن بعد كام سنة' },
