@@ -28,7 +28,7 @@ export const p73: ScanPage = {
     { id: 'w18', x: 138, y: 406, w: 205, h: 24, text: 'romantisch / sehr gut.', ar: 'رومانسية / حلوة جدًا.' },
     { id: 'w19', x: 115, y: 434, w: 200, h: 24, text: 'Der Text ist gut/leicht', ar: 'النص كويس/سهل' },
     { id: 'w20', x: 138, y: 461, w: 122, h: 21, text: 'verständlich.', ar: 'الفهم.' },
-    { id: 'w21', x: 115, y: 487, w: 323, h: 25, text: 'Mir gefällt das Lied insgesamt sehr', ar: 'الأغنية عاجبتني إجمالًا جدًا' },
+    { id: 'w21', x: 115, y: 487, w: 323, h: 25, text: 'Mir gefällt das Lied insgesamt sehr', ar: 'الأغنية عاجبتني جدًا بشكل عام' },
     { id: 'w22', x: 138, y: 514, w: 254, h: 25, text: 'gut, besonders die Stelle …', ar: 'حلوة، خصوصًا المقطع …' },
     { id: 'w23', x: 442, y: 323, w: 72, h: 20, text: 'neutral', ar: 'محايد' },
     { id: 'w24', x: 444, y: 347, w: 296, h: 24, text: 'Ich finde den Text / das Lied / …', ar: 'أنا شايف النص / الأغنية / …' },

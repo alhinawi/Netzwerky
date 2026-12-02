@@ -37,7 +37,7 @@ export const p76: ScanPage = {
     { id: 'w26', x: 215, y: 1189, w: 352, h: 22, text: 'wiederholt und ergänzt ihre Antwort.', ar: 'يكرر ويكمل إجابتها.' },
     { id: 'w27', x: 217, y: 1222, w: 888, h: 25, text: 'Um den Job zu bekommen, … | Um weniger Müll zu produzieren, … | Um keine Lebensmittel', ar: 'عشان أحصل على الشغل، … | عشان أنتج زبالة أقل، … | عشان مفيش أكل' },
     { id: 'w28', x: 217, y: 1249, w: 798, h: 25, text: 'wegzuwerfen, … | Um Strom zu sparen, … | Um kein Papier zu verschwenden, … |', ar: 'يترمي، … | عشان نوفر كهربا، … | عشان مش نضيع ورق، … |' },
-    { id: 'w29', x: 217, y: 1276, w: 790, h: 25, text: 'Um fit zu sein, … | Um Spaß zu haben, … | Um schnell zum Kurs zu kommen, … |', ar: 'عشان أبقى لياقتي، … | عشان نتبسط، … | عشان نوصل الكورس بسرعة، … |' },
+    { id: 'w29', x: 217, y: 1276, w: 790, h: 25, text: 'Um fit zu sein, … | Um Spaß zu haben, … | Um schnell zum Kurs zu kommen, … |', ar: 'عشان أحافظ على لياقتي، … | عشان نتبسط، … | عشان نوصل الكورس بسرعة، … |' },
     { id: 'w30', x: 217, y: 1302, w: 949, h: 25, text: 'Um nicht zu spät zu kommen, … | Um nicht müde zu werden, … | Um früh genug aufzustehen, … |', ar: 'عشان منتأخرش، … | عشان منتعبش، … | عشان نصحى بدري كفاية، … |' },
     { id: 'w31', x: 217, y: 1329, w: 669, h: 25, text: 'Um Geld für den Urlaub zu haben, … | Um besser zu arbeiten, … | | …', ar: 'عشان يبقى معانا فلوس للإجازة، … | عشان نشتغل أحسن، … | …' },
     { id: 'w32', x: 245, y: 1383, w: 206, h: 52, text: 'Elia! Um schnell zum Kurs zu kommen, …', ar: 'Elia! عشان أوصل الكورس بسرعة، …' },

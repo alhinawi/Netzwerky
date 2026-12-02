@@ -61,7 +61,7 @@ export const p74: ScanPage = {
     { id: 'w50', x: 622, y: 1401, w: 244, h: 21, text: 'Sie nicht mehr so weit zur', ar: 'متضطرش تسافر' },
     { id: 'w51', x: 621, y: 1426, w: 208, h: 22, text: 'Arbeit fahren müssen.', ar: 'لحد الشغل بعيد.' },
     { id: 'w52', x: 922, y: 1390, w: 22, h: 28, text: 'L', ar: 'ل' },
-    { id: 'w53', x: 963, y: 1416, w: 276, h: 36, text: 'Sie haben einen E-Book-', ar: 'عندك قارئ' },
+    { id: 'w53', x: 920, y: 1427, w: 225, h: 20, text: 'Sie haben einen E-Book-', ar: 'عندك قارئ' },
     { id: 'w54', x: 919, y: 1450, w: 264, h: 27, text: 'Reader. Ihre Freundin weiß', ar: 'كتب إلكترونية. صاحبتك' },
     { id: 'w55', x: 918, y: 1478, w: 265, h: 26, text: 'nicht, ob sie auch einen', ar: 'مش عارفة لو تشتري' },
     { id: 'w56', x: 918, y: 1508, w: 109, h: 19, text: 'kaufen soll.', ar: 'واحد كمان.' },
