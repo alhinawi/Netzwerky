@@ -10,7 +10,7 @@ export const p127: ScanPage = {
   words: [
     { id: 'b1', x: 69, y: 15, w: 685, h: 27, text: 'einen Blog über Zürich verstehen | verschiedenen Empfängern schreiben |', ar: 'نفهم مدونة عن زيورخ | نكتب لناس مختلفة |' },
     { id: 'b2', x: 68, y: 44, w: 435, h: 27, text: 'ein Programm für einen Stadtbesuch erstellen', ar: 'نعمل برنامج لزيارة مدينة' },
-    { id: 'b3', x: 994, y: 120, w: 105, h: 100, text: '11', ar: '١١' },
+    { id: 'b3', x: 985, y: 118, w: 150, h: 112, text: '11', ar: '١١' },
     { id: 'b4', x: 63, y: 583, w: 34, h: 34, text: 'D', ar: 'د' },
     { id: 'b5', x: 1083, y: 858, w: 34, h: 34, text: 'F', ar: 'و' },
     { id: 'b6', x: 326, y: 969, w: 34, h: 34, text: 'E', ar: 'هـ' },

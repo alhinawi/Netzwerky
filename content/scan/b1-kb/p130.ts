@@ -16,7 +16,7 @@ export const p130: ScanPage = {
     { id: 'b6', x: 255, y: 330, w: 375, h: 21, text: 'Was macht Städte attraktiv?', ar: 'إيه اللي بيخلي المدن جذابة؟' },
     { id: 'b7', x: 245, y: 360, w: 890, h: 21, text: 'Wie gut man in einer Stadt lebt, hängt von vielen Faktoren ab. Je nach Lebenssituation ist für jeden', ar: 'الواحد بيعيش كويس قد إيه في مدينة، ده بيعتمد على عوامل كتير. حسب ظروف الحياة، المهم لكل' },
     { id: 'b8', x: 246, y: 387, w: 890, h: 20, text: 'Menschen etwas anderes wichtig. Das internationale Unternehmen Kisi hat 40 Städte weltweit aus-', ar: 'واحد حاجة مختلفة. شركة كيسي الدولية اختارت ٤٠ مدينة حول' },
-    { id: 'b9', x: 246, y: 415, w: 885, h: 19, text: 'gewählt und ihre Lebensqualität untersucht. Dabei stand die Work-Life-Balance im Vordergrund.', ar: 'العالم ودرست جودة الحياة فيها. والتوازن بين الشغل والحياة كان في المقدمة.' },
+    { id: 'b9', x: 246, y: 415, w: 896, h: 19, text: 'gewählt und ihre Lebensqualität untersucht. Dabei stand die Work-Life-Balance im Vordergrund.', ar: 'العالم ودرست جودة الحياة فيها. والتوازن بين الشغل والحياة كان في المقدمة.' },
     { id: 'b10', x: 247, y: 443, w: 885, h: 16, text: '20 Aspekte zu drei thematischen Gruppen wurden von Fachleuten bewertet: Intensität der Arbeit,', ar: 'متخصصين قيّموا ٢٠ جانب في تلات مجموعات: شدة الشغل،' },
     { id: 'b11', x: 247, y: 469, w: 660, h: 17, text: 'Institutionen in der Gesellschaft und die Lebensqualität der Stadt.', ar: 'مؤسسات المجتمع وجودة حياة المدينة.' },
     { id: 'b12', x: 248, y: 496, w: 885, h: 20, text: 'Für die Intensität der Arbeit wurden nicht nur Daten zur Arbeitszeit gesammelt (Wie viele Stun-', ar: 'عشان شدة الشغل ماتجمعتش بس بيانات ساعات العمل (كام ساعة' },
