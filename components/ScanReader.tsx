@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { audioUrl, seekableSrc } from '@/lib/audio'
+import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback } from '@/lib/sound'
 import { pronounceUrl } from '@/lib/pronounce'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
@@ -462,10 +463,10 @@ export default function ScanReader({
     idle(() => {
       for (const n of nbrs) {
         const small = new Image()
-        small.src = `/pages/${page.book}/${String(n).padStart(3, '0')}-900.webp`
+        small.src = `/pages/${page.book}/${String(n).padStart(3, '0')}-900.webp${scanQ(page.book, n)}`
         small.decode?.().then(() => {
           const full = new Image()
-          full.src = `/pages/${page.book}/${String(n).padStart(3, '0')}.webp`
+          full.src = `/pages/${page.book}/${String(n).padStart(3, '0')}.webp${scanQ(page.book, n)}`
         }).catch(() => {})
       }
     })
@@ -504,6 +505,7 @@ export default function ScanReader({
   const H = page.height
   // phone-sized webp variant (900px wide) next to the full-size scan
   const webBase = page.image.replace(/\.jpg$/, '')
+  const ver = scanQ(page.book, page.printed)
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
   })
@@ -661,7 +663,7 @@ export default function ScanReader({
     return () => { el?.removeEventListener('scroll', on); window.removeEventListener('resize', on) }
   }, [activeWord])
 
-  const pageSrc = (n: number) => `/pages/${page.book}/${String(n).padStart(3, '0')}.jpg?v=2`
+  const pageSrc = (n: number) => `/pages/${page.book}/${String(n).padStart(3, '0')}.jpg?v=${scanVer(page.book, n)}`
   const gridPages = useMemo(() => {
     if (layout === 1) return []
     const start = pages.indexOf(page.printed)
@@ -706,7 +708,7 @@ export default function ScanReader({
             )}
           </div>
           <div className="flex shrink-0 items-center">
-            <a href={page.image} target="_blank" rel="noreferrer" aria-label="Original" className="whitespace-nowrap rounded-md border border-neutral-300 px-2 py-1.5 text-[12px] text-neutral-600">
+            <a href={`${page.image}${ver}`} target="_blank" rel="noreferrer" aria-label="Original" className="whitespace-nowrap rounded-md border border-neutral-300 px-2 py-1.5 text-[12px] text-neutral-600">
               الأصل ↗
             </a>
           </div>
@@ -766,13 +768,13 @@ export default function ScanReader({
         >
           {under && under.printed !== page.printed && (
             /* eslint-disable-next-line @next/next/no-img-element */
-            <img src={under.image} alt="" aria-hidden className="turn-under pointer-events-none absolute inset-0 h-full w-full" draggable={false} />
+            <img src={`${under.image}${scanQ(page.book, under.printed)}`} alt="" aria-hidden className="turn-under pointer-events-none absolute inset-0 h-full w-full" draggable={false} />
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${webBase}-tiny.webp`} alt="" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full object-cover blur-[2px] scale-[1.02] opacity-90" draggable={false} />
+          <img src={`${webBase}-tiny.webp${ver}`} alt="" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full object-cover blur-[2px] scale-[1.02] opacity-90" draggable={false} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-              src={zoom > 1 ? `${webBase}.webp` : `${webBase}-900.webp`}
+              src={zoom > 1 ? `${webBase}.webp${ver}` : `${webBase}-900.webp${ver}`}
               alt={`Netzwerk neu ${page.book.split('-')[0].toUpperCase()}, Seite ${page.printed}`}
               className="pointer-events-none absolute inset-0 h-full w-full"
               width={page.width}
