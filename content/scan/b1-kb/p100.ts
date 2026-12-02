@@ -30,7 +30,7 @@ export const p100: ScanPage = {
     { id: 'b20', x: 678, y: 834, w: 34, h: 24, text: 'B', ar: 'ب' },
     { id: 'b21', x: 676, y: 881, w: 390, h: 19, text: 'Leopoldsbrunnen, die Hofburg spiegelt sich im', ar: 'نافورة ليوبولد، قصر الهوفبورج بينعكس على' },
     { id: 'b22', x: 676, y: 901, w: 140, h: 20, text: 'Haus der Musik', ar: 'بيت الموسيقى' },
-    { id: 'b23', x: 128, y: 1061, w: 28, h: 28, text: 'A', ar: 'أ' },
+    { id: 'b23', x: 115, y: 1048, w: 28, h: 28, text: 'A', ar: 'أ' },
     { id: 'b24', x: 111, y: 1088, w: 390, h: 22, text: 'Bahnhofshalle mit den Bildern von Max Weiler', ar: 'صالة المحطة وفيها صور ماكس فايلر' },
     { id: 'b25', x: 694, y: 1216, w: 28, h: 28, text: 'C', ar: 'ج' },
     { id: 'b26', x: 673, y: 1244, w: 290, h: 22, text: 'Eines der vielen Graffiti von HNRX', ar: 'واحدة من جرافيتي HNRX الكتيرة' },
