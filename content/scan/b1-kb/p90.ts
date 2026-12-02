@@ -23,7 +23,7 @@ export const p90: ScanPage = {
     { id: 'w13', x: 949, y: 265, w: 203, h: 70, text: '4. Sie wollen sich gesund ernähren. Was essen Sie?', ar: '٤. عايزين تتغذّوا صحي. هتاكلوا إيه؟' },
     { id: 'w14', x: 941, y: 622, w: 143, h: 28, text: 'Fisch mit Salat', ar: 'سمك مع سلطة' },
     { id: 'w15', x: 933, y: 936, w: 159, h: 42, text: 'Schweinebraten mit Knödel', ar: 'لحم خنزير مشوي مع كنودل (كرات بطاطس)' },
-    { id: 'w16', x: 938, y: 1272, w: 60, h: 45, text: 'Pfannkuchen mit Apfelmus', ar: 'فطاير (بانكيك) مع صلصة التفاح' },
+    { id: 'w16', x: 938, y: 1272, w: 160, h: 54, text: 'Pfannkuchen mit Apfelmus', ar: 'فطاير (بانكيك) مع صلصة التفاح' },
     { id: 'w17', x: 155, y: 1431, w: 476, h: 21, text: '1 a Wie gesund leben Sie? Machen Sie den Test.', ar: '١ أ: عايشين صحي قد إيه؟ اعملوا الاختبار.' },
     { id: 'w18', x: 180, y: 1488, w: 992, h: 24, text: 'b Lesen Sie die Auswertung auf der letzten Seite. Passt das Ergebnis zu Ihnen? Sprechen Sie in Gruppen.', ar: 'ب: اقرأوا التقييم في الصفحة الأخيرة. النتيجة بتناسبكم؟ اتكلموا في مجموعات.' },
   ],

@@ -36,7 +36,7 @@ export const p99: ScanPage = {
     { id: 'w26', x: 118, y: 568, w: 357, h: 20, text: 'Besonders interessant ist der Punkt ...', ar: 'النقطة المثيرة بشكل خاص هي ...' },
     { id: 'w27', x: 120, y: 676, w: 423, h: 19, text: 'nicht/kein oder nur + brauchen + zu + Infinitiv', ar: 'nicht/kein أو nur + brauchen + zu + المصدر' },
     { id: 'w28', x: 133, y: 716, w: 242, h: 19, text: 'nicht/kein + brauchen + zu', ar: 'nicht/kein + brauchen + zu' },
-    { id: 'w29', x: 133, y: 743, w: 338, h: 19, text: 'Das braucht du nicht zu machen.', ar: 'مش لازم تعمل ده.' },
+    { id: 'w29', x: 133, y: 743, w: 338, h: 19, text: 'Das brauchst du nicht zu machen.', ar: 'مش لازم تعمل ده.' },
     { id: 'w30', x: 473, y: 739, w: 270, h: 19, text: '= Das musst du nicht machen.', ar: '= مش لازم تعمل ده.' },
     { id: 'w31', x: 133, y: 769, w: 338, h: 20, text: 'Er braucht kein Fieber zu messen.', ar: 'مش محتاج يقيس درجة الحرارة.' },
     { id: 'w32', x: 473, y: 765, w: 270, h: 20, text: '= Er muss kein Fieber messen.', ar: '= مش لازم يقيس درجة الحرارة.' },
