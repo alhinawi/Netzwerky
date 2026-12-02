@@ -21,7 +21,7 @@ export const p101: ScanPage = {
     { id: 'b11', x: 650, y: 553, w: 420, h: 23, text: 'Stadt? So einfach, so eine tolle Idee!', ar: 'ودودة قد إيه؟ بسيطة قد إيه، وفكرة تحفة!' },
     { id: 'b12', x: 84, y: 704, w: 28, h: 28, text: 'D', ar: 'د' },
     { id: 'b13', x: 60, y: 736, w: 345, h: 22, text: 'Station Löwenhaus der Hungerburgbahn', ar: 'محطة لوفنهاوس بتاعة قطار هونجربورج' },
-    { id: 'b14', x: 57, y: 807, w: 500, h: 27, text: 'Innsbruck liegt mitten in den Bergen. Die Hunger-', ar: 'إنسبروك في نص الجبال. قطار الهونجربان' },
+    { id: 'b14', x: 57, y: 807, w: 500, h: 27, text: 'Innsbruck liegt mitten in den Bergen. Die Hunger-', ar: 'إنسبروك في نص الجبال. قطار الهونجربورج' },
     { id: 'b15', x: 57, y: 835, w: 500, h: 22, text: 'burgbahn verbindet das Zentrum mit dem Stadtteil', ar: 'بيربط وسط البلد بالحي اللي اسمه' },
     { id: 'b16', x: 57, y: 858, w: 500, h: 23, text: 'Hungerburg. Von dort geht es weiter steil hinauf bis', ar: 'هونجربورج. ومن هناك يكمل طالع بشدة لحد' },
     { id: 'b17', x: 57, y: 885, w: 500, h: 23, text: 'auf 2.300 Meter Höhe. Die runden, weichen Formen', ar: '٢٣٠٠ متر ارتفاع. الأشكال الدائرية الناعمة' },

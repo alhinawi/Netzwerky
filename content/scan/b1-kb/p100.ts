@@ -46,7 +46,7 @@ export const p100: ScanPage = {
     { id: 'b36', x: 216, y: 1386, w: 320, h: 24, text: 'Was gefällt Ihnen nicht? Warum?', ar: 'إيه اللي مش بيعجبكم؟ ليه؟' },
     { id: 'b37', x: 173, y: 1448, w: 20, h: 24, text: 'b', ar: 'ب' },
     { id: 'b38', x: 216, y: 1448, w: 405, h: 27, text: 'Arbeiten Sie zu fünft. Jede/r liest einen', ar: 'اشتغلوا في مجموعات من خمسة. كل واحد يقرا' },
-    { id: 'b39', x: 216, y: 1480, w: 395, h: 24, text: 'Eintrag aus Marias Kunstblog. Was für ein', ar: 'مدخل من مدونة ماريا عن الفن. ده إيه نوع' },
+    { id: 'b39', x: 216, y: 1480, w: 395, h: 24, text: 'Eintrag aus Marias Kunstblog. Was für ein', ar: 'تدوينة من مدونة ماريا عن الفن. ده إيه نوع' },
     { id: 'b40', x: 215, y: 1508, w: 345, h: 24, text: 'Kunstwerk ist das? Was findet Maria', ar: 'العمل الفني؟ وماريا شايفة إيه' },
     { id: 'b41', x: 214, y: 1534, w: 395, h: 25, text: 'daran schön? Berichten Sie in der Gruppe.', ar: 'الحلو فيه؟ احكوا في المجموعة.' },
   ],
