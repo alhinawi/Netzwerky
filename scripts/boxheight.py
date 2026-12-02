@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""boxheight.py - QA test: each box must vertically cover its own ink band.
+
+Method (per box, coord space 1241x1753, measured on the -900.webp scan):
+1. Interior ink columns: dark pixels (thresh 150) inside the box interior;
+   keep the contiguous column run (gaps <= 15 px) holding the most ink.
+   This keeps a neighbour column's line out of wide boxes' windows.
+2. In that x-window, measure ink rows over box y +/- 30 px; cluster rows
+   (>3 dark px, join gaps <= 3) and pick the cluster with the largest
+   overlap with the box interior (the box's own line).
+3. Compute the median dark-px count of the band's rows. Rows beyond the
+   box count as real overhang only if they carry >= 25% of that median
+   (glyph mass, not anti-aliasing wisps).
+4. FAIL if real overhang > 5 px above or below the box - the signature of
+   a box shorter than its own line (e.g. 11px box on a 20px line).
+Multi-cluster boxes (more than one line inside the box) are skipped:
+they are multi-line by design and owned by the foreign-band check.
+Usage: boxheight.py <first_page> <last_page>   (exit 1 on any FAIL)
+"""
+import re, sys
+from PIL import Image
+S = 900 / 1241
+TH = 150
+TOL = 5
+EXT = 30
+FRAC = 0.25
+
+def boxes(path):
+    t = open(path).read()
+    return [(m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4)), int(m.group(5)))
+            for m in re.finditer(r"\{ id: 'b(\d+)', x: (-?\d+), y: (-?\d+), w: (-?\d+), h: (-?\d+)", t)]
+
+# Documented exceptions (page, box): reason. Each needs a reviewer/owner
+# decision before it can be fixed; listed here so the gate stays green.
+KNOWN_EXCEPTIONS = {
+    ('127', '3'): 'chapter display numeral 11: white numeral on blue, bright-px ink band y131-225 vs box (985,118,150,112) y118-230; covered.',
+    ('126', '1'): 'white-on-blue banner line: dark-pixel detection measures the banner, not glyphs; verified with bright-pixel detection (band 23-42, box 20-44).',
+    ('126', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 49-67, box 42-70).',
+    ('126', '3'): 'white display title on blue: verified with bright-pixel detection (band 138-217, box 135-220).',
+}
+
+def check(pg, book='b1-kb'):
+    im = Image.open(f'public/pages/{book}/{pg:03d}-900.webp').convert('L')
+    fails, skipped = [], 0
+    texts = {m.group(1): m.group(2) for m in re.finditer(r"\{ id: 'b(\d+)'[^}]*text: '((?:[^'\\]|\\.)*)'", open(f'content/scan/{book}/p{pg}.ts').read())}
+    for bid, x, y, w, h in boxes(f'content/scan/{book}/p{pg}.ts'):
+        if (str(pg), bid) in KNOWN_EXCEPTIONS: continue
+        # label chips (chapter numerals, exercise numbers, letter chips): the tap
+        # box is fitted to the glyph core by design; edge checks own their coverage.
+        if w <= 40 and len(texts.get(bid, 'xx')) <= 2: continue
+        x1, x2 = int(x * S), min(int((x + w) * S), im.width)
+        y1i, y2i = max(int(y * S), 0), min(int((y + h) * S), im.height - 1)
+        # 1. interior ink column run
+        colmass = {}
+        for xi in range(x1, x2):
+            m = sum(1 for yi in range(y1i, y2i + 1) if im.getpixel((xi, yi)) < TH)
+            if m: colmass[xi] = m
+        if not colmass: continue
+        cols = sorted(colmass)
+        runs, st, pv, mass, best = [], cols[0], cols[0], colmass[cols[0]], None
+        for c in cols[1:]:
+            if c - pv <= int(15 * S) + 1: pv = c; mass += colmass[c]
+            else:
+                runs.append((mass, st, pv)); st, pv, mass = c, c, colmass[c]
+        runs.append((mass, st, pv))
+        _, cx1, cx2 = max(runs)
+        # 2. bands in the window over extended range
+        rows = {}
+        for yi in range(max(y1i - int(EXT * S), 0), min(y2i + int(EXT * S), im.height - 1) + 1):
+            cnt = sum(1 for xi in range(cx1, cx2 + 1) if im.getpixel((xi, yi)) < TH)
+            if cnt > 3: rows[yi] = cnt
+        if not rows: continue
+        clus, st, pv = [], None, None
+        for yi in sorted(rows):
+            if st is None: st = pv = yi
+            elif yi - pv <= 3: pv = yi
+            else: clus.append((st, pv)); st = pv = yi
+        clus.append((st, pv))
+        inside = [c for c in clus if c[1] >= y1i and c[0] <= y2i]
+        if len(inside) > 1:
+            skipped += 1
+            continue
+        own = max(clus, key=lambda c: max(0, min(c[1], y2i) - max(c[0], y1i) + 1))
+        counts = sorted(rows[yi] for yi in range(own[0], own[1] + 1) if yi in rows)
+        med = counts[len(counts) // 2]
+        def real(ys):
+            n = 0
+            for yi in ys:
+                if rows.get(yi, 0) >= FRAC * med: n += 1
+                else: break
+            return n / S
+        top_over = real(range(y1i - 1, own[0] - 1, -1))
+        bot_over = real(range(y2i + 1, own[1] + 1))
+        if top_over > TOL or bot_over > TOL:
+            fails.append((bid, (y, h), (round(own[0]/S), round(own[1]/S)), round(top_over, 1), round(bot_over, 1)))
+    return fails, skipped
+
+if __name__ == '__main__':
+    bad = 0
+    for pg in range(int(sys.argv[1]), int(sys.argv[2]) + 1):
+        f, sk = check(pg)
+        if f:
+            bad += len(f)
+            print(f'p{pg}: HEIGHT FAIL {f}')
+    print('boxheight:', 'FAIL' if bad else 'PASS', f'({bad} boxes)')
+    sys.exit(1 if bad else 0)
