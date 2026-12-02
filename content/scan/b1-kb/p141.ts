@@ -43,7 +43,7 @@ export const p141: ScanPage = {
     { id: 'b33', x: 237, y: 1098, w: 450, h: 55, text: 'Tom hat lachende Menschen gesehen. Und du?', ar: 'توم شاف ناس بتضحك. وانت؟' },
     { id: 'b34', x: 765, y: 1113, w: 106, h: 33, text: 'Ich habe ...', ar: 'أنا شفت ...' },
     { id: 'b35', x: 142, y: 1186, w: 866, h: 37, text: '9 a Aussprache: Wortakzent. Hören Sie und markieren Sie den Wortakzent.', ar: '٩ أ: النطق: نَبْر الكلمة. اسمعوا وعلّموا على نَبْر الكلمة.' },
-    { id: 'b36', x: 193, y: 1229, w: 345, h: 36, text: '1. zahlen – bezahlen – die Bezahlung', ar: '١. يدفع – يدفع (مقابل) – الدفع' },
+    { id: 'b36', x: 193, y: 1229, w: 345, h: 36, text: '1. zahlen – bezahlen – die Bezahlung', ar: '١. يدفع – يسدّد (ثمن حاجة) – الدفع' },
     { id: 'b37', x: 567, y: 1229, w: 429, h: 36, text: '3. ändern – verändern – die Veränderung', ar: '٣. يغيّر – يغيّر (تغيير) – التغيير' },
     { id: 'b38', x: 193, y: 1256, w: 335, h: 36, text: '2. fahren – erfahren – die Erfahrung', ar: '٢. يسوق – يعرف بالتجربة – الخبرة' },
     { id: 'b39', x: 565, y: 1256, w: 430, h: 36, text: '4. sprechen – versprechen – das Versprechen', ar: '٤. يتكلم – يوعد – الوعد' },

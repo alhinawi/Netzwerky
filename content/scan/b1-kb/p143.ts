@@ -40,7 +40,7 @@ export const p143: ScanPage = {
     { id: 'b30', x: 77, y: 1299, w: 501, h: 22, text: 'von einem Nachtwächter bewacht wird. Fuggerei-', ar: 'حارس ليلي بيحرصها.' },
     { id: 'b31', x: 611, y: 459, w: 345, h: 23, text: 'bewohner/innen, die bis 24 Uhr durch', ar: 'سكان الفوجراي، اللي بيعدوا من البوابة' },
     { id: 'b32', x: 609, y: 487, w: 346, h: 26, text: 'das Tor gehen, geben dem Nacht-', ar: 'لحد الساعة ١٢ بالليل، بيدوا للحارس' },
-    { id: 'b33', x: 609, y: 514, w: 298, h: 22, text: 'wächter 50 Cent, danach 1 Euro.', ar: 'الليلي ٥٠ قرش، وبعد كده ١ يورو.' },
+    { id: 'b33', x: 609, y: 514, w: 298, h: 22, text: 'wächter 50 Cent, danach 1 Euro.', ar: 'الليلي ٥٠ سنت، وبعد كده ١ يورو.' },
     { id: 'b34', x: 611, y: 553, w: 495, h: 26, text: 'D Noch heute wohnen in den 140 kleinen Wohnungen', ar: 'د: لحد النهارده عايشين في الـ ١٤٠ شقة صغيرة' },
     { id: 'b35', x: 609, y: 581, w: 496, h: 26, text: 'der 67 Häuser 150 bedürftige Augsburger/innen. Die', ar: 'بتاعة الـ ٦٧ بيت ١٥٠ محتاج من أوجسبورج.' },
     { id: 'b36', x: 611, y: 607, w: 495, h: 23, text: 'Bewohner/innen zahlen dafür eine symbolische Jah-', ar: 'السكان بيدفعوا في المقابل إيجار سنوي' },
