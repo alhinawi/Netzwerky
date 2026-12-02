@@ -167,14 +167,14 @@ export default function ScanReader({
   const pendingText = useRef('')
   const fellBack = useRef(false)
   const unlocked = useRef(false)
+  const speakTok = useRef(0) // bumped by every new clip request; a stale word-clip retry stops when it changes
   /** iOS only lets an <audio> element play from code after it has been started by a tap.
    *  The first word tap (a real gesture) primes the pronunciation element with a silent clip. */
   const unlockPron = () => {
     const el = pron.current
     if (!el || unlocked.current) return
-    unlocked.current = true
     el.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA='
-    void el.play().catch(() => {})
+    void el.play().then(() => { unlocked.current = true }).catch(() => {})
   }
   const queue = useRef<string[]>([])
   const storageKey = `netzwerky-${page.book}-${page.printed}`
@@ -259,6 +259,7 @@ export default function ScanReader({
     if (!el) return
     setSpoken(text)
     try { window.speechSynthesis.cancel() } catch {}
+    speakTok.current++ // cancels any word clip still trying its urls
     pendingText.current = text
     fellBack.current = false
     el.src = pronounceUrl(text)
@@ -419,10 +420,18 @@ export default function ScanReader({
         window.speechSynthesis.speak(u)
       } catch {}
     }
+    // play on the shared pronunciation element, so any later speak() or word tap cancels this clip
+    const el = pron.current
+    if (!el) return say()
+    const tok = ++speakTok.current
+    pendingText.current = '' // a failing word clip falls through to the next url / device voice here, not via the element's onError
+    try { window.speechSynthesis.cancel() } catch {}
     const tryAt = (i: number) => {
+      if (tok !== speakTok.current) return // superseded by a newer tap
       if (i >= urls.length) return say()
-      const a = new Audio(urls[i])
-      a.play().catch(() => tryAt(i + 1))
+      el.src = urls[i]
+      el.currentTime = 0
+      el.play().catch(() => tryAt(i + 1))
     }
     tryAt(0)
   }
@@ -1304,7 +1313,7 @@ export default function ScanReader({
               <div className="flex items-center justify-between py-2">
                 <span className="text-[13px] text-neutral-700">تشغيل النطق تلقائيًا عند الضغط</span>
                 <button
-                  onClick={() => { const on = !ap; setAutoplay(on); setAp(on); if (!on) { try { pron.current?.pause() } catch {} } }}
+                  onClick={() => { const on = !ap; setAutoplay(on); setAp(on); if (!on) { speakTok.current++; try { pron.current?.pause(); window.speechSynthesis.cancel() } catch {} } }}
                   aria-label="Automatisch abspielen"
                   aria-pressed={ap}
                   className={`relative h-6 w-11 rounded-full transition-colors ${ap ? 'bg-nw' : 'bg-neutral-300'}`}
