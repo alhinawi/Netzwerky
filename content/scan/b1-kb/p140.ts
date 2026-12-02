@@ -1,14 +1,19 @@
-import type { ScanPage } from './types';
+import type { ScanPage } from '../types'
 
-export const page: ScanPage = {
-  page: 140,
+export const p140: ScanPage = {
+  book: 'b1-kb',
+  printed: 140,
+  chapter: 12,
+  image: '/pages/b1-kb/140.jpg',
+  width: 1241,
+  height: 1753,
   words: [
     { id: 'b1', x: 219, y: 43, w: 310, h: 39, text: 'Argumente verstehen und äußern', ar: 'نفهم حجج ونعبّر عنها' },
     { id: 'b2', x: 218, y: 131, w: 222, h: 41, text: 'Total global', ar: 'عولمة تامة' },
-    { id: 'b3', x: 153, y: 176, w: 1015, h: 34, text: '6 a Hören Sie das Gespräch zum Thema Globalisierung und notieren Sie: Welche Aspekte werden genannt?', ar: '6 أ: اسمعوا الحوار عن موضوع العولمة وسجّلوا: إيه الجوانب اللي اتذكرت؟' },
+    { id: 'b3', x: 153, y: 176, w: 1015, h: 34, text: '6 a Hören Sie das Gespräch zum Thema Globalisierung und notieren Sie: Welche Aspekte werden genannt?', ar: '٦ أ: اسمعوا الحوار عن موضوع العولمة وسجّلوا: إيه الجوانب اللي اتذكرت؟' },
     { id: 'b4', x: 216, y: 212, w: 288, h: 36, text: '– Wirtschaft → verändert', ar: '– الاقتصاد ← اتغيّر' },
     { id: 'b5', x: 176, y: 277, w: 877, h: 26, text: 'b Was ist Globalisierung? Welche Aspekte gehören für Sie noch dazu? Sammeln Sie im Kurs.', ar: 'ب: إيه هي العولمة؟ وأنّي جوانب كمان بتنتمي ليها بالنسبة ليكم؟ جمّعوا في المجموعة.' },
-    { id: 'b6', x: 153, y: 327, w: 1015, h: 34, text: '7 a Pro und contra Globalisierung. Arbeiten Sie zu zweit. Jede/r liest einen Text und notiert die Argumente', ar: '7 أ: مع وضد العولمة. اشتغلوا في ثنائيات. كل واحد يقرأ نص ويسجّل الحجج' },
+    { id: 'b6', x: 153, y: 327, w: 1015, h: 34, text: '7 a Pro und contra Globalisierung. Arbeiten Sie zu zweit. Jede/r liest einen Text und notiert die Argumente', ar: '٧ أ: مع وضد العولمة. اشتغلوا في ثنائيات. كل واحد يقرأ نص ويسجّل الحجج' },
     { id: 'b7', x: 216, y: 359, w: 272, h: 23, text: 'aus dem Text in Stichworten.', ar: 'من النص في نقاط مختصرة.' },
     { id: 'b8', x: 616, y: 416, w: 43, h: 33, text: 'Pro', ar: 'مع' },
     { id: 'b9', x: 516, y: 448, w: 143, h: 33, text: 'Ich finde es gut,', ar: 'أنا شايف إنه كويس،' },
@@ -69,7 +74,7 @@ export const page: ScanPage = {
     { id: 'b64', x: 725, y: 1071, w: 425, h: 30, text: 'rund um die Welt transportiert, bevor sie beim', ar: 'حوالين العالم جزئيًا، قبل ما توصل' },
     { id: 'b65', x: 724, y: 1099, w: 401, h: 30, text: 'Verbraucher ankommen. Das ist aus meiner', ar: 'للمستهلك. ده من وجهة' },
     { id: 'b66', x: 725, y: 1127, w: 376, h: 30, text: 'Sicht ein echter Irrsinn. Man könnte sehr', ar: 'نظري جنون حقيقي. ممكن جدًا' },
-    { id: 'b67', x: 724, y: 1153, w: 403, h: 30, text: 'viel CO2 reduzieren, wenn die herstellenden', ar: 'نقلّل CO2 كتير، لو الشركات المنتِجة' },
+    { id: 'b67', x: 724, y: 1153, w: 403, h: 30, text: 'viel CO2 reduzieren, wenn die herstellenden', ar: 'نقلّل CO٢ كتير، لو الشركات المنتِجة' },
     { id: 'b68', x: 725, y: 1180, w: 360, h: 30, text: 'Firmen dort produzieren, wo die Waren', ar: 'بتنتج في نفس المكان اللي البضائع' },
     { id: 'b69', x: 724, y: 1208, w: 414, h: 33, text: 'auch gebraucht werden, und nicht irgendwo,', ar: 'بتتستهلك فيه، مش في أي حتة،' },
     { id: 'b70', x: 724, y: 1235, w: 157, h: 32, text: 'wo es billiger ist.', ar: 'حيث إنه أرخص.' },
@@ -79,6 +84,12 @@ export const page: ScanPage = {
     { id: 'b74', x: 175, y: 1415, w: 980, h: 29, text: 'c Lesen Sie die Texte noch einmal. Mit welchen Formulierungen nennen die Personen ihre Argumente?', ar: 'ج: اقرأوا النصوص تاني. بأنّي صياغات الأشخاص بيذكروا حججهم؟' },
     { id: 'b75', x: 214, y: 1442, w: 452, h: 23, text: 'Markieren Sie im Text und sammeln Sie im Kurs.', ar: 'علّموا في النص وجمّعوا في المجموعة.' },
     { id: 'b76', x: 171, y: 1492, w: 964, h: 33, text: 'd Welche Rolle spielt die Globalisierung für Sie? Was hat sich in Ihrem Land durch die Globalisierung', ar: 'د: العولمة بتلعب أنّي دور بالنسبة ليكم؟ إيه اللي اتغيّر في بلدكم بسبب العولمة؟' },
-    { id: 'b77', x: 212, y: 1524, w: 899, h: 26, text: 'verändert? Sprechen Sie in Gruppen und nennen Sie Beispiele. Verwenden Sie Ausdrücke aus 7c.', ar: 'اتكلم في مجموعات واذكروا أمثلة. استعملوا تعبيرات من 7ج.' },
+    { id: 'b77', x: 212, y: 1524, w: 899, h: 26, text: 'verändert? Sprechen Sie in Gruppen und nennen Sie Beispiele. Verwenden Sie Ausdrücke aus 7c.', ar: 'اتكلم في مجموعات واذكروا أمثلة. استعملوا تعبيرات من ٧ج.' },
   ],
-};
+  audio: [],
+  fields: [],
+  matchings: [],
+  groups: [],
+  sentences: [],
+  patches: [],
+}
