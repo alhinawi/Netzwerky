@@ -25,7 +25,7 @@ export const p129: ScanPage = {
     { id: 'b15', x: 486, y: 543, w: 660, h: 17, text: 'Nicht weit vom Krankenhaus entfernt liegt die Bäckerei Bucher. Fünf', ar: 'مش بعيد عن المستشفى فيه مخبز بوخر. خمسة' },
     { id: 'b16', x: 486, y: 571, w: 665, h: 16, text: 'Angestellte und der Chef sind seit 2:00 Uhr bei der Arbeit. In der Backstube', ar: 'موظفين والمدير شغالين من الساعة ٢ بالليل. في المخبز' },
     { id: 'b17', x: 485, y: 597, w: 660, h: 17, text: 'ist es sehr warm, es riecht nach frischem Brot, alle arbeiten konzentriert', ar: 'الجو حر أوي، وريحة العيش الطازة مليّاها، وكلهم شغالين بتركيز' },
-    { id: 'b18', x: 485, y: 625, w: 650, h: 16, text: 'und schnell. Pünktlich um 5:00 Uhr kommt wie jeden Morgen Vera, die', ar: 'وبسرعة. الساعة ٥ بالظبط بتوصل زي كل يوم فيرا، السواقة،' },
+    { id: 'b18', x: 485, y: 625, w: 658, h: 16, text: 'und schnell. Pünktlich um 5:00 Uhr kommt wie jeden Morgen Vera, die', ar: 'وبسرعة. الساعة ٥ بالظبط بتوصل زي كل يوم فيرا، السواقة،' },
     { id: 'b19', x: 484, y: 651, w: 660, h: 21, text: 'Fahrerin, mit einem Auszubildenden. Sie lädt große Körbe mit frischem', ar: 'ومعاها واحد متدرب. هي بتحمّل سلال كبيرة مليانة عيش طازة' },
     { id: 'b20', x: 484, y: 678, w: 665, h: 17, text: 'Brot ins Auto, der Auszubildende hilft ihr dabei. „Ich fahre jetzt zu den', ar: 'في العربية، والمتدرب بيساعدها. "دلوقتي بسوق للعملاء' },
     { id: 'b21', x: 483, y: 706, w: 505, h: 16, text: 'größeren Kunden und bringe ihnen ihre Bestellungen.“', ar: 'الكبار وبجيبلهم طلباتهم."' },
