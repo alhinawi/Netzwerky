@@ -72,7 +72,7 @@ export const p124: ScanPage = {
     { id: 'b62', x: 209, y: 1496, w: 306, h: 20, text: 'eigenen Sprache sprechen kann.“', ar: 'لغته الخاصة."' },
     { id: 'b63', x: 701, y: 1450, w: 403, h: 21, text: 'Wenn ich nicht in meiner Sprache sprechen', ar: 'لما مبقدرش أتكلم بلغتي' },
     { id: 'b64', x: 711, y: 1477, w: 381, h: 20, text: 'kann, bin ich viel stiller. Als eine Freundin', ar: 'بكون أهدى بكتير. ولما صاحبة' },
-    { id: 'b65', x: 700, y: 1508, w: 403, h: 16, text: 'mal mit mir bei meiner Familie war, war sie', ar: 'كانت مرة معايا عند عيلتي، كانت' },
+    { id: 'b65', x: 700, y: 1506, w: 403, h: 18, text: 'mal mit mir bei meiner Familie war, war sie', ar: 'كانت مرة معايا عند عيلتي، كانت' },
     { id: 'b66', x: 836, y: 1532, w: 128, h: 17, text: 'überrascht ...', ar: 'متفاجئة ...' },
   ],
   audio: [],
