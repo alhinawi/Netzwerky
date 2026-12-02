@@ -51,7 +51,7 @@ export const p130: ScanPage = {
     { id: 'b41', x: 175, y: 1146, w: 725, h: 20, text: 'd Hören Sie einen Radiobericht. Vergleichen Sie mit Ihren Ergebnissen in 8c.', ar: 'د: اسمعوا تقرير إذاعي. قارنوا مع نتايجكم في ٨ج.' },
     { id: 'b42', x: 176, y: 1200, w: 620, h: 17, text: 'e Was sind die beliebtesten Städte in Ihrem Land? Berichten Sie.', ar: 'هـ: إيه أكتر مدن محبوبة في بلدكم؟ احكوا.' },
     { id: 'b43', x: 147, y: 1255, w: 620, h: 16, text: '9 a Hören Sie die vier Personen. Wer sagt was? Kreuzen Sie an.', ar: '٩ أ: اسمعوا الأربع أشخاص. مين بيقول إيه؟ علّموا.' },
-    { id: 'b44', x: 216, y: 1281, w: 255, h: 11, text: 'Das sagt die Person aus …', ar: 'ده قاله الشخص من …' },
+    { id: 'b44', x: 216, y: 1281, w: 255, h: 21, text: 'Das sagt die Person aus …', ar: 'ده قاله الشخص من …' },
     { id: 'b45', x: 793, y: 1282, w: 95, h: 14, text: 'München', ar: 'ميونخ' },
     { id: 'b46', x: 898, y: 1285, w: 85, h: 12, text: 'Hamburg', ar: 'هامبورج' },
     { id: 'b47', x: 1013, y: 1285, w: 55, h: 12, text: 'Berlin', ar: 'برلين' },
