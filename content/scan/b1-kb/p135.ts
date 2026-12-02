@@ -47,7 +47,7 @@ export const p135: ScanPage = {
     { id: 'b37', x: 255, y: 656, w: 260, h: 30, text: 'Hoffentlich gefallen dir die', ar: 'يارب تعجبك' },
     { id: 'b38', x: 570, y: 654, w: 400, h: 26, text: 'Hoffentlich haben Sie Lust bekommen, … zu …', ar: 'يارب يكون عندكم رغبة إنكم ...' },
     { id: 'b39', x: 285, y: 685, w: 100, h: 26, text: 'Vorschläge.', ar: 'الاقتراحات.' },
-    { id: 'b40', x: 570, y: 681, w: 460, h: 25, text: 'Gerne zeigen wir Ihnen einige Sehenswürdigkeiten.', ar: 'هنفرّحكم على شوية معالم سياحية بكل سرور.' },
+    { id: 'b40', x: 570, y: 681, w: 460, h: 25, text: 'Gerne zeigen wir Ihnen einige Sehenswürdigkeiten.', ar: 'بكل سرور هنوريكم شوية معالم سياحية.' },
     { id: 'b41', x: 570, y: 707, w: 450, h: 33, text: 'Ich freue mich / Wir freuen uns, Sie bald hier zu', ar: 'أنا مستني / إحنا مستنيين نرحب بيكم هنا قريب.' },
     { id: 'b42', x: 600, y: 743, w: 90, h: 21, text: 'begrüßen.', ar: 'نرحب.' },
     { id: 'b43', x: 125, y: 770, w: 50, h: 24, text: 'Gruß', ar: 'التحية الختامية' },
