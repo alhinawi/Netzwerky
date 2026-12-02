@@ -46,7 +46,7 @@ export const p129: ScanPage = {
     { id: 'b36', x: 190, y: 1133, w: 560, h: 21, text: '4. Im Bauhof der Stadt wird die ganze Nacht gearbeitet.', ar: '٤. في مستودع البناء البلدي بيشتغلوا طول الليل.' },
     { id: 'b37', x: 189, y: 1161, w: 630, h: 16, text: '5. Der Obdachlose kann für ein paar Stunden im Bauhof schlafen.', ar: '٥. المشرد يقدر ينام كام ساعة في مستودع البناء.' },
     { id: 'b38', x: 148, y: 1215, w: 540, h: 20, text: 'd Lesen Sie die Regel und ergänzen Sie die Endungen.', ar: 'د: اقرأوا القاعدة وكمّلوا النهايات.' },
-    { id: 'b39', x: 187, y: 1256, w: 405, h: 16, text: '1. Nick, ein Bekannt_____ von mir, ist Angestellt_____', ar: '١. نيك، واحد من معارفي، موظف' },
+    { id: 'b39', x: 187, y: 1256, w: 477, h: 16, text: '1. Nick, ein Bekannt_____ von mir, ist Angestellt_____', ar: '١. نيك، واحد من معارفي، موظف' },
     { id: 'b40', x: 210, y: 1282, w: 145, h: 16, text: 'bei der Stadt.', ar: 'في البلدية.' },
     { id: 'b41', x: 186, y: 1324, w: 465, h: 20, text: '2. Er ist Sozialarbeiter und betreut Jugendlich_____.', ar: '٢. هو أخصائي اجتماعي وبيرعى شباب.' },
     { id: 'b42', x: 185, y: 1365, w: 405, h: 16, text: '3. Gestern habe ich mit einer Verwandt_____', ar: '٣. امبارح اتكلمت مع واحدة' },
