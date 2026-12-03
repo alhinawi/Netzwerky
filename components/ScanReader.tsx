@@ -80,11 +80,17 @@ export default function ScanReader({
   const [paused, setPaused] = useState(false)
   const [audioLabel, setAudioLabel] = useState<string | null>(null)
   // listening transcript: follows the track that was last played, collapsed by default
-  const [trOpen, setTrOpen] = useState(false)
+  // the panel belongs to the page it was opened on: the key below closes it on any page change
+  const [trOpenFor, setTrOpenFor] = useState<string | null>(null)
   const [trTrack, setTrTrack] = useState<string | null>(null)
   const trActiveRef = useRef<HTMLLIElement | null>(null)
   // a tap on a segment's time jumps there: when the clip still has to load, the seek waits for its metadata
   const trSeek = useRef<number | null>(null)
+  // every clip load bumps the token: a slow fetch that finishes after a newer tap resolves into nothing
+  const loadTok = useRef(0)
+  // the clip whose bytes are still coming in, so the bar shows a spinner instead of a dead 0:00
+  const [loading, setLoading] = useState<string | null>(null)
+  const pausedRef = useRef(false)
   // one sentence can repeat until it is turned off: the clip, and the segment's start and end in seconds
   const [loop, setLoop] = useState<{ track: string; start: number; end: number } | null>(null)
   const loopRef = useRef<{ track: string; start: number; end: number } | null>(null)
@@ -193,6 +199,8 @@ export default function ScanReader({
   }
   const queue = useRef<string[]>([])
   const storageKey = `netzwerky-${page.book}-${page.printed}`
+  // open only on the page that opened it: a page change closes the panel at render time, with no flash
+  const trOpen = trOpenFor === storageKey
 
   useEffect(() => {
     try {
@@ -220,9 +228,6 @@ export default function ScanReader({
 
   const save = (id: string, v: string) => setAnswers((a) => ({ ...a, [id]: v }))
 
-  useEffect(() => {
-    try { setTrOpen(localStorage.getItem('nw-transcript') === '1') } catch {}
-  }, [])
   // the Arabic line under each sentence can be hidden; shown by default, remembered per device
   const [trAr, setTrAr] = useState(true)
   useEffect(() => {
@@ -233,12 +238,11 @@ export default function ScanReader({
     try { localStorage.setItem('nw-transcript-ar', next ? '1' : '0') } catch {}
     return next
   })
-  const toggleTr = () => setTrOpen((v) => {
-    const next = !v
+  const toggleTr = () => {
+    const next = trOpenFor !== storageKey
     if (!next) clearLoop() // closing the panel ends the loop
-    try { localStorage.setItem('nw-transcript', next ? '1' : '0') } catch {}
-    return next
-  })
+    setTrOpenFor(next ? storageKey : null)
+  }
 
   const play = (src: string[], label?: string) => {
     queue.current = [...src]
@@ -247,18 +251,26 @@ export default function ScanReader({
     if (loopRef.current && trackIdOf(first) !== loopRef.current.track) clearLoop() // another track ends the loop
     setAudioLabel(label ?? null)
     setPaused(false)
+    pausedRef.current = false
     setPlaying(first)
     setTrTrack(first)
+    setLoading(first) // bytes start coming in now: the bar says so until the first sound
+    const tok = ++loadTok.current
     requestAnimationFrame(() => {
       const el = audio.current
       if (!el) return
       void seekableSrc(audioUrl(first, audioBase)).then(
         (src) => {
-          if (audio.current !== el) return
+          if (tok !== loadTok.current || audio.current !== el) return // a newer tap owns the player
+          setLoading(null)
           el.src = src
-          void el.play().catch(() => { trSeek.current = null; clearLoop() })
+          if (pausedRef.current) return // he tapped pause while the clip downloaded
+          void el.play().catch(() => { trSeek.current = null; clearLoop(); setPlaying(null); setPaused(true); pausedRef.current = true })
         },
-        () => { trSeek.current = null; clearLoop() },
+        () => {
+          if (tok !== loadTok.current) return
+          trSeek.current = null; clearLoop(); setLoading(null); setPlaying(null); setPaused(true); pausedRef.current = true
+        },
       )
     })
   }
@@ -277,11 +289,15 @@ export default function ScanReader({
     if (nxt && audio.current) {
       setPlaying(nxt)
       setTrTrack(nxt) // a spot can list several clips: the panel follows the clip that is playing
+      setLoading(nxt)
+      const tok = ++loadTok.current
       const el = audio.current
       void seekableSrc(audioUrl(nxt, audioBase)).then((src) => {
-        if (audio.current !== el) return
+        if (tok !== loadTok.current || audio.current !== el) return
+        setLoading(null)
         el.src = src
-        void el.play().catch(() => { clearLoop() })
+        if (pausedRef.current) return
+        void el.play().catch(() => { clearLoop(); setPlaying(null); setPaused(true); pausedRef.current = true })
       })
     } else {
       setPlaying(null)
@@ -1262,13 +1278,14 @@ export default function ScanReader({
         ref={audio}
         preload="none"
         onEnded={onEnded}
-        onError={() => { trSeek.current = null; clearLoop() }}
+        onError={() => { trSeek.current = null; clearLoop(); setLoading(null) }}
         onLoadedMetadata={(e) => {
           const el = e.currentTarget
+          setDuration(Number.isFinite(el.duration) ? el.duration : 0) // the length shows the moment it is known, not at the first tick
           if (trSeek.current == null) return
           el.currentTime = Math.max(0, Math.min(trSeek.current, Number.isFinite(el.duration) ? el.duration : trSeek.current))
           trSeek.current = null
-          void el.play().catch(() => { clearLoop() })
+          void el.play().catch(() => { clearLoop(); setPlaying(null); setPaused(true); pausedRef.current = true })
         }}
         onTimeUpdate={(e) => {
           const el = e.currentTarget
@@ -1313,9 +1330,12 @@ export default function ScanReader({
                       onClick={() => { if (!looping(g)) clearLoop(); seekTo(g.start) }}
                       className="block min-w-0 flex-1 rounded px-1.5 py-1 text-left"
                     >
-                      <span dir="ltr" className="mb-0.5 block tabular-nums text-[10px] leading-none text-neutral-500">
+                      <span dir="ltr" className="mb-0.5 flex items-center gap-1 tabular-nums text-[10px] leading-none text-neutral-500">
                         {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
                         {fmt(g.start)} – {fmt(Math.ceil(g.end))}
+                        {loading !== null && trSeek.current === g.start && (
+                          <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label="Lädt" />
+                        )}
                       </span>
                       <span className={`block text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</span>
                       {trAr && <span className="ar mt-0.5 block text-[15px] leading-snug text-neutral-600">{g.ar}</span>}
@@ -1365,21 +1385,32 @@ export default function ScanReader({
                 </button>
               )}
             </span>
-            <span className="shrink-0 tabular-nums text-neutral-400">
-              {fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : '0:00'}
+            <span className="flex shrink-0 items-center gap-1.5 tabular-nums text-neutral-400">
+              {loading && <span className="block h-3 w-3 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" aria-hidden="true" />}
+              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : '0:00'}
             </span>
           </div>
           <div className="flex items-center gap-3 pb-2 pt-1">
             <button
               onClick={() => {
                 const el = audio.current
+                if (loading) { // a tap while the clip downloads cancels the wait
+                  loadTok.current++
+                  queue.current = []
+                  trSeek.current = null
+                  setLoading(null)
+                  setPlaying(null)
+                  setPaused(true)
+                  pausedRef.current = true
+                  return
+                }
                 if (!el || !playing) { const first = audioSpots[0]; if (first) play(first.src, first.label); return }
-                if (el.paused) { void el.play().catch(() => {}); setPaused(false) } else { el.pause(); setPaused(true) }
+                if (el.paused) { void el.play().catch(() => {}); setPaused(false); pausedRef.current = false } else { el.pause(); setPaused(true); pausedRef.current = true }
               }}
-              aria-label={paused ? 'Abspielen' : 'Pause'}
+              aria-label={loading ? 'Wird geladen, tippen zum Abbrechen' : paused ? 'Abspielen' : 'Pause'}
               className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-neutral-300 text-neutral-500"
             >
-              {paused || !playing ? <span className="ml-0.5 block h-0 w-0 border-y-[7px] border-l-[11px] border-y-transparent border-l-neutral-500" /> : <span className="block h-3 w-3 bg-neutral-500" />}
+              {loading ? <span className="block h-4 w-4 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" /> : paused || !playing ? <span className="ml-0.5 block h-0 w-0 border-y-[7px] border-l-[11px] border-y-transparent border-l-neutral-500" /> : <span className="block h-3 w-3 bg-neutral-500" />}
             </button>
             <input
               type="range" min={0} max={1000} value={Math.round(progress * 1000)} aria-label="Fortschritt"
