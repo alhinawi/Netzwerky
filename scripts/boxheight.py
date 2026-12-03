@@ -44,9 +44,13 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '137', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 21-39, box 15-45).',
     ('b1-kb', '137', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 48-62, box 45-67).',
     ('b1-kb', '137', '3'): 'white chapter numeral on blue tab: verified with bright-pixel detection (band 131-226, box 128-230).',
-    ('b1-kb', '4', '1'): 'white chapter banner on the blue bar: verified with bright-pixel detection (band y119-137 x119-278, box y113-145 x116-284).',
-    ('b1-kb', '4', '12'): 'white chapter banner on the blue bar: verified with bright-pixel detection (band y540-565 x117-384, box y534-570 x114-389).',
-    ('b1-kb', '4', '25'): 'white chapter banner on the blue bar: verified with bright-pixel detection (band y1015-1039 x116-329, box y1013-1046 x113-332).',
+    ('b1-kb', '1', '1'): 'white title on the blue cover band: verified with bright-pixel detection (band y476-558 x345-988, box y473-561 x342-991).',
+    ('b1-kb', '1', '2'): 'white level mark on the blue cover band: verified with bright-pixel detection (band y658-713 x352-421, box y655-716 x349-424).',
+    ('b1-kb', '1', '3'): 'white-on-blue cover line: verified with bright-pixel detection (band y661-680 x498-610, box y658-683 x495-613).',
+    ('b1-kb', '1', '4'): 'white-on-blue cover line: verified with bright-pixel detection (band y696-712 x498-741, box y693-715 x495-744).',
+    ('b1-kb', '4', '1'): 'white chapter banner on the blue bar: verified with bright-pixel detection (reviewer-measured band y117-140, box y113-145).',
+    ('b1-kb', '4', '12'): 'white chapter banner on the blue bar: verified with bright-pixel detection (reviewer-measured band y538-568, box y534-570).',
+    ('b1-kb', '4', '25'): 'white chapter banner on the blue bar: verified with bright-pixel detection (reviewer-measured band y1013-1042, box y1013-1046).',
     ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 
