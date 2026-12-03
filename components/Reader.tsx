@@ -37,6 +37,9 @@ export default function Reader({ bookId, pageNo }: { bookId: string; pageNo: num
   const [answers, setAnswers] = useState<Record<string, any>>({})
   const [checked, setChecked] = useState<Record<string, boolean>>({})
   const [shake, setShake] = useState(false)
+  // the entrance fade runs once per page: re-adding the class after a shake restarts it
+  // and the page flashes, so the class is dropped once the fade has played
+  const [entered, setEntered] = useState(false)
   const [track, setTrack] = useState<string | null>(null)
   const audio = useRef<HTMLAudioElement | null>(null)
 
@@ -44,6 +47,7 @@ export default function Reader({ bookId, pageNo }: { bookId: string; pageNo: num
     setAnswers({})
     setChecked({})
     setTrack(null)
+    setEntered(false) // a new page gets its entrance fade again
   }, [bookId, pageNo])
 
   const checkableIds = useMemo(
@@ -105,7 +109,10 @@ export default function Reader({ bookId, pageNo }: { bookId: string; pageNo: num
         <span className="text-neutral-400">S. {page.printed}</span>
       </div>
 
-      <article className={`paper rounded-lg bg-white px-5 py-6 sm:px-10 sm:py-8 ${shake ? 'shake' : 'fade-in'}`}>
+      <article
+        className={`paper rounded-lg bg-white px-5 py-6 sm:px-10 sm:py-8 ${shake ? 'shake' : entered ? '' : 'fade-in'}`}
+        onAnimationEnd={(e) => { if (e.animationName === 'fade') setEntered(true) }}
+      >
         {page.blocks.map((b, i) => {
           switch (b.kind) {
             case 'band':
