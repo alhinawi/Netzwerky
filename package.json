@@ -3,11 +3,11 @@
   "private": true,
   "version": "0.1.0",
   "scripts": {
-    "predev": "node scripts/build-registry.mjs",
+    "predev": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/build-registry.mjs",
+    "prebuild": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "build": "next build && node scripts/strip-audio.mjs",
-    "pretypecheck": "node scripts/build-registry.mjs",
+    "pretypecheck": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "typecheck": "tsc --noEmit",
     "start": "next start"
   },
