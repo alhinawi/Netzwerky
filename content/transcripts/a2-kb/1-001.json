@@ -1,0 +1,64 @@
+{
+ "track": "1-001",
+ "book": "a2-kb",
+ "page": 9,
+ "label": "Aufgabe 2a (1.1)",
+ "status": "draft-unreviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.4,
+   "de": "Hallo, ich heiße Marie.",
+   "ar": "مرحبا، اسمي ماري."
+  },
+  {
+   "start": 2.4,
+   "end": 5.5,
+   "de": "Also meine Familie ist ziemlich groß.",
+   "ar": "يعني عيلتي كبيرة شوية."
+  },
+  {
+   "start": 5.5,
+   "end": 8.7,
+   "de": "Ich habe drei Schwestern und einen Bruder.",
+   "ar": "عندي تلات أخوات وأخ."
+  },
+  {
+   "start": 8.7,
+   "end": 11.8,
+   "de": "In meiner Freizeit will ich mich entspannen.",
+   "ar": "في وقت فراغي بحب أرتاح وأروّق."
+  },
+  {
+   "start": 11.8,
+   "end": 15.4,
+   "de": "Ich spiele Gitarre, das ist mein Hobby.",
+   "ar": "بعزف جيتار، دي هوايتي."
+  },
+  {
+   "start": 15.4,
+   "end": 18.8,
+   "de": "Und ich liebe Bücher und lese sehr viel.",
+   "ar": "وبحب الكتب وبقرا كتير جدا."
+  },
+  {
+   "start": 18.8,
+   "end": 22.1,
+   "de": "Manchmal lese ich auch ein Buch auf Englisch.",
+   "ar": "ساعات بقرا كتاب بالإنجليزي كمان."
+  },
+  {
+   "start": 22.1,
+   "end": 27.7,
+   "de": "Ich habe auch Spanisch in der Schule gelernt, aber das habe ich alles vergessen.",
+   "ar": "أنا اتعلمت إسباني في المدرسة كمان، بس نسيت كله."
+  },
+  {
+   "start": 27.7,
+   "end": 30.6,
+   "de": "Ich spreche nur Deutsch und Englisch.",
+   "ar": "بتكلم ألماني وإنجليزي بس."
+  }
+ ]
+}

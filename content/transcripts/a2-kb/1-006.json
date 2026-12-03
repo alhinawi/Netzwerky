@@ -1,0 +1,178 @@
+{
+ "track": "1-006",
+ "book": "a2-kb",
+ "page": 13,
+ "label": "Aufgabe 8a (1.6)",
+ "status": "draft-unreviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.7,
+   "de": "Hallo Lea.",
+   "ar": "أهلا ليا."
+  },
+  {
+   "start": 3.7,
+   "end": 6.9,
+   "de": "Hi Ben. Wie war dein Urlaub?",
+   "ar": "أهلا بن. الإجازة كانت عاملة إيه؟"
+  },
+  {
+   "start": 6.9,
+   "end": 9.9,
+   "de": "Schön, aber viel zu kurz leider.",
+   "ar": "حلوة، بس قصيرة أوي للأسف."
+  },
+  {
+   "start": 9.9,
+   "end": 11.9,
+   "de": "Und wie geht's deinem Vater?",
+   "ar": "وأبوك عامل إيه؟"
+  },
+  {
+   "start": 11.9,
+   "end": 17.0,
+   "de": "Er war richtig krank. Aber jetzt geht es ihm wieder ein bisschen besser.",
+   "ar": "كان تعبان جدا. بس دلوقتي بقى أحسن شوية."
+  },
+  {
+   "start": 17.0,
+   "end": 20.0,
+   "de": "Das ist gut. Und wie geht's dir?",
+   "ar": "ده كويس. وإنت عامل إيه؟"
+  },
+  {
+   "start": 20.0,
+   "end": 21.9,
+   "de": "Alles okay.",
+   "ar": "كله تمام."
+  },
+  {
+   "start": 21.9,
+   "end": 27.1,
+   "de": "Du, ich möchte dich mal wieder sehen. Dann musst du mir von deinem Urlaub erzählen.",
+   "ar": "اسمع، نفسي أشوفك تاني. ساعتها تحكيلي عن إجازتك."
+  },
+  {
+   "start": 27.1,
+   "end": 31.2,
+   "de": "Gehen wir zusammen essen? Vielleicht am Wochenende?",
+   "ar": "نروح ناكل سوا؟ يمكن في نهاية الأسبوع؟"
+  },
+  {
+   "start": 31.2,
+   "end": 33.1,
+   "de": "Oh ja, gern.",
+   "ar": "أيوه، بكل سرور."
+  },
+  {
+   "start": 33.1,
+   "end": 35.1,
+   "de": "Hast du am Samstagabend Zeit?",
+   "ar": "عندك وقت يوم السبت بالليل؟"
+  },
+  {
+   "start": 35.1,
+   "end": 39.2,
+   "de": "Schade, da geht es leider nicht, weil ich zu einem Konzert gehe.",
+   "ar": "للأسف، مش هينفع، عشان رايح حفلة موسيقية."
+  },
+  {
+   "start": 39.2,
+   "end": 43.5,
+   "de": "Ich habe Tickets für Felix Jehn in der Tonhalle.",
+   "ar": "معايا تذاكر لفيليكس يين في قاعة تونهالي."
+  },
+  {
+   "start": 43.5,
+   "end": 44.2,
+   "de": "Cool.",
+   "ar": "جامد."
+  },
+  {
+   "start": 44.2,
+   "end": 47.2,
+   "de": "Und am Sonntag geht es da?",
+   "ar": "وإيه رأيك يوم الأحد، ينفع؟"
+  },
+  {
+   "start": 47.2,
+   "end": 50.1,
+   "de": "Wir können zum Brunch gehen.",
+   "ar": "ممكن نروح برانش."
+  },
+  {
+   "start": 50.1,
+   "end": 52.1,
+   "de": "Ins Zentral am Karlsplatz.",
+   "ar": "في «تسنترال» عند كارلسبلاتس."
+  },
+  {
+   "start": 52.1,
+   "end": 53.1,
+   "de": "Hast du Lust?",
+   "ar": "عندك خلق؟"
+  },
+  {
+   "start": 53.1,
+   "end": 55.0,
+   "de": "Das ist eine gute Idee.",
+   "ar": "فكرة حلوة."
+  },
+  {
+   "start": 55.0,
+   "end": 57.0,
+   "de": "Wann möchtest du dort sein?",
+   "ar": "عايز تكون هناك امتى؟"
+  },
+  {
+   "start": 57.0,
+   "end": 59.0,
+   "de": "So um elf. Geht das?",
+   "ar": "حوالي الساعة ١١. ينفع؟"
+  },
+  {
+   "start": 59.0,
+   "end": 61.0,
+   "de": "Geht es auch ein bisschen später?",
+   "ar": "ينفع بعدها شوية؟"
+  },
+  {
+   "start": 61.0,
+   "end": 64.0,
+   "de": "Dann kann ich am Vormittag noch schwimmen.",
+   "ar": "ساعتها أقدر أعوم الصبح لسه."
+  },
+  {
+   "start": 64.0,
+   "end": 66.0,
+   "de": "Ist zwölf Uhr gut?",
+   "ar": "الساعة ١٢ كويسة؟"
+  },
+  {
+   "start": 66.0,
+   "end": 69.1,
+   "de": "Ja, das passt. Dann sehen wir uns am Sonntag im Zentral.",
+   "ar": "أيوه، مناسبة. يبقى نتقابل الأحد في تسنترال."
+  },
+  {
+   "start": 69.1,
+   "end": 74.1,
+   "de": "Ja, genau. Am Sonntag um zwölf. Das ist doch super.",
+   "ar": "أيوه بالظبط. الأحد الساعة ١٢. ده حلو أوي."
+  },
+  {
+   "start": 74.1,
+   "end": 76.3,
+   "de": "Ich freue mich. Ciao Lea.",
+   "ar": "أنا مبسوط. سلام ليا."
+  },
+  {
+   "start": 76.3,
+   "end": 78.0,
+   "de": "Ciao.",
+   "ar": "سلام."
+  }
+ ]
+}

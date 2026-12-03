@@ -1,0 +1,130 @@
+{
+ "track": "1-002",
+ "book": "a2-kb",
+ "page": 11,
+ "label": "Aufgabe 4c (1.2)",
+ "status": "draft-unreviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 2.4,
+   "de": "Ach ja, es ist viel passiert.",
+   "ar": "آه صح، حصل حاجات كتير."
+  },
+  {
+   "start": 2.4,
+   "end": 7.1,
+   "de": "Letztes Jahr habe ich zum Beispiel meinen Freund kennengelernt.",
+   "ar": "السنة اللي فاتت مثلا اتعرفت على صاحبي."
+  },
+  {
+   "start": 7.1,
+   "end": 11.1,
+   "de": "Eine Freundin von mir hatte Geburtstag und hat eine Party gefeiert.",
+   "ar": "واحدة صاحبتي كان عندها عيد ميلاد وعملت حفلة."
+  },
+  {
+   "start": 11.1,
+   "end": 14.0,
+   "de": "Da habe ich Jan zum ersten Mal getroffen.",
+   "ar": "هناك قابلت يان لأول مرة."
+  },
+  {
+   "start": 14.0,
+   "end": 17.6,
+   "de": "Wir haben den ganzen Abend geredet und getanzt.",
+   "ar": "فضلنا نتكلم ونرقص السهرة كلها."
+  },
+  {
+   "start": 17.6,
+   "end": 21.1,
+   "de": "Na ja, und dann haben wir uns gleich am nächsten Tag wieder gesehen.",
+   "ar": "وبعدين شفنا بعض تاني على طول تاني يوم."
+  },
+  {
+   "start": 21.1,
+   "end": 24.4,
+   "de": "Und seitdem treffen wir uns fast jeden Tag.",
+   "ar": "ومن ساعتها بنتقابل تقريبا كل يوم."
+  },
+  {
+   "start": 24.4,
+   "end": 28.9,
+   "de": "Im Sommer sind wir zusammen für eine Woche in die Berge gefahren.",
+   "ar": "في الصيف سافرنا سوا أسبوع للجبال."
+  },
+  {
+   "start": 28.9,
+   "end": 32.4,
+   "de": "Dort sind wir jeden Tag gewandert, das hat mir gut gefallen.",
+   "ar": "هناك كنا نتمشى مسافات طويلة كل يوم، وده عجبني."
+  },
+  {
+   "start": 32.4,
+   "end": 39.5,
+   "de": "Mein Job ist oft stressig und im Urlaub habe ich mich richtig ausgeruht.",
+   "ar": "شغلي كتير بيبقى مجهد، وفي الإجازة ارتحت بجد."
+  },
+  {
+   "start": 39.5,
+   "end": 40.7,
+   "de": "Hm, was noch?",
+   "ar": "همم، إيه كمان؟"
+  },
+  {
+   "start": 40.7,
+   "end": 43.3,
+   "de": "Ach ja, ich mache ja viel Sport.",
+   "ar": "آه صح، أنا باعمل رياضة كتير."
+  },
+  {
+   "start": 43.3,
+   "end": 46.4,
+   "de": "Ich gehe ins Fitnessstudio und jogge viel.",
+   "ar": "بروح الجيم وبجري كتير."
+  },
+  {
+   "start": 46.4,
+   "end": 50.8,
+   "de": "Und letztes Jahr bin ich zum ersten Mal einen Marathon gelaufen.",
+   "ar": "والسنة اللي فاتت جريت ماراثون لأول مرة."
+  },
+  {
+   "start": 50.8,
+   "end": 54.8,
+   "de": "Ich habe natürlich nicht gewonnen, aber das Mitmachen war toll.",
+   "ar": "طبعا ما كسبتش، بس المشاركة كانت حلوة."
+  },
+  {
+   "start": 54.8,
+   "end": 58.0,
+   "de": "Und ich war letztes Jahr zum ersten Mal in Berlin.",
+   "ar": "وكنت السنة اللي فاتت في برلين لأول مرة."
+  },
+  {
+   "start": 58.0,
+   "end": 63.5,
+   "de": "Ich bin mit einer Freundin gefahren und wir haben viele Sehenswürdigkeiten besichtigt.",
+   "ar": "سافرت مع صاحبتي وزرنا أماكن سياحية كتير."
+  },
+  {
+   "start": 63.5,
+   "end": 66.3,
+   "de": "Geschlafen haben wir in einer Jugendherberge.",
+   "ar": "نمنا في بيت شباب (نُزل للشباب)."
+  },
+  {
+   "start": 66.3,
+   "end": 67.7,
+   "de": "So war es nicht so teuer.",
+   "ar": "كده ما كانش غالي أوي."
+  },
+  {
+   "start": 67.7,
+   "end": 70.4,
+   "de": "Mal sehen, welche Reisen ich dieses Jahr mache.",
+   "ar": "نشوف هسافر فين السنة دي."
+  }
+ ]
+}
