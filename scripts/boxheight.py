@@ -227,7 +227,7 @@ def check(pg, book='b1-kb', image_aware=False):
         clus, st, pv = [], None, None
         for yi in sorted(rows):
             if st is None: st = pv = yi
-            elif yi - pv <= 3: pv = yi
+            elif yi - pv <= 1: pv = yi
             else: clus.append((st, pv)); st = pv = yi
         clus.append((st, pv))
         inside = [c for c in clus if c[1] >= y1i and c[0] <= y2i]
