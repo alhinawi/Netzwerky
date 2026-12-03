@@ -1,0 +1,46 @@
+{
+  "track": "1-049",
+  "book": "a2-kb",
+  "page": 59,
+  "label": "Aufgabe 7b (1.49)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "de": "1 Könnte ich mal telefonieren, bitte?",
+      "ar": "١ ممكن أتصل بالتليفون من فضلك؟"
+    },
+    {
+      "start": 9.0,
+      "end": 12.2,
+      "de": "2 Könntest du mir bitte helfen?",
+      "ar": "٢ ممكن تساعدني من فضلك؟"
+    },
+    {
+      "start": 16.8,
+      "end": 20.4,
+      "de": "3 Gib mir bitte kurz dein Buch.",
+      "ar": "٣ إديني كتابك شوية من فضلك."
+    },
+    {
+      "start": 25.1,
+      "end": 28.9,
+      "de": "4 Könnten Sie das bitte fertig machen?",
+      "ar": "٤ ممكن تخلصوا ده من فضلكم؟"
+    },
+    {
+      "start": 34.3,
+      "end": 38.4,
+      "de": "5 Kannst du bitte die Musik ausmachen?",
+      "ar": "٥ ممكن تقفل الموسيقى من فضلك؟"
+    },
+    {
+      "start": 43.6,
+      "end": 47.5,
+      "de": "6 Könntet ihr bitte zu mir kommen?",
+      "ar": "٦ ممكن تيجوا عندي من فضلكم؟"
+    }
+  ]
+}

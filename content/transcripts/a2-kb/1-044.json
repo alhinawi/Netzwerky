@@ -1,0 +1,40 @@
+{
+  "track": "1-044",
+  "book": "a2-kb",
+  "page": 56,
+  "label": "Gut gesagt (1.44)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "de": "Gut gesagt: Wenn man sich kennenlernt.",
+      "ar": "قلتها صح: لمّا بنتعرف على حد."
+    },
+    {
+      "start": 4.1,
+      "end": 7.0,
+      "de": "Guten Tag, mein Name ist Sanzin.",
+      "ar": "يوم سعيد، اسمي سانزين."
+    },
+    {
+      "start": 7.5,
+      "end": 8.4,
+      "de": "Freut mich!",
+      "ar": "اتشرفت!"
+    },
+    {
+      "start": 9.1,
+      "end": 10.7,
+      "de": "Und das hier ist Frau Weber.",
+      "ar": "ودي مدام فيبر."
+    },
+    {
+      "start": 11.2,
+      "end": 12.5,
+      "de": "Schön, Sie kennenzulernen.",
+      "ar": "سعيدة بمعرفتك."
+    }
+  ]
+}
