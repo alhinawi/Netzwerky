@@ -12,7 +12,7 @@ export const p35: ScanPage = {
     { id: 'w2', x: 1150, y: 27, w: 64, h: 36, text: '3', ar: '٣' },
     { id: 'w3', x: 107, y: 141, w: 16, h: 19, text: 'c', ar: 'ج' },
     { id: 'w4', x: 148, y: 138, w: 1012, h: 29, text: 'Arbeiten Sie zu dritt. Wählen Sie einen Film aus 12b und schreiben Sie eine eigene Kurzbeschreibung.', ar: 'اشتغلوا في مجموعات من تلاتة. اختاروا فيلم من ١٢ ب واكتبوا وصف قصير خاص بيكم.' },
-    { id: 'w1', x: 152, y: 180, w: 120, h: 32, text: 'die Lehrerin', ar: 'المدرسة' },
+    { id: 'w1b', x: 152, y: 180, w: 120, h: 32, text: 'die Lehrerin', ar: 'المدرسة' },
     { id: 'w6', x: 283, y: 186, w: 118, h: 24, text: 'das Kind', ar: 'الطفل' },
     { id: 'w7', x: 413, y: 187, w: 101, h: 27, text: 'der Club', ar: 'النادي' },
     { id: 'w8', x: 525, y: 189, w: 108, h: 22, text: 'die Familie', ar: 'العيلة' },
@@ -102,7 +102,7 @@ export const p35: ScanPage = {
   sentences: [
     { id: 's-w1', text: 'einen Film beschreiben, Kommentare zu einem Film verstehen und schreiben', ar: 'فيلم يتوصف، وتعليقات على فيلم تتفهم وتتكتب', words: ['w1'] },
     { id: 's-w4', text: 'Arbeiten Sie zu dritt. Wählen Sie einen Film aus 12b und schreiben Sie eine eigene Kurzbeschreibung.', ar: 'اشتغلوا في مجموعات من تلاتة. اختاروا فيلم من ١٢ ب واكتبوا وصف قصير خاص بيكم.', words: ['w4'] },
-    { id: 's-w1', text: 'die Lehrerin', ar: 'المدرسة', words: ['w1'] },
+    { id: 's-w1b', text: 'die Lehrerin', ar: 'المدرسة', words: ['w1b'] },
     { id: 's-w6', text: 'das Kind', ar: 'الطفل', words: ['w6'] },
     { id: 's-w7', text: 'der Club', ar: 'النادي', words: ['w7'] },
     { id: 's-w8', text: 'die Familie', ar: 'العيلة', words: ['w8'] },
