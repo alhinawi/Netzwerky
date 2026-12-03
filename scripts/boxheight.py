@@ -31,7 +31,7 @@ def boxes(path):
     return [(m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4)), int(m.group(5)))
             for m in re.finditer(r"\{ id: 'b(\d+)', x: (-?\d+), y: (-?\d+), w: (-?\d+), h: (-?\d+)", t)]
 
-# Documented exceptions (page, box): reason. Each needs a reviewer/owner
+# Documented exceptions (book, page, box): reason. Each needs a reviewer/owner
 # decision before it can be fixed; listed here so the gate stays green.
 KNOWN_EXCEPTIONS = {
     ('b1-kb', '127', '3'): 'chapter display numeral 11: white numeral on blue, bright-px ink band y131-225 vs box (985,118,150,112) y118-230; covered.',
@@ -44,8 +44,6 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '137', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 21-39, box 15-45).',
     ('b1-kb', '137', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 48-62, box 45-67).',
     ('b1-kb', '137', '3'): 'white chapter numeral on blue tab: verified with bright-pixel detection (band 131-226, box 128-230).',
-    ('b1-kb', '26', '28'): 'a1-kb tight leading: the ink of list items 3 and 4 is 3 px apart, so the tool merges them into one cluster and reports a false overhang; the box is fitted to its own line (overlay verified) and cannot be enlarged to swallow the merged cluster without overlapping the next box.',
-    ('b1-kb', '26', '29'): 'a1-kb tight leading: same merged cluster as b28 (items 3 and 4, 3 px apart); box fitted to its own line, overlay verified.',
 }
 
 def check(pg, book='b1-kb'):
