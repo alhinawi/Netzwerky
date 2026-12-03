@@ -1304,9 +1304,12 @@ export default function ScanReader({
                       onClick={() => toggleLoop(g)}
                       aria-pressed={looping(g)}
                       aria-label={looping(g) ? 'Wiederholung aus' : 'Satz wiederholen'}
-                      className={`m-1 grid min-h-11 w-11 shrink-0 place-items-center rounded-lg border ${looping(g) ? 'border-nw bg-nw text-white' : 'border-neutral-300 bg-white text-neutral-600'}`}
+                      className="grid min-h-11 w-11 shrink-0 place-items-center self-center"
                     >
-                      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 013-3h15" /><path d="M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 01-3 3H3" /></svg>
+                      {/* 44px hit box, ~30px visible control */}
+                      <span className={`grid h-[30px] w-[30px] place-items-center rounded-lg ${looping(g) ? 'bg-nw text-white' : 'text-neutral-400'}`}>
+                        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 013-3h15" /><path d="M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 01-3 3H3" /></svg>
+                      </span>
                     </button>
                   </li>
                 ))}
