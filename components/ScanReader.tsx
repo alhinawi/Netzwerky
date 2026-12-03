@@ -1681,7 +1681,7 @@ export default function ScanReader({
               </div>
             </div>
             <div className="space-y-1 border-t border-neutral-200 pt-2">
-              <button onClick={() => { setProfileOpen(false); router.push('/') }} className="flex w-full items-center justify-between rounded-lg px-2 py-2 text-left text-[13px] text-neutral-700">
+              <button onClick={() => { setProfileOpen(false); setNavOpen(true) }} className="flex w-full items-center justify-between rounded-lg px-2 py-2 text-left text-[13px] text-neutral-700">
                 <span className={lc}>{t('chooseBook')}</span><span className="text-neutral-400">›</span>
               </button>
               <button onClick={() => { setProfileOpen(false); router.push('/hilfe/') }} className="flex w-full items-center justify-between rounded-lg px-2 py-2 text-left text-[13px] text-neutral-700">
