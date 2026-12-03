@@ -254,8 +254,11 @@ export default function ScanReader({
     }
   }
 
-  /** German pronunciation for a word or a whole sentence: the pre-generated mp3, else the device voice. */
-  const speak = (text: string) => {
+  /** German pronunciation for a word or a whole sentence: the pre-generated mp3, else the device voice.
+   *  `clipKey` is the text the clip is filed under. A sentence popup speaks the stripped text and
+   *  looks the clip up under that same text: the clip filed under the printed text reads the label
+   *  aloud ("A Meine Hochzeit ..."), so it is never used. */
+  const speak = (text: string, clipKey: string = text) => {
     const el = pron.current
     if (!el) return
     setSpoken(text)
@@ -263,7 +266,7 @@ export default function ScanReader({
     speakTok.current++ // cancels any word clip still trying its urls
     pendingText.current = text
     fellBack.current = false
-    el.src = pronounceUrl(text)
+    el.src = pronounceUrl(clipKey)
     el.currentTime = 0
     void el.play().catch(() => speakFallback(text))
   }
@@ -624,13 +627,16 @@ export default function ScanReader({
   const popupAr = sentenceView
     ? sentenceView.ar
     : (wordHit?.ar ?? (word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar : '') ?? '')
+  // the sentence clip is looked up under the stripped text only: the clip filed under the
+  // printed text reads the label aloud, so it is never played
+  const clipText = sentenceView ? sentenceView.text : popupText
 
   // auto-play: a sentence popup that opens (or changes to another sentence) plays its clip,
   // same path as the speaker button, so the clip-or-device-voice fallback is shared.
   // Word taps are played by speakWord in the tap handler. The popup itself is never gated.
   useEffect(() => {
     if (!ap || !sound || !activeWord || effectiveTab !== 'sentence' || !popupText) return
-    speak(popupText)
+    speak(popupText, clipText)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activeWord, effectiveTab, popupText])
 
@@ -1077,7 +1083,7 @@ export default function ScanReader({
               <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
               <div className="ar mt-1 text-[13px] leading-snug text-amber-200">{popupAr || '—'}</div>
               <button
-                onClick={() => speak(popupText)}
+                onClick={() => speak(popupText, clipText)}
                 aria-label="اسمع"
                 title="اسمع"
                 className={`mt-2 grid h-9 w-9 place-items-center rounded-full ${spoken === popupText ? 'bg-emerald-600 text-white' : 'bg-white/15 text-white hover:bg-white/25'}`}
