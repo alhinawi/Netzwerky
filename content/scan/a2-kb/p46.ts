@@ -13,7 +13,7 @@ export const p46: ScanPage = {
     { id: 'ti', x: 197, y: 128, w: 525, h: 62, text: 'Ich bin glücklich, wenn …', ar: 'أنا سعيد لما …' },
     { id: 'n3', x: 130, y: 202, w: 42, h: 30, text: '3 a', ar: '٣ أ' },
     { id: 'i1', x: 198, y: 178, w: 597, h: 50, text: 'Sehen Sie die Fotos an. Welche Gefühle haben Sie in diesen', ar: 'بصّوا على الصور. إيه المشاعر اللي عندكم في المواقف دي؟' },
-    { id: 'i2', x: 198, y: 232, w: 132, h: 28, text: 'Situationen?', ar: '' },
+    { id: 'i2', x: 198, y: 232, w: 132, h: 28, text: 'Situationen?', ar: 'دي؟' },
     { id: 'g1', x: 200, y: 280, w: 136, h: 30, text: 'glücklich sein', ar: 'يكون سعيد' },
     { id: 'g2', x: 388, y: 265, w: 248, h: 35, text: 'traurig/unglücklich sein', ar: 'يكون حزين/تعيس' },
     { id: 'g3', x: 705, y: 245, w: 130, h: 38, text: 'Angst haben', ar: 'يكون خايف' },

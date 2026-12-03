@@ -13,7 +13,7 @@ export const p148: ScanPage = {
     { id: 'w2', x: 226, y: 139, w: 354, h: 51, text: 'Erzähl doch mal!', ar: 'احكي بقى!' },
     { id: 'w3', x: 158, y: 198, w: 57, h: 34, text: '2 a', ar: '٢ أ' },
     { id: 'w4', x: 226, y: 201, w: 1032, h: 31, text: 'Arbeiten Sie zu viert. Paar A schreibt zehn Sätze zu Bild A, Paar B zu Bild B. Verwenden Sie möglichst', ar: 'اشتغلوا ٤ ٤. الزوج A يكتب ١٠ جمل عن الصورة A، والزوج B عن الصورة B. استخدموا أكبر عدد من حروف الجر.' },
-    { id: 'w5', x: 226, y: 233, w: 283, h: 31, text: 'viele Präpositionen.', ar: '' },
+    { id: 'w5', x: 226, y: 233, w: 283, h: 31, text: 'viele Präpositionen.', ar: 'من حروف الجر.' },
     { id: 'w6', x: 243, y: 718, w: 28, h: 28, text: 'A', ar: 'أ' },
     { id: 'w7', x: 728, y: 721, w: 28, h: 28, text: 'B', ar: 'ب' },
     { id: 'w8', x: 249, y: 786, w: 339, h: 31, text: 'Die Tassen stehen im Schrank.', ar: 'الفناجين في الدولاب.' },
