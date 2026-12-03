@@ -1,0 +1,94 @@
+{
+  "track": "1-021",
+  "book": "a2-kb",
+  "page": 30,
+  "label": "Aufgabe 4b (1.19-21)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "de": "3.",
+      "ar": "٣."
+    },
+    {
+      "start": 2.3,
+      "end": 4.8,
+      "de": "Was wünschst du dir eigentlich zum Geburtstag?",
+      "ar": "إنتي عايزة إيه هدية عيد ميلادك أصلا؟"
+    },
+    {
+      "start": 4.8,
+      "end": 6.7,
+      "de": "Vielleicht eine Uhr.",
+      "ar": "يمكن ساعة."
+    },
+    {
+      "start": 6.7,
+      "end": 9.4,
+      "de": "Meine gefällt mir nicht mehr.",
+      "ar": "بتاعتي ماعدتش عاجبانية."
+    },
+    {
+      "start": 9.4,
+      "end": 12.1,
+      "de": "Aber dann eine Smartwatch, oder?",
+      "ar": "بس ساعة ذكية أحسن، مش كده؟"
+    },
+    {
+      "start": 12.1,
+      "end": 14.6,
+      "de": "Die kann viel mehr als eine Uhr.",
+      "ar": "دي بتعمل أكتر بكتير من الساعة العادية."
+    },
+    {
+      "start": 14.6,
+      "end": 17.5,
+      "de": "Du meinst beim Sport und so?",
+      "ar": "قصدك في الرياضة وكده؟"
+    },
+    {
+      "start": 17.5,
+      "end": 18.9,
+      "de": "Nein, nicht nur.",
+      "ar": "لا، مش بس كده."
+    },
+    {
+      "start": 18.9,
+      "end": 23.7,
+      "de": "Da bekommst du Nachrichten und hast auch andere Apps drauf.",
+      "ar": "بتجيلك عليها رسايل وعليها تطبيقات تانية كمان."
+    },
+    {
+      "start": 23.7,
+      "end": 27.9,
+      "de": "Das ist fast wie ein Tablet, nur viel, viel kleiner.",
+      "ar": "دي تقريبا زي تابلت، بس أصغر بكتير بكتير."
+    },
+    {
+      "start": 27.9,
+      "end": 31.8,
+      "de": "Sind Smartwatches nicht superteuer?",
+      "ar": "الساعات الذكية مش غالية أوي؟"
+    },
+    {
+      "start": 31.8,
+      "end": 33.9,
+      "de": "Nein, die sind nicht unbedingt teurer.",
+      "ar": "لا، مش لازم تبقى أغلى."
+    },
+    {
+      "start": 33.9,
+      "end": 36.7,
+      "de": "Komm, wir schauen mal im Internet nach.",
+      "ar": "تعالى نشوف على الإنترنت."
+    },
+    {
+      "start": 36.7,
+      "end": 39.0,
+      "de": "Vielleicht gefällt dir da was …",
+      "ar": "يمكن يعجبك حاجة هناك …"
+    }
+  ]
+}

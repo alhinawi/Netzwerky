@@ -1,0 +1,58 @@
+{
+  "track": "1-025",
+  "book": "a2-kb",
+  "page": 33,
+  "label": "Aufgabe 11a (1.25)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.2,
+      "de": "1. www.balder.de",
+      "ar": "١. www.balder.de"
+    },
+    {
+      "start": 7.2,
+      "end": 13.4,
+      "de": "2. www.beiser.at",
+      "ar": "٢. www.beiser.at"
+    },
+    {
+      "start": 13.4,
+      "end": 20.1,
+      "de": "3. www.wenger.ch",
+      "ar": "٣. www.wenger.ch"
+    },
+    {
+      "start": 20.1,
+      "end": 26.2,
+      "de": "4. www.willner.ch",
+      "ar": "٤. www.willner.ch"
+    },
+    {
+      "start": 26.2,
+      "end": 33.0,
+      "de": "5. www.walter.at",
+      "ar": "٥. www.walter.at"
+    },
+    {
+      "start": 33.0,
+      "end": 39.5,
+      "de": "6. www.bachmann.de",
+      "ar": "٦. www.bachmann.de"
+    },
+    {
+      "start": 39.5,
+      "end": 45.9,
+      "de": "7. www.busch.de",
+      "ar": "٧. www.busch.de"
+    },
+    {
+      "start": 45.9,
+      "end": 52.4,
+      "de": "8. www.wock.at",
+      "ar": "٨. www.wock.at"
+    }
+  ]
+}
