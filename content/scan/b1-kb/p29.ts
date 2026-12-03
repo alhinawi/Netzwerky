@@ -8,7 +8,7 @@ export const p29: ScanPage = {
   width: 1241,
   height: 1753,
   words: [
-    { id: 'b1', x: 42, y: 16, w: 795, h: 26, text: 'einen Gegenstand oder ein Ereignis beschreiben | über gutes Benehmen sprechen', ar: 'نوصف حاجة أو حدث | نتكلم عن الذوق والأدب' },
+    { id: 'b1', x: 42, y: 25, w: 795, h: 23, text: 'einen Gegenstand oder ein Ereignis beschreiben | über gutes Benehmen sprechen', ar: 'نوصف حاجة أو حدث | نتكلم عن الذوق والأدب' },
     { id: 'b2', x: 335, y: 1066, w: 270, h: 32, text: 'Schule und Unterricht', ar: 'المدرسة والدراسة' },
     { id: 'b3', x: 650, y: 1068, w: 400, h: 30, text: 'die Schulbildung | die Unterrichtsform |', ar: 'التعليم المدرسي | شكل الدرس |' },
     { id: 'b4', x: 338, y: 1102, w: 700, h: 28, text: 'eine Gruppenarbeit machen | die Disziplin | streng sein | tolerant sein |', ar: 'أعمل شغل جماعي | الانضباط | أبقى صارم | أبقى متسامح |' },

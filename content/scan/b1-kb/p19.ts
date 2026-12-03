@@ -8,7 +8,7 @@ export const p19: ScanPage = {
   width: 1240,
   height: 1753,
   words: [
-    { id: 'b1', x: 55, y: 11, w: 975, h: 20, text: 'Werbeanzeigen vergleichen | die eigene Meinung zu Werbung äußern | über Werbestrategien sprechen', ar: 'نقارن الإعلانات | نعبّر عن رأينا في الإعلانات | نتكلم عن استراتيجيات الإعلان' },
+    { id: 'b1', x: 55, y: 17, w: 975, h: 28, text: 'Werbeanzeigen vergleichen | die eigene Meinung zu Werbung äußern | über Werbestrategien sprechen', ar: 'نقارن الإعلانات | نعبّر عن رأينا في الإعلانات | نتكلم عن استراتيجيات الإعلان' },
     { id: 'b2', x: 841, y: 117, w: 155, h: 22, text: 'Funkkopfhörer', ar: 'سماعات بلوتوث' },
     { id: 'b3', x: 437, y: 614, w: 150, h: 22, text: 'Sprachassistent', ar: 'المساعد الصوتي' },
     { id: 'b4', x: 612, y: 614, w: 272, h: 22, text: 'Türöffner mit Fingerabdruck', ar: 'قفل الباب بالبصمة' },
