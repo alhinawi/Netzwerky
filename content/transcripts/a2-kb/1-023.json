@@ -10,7 +10,7 @@
       "start": 0.0,
       "end": 4.7,
       "de": "Gut gesagt: Beim Sprechen Zeit gewinnen.",
-      "ar": "قلتها صح: كسب وقت أثناء الكلام."
+      "ar": "قلتها صح: كسب وقت وانت بتتكلم."
     },
     {
       "start": 4.7,
@@ -26,13 +26,13 @@
     },
     {
       "start": 24.6,
-      "end": 32.2,
+      "end": 30.3,
       "de": "Sie entwickeln gerade, ein, ein Dings, für das Smartphone.",
       "ar": "بيطوروا دلوقتي، حاجة، حاجة كده للموبايل."
     },
     {
-      "start": 32.2,
-      "end": 34.0,
+      "start": 31.0,
+      "end": 31.9,
       "de": "Wie heißt das?",
       "ar": "اسمها إيه؟"
     }
