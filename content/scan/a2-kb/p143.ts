@@ -40,7 +40,7 @@ export const p143: ScanPage = {
     { id: 'd1b', x: 308, y: 564, w: 42, h: 28, text: 'links', ar: 'شمال' },
     { id: 'd2', x: 500, y: 531, w: 40, h: 28, text: 'oben', ar: 'فوق' },
     { id: 'd31', x: 452, y: 586, w: 93, h: 22, text: 'hinten / im', ar: 'ورا / في الخلفية' },
-    { id: 'd32', x: 452, y: 608, w: 93, h: 22, text: 'Hintergrund', ar: '' },
+    { id: 'd32', x: 452, y: 608, w: 93, h: 22, text: 'Hintergrund', ar: 'الخلفية' },
     { id: 'd41', x: 320, y: 617, w: 40, h: 22, text: 'links', ar: 'شمال' },
     { id: 'd42', x: 320, y: 637, w: 40, h: 22, text: '(von)', ar: '(من)' },
     { id: 'd51', x: 604, y: 609, w: 48, h: 22, text: 'rechts', ar: 'يمين' },

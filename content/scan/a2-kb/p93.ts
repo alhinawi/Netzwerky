@@ -58,7 +58,7 @@ export const p93: ScanPage = {
     { id: 'g6', x: 981, y: 1339, w: 69, h: 28, text: 'Freizeit', ar: 'وقت فراغ' },
     { id: 'g7', x: 1078, y: 1339, w: 102, h: 28, text: 'einplanen.', ar: 'تخطّط له.' },
     { id: 'i1', x: 801, y: 1504, w: 386, h: 28, text: 'Ratschläge kann man auch im Imperativ', ar: 'النصايح ممكن تتقال كمان بصيغة الأمر' },
-    { id: 'i2', x: 801, y: 1534, w: 104, h: 28, text: 'formulieren:', ar: '' },
+    { id: 'i2', x: 801, y: 1534, w: 104, h: 28, text: 'formulieren:', ar: 'تصيغوا:' },
     { id: 'i3', x: 801, y: 1562, w: 161, h: 28, text: 'Mach mal Pause!', ar: 'خد استراحة!' },
     { id: 'i4', x: 801, y: 1591, w: 165, h: 28, text: 'Trink viel Wasser!', ar: 'اشرب مية كتير!' },
   ],

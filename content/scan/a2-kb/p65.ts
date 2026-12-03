@@ -8,7 +8,7 @@ export const p65: ScanPage = {
   width: 1241,
   height: 1751,
   words: [
-    { id: 'w0', x: 5, y: 16, w: 585, h: 44, text: 'telefonieren | Informationen aus einem Text weitergeben | التليفون', ar: 'نقل معلومات من نص' },
+    { id: 'w0', x: 5, y: 16, w: 585, h: 44, text: 'telefonieren | Informationen aus einem Text weitergeben', ar: 'التليفون | نقل معلومات من نص' },
     { id: 'w1', x: 1085, y: 130, w: 90, h: 130, text: '6', ar: '٦' },
     { id: 'w2', x: 35, y: 642, w: 207, h: 56, text: 'DI 22:00', ar: 'الثلاثاء ٢٢:٠٠' },
     { id: 'w3', x: 465, y: 642, w: 203, h: 56, text: 'MI 18:00', ar: 'الأربعاء ١٨:٠٠' },
@@ -66,7 +66,7 @@ export const p65: ScanPage = {
   patches: [
   ],
   sentences: [
-    { id: 's-w0', text: 'telefonieren | Informationen aus einem Text weitergeben | التليفون', ar: 'نقل معلومات من نص', words: ['w0'] },
+    { id: 's-w0', text: 'telefonieren | Informationen aus einem Text weitergeben', ar: 'التليفون | نقل معلومات من نص', words: ['w0'] },
     { id: 's-w2', text: 'DI 22:00', ar: 'الثلاثاء ٢٢:٠٠', words: ['w2'] },
     { id: 's-w3', text: 'MI 18:00', ar: 'الأربعاء ١٨:٠٠', words: ['w3'] },
     { id: 's-w4', text: 'FR 17:00', ar: 'الجمعة ١٧:٠٠', words: ['w4'] },
