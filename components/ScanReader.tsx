@@ -80,7 +80,8 @@ export default function ScanReader({
   const [paused, setPaused] = useState(false)
   const [audioLabel, setAudioLabel] = useState<string | null>(null)
   // listening transcript: follows the track that was last played, collapsed by default
-  const [trOpen, setTrOpen] = useState(false)
+  // the panel belongs to the page it was opened on: the key below closes it on any page change
+  const [trOpenFor, setTrOpenFor] = useState<string | null>(null)
   const [trTrack, setTrTrack] = useState<string | null>(null)
   const trActiveRef = useRef<HTMLLIElement | null>(null)
   // a tap on a segment's time jumps there: when the clip still has to load, the seek waits for its metadata
@@ -193,6 +194,8 @@ export default function ScanReader({
   }
   const queue = useRef<string[]>([])
   const storageKey = `netzwerky-${page.book}-${page.printed}`
+  // open only on the page that opened it: a page change closes the panel at render time, with no flash
+  const trOpen = trOpenFor === storageKey
 
   useEffect(() => {
     try {
@@ -220,15 +223,11 @@ export default function ScanReader({
 
   const save = (id: string, v: string) => setAnswers((a) => ({ ...a, [id]: v }))
 
-  useEffect(() => {
-    try { setTrOpen(localStorage.getItem('nw-transcript') === '1') } catch {}
-  }, [])
-  const toggleTr = () => setTrOpen((v) => {
-    const next = !v
+  const toggleTr = () => {
+    const next = trOpenFor !== storageKey
     if (!next) clearLoop() // closing the panel ends the loop
-    try { localStorage.setItem('nw-transcript', next ? '1' : '0') } catch {}
-    return next
-  })
+    setTrOpenFor(next ? storageKey : null)
+  }
 
   const play = (src: string[], label?: string) => {
     queue.current = [...src]
