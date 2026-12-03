@@ -3,13 +3,20 @@
  *  Absolute URLs so the reader works from the main site and from any preview build. */
 export const AUDIO_BASE = (process.env.NEXT_PUBLIC_AUDIO_BASE ?? 'https://netzwerky-audio.pages.dev').replace(/\/+$/, '')
 
+/** The Kursbuch tracks (a1, a2) are served from a second Pages project, re-encoded to mono 64 kbps so they load on slow
+ *  connections. Same /audio/<level>/kb/ paths inside it. Pronunciation clips (/audio/de/) stay on AUDIO_BASE.
+ *  Rollback: set NEXT_PUBLIC_BOOK_AUDIO_BASE to the AUDIO_BASE value, or change this default back. */
+export const BOOK_AUDIO_BASE = (process.env.NEXT_PUBLIC_BOOK_AUDIO_BASE ?? 'https://netzwerky-audio-64.pages.dev').replace(/\/+$/, '')
+const baseFor = (path: string) => (/^\/audio\/(a1|a2)\//.test(path) ? BOOK_AUDIO_BASE : AUDIO_BASE)
+
 /** Build the URL for an audio path as stored in page data.
  *  Accepts '/audio/a1/kb/x.mp3', 'a1/kb/x.mp3' or a bare 'x.mp3' (relative to `dir`). */
 export function audioUrl(path: string, dir?: string): string {
   if (/^https?:\/\//.test(path)) return path
-  if (path.startsWith('/audio/')) return AUDIO_BASE + path
+  if (path.startsWith('/audio/')) return baseFor(path) + path
   const base = dir ? (dir.startsWith('/audio/') ? dir : `/audio/${dir}`) : '/audio'
-  return `${AUDIO_BASE}${base}/${path}`
+  const full = `${base}/${path}`
+  return `${baseFor(full)}${full}`
 }
 
 /** Cloudflare Pages serves these mp3s without Range support, so the browser marks
