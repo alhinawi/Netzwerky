@@ -1236,7 +1236,6 @@ export default function ScanReader({
                     <button
                       type="button"
                       onClick={() => seekTo(g.start)}
-                      aria-label={`Ab ${fmt(g.start)} hören`}
                       className="block w-full rounded px-1.5 py-1 text-left"
                     >
                       <span dir="ltr" className="mb-0.5 block tabular-nums text-[10px] leading-none text-neutral-500">
