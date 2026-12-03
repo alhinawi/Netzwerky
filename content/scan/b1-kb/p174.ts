@@ -123,7 +123,7 @@ export const p174: ScanPage = {
     { id: 'b113', x: 333, y: 1273, w: 253, h: 19, text: 'Überlegen Sie sich eine Geschichte.', ar: 'فكّروا في قصة.' },
     { id: 'b114', x: 332, y: 1295, w: 338, h: 19, text: 'Sieh dich mal um: So viele Leute sind heute da!', ar: 'بص حواليك: ناس كتير أوي النهارده!' },
     { id: 'b115', x: 331, y: 1317, w: 444, h: 19, text: 'Ich hoffe, die Gäste tanzen auf der Party und unterhalten sich.', ar: 'أتمنى الضيوف يرقصوا في الحفلة ويتكلّموا مع بعض.' },
-    { id: 'b116', x: 331, y: 1343, w: 403, h: 18, text: 'Wie verhält man sich im Alltag und in der Arbeit richtig?', ar: 'الواحد يتصرّف إزاي صح في الحياة اليومية والشغل؟' },
+    { id: 'b116', x: 331, y: 1341, w: 403, h: 18, text: 'Wie verhält man sich im Alltag und in der Arbeit richtig?', ar: 'الواحد يتصرّف إزاي صح في الحياة اليومية والشغل؟' },
     { id: 'b117', x: 332, y: 1361, w: 277, h: 19, text: 'Ich habe mich im Stadtzentrum verirrt.', ar: 'أنا تهت في وسط البلد.' },
     { id: 'b118', x: 331, y: 1383, w: 363, h: 19, text: 'Ich habe mich frisch verliebt - in meine Nachbarin.', ar: 'أنا وقعت في الحب جديد، في جارتي.' },
     { id: 'b119', x: 330, y: 1405, w: 432, h: 19, text: 'Entschuldigung, ich verspäte mich. Die U-Bahn kommt nicht.', ar: 'آسف، هتأخّر. المترو مش جاي.' },
