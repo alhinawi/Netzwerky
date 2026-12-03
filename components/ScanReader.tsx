@@ -1246,7 +1246,8 @@ export default function ScanReader({
                       className="block w-full rounded px-1.5 py-1 text-left"
                     >
                       <span dir="ltr" className="mb-0.5 block tabular-nums text-[10px] leading-none text-neutral-500">
-                        {fmt(g.start)} – {fmt(g.end)}
+                        {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
+                        {fmt(g.start)} – {fmt(Math.ceil(g.end))}
                       </span>
                       <span className={`block text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</span>
                       <span className="ar mt-0.5 block text-[15px] leading-snug text-neutral-600">{g.ar}</span>
