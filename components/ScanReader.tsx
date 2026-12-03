@@ -7,7 +7,7 @@ import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
 import { pronounceUrl } from '@/lib/pronounce'
-import { stripSentenceLabels } from '@/lib/scanLabel'
+import { stripLabel, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 
 type LibBook = {
@@ -415,7 +415,11 @@ export default function ScanReader({
   const speakWord = (text: string, boxText: string) => {
     if (!sound || !ap) return
     const slug = (w: string) => w.toLowerCase().replace(/[^a-zäöüß0-9]+/g, '-').replace(/^-+|-+$/g, '')
-    const urls = [audioUrl(`/audio/de/${slug(text)}.mp3`), audioUrl(`/audio/de/${slug(boxText)}.mp3`)]
+    // the clip filed under the printed box text reads the label aloud ("A Meine Hochzeit ..."),
+    // so the box clip is looked up under the clean text only; a miss falls to the device voice
+    const clipText = stripLabel(boxText)
+    const urls = [audioUrl(`/audio/de/${slug(text)}.mp3`)]
+    if (clipText !== text) urls.push(audioUrl(`/audio/de/${slug(clipText)}.mp3`))
     const say = () => {
       try {
         const u = new SpeechSynthesisUtterance(text.replace(/[^A-Za-zÄÖÜäöüßß -]/g, ''))
