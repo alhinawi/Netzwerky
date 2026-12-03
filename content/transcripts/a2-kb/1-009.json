@@ -21,7 +21,7 @@
     {
       "start": 9.0,
       "end": 17.9,
-      "de": "Nee, nach der Schule habe ich erst mal überhaupt nicht gewusst, was ich machen soll: eine Ausbildung oder studieren.",
+      "de": "Nee, nach der Schule habe ich erst mal überhaupt nicht gewusst, was ich machen soll: eine Ausbildung oder studieren?",
       "ar": "لا، بعد المدرسة ما كنتش عارف أعمل إيه خالص: تدريب مهني ولا دراسة؟"
     },
     {
@@ -92,13 +92,13 @@
     },
     {
       "start": 46.3,
-      "end": 49.4,
+      "end": 48.7,
       "de": "Und sag mal, was machst du denn jetzt?",
       "ar": "وقولي إنتي بقى بتعملي إيه دلوقتي؟"
     },
     {
-      "start": 46.1,
-      "end": 52.0,
+      "start": 48.7,
+      "end": 50.7,
       "de": "Ich bin seit ein paar Jahren …",
       "ar": "أنا بقالي كام سنة …"
     }
