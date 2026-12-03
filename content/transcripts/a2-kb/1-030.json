@@ -1,0 +1,130 @@
+{
+  "track": "1-030",
+  "book": "a2-kb",
+  "page": 44,
+  "label": "Aufgabe 1b (1.29-31)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "de": "Gespräch 2.",
+      "ar": "المحادثة ٢."
+    },
+    {
+      "start": 2.6,
+      "end": 6.4,
+      "de": "Oh, Linus, du hast aber eine schöne Schultüte.",
+      "ar": "أوه يا لينوس، معاك مخروط أول يوم مدرسة حلو أوي."
+    },
+    {
+      "start": 6.4,
+      "end": 8.3,
+      "de": "Hast du die selbst gebastelt?",
+      "ar": "إنت عملتها بنفسك؟"
+    },
+    {
+      "start": 8.3,
+      "end": 8.7,
+      "de": "Mhm.",
+      "ar": "ممم."
+    },
+    {
+      "start": 8.8,
+      "end": 11.9,
+      "de": "Und, bist du aufgeregt?",
+      "ar": "وإنت متحمس؟"
+    },
+    {
+      "start": 12.4,
+      "end": 14.1,
+      "de": "Heute ist dein erster Schultag!",
+      "ar": "النهارده أول يوم مدرسة ليك!"
+    },
+    {
+      "start": 14.2,
+      "end": 15.4,
+      "de": "Toll, oder?",
+      "ar": "حلو، مش كده؟"
+    },
+    {
+      "start": 16.1,
+      "end": 18.8,
+      "de": "Junge, jetzt beginnt der Ernst des Lebens.",
+      "ar": "يا ولد، دلوقتي بيبدأ جد الحياة."
+    },
+    {
+      "start": 18.8,
+      "end": 19.2,
+      "de": "Hm.",
+      "ar": "همم."
+    },
+    {
+      "start": 19.6,
+      "end": 22.7,
+      "de": "Mama, darf ich jetzt die Schultüte aufmachen?",
+      "ar": "ماما، ينفع أفتح المخروط دلوقتي؟"
+    },
+    {
+      "start": 23.4,
+      "end": 25.0,
+      "de": "Nein, noch nicht.",
+      "ar": "لا، لسه."
+    },
+    {
+      "start": 25.3,
+      "end": 27.4,
+      "de": "Die machst du erst nach der Schule auf.",
+      "ar": "هتفتحها بعد المدرسة بس."
+    },
+    {
+      "start": 27.4,
+      "end": 29.0,
+      "de": "Was ist denn da drin?",
+      "ar": "إيه اللي جواها؟"
+    },
+    {
+      "start": 29.4,
+      "end": 30.8,
+      "de": "Weißt du das schon?",
+      "ar": "إنت عارف؟"
+    },
+    {
+      "start": 30.8,
+      "end": 33.4,
+      "de": "Nein, es ist ja eine Überraschung.",
+      "ar": "لا، دي مفاجأة."
+    },
+    {
+      "start": 33.4,
+      "end": 36.6,
+      "de": "Aber ich hoffe, dass Schokolade drin ist.",
+      "ar": "بس أتمنى يكون فيها شوكولاتة."
+    },
+    {
+      "start": 36.6,
+      "end": 37.3,
+      "de": "Und Spielsachen!",
+      "ar": "وألعاب!"
+    },
+    {
+      "start": 37.6,
+      "end": 39.3,
+      "de": "Na ja, vielleicht …",
+      "ar": "طيب، يمكن …"
+    },
+    {
+      "start": 40.0,
+      "end": 41.9,
+      "de": "So, jetzt geht’s los!",
+      "ar": "يلا، دلوقتي بنبدأ!"
+    },
+    {
+      "start": 42.5,
+      "end": 45.4,
+      "de": "Komm, nimm deinen Schulranzen, wir gehen rein.",
+      "ar": "تعالى، خد شنطة المدرسة، هنخش."
+    }
+  ]
+}

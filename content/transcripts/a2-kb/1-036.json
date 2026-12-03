@@ -1,0 +1,34 @@
+{
+  "track": "1-036",
+  "book": "a2-kb",
+  "page": 49,
+  "label": "Aufgabe 9a (1.36)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.7,
+      "de": "1 Heute ist Tims Party. (fröhlich)",
+      "ar": "١ النهارده حفلة تيم. (فرحان)"
+    },
+    {
+      "start": 3.7,
+      "end": 9.0,
+      "de": "2 Heute ist Tims Party. (ärgerlich)",
+      "ar": "٢ النهارده حفلة تيم. (غاضب)"
+    },
+    {
+      "start": 9.2,
+      "end": 14.8,
+      "de": "3 Heute ist Tims Party. (traurig)",
+      "ar": "٣ النهارده حفلة تيم. (حزين)"
+    },
+    {
+      "start": 15.2,
+      "end": 21.2,
+      "de": "4 Heute ist Tims Party. (gestresst)",
+      "ar": "٤ النهارده حفلة تيم. (متوتر)"
+    }
+  ]
+}
