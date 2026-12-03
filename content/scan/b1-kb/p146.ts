@@ -70,7 +70,7 @@ export const p146: ScanPage = {
     { id: 'b60', x: 692, y: 1364, w: 79, h: 26, text: 'Endung:', ar: 'الصحيحة:' },
     { id: 'b61', x: 662, y: 1390, w: 443, h: 26, text: '- Er hat sein … (sparen) Geld komplett ausge-', ar: '- هو كل فلوسه … (يوفّر) صرف' },
     { id: 'b62', x: 691, y: 1418, w: 68, h: 26, text: 'geben.', ar: 'خالص.' },
-    { id: 'b63', x: 663, y: 1444, w: 438, h: 25, text: '- Sie hat ihre … (verlieren) Geldbörse wieder-', ar: '- هي بروشتها … (تضيّع) لقتها' },
+    { id: 'b63', x: 663, y: 1444, w: 438, h: 25, text: '- Sie hat ihre … (verlieren) Geldbörse wieder-', ar: '- هي محفظتها … (تضيّع) لقتها' },
     { id: 'b64', x: 691, y: 1471, w: 98, h: 26, text: 'gefunden.', ar: 'تاني.' },
     { id: 'b65', x: 663, y: 1497, w: 455, h: 26, text: '- Sie hat den … (ausfüllen) Antrag abgeschickt.', ar: '- هي بعتت الطلب … (تملى).' },
   ],
