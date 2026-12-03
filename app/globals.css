@@ -9,7 +9,8 @@
 }
 
 html, body { height: 100%; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* one scheme only, same reason as the color-scheme meta: forced dark breaks the scans */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; color-scheme: only light; }
 body {
   margin: 0;
   background: #f6f4f2;

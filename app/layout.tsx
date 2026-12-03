@@ -6,6 +6,9 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   themeColor: '#ffffff',
+  // the reader is a printed book: a phone that forces dark mode repaints the page
+  // black and covers the scan with dark boxes, so the app declares one scheme only
+  colorScheme: 'only light',
 }
 
 export const metadata: Metadata = {
