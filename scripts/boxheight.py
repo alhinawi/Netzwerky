@@ -37,6 +37,11 @@ def boxes(path):
 
 # Documented exceptions (book, page, box): reason. Each needs a reviewer/owner
 # decision before it can be fixed; listed here so the gate stays green.
+# --image-aware: a box whose median luminance is below BRIGHT_BG sits on a dark/saturated band;
+# its ink is the white glyph pixels (> BRIGHT), and rows that are almost all bright (paper
+# beside the band) are not counted. Other non-paper boxes keep the local-contrast model.
+BRIGHT_BG, BRIGHT = 150, 190
+
 KNOWN_EXCEPTIONS = {
     ('b1-kb', '176', '1'): 'white text on the blue back cover: dark-pixel detection measures the cover, not glyphs; box height set from bright-pixel detection (white text rows) and verified on the overlay.',
     ('b1-kb', '176', '2'): 'white text on the blue back cover: dark-pixel detection measures the cover, not glyphs; box height set from bright-pixel detection (white text rows) and verified on the overlay.',
@@ -158,10 +163,15 @@ def check(pg, book='b1-kb', image_aware=False):
         # box's own median luminance by > CONTRAST in either direction, so dark
         # text on a photo and white text on blue are both measured.
         isink = lambda v: v < TH
+        bright_mode = False
         if image_aware:
             bgl = sorted(im.getpixel((xi, yi)) for xi in range(x1, x2) for yi in range(y1i, y2i + 1))
             bg = bgl[len(bgl) // 2] if bgl else 255
-            if bg < PAPER:
+            if bg < BRIGHT_BG:
+                # white-on-band text (crimson/blue bars): ink is the bright pixels only
+                isink = lambda v: v > BRIGHT
+                bright_mode = True
+            elif bg < PAPER:
                 isink = lambda v, bg=bg: abs(v - bg) > CONTRAST
         # 1. interior ink column run
         colmass = {}
@@ -181,7 +191,8 @@ def check(pg, book='b1-kb', image_aware=False):
         rows = {}
         for yi in range(max(y1i - int(EXT * SY), 0), min(y2i + int(EXT * SY), im.height - 1) + 1):
             cnt = sum(1 for xi in range(cx1, cx2 + 1) if isink(im.getpixel((xi, yi))))
-            if cnt > 3: rows[yi] = cnt
+            # bright mode: a row that is almost all bright is paper beside the band, not glyphs
+            if cnt > 3 and not (bright_mode and cnt > 0.75 * (cx2 - cx1 + 1)): rows[yi] = cnt
         if not rows: continue
         clus, st, pv = [], None, None
         for yi in sorted(rows):
