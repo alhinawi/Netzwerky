@@ -18,7 +18,7 @@ export const p124: ScanPage = {
     { id: 'bub2', x: 1033, y: 434, w: 61, h: 14, text: 'Party', ar: 'الحفلة' },
     { id: 'v26', x: 90, y: 641, w: 40, h: 28, text: '▶ 26', ar: 'فيديو مشهد 26' },
     { id: 'nb', x: 175, y: 641, w: 30, h: 28, text: 'b', ar: 'ب' },
-    { id: 'b1', x: 220, y: 648, w: 837, h: 19, text: 'Sehen Sie Szene 26. Waren Ihre Vermutungen in 13a richtig? Was soll Luca machen?', ar: 'شوفوا مشهد 26. توقعاتكم في 13a كانت صح؟ لوكا المفروض يعمل إيه؟' },
+    { id: 'b1', x: 220, y: 636, w: 837, h: 31, text: 'Sehen Sie Szene 26. Waren Ihre Vermutungen in 13a richtig? Was soll Luca machen?', ar: 'شوفوا مشهد 26. توقعاتكم في 13a كانت صح؟ لوكا المفروض يعمل إيه؟' },
     { id: 'v27', x: 90, y: 711, w: 50, h: 28, text: '▶ 27', ar: 'فيديو مشهد 27' },
     { id: 'n14', x: 135, y: 713, w: 62, h: 28, text: '14 a', ar: '١٤ أ' },
     { id: 'c1', x: 222, y: 723, w: 567, h: 15, text: 'Vor dem Aufzug. Sehen Sie Szene 27 ohne Ton. Was sagen', ar: 'قدّام الأسانسير. شوفوا مشهد 27 من غير صوت. إيه اللي بيقوله' },
