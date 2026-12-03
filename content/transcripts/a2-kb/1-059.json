@@ -1,0 +1,148 @@
+{
+  "track": "1-059",
+  "book": "a2-kb",
+  "page": 70,
+  "label": "Aufgabe 12a (1.58-59)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "de": "Gespräch 2.",
+      "ar": "المحادثة ٢."
+    },
+    {
+      "start": 4.0,
+      "end": 7.7,
+      "de": "Firma IT Perfekt, mein Name ist Christina Mönch.",
+      "ar": "شركة «IT Perfekt»، اسمي كريستينا مونش."
+    },
+    {
+      "start": 7.7,
+      "end": 9.0,
+      "de": "Was kann ich für Sie tun?",
+      "ar": "أقدر أساعدك إزاي؟"
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "de": "Ja, guten Tag.",
+      "ar": "أيوه، يوم سعيد."
+    },
+    {
+      "start": 10.5,
+      "end": 12.2,
+      "de": "Mein Name ist Sascha Klein.",
+      "ar": "اسمي ساشا كلاين."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "de": "Kann ich bitte mit Herrn Weis sprechen?",
+      "ar": "ينفع أتكلم مع السيد فايس من فضلك؟"
+    },
+    {
+      "start": 15.0,
+      "end": 16.9,
+      "de": "Einen Moment, ich verbinde.",
+      "ar": "لحظة، هوصلك."
+    },
+    {
+      "start": 22.6,
+      "end": 25.9,
+      "de": "Tut mir leid, Herr Klein, Herr Weis ist heute krank.",
+      "ar": "آسفة يا سيد كلاين، السيد فايس تعبان النهارده."
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "de": "Kann ich Ihnen vielleicht weiterhelfen?",
+      "ar": "أقدر أساعدك بحاجة تانية؟"
+    },
+    {
+      "start": 28.4,
+      "end": 29.5,
+      "de": "Ja, also gut.",
+      "ar": "أيوه، طيب."
+    },
+    {
+      "start": 29.9,
+      "end": 34.2,
+      "de": "Wir haben hier bei uns im Laden ein Problem mit der neuen Computeranlage.",
+      "ar": "عندنا هنا في المحل مشكلة مع منظومة الكمبيوتر الجديدة."
+    },
+    {
+      "start": 34.2,
+      "end": 38.2,
+      "de": "Herr Weis hat gesagt, er kann vorbeikommen, wenn es Probleme gibt.",
+      "ar": "السيد فايس قال إنه يقدر يعدي علينا لو حصلت مشاكل."
+    },
+    {
+      "start": 38.6,
+      "end": 43.9,
+      "de": "Gut, dann gebe ich Ihnen jetzt mal die Telefonnummer von einem anderen Kollegen im Außendienst.",
+      "ar": "كويس، يبقى هديك رقم تليفون زميل تاني في الخدمة الخارجية."
+    },
+    {
+      "start": 44.2,
+      "end": 45.7,
+      "de": "Haben Sie etwas zu schreiben?",
+      "ar": "معاك حاجة تكتب عليها؟"
+    },
+    {
+      "start": 46.2,
+      "end": 47.2,
+      "de": "Äh, ja.",
+      "ar": "آه، أيوه."
+    },
+    {
+      "start": 47.9,
+      "end": 63.1,
+      "de": "Also, die Nummer von Herrn Petri ist 0162 – 901 301 492. Er kann sicher auch noch heute bei Ihnen vorbeikommen und das Problem dann hoffentlich lösen.",
+      "ar": "رقم السيد بيتري هو ٠١٦٢ – ٩٠١ ٣٠١ ٤٩٢. أكيد يقدر يعدي عليكم النهارده كمان ويحل المشكلة إن شاء الله."
+    },
+    {
+      "start": 63.1,
+      "end": 63.9,
+      "de": "Sehr gut.",
+      "ar": "كويس جدا."
+    },
+    {
+      "start": 64.4,
+      "end": 73.3,
+      "de": "Ich wiederhole noch mal die Nummer: 0162 – 901 301 492.",
+      "ar": "هعيد الرقم تاني: ٠١٦٢ – ٩٠١ ٣٠١ ٤٩٢."
+    },
+    {
+      "start": 72.6,
+      "end": 73.7,
+      "de": "Ja, genau.",
+      "ar": "أيوه، بالظبط."
+    },
+    {
+      "start": 74.1,
+      "end": 75.1,
+      "de": "Super, vielen Dank.",
+      "ar": "ممتاز، شكرا جزيلا."
+    },
+    {
+      "start": 75.1,
+      "end": 75.7,
+      "de": "Gerne.",
+      "ar": "العفو."
+    },
+    {
+      "start": 76.3,
+      "end": 77.2,
+      "de": "Auf Wiederhören.",
+      "ar": "مع السلامة"
+    },
+    {
+      "start": 77.2,
+      "end": 77.5,
+      "de": "Auf Wiederhören.",
+      "ar": "مع السلامة"
+    }
+  ]
+}

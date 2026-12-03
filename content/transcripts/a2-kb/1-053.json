@@ -1,0 +1,112 @@
+{
+  "track": "1-053",
+  "book": "a2-kb",
+  "page": 66,
+  "label": "Aufgabe 3a (1.53)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 7.5,
+      "de": "Wir dürfen den Zug nach Wiesbaden nicht verpassen, die Firma Berg ist ein wichtiger Kunde.",
+      "ar": "مينفعش نفوّت القطر لفيسبادن، شركة برج عميل مهم."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "de": "Hast du die Fahrkarten gekauft?",
+      "ar": "اشتريت التذاكر؟"
+    },
+    {
+      "start": 10.6,
+      "end": 12.9,
+      "de": "Puh, das habe ich komplett vergessen.",
+      "ar": "أوف، نسيت خالص."
+    },
+    {
+      "start": 13.3,
+      "end": 17.9,
+      "de": "Ich habe gestern nur an der Präsentation gearbeitet und nicht mehr an die Fahrkarten gedacht.",
+      "ar": "امبارح اشتغلت على العرض بس وما فكرتش في التذاكر تاني."
+    },
+    {
+      "start": 18.0,
+      "end": 19.5,
+      "de": "Du hast doch die App.",
+      "ar": "معاك التطبيق أصلا."
+    },
+    {
+      "start": 20.2,
+      "end": 23.6,
+      "de": "Kauf schnell die Karten und reservier uns zwei Sitzplätze.",
+      "ar": "اشتري التذاكر بسرعة واحجزلنا مقعدين."
+    },
+    {
+      "start": 23.7,
+      "end": 25.9,
+      "de": "Die Züge sind immer sehr voll.",
+      "ar": "القطرات دايما زحمة أوي."
+    },
+    {
+      "start": 25.9,
+      "end": 28.2,
+      "de": "Mist, mein Akku ist fast leer.",
+      "ar": "يا نهار، البطارية بتاعتي تقريبا فاضية."
+    },
+    {
+      "start": 28.5,
+      "end": 30.3,
+      "de": "Komm, wir kaufen sie am Automaten.",
+      "ar": "يلا نشتريهم من الماكينة."
+    },
+    {
+      "start": 32.6,
+      "end": 35.2,
+      "de": "Oje, bei den Automaten stehen aber viele Leute.",
+      "ar": "يا نهار، عند الماكينات ناس كتير."
+    },
+    {
+      "start": 36.3,
+      "end": 38.5,
+      "de": "Schau, am Schalter ist nichts los.",
+      "ar": "بصي، عند الشباك مفيش زحمة."
+    },
+    {
+      "start": 39.1,
+      "end": 44.5,
+      "de": "Und ich schreibe noch schnell Isa, dass ich heute Abend nicht da bin und erst morgen wieder nach Hause komme.",
+      "ar": "وأنا هاكتب لإيزا بسرعة إني مش هكون موجود الليلة وهرجع البيت بكرة بس."
+    },
+    {
+      "start": 44.7,
+      "end": 46.8,
+      "de": "Ich habe es ihr heute Morgen nicht gesagt.",
+      "ar": "ما قلتلهاش الصبح."
+    },
+    {
+      "start": 47.5,
+      "end": 49.8,
+      "de": "Hast du auch vergessen, wohin wir heute fahren?",
+      "ar": "نسيت كمان إحنا رايحين فين النهارده؟"
+    },
+    {
+      "start": 50.4,
+      "end": 52.8,
+      "de": "Ich glaube, zur Firma Wiesbaden in Berg.",
+      "ar": "أعتقد لشركة فيسبادن في برج."
+    },
+    {
+      "start": 53.0,
+      "end": 53.8,
+      "de": "Haha.",
+      "ar": "ها ها."
+    },
+    {
+      "start": 54.7,
+      "end": 56.1,
+      "de": "Oh, wir sind ja schon dran.",
+      "ar": "أوه، جه دورنا."
+    }
+  ]
+}

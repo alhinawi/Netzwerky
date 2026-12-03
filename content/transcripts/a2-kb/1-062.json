@@ -1,0 +1,268 @@
+{
+  "track": "1-062",
+  "book": "a2-kb",
+  "page": 79,
+  "label": "7A (1.62)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 2.8,
+      "end": 5.9,
+      "de": "Und, habt ihr schon alle Geschenke für Weihnachten?",
+      "ar": "وإنتو، جبتوا كل هدايا الكريسماس؟"
+    },
+    {
+      "start": 5.9,
+      "end": 7.5,
+      "de": "Was, jetzt schon?",
+      "ar": "إيه، دلوقتي؟"
+    },
+    {
+      "start": 7.8,
+      "end": 8.5,
+      "de": "Nein!",
+      "ar": "لأ!"
+    },
+    {
+      "start": 8.8,
+      "end": 10.6,
+      "de": "Wir haben doch noch drei Wochen Zeit.",
+      "ar": "لسه قدامنا تلات أسابيع."
+    },
+    {
+      "start": 11.5,
+      "end": 14.0,
+      "de": "Ach ja, aber die Zeit ist schnell vorbei …",
+      "ar": "آه أيوه، بس الوقت بيعدي بسرعة …"
+    },
+    {
+      "start": 14.5,
+      "end": 18.1,
+      "de": "Letztes Jahr ist mir ja was passiert, das glaubt ihr nicht.",
+      "ar": "السنة اللي فاتت حصلي حاجة، ما هتصدقوش."
+    },
+    {
+      "start": 18.1,
+      "end": 18.8,
+      "de": "Echt?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 19.2,
+      "end": 20.1,
+      "de": "Was denn?",
+      "ar": "إيه هي؟"
+    },
+    {
+      "start": 20.5,
+      "end": 21.8,
+      "de": "Erzähl doch mal.",
+      "ar": "احكي بقى."
+    },
+    {
+      "start": 21.9,
+      "end": 23.7,
+      "de": "Ja, also, das war so.",
+      "ar": "أيوه، يعني، الحكاية كانت كده."
+    },
+    {
+      "start": 23.9,
+      "end": 27.9,
+      "de": "Ich war – wie immer – viel zu spät dran mit den Geschenken.",
+      "ar": "كنت – زي العادة – متأخر أوي في الهدايا."
+    },
+    {
+      "start": 28.0,
+      "end": 32.5,
+      "de": "Das Wetter war ganz schlecht, kalt und es hat geschneit, aber ich musste los.",
+      "ar": "الجو كان وحش جدا، برد وتلج، بس كان لازم أمشي."
+    },
+    {
+      "start": 32.7,
+      "end": 35.7,
+      "de": "Einen Tag vor Weihnachten noch schnell in die Stadt.",
+      "ar": "قبل الكريسماس بيوم، نزلت المدينة بسرعة."
+    },
+    {
+      "start": 35.7,
+      "end": 38.1,
+      "de": "Mann, ich sag euch, da war was los!",
+      "ar": "يا عم، بقولكم، كان زحمة شديدة!"
+    },
+    {
+      "start": 38.3,
+      "end": 40.1,
+      "de": "Ich war wirklich nicht der Einzige!",
+      "ar": "أنا فعلا ما كنتش الوحيد!"
+    },
+    {
+      "start": 40.4,
+      "end": 44.6,
+      "de": "Da waren so viele Leute und alle haben auch noch ein Geschenk gesucht …",
+      "ar": "كان فيه ناس كتير أوي وكلهم بيدوروا على هدية …"
+    },
+    {
+      "start": 45.1,
+      "end": 49.7,
+      "de": "Das Schlimme war, dass ich gar keine Idee hatte, was ich meiner Mutter schenken soll.",
+      "ar": "المصيبة إني ماكنتش عارف أجيب إيه لأمي."
+    },
+    {
+      "start": 50.0,
+      "end": 55.4,
+      "de": "Ich bin also hierhin und dorthin gegangen und habe dann am Schluss ein tolles Buch gefunden.",
+      "ar": "فمشيت هنا وهناك ولقيت في الآخر كتاب حلو."
+    },
+    {
+      "start": 55.6,
+      "end": 59.9,
+      "de": "Eines über die Berge mit schönen Fotos und interessanten Texten und so.",
+      "ar": "كتاب عن الجبال فيه صور حلوة ونصوص مهمة وكده."
+    },
+    {
+      "start": 60.1,
+      "end": 62.4,
+      "de": "Das war ein super Geschenk für meine Mutter!",
+      "ar": "كانت هدية ممتازة لأمي!"
+    },
+    {
+      "start": 62.7,
+      "end": 65.8,
+      "de": "Also bin ich an die Kasse gegangen und habe es bezahlt.",
+      "ar": "فرحت الكاشير ودفعت."
+    },
+    {
+      "start": 66.3,
+      "end": 71.0,
+      "de": "Das Buch war echt schwer und nach der langen Suche hatte ich Hunger und Durst.",
+      "ar": "الكتاب كان تقيل أوي وبعد البحث الطويل كنت جعان وعطشان."
+    },
+    {
+      "start": 71.5,
+      "end": 75.0,
+      "de": "Ich habe in einer Pizzeria schnell etwas gegessen und getrunken.",
+      "ar": "أكلت وشربت حاجة بسرعة في بيتزيريا."
+    },
+    {
+      "start": 75.5,
+      "end": 79.9,
+      "de": "Dann ist mir eingefallen, dass ich auch noch kein Geschenk für meinen Bruder habe.",
+      "ar": "وبعدين افتكرت إن مفيش هدية لأخويا كمان."
+    },
+    {
+      "start": 80.3,
+      "end": 86.2,
+      "de": "Also bin ich noch mal los, war in vielen Geschäften und habe ihm am Ende ein T-Shirt gekauft.",
+      "ar": "فنزلت تاني، لفيت محلات كتير واشتريتله تيشيرت في الآخر."
+    },
+    {
+      "start": 86.5,
+      "end": 88.0,
+      "de": "Dann bin ich nach Hause gefahren.",
+      "ar": "وبعدين رجعت البيت."
+    },
+    {
+      "start": 87.8,
+      "end": 92.8,
+      "de": "Tja, und zu Hause habe ich gemerkt, dass ich das Buch irgendwo vergessen habe.",
+      "ar": "وفي البيت اكتشفت إني نسيت الكتاب في مكان ما."
+    },
+    {
+      "start": 93.7,
+      "end": 94.6,
+      "de": "Oh nein!",
+      "ar": "يا نهار!"
+    },
+    {
+      "start": 93.7,
+      "end": 95.6,
+      "de": "So was Blödes!",
+      "ar": "إيه الغباء ده!"
+    },
+    {
+      "start": 96.7,
+      "end": 98.9,
+      "de": "Das darf doch nicht wahr sein!",
+      "ar": "مش معقول!"
+    },
+    {
+      "start": 99.1,
+      "end": 101.5,
+      "de": "Und, hast du es zurückbekommen?",
+      "ar": "وطيب، رجعلك؟"
+    },
+    {
+      "start": 101.6,
+      "end": 105.9,
+      "de": "Tja, die Geschäfte hatten alle schon zu, da konnte ich nicht mehr anrufen.",
+      "ar": "المحلات كانت كلها قفلت، فماقدرتش أتصل."
+    },
+    {
+      "start": 105.9,
+      "end": 110.0,
+      "de": "Dann habe ich bei der Pizzeria angerufen – aber auch da war keiner mehr!",
+      "ar": "بعدين اتصلت بالبيتزيريا – بس برضه مفيش حد!"
+    },
+    {
+      "start": 110.0,
+      "end": 112.2,
+      "de": "Und es war ein Tag vor Weihnachten!!!",
+      "ar": "وكان قبل الكريسماس بيوم!!!"
+    },
+    {
+      "start": 112.6,
+      "end": 113.5,
+      "de": "Und dann?",
+      "ar": "وبعدين؟"
+    },
+    {
+      "start": 114.0,
+      "end": 116.0,
+      "de": "Dann hat es plötzlich an der Tür geklingelt.",
+      "ar": "وفجأة الجرس رن."
+    },
+    {
+      "start": 116.0,
+      "end": 122.2,
+      "de": "Ich mache auf und da steht meine Nachbarin mit einer Tüte in der Hand und sagt: „Ist das Ihr Buch?“",
+      "ar": "فتحت وكانت جارتي واقفة وفي إيدها كيس وبتقول: «ده كتابك؟»"
+    },
+    {
+      "start": 122.2,
+      "end": 123.2,
+      "de": "Was, echt?",
+      "ar": "إيه، بجد؟"
+    },
+    {
+      "start": 124.0,
+      "end": 125.1,
+      "de": "Wie geht denn das?",
+      "ar": "إزاي ده؟"
+    },
+    {
+      "start": 125.1,
+      "end": 127.0,
+      "de": "Ja, lustig, oder?",
+      "ar": "أيوه، غريبة، مش كده؟"
+    },
+    {
+      "start": 127.0,
+      "end": 129.5,
+      "de": "Ich habe die Tüte einfach vor der Haustür vergessen.",
+      "ar": "أنا نسيت الكيس قدام باب البيت وخلاص."
+    },
+    {
+      "start": 129.5,
+      "end": 134.1,
+      "de": "Ich habe sie wohl auf den Boden gestellt, weil ich den Haustürschlüssel gesucht habe.",
+      "ar": "غالبا حطيته على الأرض وأنا بدور على مفتاح الباب."
+    },
+    {
+      "start": 134.7,
+      "end": 137.0,
+      "de": "Wow, so ein Glück!",
+      "ar": "واو، يا لها من حظ!"
+    }
+  ]
+}

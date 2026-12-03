@@ -1,0 +1,52 @@
+{
+  "track": "1-056",
+  "book": "a2-kb",
+  "page": 69,
+  "label": "Aufgabe 10a (1.56)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.5,
+      "de": "einem",
+      "ar": "(مع) واحد"
+    },
+    {
+      "start": 7.0,
+      "end": 7.7,
+      "de": "ihren",
+      "ar": "بتوعهم / بتاعتها"
+    },
+    {
+      "start": 13.8,
+      "end": 14.2,
+      "de": "dem",
+      "ar": "الـ (مفعول به مجرور)"
+    },
+    {
+      "start": 19.3,
+      "end": 20.2,
+      "de": "einen",
+      "ar": "واحد (مفعول به)"
+    },
+    {
+      "start": 25.5,
+      "end": 26.3,
+      "de": "unseren",
+      "ar": "بتاعنا"
+    },
+    {
+      "start": 31.8,
+      "end": 32.3,
+      "de": "im",
+      "ar": "في الـ"
+    },
+    {
+      "start": 37.8,
+      "end": 38.8,
+      "de": "deinem",
+      "ar": "بتاعك (مجرور)"
+    }
+  ]
+}
