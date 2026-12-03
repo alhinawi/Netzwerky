@@ -49,7 +49,7 @@ export const p153: ScanPage = {
     { id: 'b39', x: 148, y: 773, w: 88, h: 21, text: 'Die Firma', ar: 'الشركة' },
     { id: 'b40', x: 263, y: 774, w: 21, h: 19, text: 'ist', ar: 'هي' },
     { id: 'b41', x: 391, y: 770, w: 45, h: 21, text: 'klein,', ar: 'صغيرة،' },
-    { id: 'b42', x: 505, y: 769, w: 43, h: 21, text: 'aber', ar: 'لكن' },
+    { id: 'b42', x: 505, y: 769, w: 43, h: 21, text: 'aber', ar: 'بس' },
     { id: 'b43', x: 603, y: 772, w: 28, h: 17, text: 'sie', ar: 'هي' },
     { id: 'b44', x: 676, y: 767, w: 33, h: 21, text: 'hat', ar: 'عندها' },
     { id: 'b45', x: 778, y: 764, w: 118, h: 22, text: 'viele Kunden.', ar: 'زباين كتير.' },

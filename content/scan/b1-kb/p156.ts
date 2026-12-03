@@ -83,7 +83,7 @@ export const p156: ScanPage = {
     { id: 'b73', x: 417, y: 1280, w: 206, h: 24, text: 'das eine nicht und das', ar: 'الأولى لأ والتانية' },
     { id: 'b74', x: 685, y: 1285, w: 265, h: 27, text: 'Sie hört weder Pop noch Jazz.', ar: 'هي مابتسمعش بوب ولا جاز.' },
     { id: 'b75', x: 417, y: 1309, w: 165, h: 21, text: 'andere auch nicht', ar: 'كمان لأ' },
-    { id: 'b76', x: 151, y: 1331, w: 162, h: 23, text: 'zwar …, aber …', ar: 'صحيح …، لكن …' },
+    { id: 'b76', x: 151, y: 1331, w: 162, h: 23, text: 'zwar …, aber …', ar: 'صحيح …، بس …' },
     { id: 'b77', x: 417, y: 1336, w: 113, h: 20, text: 'das eine mit', ar: 'حاجة مع' },
     { id: 'b78', x: 685, y: 1339, w: 379, h: 26, text: 'Ich höre zwar gern Radio, aber manchmal', ar: 'بحب أسمع الراديو فعلًا، لكن أحيانًا' },
     { id: 'b79', x: 417, y: 1362, w: 157, h: 26, text: 'Einschränkungen', ar: 'قيود' },
