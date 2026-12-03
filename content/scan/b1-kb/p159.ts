@@ -34,7 +34,7 @@ export const p159: ScanPage = {
     { id: 'b24', x: 139, y: 340, w: 27, h: 21, text: 'ihr', ar: 'إنتوا' },
     { id: 'b25', x: 247, y: 337, w: 96, h: 22, text: 'freut euch', ar: 'بتفرحوا' },
     { id: 'b26', x: 383, y: 334, w: 212, h: 23, text: 'zieht euch die Pullis an', ar: 'بتلبسوا البلوفرات' },
-    { id: 'b27', x: 139, y: 367, w: 64, h: 23, text: 'sie/Sie', ar: 'هم | حضرتك' },
+    { id: 'b27', x: 139, y: 367, w: 64, h: 23, text: 'sie/Sie', ar: 'هم / حضرتك' },
     { id: 'b28', x: 247, y: 364, w: 104, h: 22, text: 'freuen sich', ar: 'بيفرحوا' },
     { id: 'b29', x: 383, y: 361, w: 219, h: 23, text: 'ziehen sich die Pullis an', ar: 'بيلبسوا البلوفرات' },
     { id: 'b30', x: 127, y: 401, w: 842, h: 33, text: 'Wenn es bei reflexiven Verben ein Reflexivpronomen und ein Akkusativobjekt gibt, steht das', ar: 'لما يبقى في الفعل الانعكاسي ضمير انعكاسي ومفعول به منصوب، بيبقى الضمير الانعكاسي في حالة Dativ.' },

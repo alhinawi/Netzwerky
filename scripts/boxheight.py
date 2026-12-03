@@ -34,6 +34,7 @@ def boxes(path):
 # Documented exceptions (book, page, box): reason. Each needs a reviewer/owner
 # decision before it can be fixed; listed here so the gate stays green.
 KNOWN_EXCEPTIONS = {
+    ('b1-kb', '166', '79'): 'italic example line with a curved arrow drawn over it: the arrow arc touches the ink band (y527-574) above the text line, so the band is taller than the box (556-576); box covers the printed line, verified visually on the overlay.',
     ('b1-kb', '163', '34'): 'two-line paragraph with tight leading: lines touch, so the ink band spans both lines (y916-967) while the boxes cover one line each (912-946 and 939-973); boxes verified visually.',
     ('b1-kb', '163', '35'): 'second line of the same tight-leading paragraph as box 34; boxes verified visually.',
     ('b1-kb', '163', '78'): 'footnote line directly under the tight table: ink band y1393-1440 spans the two footnote lines, boxes 78 and 79 cover one line each; verified visually.',
