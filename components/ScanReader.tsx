@@ -82,6 +82,7 @@ export default function ScanReader({
   // listening transcript: follows the track that was last played, collapsed by default
   const [trOpen, setTrOpen] = useState(false)
   const [trTrack, setTrTrack] = useState<string | null>(null)
+  const trActiveRef = useRef<HTMLLIElement | null>(null)
   const [sheetW, setSheetW] = useState(0)
   const [navOpen, setNavOpen] = useState(false)
   const [pagesOpen, setPagesOpen] = useState(false)
@@ -200,6 +201,7 @@ export default function ScanReader({
     setActiveWord(null)
     setFlip('none')
     setAskClear(false)
+    setTrTrack(null) // the panel must never carry the previous page's track
   }, [storageKey])
 
   useEffect(() => {
@@ -536,13 +538,19 @@ export default function ScanReader({
   // spots whose track file is not deployed yet stay in the data but render no button
   const audioSpots = page.audio.filter((a) => !a.disabled)
 
-  // transcript for the track that was last played, else the page's first track with data
-  const transcript = transcriptFor(page.book, trTrack)
+  // transcript for the track that was last played, else the page's first track with data;
+  // a track that is not on this page is ignored, so the panel can never show another page's script
+  const pageTracks = audioSpots.flatMap((a) => a.src)
+  const transcript = (trTrack && pageTracks.includes(trTrack) ? transcriptFor(page.book, trTrack) : null)
     ?? audioSpots.map((a) => transcriptFor(page.book, a.src[0])).find(Boolean)
     ?? null
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
   const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
+  // follow the audio inside the panel without moving the page
+  useEffect(() => {
+    if (trOpen && trActive >= 0) trActiveRef.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }, [trActive, trOpen])
 
   /** one check button per exercise, positioned at that exercise's first field */
   const exerciseGroups = useMemo(() => {
@@ -1187,7 +1195,7 @@ export default function ScanReader({
               </div>
               <ol className="space-y-2">
                 {transcript.segments.map((g, i) => (
-                  <li key={`${g.start}-${i}`} className={`rounded px-1.5 py-1 ${i === trActive ? 'bg-nw-soft' : ''}`}>
+                  <li key={`${g.start}-${i}`} ref={i === trActive ? trActiveRef : undefined} className={`rounded px-1.5 py-1 ${i === trActive ? 'bg-nw-soft' : ''}`}>
                     <p className={`text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</p>
                     <p className="ar mt-0.5 text-[15px] leading-snug text-neutral-600">{g.ar}</p>
                   </li>
