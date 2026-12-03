@@ -8,7 +8,7 @@ export const p3: ScanPage = {
   width: 1241,
   height: 1753,
   words: [
-    { id: 'b1', x: 150, y: 175, w: 760, h: 85, text: 'Netzwerk neu A1', ar: 'Netzwerk neu A1' },
+    { id: 'b1', x: 200, y: 176, w: 800, h: 84, text: 'Netzwerk neu A1', ar: 'Netzwerk neu A1' },
     { id: 'b2', x: 162, y: 476, w: 95, h: 24, text: 'Hallo!', ar: 'أهلا!' },
     { id: 'b3', x: 275, y: 555, w: 125, h: 24, text: 'Los geht\'s!', ar: 'يلا نبدأ!' },
     { id: 'b4', x: 616, y: 556, w: 91, h: 19, text: 'Viel Spaß!', ar: 'استمتعوا!' },
