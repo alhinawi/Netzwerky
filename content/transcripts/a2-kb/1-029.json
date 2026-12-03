@@ -1,0 +1,130 @@
+{
+  "track": "1-029",
+  "book": "a2-kb",
+  "page": 44,
+  "label": "Aufgabe 1b (1.29-31)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.9,
+      "de": "Gespräch 1.",
+      "ar": "المحادثة ١."
+    },
+    {
+      "start": 3.0,
+      "end": 5.1,
+      "de": "Hallo und herzlichen Glückwunsch!",
+      "ar": "أهلا ومبروك!"
+    },
+    {
+      "start": 5.2,
+      "end": 6.3,
+      "de": "Erster Platz!",
+      "ar": "المركز الأول!"
+    },
+    {
+      "start": 6.5,
+      "end": 9.3,
+      "de": "Darf ich fragen: Wie fühlen Sie sich jetzt?",
+      "ar": "ممكن أسأل: حاسة بإيه دلوقتي؟"
+    },
+    {
+      "start": 9.6,
+      "end": 14.2,
+      "de": "Ja, unglaublich, das ist wirklich der Wahnsinn.",
+      "ar": "أيوه، مش معقول، ده جنان بجد."
+    },
+    {
+      "start": 14.7,
+      "end": 16.8,
+      "de": "Ich bin so stolz!",
+      "ar": "أنا فخورة أوي!"
+    },
+    {
+      "start": 17.0,
+      "end": 18.1,
+      "de": "Ich hab‘ es geschafft!",
+      "ar": "أنا عملتها!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.5,
+      "de": "Wie oft sind Sie denn schon einen Marathon gelaufen?",
+      "ar": "كام مرة جريتي ماراثون قبل كده؟"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "de": "Oh, noch nicht so oft, drei Mal.",
+      "ar": "أوه، مش كتير لسه، تلات مرات."
+    },
+    {
+      "start": 26.4,
+      "end": 28.3,
+      "de": "Ach, ich bin so glücklich!",
+      "ar": "آه، أنا مبسوطة أوي!"
+    },
+    {
+      "start": 28.8,
+      "end": 32.1,
+      "de": "Ich kann es gar nicht glauben: Ich habe gewonnen!",
+      "ar": "مش قادرة أصدق: أنا كسبت!"
+    },
+    {
+      "start": 33.6,
+      "end": 35.7,
+      "de": "Ja, Sie sind die Siegerin!",
+      "ar": "أيوه، إنتي الفايزة!"
+    },
+    {
+      "start": 36.0,
+      "end": 37.3,
+      "de": "Wissen Sie schon Ihre Zeit?",
+      "ar": "عارفة وقتك لسه؟"
+    },
+    {
+      "start": 37.8,
+      "end": 40.1,
+      "de": "Nein, die weiß ich noch gar nicht.",
+      "ar": "لا، لسه ما أعرفوش."
+    },
+    {
+      "start": 40.1,
+      "end": 42.2,
+      "de": "4 Stunden und 28 Minuten!",
+      "ar": "٤ ساعات و٢٨ دقيقة!"
+    },
+    {
+      "start": 42.4,
+      "end": 45.1,
+      "de": "Wow, super, so gut war ich noch nie!",
+      "ar": "واو، جامد، عمري ما كنت كويسة كده!"
+    },
+    {
+      "start": 45.1,
+      "end": 49.1,
+      "de": "Na dann, herzlichen Glückwunsch noch mal!",
+      "ar": "طيب، مبروك تاني!"
+    },
+    {
+      "start": 49.1,
+      "end": 51.5,
+      "de": "Dann gehen Sie jetzt mal lieber zur Siegerehrung und holen Sie sich Ihre Medaille.",
+      "ar": "يبقى الأحسن تروحي دلوقتي لحفل التكريم وتاخدي ميداليتك."
+    },
+    {
+      "start": 51.7,
+      "end": 52.5,
+      "de": "Viel Spaß!",
+      "ar": "استمتعي!"
+    },
+    {
+      "start": 52.5,
+      "end": 54.7,
+      "de": "Vielen Dank, ja, danke!",
+      "ar": "شكرا جزيلا، أيوه، شكرا!"
+    }
+  ]
+}

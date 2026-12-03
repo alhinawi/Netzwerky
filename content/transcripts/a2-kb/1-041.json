@@ -1,0 +1,52 @@
+{
+  "track": "1-041",
+  "book": "a2-kb",
+  "page": 55,
+  "label": "Aufgabe 1c (1.40-42)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "de": "2 Also, viele Menschen denken, dass mein Beruf langweilig ist.",
+      "ar": "٢ كتير من الناس بتفكر إن شغلي ممل."
+    },
+    {
+      "start": 6.1,
+      "end": 7.6,
+      "de": "Das stimmt aber gar nicht.",
+      "ar": "بس ده مش صح خالص."
+    },
+    {
+      "start": 7.6,
+      "end": 14.0,
+      "de": "Mir gefällt mein Beruf hier im Bürgeramt: Ich habe viel Kontakt mit Menschen und erlebe jeden Tag Überraschungen.",
+      "ar": "شغلي هنا في مكتب خدمات المواطنين عاجبني: عندي احتكاك كتير بالناس وبشوف مفاجآت كل يوم."
+    },
+    {
+      "start": 14.4,
+      "end": 21.5,
+      "de": "Die Leute kommen zu mir, weil sie Dokumente brauchen, und ich berate sie und gebe ihnen die Dokumente, wenn alles in Ordnung ist.",
+      "ar": "الناس بتيجيلي لأنها محتاجة مستندات، وأنا بنصحها وبأديهم المستندات لو كل حاجة تمام."
+    },
+    {
+      "start": 21.8,
+      "end": 23.8,
+      "de": "Da passiert jeden Tag etwas Neues.",
+      "ar": "بيحصل هناك حاجة جديدة كل يوم."
+    },
+    {
+      "start": 24.4,
+      "end": 30.4,
+      "de": "Letzte Woche zum Beispiel habe ich einer Frau geholfen, alle Formulare für Ihren Pass zusammenzustellen.",
+      "ar": "الأسبوع اللي فات مثلا ساعدت ست تجمع كل الاستمارات لجواز سفرها."
+    },
+    {
+      "start": 30.4,
+      "end": 32.8,
+      "de": "Sie war so froh, dass ich ihr geholfen habe.",
+      "ar": "كانت مبسوطة أوي إني ساعدتها."
+    }
+  ]
+}

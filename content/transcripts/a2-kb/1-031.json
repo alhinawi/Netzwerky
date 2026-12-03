@@ -1,0 +1,88 @@
+{
+  "track": "1-031",
+  "book": "a2-kb",
+  "page": 44,
+  "label": "Aufgabe 1b (1.29-31)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 8.3,
+      "de": "Ja, also ich freue mich sehr, dass Sie alle gekommen sind und ich möchte mich bei Ihnen bedanken.",
+      "ar": "أنا مبسوطة أوي إنكم كلكم جيتوا وعايزة أشكركم."
+    },
+    {
+      "start": 8.9,
+      "end": 11.4,
+      "de": "Ich bin ja erst seit drei Wochen hier in der Firma.",
+      "ar": "أنا بقالي تلات أسابيع بس هنا في الشركة."
+    },
+    {
+      "start": 11.6,
+      "end": 14.2,
+      "de": "Sie alle haben mich sehr freundlich aufgenommen.",
+      "ar": "كلكم استقبلتوني بلطف أوي."
+    },
+    {
+      "start": 14.4,
+      "end": 15.8,
+      "de": "Das war wirklich toll.",
+      "ar": "ده كان حلو بجد."
+    },
+    {
+      "start": 16.3,
+      "end": 20.1,
+      "de": "Ich bin sehr froh, dass ich so nette Kolleginnen und Kollegen habe.",
+      "ar": "أنا فرحانة جدا إن عندي زمايل وزميلات لطاف كده."
+    },
+    {
+      "start": 20.4,
+      "end": 25.9,
+      "de": "Vielen Dank auch für Ihre Geduld, denn ich habe Ihnen allen in den letzten Wochen viele Fragen gestellt.",
+      "ar": "وشكرا على صبركم، لأني سألتكم كلكم أسئلة كتير الأسابيع اللي فاتت."
+    },
+    {
+      "start": 26.1,
+      "end": 27.8,
+      "de": "Ach, das war doch nicht schlimm.",
+      "ar": "آه، ما كانش حاجة وحشة."
+    },
+    {
+      "start": 28.0,
+      "end": 29.3,
+      "de": "Das ist doch ganz normal!",
+      "ar": "ده عادي خالص!"
+    },
+    {
+      "start": 29.8,
+      "end": 30.7,
+      "de": "Danke.",
+      "ar": "شكرا."
+    },
+    {
+      "start": 31.0,
+      "end": 32.2,
+      "de": "Bitte greifen Sie zu.",
+      "ar": "اتفضلوا خدوا."
+    },
+    {
+      "start": 32.2,
+      "end": 34.7,
+      "de": "Und bedienen Sie sich bitte bei den Getränken.",
+      "ar": "وخدوا من المشروبات براحتكم."
+    },
+    {
+      "start": 34.7,
+      "end": 36.2,
+      "de": "Es ist von allem genug da.",
+      "ar": "فيه من كل حاجة كفاية."
+    },
+    {
+      "start": 36.6,
+      "end": 37.6,
+      "de": "Vielen Dank.",
+      "ar": "شكرا جزيلا."
+    }
+  ]
+}

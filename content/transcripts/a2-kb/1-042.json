@@ -1,0 +1,88 @@
+{
+  "track": "1-042",
+  "book": "a2-kb",
+  "page": 55,
+  "label": "Aufgabe 1c (1.40-42)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 8.0,
+      "de": "3 Ich bin Müllmann, das ist ein Traumberuf von vielen Kindern.",
+      "ar": "٣ أنا عامل نظافة، وده وظيفة أحلام كتير من الأطفال."
+    },
+    {
+      "start": 10.4,
+      "end": 13.2,
+      "de": "Erwachsene wählen diesen Beruf eher selten.",
+      "ar": "الكبار بيختاروا الشغلانة دي نادرا."
+    },
+    {
+      "start": 14.0,
+      "end": 18.4,
+      "de": "Aber: Besonders in einer großen Stadt ist unsere Arbeit sehr wichtig.",
+      "ar": "بس: خصوصا في مدينة كبيرة، شغلنا مهم جدا."
+    },
+    {
+      "start": 19.1,
+      "end": 21.8,
+      "de": "Ohne uns gäbe es riesengroße Probleme.",
+      "ar": "من غيرنا هتبقى فيه مشاكل ضخمة."
+    },
+    {
+      "start": 22.6,
+      "end": 26.7,
+      "de": "Zum Glück haben die Leute inzwischen viel mehr Respekt vor unserer Arbeit.",
+      "ar": "الحمد لله الناس دلوقتي بقت بتحترم شغلنا أكتر بكتير."
+    },
+    {
+      "start": 27.1,
+      "end": 31.7,
+      "de": "Ich glaube, das ist so, weil die Menschen viel mehr an die Natur denken.",
+      "ar": "أعتقد ده لأن الناس بقت بتفكر في الطبيعة أكتر."
+    },
+    {
+      "start": 32.8,
+      "end": 37.3,
+      "de": "Außerdem gibt es seit einiger Zeit eine Kampagne für unsere Arbeit.",
+      "ar": "وكمان من فترة فيه حملة لشغلنا."
+    },
+    {
+      "start": 37.4,
+      "end": 40.3,
+      "de": "Die ist informativ und gleichzeitig sehr lustig.",
+      "ar": "مفيدة وفي نفس الوقت مضحكة أوي."
+    },
+    {
+      "start": 40.9,
+      "end": 44.4,
+      "de": "Die Leute grüßen mich und meine Kollegen jetzt oft freundlich.",
+      "ar": "الناس دلوقتي كتير بتسلم عليا وعلى زمايلي بلطف."
+    },
+    {
+      "start": 44.9,
+      "end": 50.7,
+      "de": "Wir merken, dass sie froh sind, dass wir uns um den Müll kümmern und alles sauber machen.",
+      "ar": "بنحس إنهم مبسوطين إننا بنهتم بالزبالة وبننظف كل حاجة."
+    },
+    {
+      "start": 51.8,
+      "end": 54.6,
+      "de": "Mein Beruf ist nicht leicht, aber ich mag ihn.",
+      "ar": "شغلي مش سهل، بس بحبه."
+    },
+    {
+      "start": 55.0,
+      "end": 60.0,
+      "de": "Ich bin viel unterwegs und draußen und kenne mich in der Stadt gut aus.",
+      "ar": "أنا في الطريق وبره كتير وأعرف المدينة كويس."
+    },
+    {
+      "start": 60.5,
+      "end": 64.8,
+      "de": "Nur im Winter oder wenn es regnet, träume ich manchmal von einem Bürojob.",
+      "ar": "بس في الشتا أو لما بتمطر، ساعات بحلم بشغل مكتب."
+    }
+  ]
+}

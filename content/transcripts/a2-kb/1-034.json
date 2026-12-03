@@ -1,0 +1,178 @@
+{
+  "track": "1-034",
+  "book": "a2-kb",
+  "page": 49,
+  "label": "Aufgabe 8a (1.33-34)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.9,
+      "de": "Du, Tim, schau mal, wer hier ist!",
+      "ar": "اسمع يا تيم، بص مين هنا!"
+    },
+    {
+      "start": 5.3,
+      "end": 6.1,
+      "de": "Was?",
+      "ar": "إيه؟"
+    },
+    {
+      "start": 6.2,
+      "end": 6.7,
+      "de": "Wer?",
+      "ar": "مين؟"
+    },
+    {
+      "start": 8.1,
+      "end": 10.4,
+      "de": "Wow, das gibt‘s doch nicht!",
+      "ar": "واو، مش معقول!"
+    },
+    {
+      "start": 10.4,
+      "end": 11.0,
+      "de": "Steve!!!",
+      "ar": "ستيف!!!"
+    },
+    {
+      "start": 12.2,
+      "end": 15.1,
+      "de": "Oh Mann, wir haben uns ja schon ewig nicht mehr gesehen!",
+      "ar": "يا راجل، بقالنا قرون ما شفناش بعض!"
+    },
+    {
+      "start": 15.3,
+      "end": 16.1,
+      "de": "Hallo Tim.",
+      "ar": "أهلا تيم."
+    },
+    {
+      "start": 16.5,
+      "end": 17.8,
+      "de": "Ich freue mich auch.",
+      "ar": "أنا مبسوط كمان."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "de": "Ich denke, du lebst in Singapur!",
+      "ar": "كنت فاكر إنك عايش في سنغافورة!"
+    },
+    {
+      "start": 20.0,
+      "end": 22.9,
+      "de": "Ja, aber ich bin gerade hier und besuche meine Eltern.",
+      "ar": "أيوه، بس أنا هنا دلوقتي بزور أهلي."
+    },
+    {
+      "start": 23.6,
+      "end": 26.6,
+      "de": "Und da hat mir Alia gesagt, dass du eine Party machst.",
+      "ar": "وهناك ألية قالتلي إنك بتعمل حفلة."
+    },
+    {
+      "start": 27.1,
+      "end": 27.8,
+      "de": "Cool!",
+      "ar": "جامد!"
+    },
+    {
+      "start": 28.2,
+      "end": 30.7,
+      "de": "Mensch, erzähl mal, wie geht es dir denn so?",
+      "ar": "يا راجل، احكيلي، عامل إيه؟"
+    },
+    {
+      "start": 30.7,
+      "end": 31.8,
+      "de": "Gut, danke!",
+      "ar": "كويس، شكرا!"
+    },
+    {
+      "start": 32.3,
+      "end": 35.7,
+      "de": "Hey, wir haben uns sicher 10 Jahre nicht mehr gesehen, oder?",
+      "ar": "إحنا أكيد ما شفناش بعض ١٠ سنين، مش كده؟"
+    },
+    {
+      "start": 35.9,
+      "end": 38.3,
+      "de": "Ja, ich glaube auch, zehn Jahre.",
+      "ar": "أيوه، أعتقد كمان، عشر سنين."
+    },
+    {
+      "start": 38.9,
+      "end": 41.9,
+      "de": "Auf dem Klassentreffen haben wir uns das letzte Mal gesehen.",
+      "ar": "آخر مرة شفنا بعض في لمّة الفصل."
+    },
+    {
+      "start": 41.9,
+      "end": 43.6,
+      "de": "Ja, die Zeit vergeht!",
+      "ar": "أيوه، الوقت بيعدي!"
+    },
+    {
+      "start": 44.1,
+      "end": 46.0,
+      "de": "Schade, dass wir uns so wenig sehen.",
+      "ar": "حرام إننا بنشوف بعض قليل كده."
+    },
+    {
+      "start": 46.3,
+      "end": 48.0,
+      "de": "Hauptsache, wir feiern jetzt!",
+      "ar": "المهم إننا بنحتفل دلوقتي!"
+    },
+    {
+      "start": 48.5,
+      "end": 49.1,
+      "de": "Prost!",
+      "ar": "في صحتك!"
+    },
+    {
+      "start": 49.1,
+      "end": 49.4,
+      "de": "Prost!",
+      "ar": "في صحتك!"
+    },
+    {
+      "start": 51.1,
+      "end": 53.2,
+      "de": "Hey Alia, komm mal her!",
+      "ar": "يا ألية، تعالي هنا!"
+    },
+    {
+      "start": 53.7,
+      "end": 54.5,
+      "de": "Wahnsinn!",
+      "ar": "جنان!"
+    },
+    {
+      "start": 54.8,
+      "end": 57.3,
+      "de": "Das ist ja toll, ich freue mich riesig!!!",
+      "ar": "ده حلو أوي، أنا فرحانة جدا!!!"
+    },
+    {
+      "start": 57.9,
+      "end": 60.0,
+      "de": "Danke, dass du Steve Bescheid gesagt hast!",
+      "ar": "شكرا إنك قلتي لستيف!"
+    },
+    {
+      "start": 60.0,
+      "end": 60.9,
+      "de": "Ist doch klar!",
+      "ar": "طبعا!"
+    },
+    {
+      "start": 61.2,
+      "end": 63.9,
+      "de": "So ein Glück, dass er gerade in Deutschland ist!",
+      "ar": "يا لحظنا إنه في ألمانيا دلوقتي!"
+    }
+  ]
+}
