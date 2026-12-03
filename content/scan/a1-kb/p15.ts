@@ -38,7 +38,7 @@ export const p15: ScanPage = {
     { id: 'r7d', x: 923, y: 1135, w: 140, h: 24, text: 'meine Sprache:', ar: 'لغتي:' },
     { id: 'r8a', x: 208, y: 1176, w: 80, h: 24, text: 'Spanien', ar: 'إسبانيا' },
     { id: 'ic', x: 195, y: 1238, w: 585, h: 48, text: 'c Sprechen Sie zu zweit. Woher kommen Sie? Welche Sprachen sprechen Sie? Welche Sprachen lernen Sie?', ar: 'اتكلموا في شكل ثنائيات: انتوا منين؟ بتتكلموا أنهي لغات؟ وبتتعلموا إيه؟' },
-    { id: 'b1', x: 205, y: 1312, w: 280, h: 26, text: 'Welche Sprachen sprichst du?', ar: 'بتتكلم أنهي لغات؟' },
+    { id: 'b1', x: 205, y: 1312, w: 280, h: 34, text: 'Welche Sprachen sprichst du?', ar: 'بتتكلم أنهي لغات؟' },
     { id: 'b2', x: 462, y: 1360, w: 130, h: 26, text: 'Woher …?', ar: 'منين …؟' },
     { id: 'b3', x: 600, y: 1328, w: 150, h: 26, text: 'Ich spreche …', ar: 'أنا بتكلم …' },
     { id: 'info', x: 852, y: 1222, w: 375, h: 205, text: 'Woher kommst du? – Aus … / aus Spanien – aus Mexiko – … / aber: aus der Schweiz – aus der Türkei – aus der Ukraine – aus den USA', ar: 'انت منين؟ – من … من إسبانيا، من المكسيك … لكن: من سويسرا، من تركيا، من أوكرانيا، من أمريكا (خد بالك من der / den)' },

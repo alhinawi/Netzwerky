@@ -140,6 +140,7 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '157', '24'): 'two-line body text with tight leading: descenders of line 1 touch ascenders of line 2, so the gate cluster spans both lines; each box covers its own line only (segmented per line by connected components).',
     ('b1-kb', '157', '25'): 'two-line body text with tight leading: descenders of line 1 touch ascenders of line 2, so the gate cluster spans both lines; each box covers its own line only (segmented per line by connected components).',
     ('b1-kb', '40', '26'): 'hand-lettered caption on the cartoon panel: the dark-ink cluster 1284-1373 is the drawing around it; the lettering runs y1300-1340, which is what the box covers.',
+    ('a2-kb', '142', '3'): 'numbered list item on a slanted page: the gate band merges with item 2 above (346-400); box y367-401 sits on item 3, verified on crop.',
     ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 
