@@ -34,6 +34,8 @@ def boxes(path):
 # Documented exceptions (book, page, box): reason. Each needs a reviewer/owner
 # decision before it can be fixed; listed here so the gate stays green.
 KNOWN_EXCEPTIONS = {
+    ('b1-kb', '174', '84'): 'sentence column is slightly rotated in the scan: the line slopes and touches its neighbours, so the ink band is taller than one line; box sits on its printed line (verified on the overlay).',
+    ('b1-kb', '174', '94'): 'sentence column is slightly rotated in the scan: the line slopes and touches its neighbours, so the ink band is taller than one line; box sits on its printed line (verified on the overlay).',
     ('b1-kb', '173', '13'): 'sentence column is slightly rotated in the scan, so neighbouring lines touch and the ink band is taller than one line; box sits on its printed line (one line per box, verified on the overlay).',
     ('b1-kb', '173', '16'): 'sentence column is slightly rotated in the scan, so neighbouring lines touch and the ink band is taller than one line; box sits on its printed line (one line per box, verified on the overlay).',
     ('b1-kb', '173', '19'): 'sentence column is slightly rotated in the scan, so neighbouring lines touch and the ink band is taller than one line; box sits on its printed line (one line per box, verified on the overlay).',

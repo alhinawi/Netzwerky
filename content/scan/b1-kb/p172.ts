@@ -113,7 +113,7 @@ export const p172: ScanPage = {
     { id: 'b103', x: 467, y: 1290, w: 572, h: 18, text: 'In einer Diskussion sollte man auch auf die Standpunkte von anderen eingehen.', ar: 'في النقاش المفروض الواحد يتعامل كمان مع وجهات نظر التانيين.' },
     { id: 'b104', x: 149, y: 1308, w: 85, h: 16, text: 'sich einigen', ar: 'يتفقوا' },
     { id: 'b105', x: 327, y: 1310, w: 52, h: 12, text: 'auf + A.', ar: 'auf + A. (النصب)' },
-    { id: 'b106', x: 467, y: 1311, w: 541, h: 19, text: 'Bei einem Streit ist es wichtig, dass man ruhig bleibt und sich am Ende einigt.', ar: 'في الخناقة المهم الواحد يفضل هادي ويتفقوا في الآخر.' },
+    { id: 'b106', x: 467, y: 1311, w: 541, h: 19, text: 'Bei einem Streit ist wichtig, dass man ruhig bleibt und sich am Ende einigt.', ar: 'في الخناقة المهم الواحد يفضل هادي ويتفقوا في الآخر.' },
     { id: 'b107', x: 149, y: 1329, w: 106, h: 16, text: 'sich ein|setzen', ar: 'يدافع عن' },
     { id: 'b108', x: 327, y: 1331, w: 100, h: 17, text: 'für/gegen + A.', ar: 'für/gegen + A. (النصب)' },
     { id: 'b109', x: 467, y: 1333, w: 331, h: 16, text: 'Er setzt sich für den Schutz der Nashörner ein.', ar: 'هو بيدافع عن حماية وحيد القرن.' },
