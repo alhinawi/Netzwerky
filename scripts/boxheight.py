@@ -34,18 +34,18 @@ def boxes(path):
 # Documented exceptions (page, box): reason. Each needs a reviewer/owner
 # decision before it can be fixed; listed here so the gate stays green.
 KNOWN_EXCEPTIONS = {
-    ('127', '3'): 'chapter display numeral 11: white numeral on blue, bright-px ink band y131-225 vs box (985,118,150,112) y118-230; covered.',
-    ('126', '1'): 'white-on-blue banner line: dark-pixel detection measures the banner, not glyphs; verified with bright-pixel detection (band 23-42, box 20-44).',
-    ('126', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 49-67, box 42-70).',
-    ('126', '3'): 'white display title on blue: verified with bright-pixel detection (band 138-217, box 135-220).',
-    ('136', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 25-46, box 19-51).',
-    ('136', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 52-72, box 47-79).',
-    ('136', '3'): 'white display title on blue: verified with bright-pixel detection (band 142-228, box 139-233).',
-    ('137', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 21-39, box 15-45).',
-    ('137', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 48-62, box 45-67).',
-    ('137', '3'): 'white chapter numeral on blue tab: verified with bright-pixel detection (band 131-226, box 128-230).',
-    ('26', '28'): 'a1-kb tight leading: the ink of list items 3 and 4 is 3 px apart, so the tool merges them into one cluster and reports a false overhang; the box is fitted to its own line (overlay verified) and cannot be enlarged to swallow the merged cluster without overlapping the next box.',
-    ('26', '29'): 'a1-kb tight leading: same merged cluster as b28 (items 3 and 4, 3 px apart); box fitted to its own line, overlay verified.',
+    ('b1-kb', '127', '3'): 'chapter display numeral 11: white numeral on blue, bright-px ink band y131-225 vs box (985,118,150,112) y118-230; covered.',
+    ('b1-kb', '126', '1'): 'white-on-blue banner line: dark-pixel detection measures the banner, not glyphs; verified with bright-pixel detection (band 23-42, box 20-44).',
+    ('b1-kb', '126', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 49-67, box 42-70).',
+    ('b1-kb', '126', '3'): 'white display title on blue: verified with bright-pixel detection (band 138-217, box 135-220).',
+    ('b1-kb', '136', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 25-46, box 19-51).',
+    ('b1-kb', '136', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 52-72, box 47-79).',
+    ('b1-kb', '136', '3'): 'white display title on blue: verified with bright-pixel detection (band 142-228, box 139-233).',
+    ('b1-kb', '137', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 21-39, box 15-45).',
+    ('b1-kb', '137', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 48-62, box 45-67).',
+    ('b1-kb', '137', '3'): 'white chapter numeral on blue tab: verified with bright-pixel detection (band 131-226, box 128-230).',
+    ('b1-kb', '26', '28'): 'a1-kb tight leading: the ink of list items 3 and 4 is 3 px apart, so the tool merges them into one cluster and reports a false overhang; the box is fitted to its own line (overlay verified) and cannot be enlarged to swallow the merged cluster without overlapping the next box.',
+    ('b1-kb', '26', '29'): 'a1-kb tight leading: same merged cluster as b28 (items 3 and 4, 3 px apart); box fitted to its own line, overlay verified.',
 }
 
 def check(pg, book='b1-kb'):
@@ -53,7 +53,7 @@ def check(pg, book='b1-kb'):
     fails, skipped = [], 0
     texts = {m.group(1): m.group(2) for m in re.finditer(r"\{ id: 'b(\d+)'[^}]*text: '((?:[^'\\]|\\.)*)'", open(f'content/scan/{book}/p{pg}.ts').read())}
     for bid, x, y, w, h in boxes(f'content/scan/{book}/p{pg}.ts'):
-        if (str(pg), bid) in KNOWN_EXCEPTIONS: continue
+        if (book, str(pg), bid) in KNOWN_EXCEPTIONS: continue
         # label chips (chapter numerals, exercise numbers, letter chips): the tap
         # box is fitted to the glyph core by design; edge checks own their coverage.
         if w <= 40 and len(texts.get(bid, 'xx')) <= 2: continue
@@ -107,6 +107,8 @@ def check(pg, book='b1-kb'):
 if __name__ == '__main__':
     bad = 0
     book = sys.argv[3] if len(sys.argv) > 3 else 'b1-kb'
+    if not re.fullmatch(r'[A-Za-z0-9_-]+', book):
+        sys.exit(f'boxheight: invalid book name {book!r} - expected letters, digits, "_" or "-" (the name is used as a path segment)')
     for pg in range(int(sys.argv[1]), int(sys.argv[2]) + 1):
         f, sk = check(pg, book)
         if f:
