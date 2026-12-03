@@ -91,6 +91,40 @@ export default function ScanReader({
   // the clip whose bytes are still coming in, so the bar shows a spinner instead of a dead 0:00
   const [loading, setLoading] = useState<string | null>(null)
   const pausedRef = useRef(false)
+  // playback speed: only 0.75 and 1, remembered per device; a new src resets the element's rate, so it is applied on every load
+  const [rate, setRate] = useState<1 | 0.75>(1)
+  const rateRef = useRef<1 | 0.75>(1)
+  const applyRate = (el: HTMLAudioElement) => {
+    el.defaultPlaybackRate = rateRef.current
+    el.playbackRate = rateRef.current
+    el.preservesPitch = true
+  }
+  const toggleRate = () => {
+    const next = rateRef.current === 1 ? 0.75 : 1
+    rateRef.current = next
+    setRate(next)
+    try { localStorage.setItem('nw-rate', String(next)) } catch {}
+    if (audio.current) applyRate(audio.current)
+  }
+  // the loaded clip can repeat from its start; a sentence loop wins over it
+  const [trackLoop, setTrackLoop] = useState(false)
+  const trackLoopRef = useRef(false)
+  const toggleTrackLoop = () => {
+    const next = !trackLoopRef.current
+    trackLoopRef.current = next
+    setTrackLoop(next)
+    try { localStorage.setItem('nw-trackloop', next ? '1' : '0') } catch {}
+  }
+  useEffect(() => {
+    try {
+      const r = localStorage.getItem('nw-rate') === '0.75' ? 0.75 : 1
+      rateRef.current = r
+      setRate(r)
+      const t = localStorage.getItem('nw-trackloop') === '1'
+      trackLoopRef.current = t
+      setTrackLoop(t)
+    } catch {}
+  }, [])
   // one sentence can repeat until it is turned off: the clip, and the segment's start and end in seconds
   const [loop, setLoop] = useState<{ track: string; start: number; end: number } | null>(null)
   const loopRef = useRef<{ track: string; start: number; end: number } | null>(null)
@@ -264,6 +298,7 @@ export default function ScanReader({
           if (tok !== loadTok.current || audio.current !== el) return // a newer tap owns the player
           setLoading(null)
           el.src = src
+          applyRate(el)
           if (pausedRef.current) return // he tapped pause while the clip downloaded
           void el.play().catch(() => { trSeek.current = null; clearLoop(); setPlaying(null); setPaused(true); pausedRef.current = true })
         },
@@ -285,6 +320,15 @@ export default function ScanReader({
       void el.play().catch(() => clearLoop())
       return
     }
+    if (trackLoopRef.current && audio.current && playing) {
+      // no sentence loop: the whole clip starts over at the chosen speed and does not roll on to the next one
+      queue.current = []
+      const el = audio.current
+      el.currentTime = 0
+      applyRate(el)
+      void el.play().catch(() => { setPlaying(null); setPaused(true); pausedRef.current = true })
+      return
+    }
     const nxt = queue.current.shift()
     if (nxt && audio.current) {
       setPlaying(nxt)
@@ -296,6 +340,7 @@ export default function ScanReader({
         if (tok !== loadTok.current || audio.current !== el) return
         setLoading(null)
         el.src = src
+        applyRate(el)
         if (pausedRef.current) return
         void el.play().catch(() => { clearLoop(); setPlaying(null); setPaused(true); pausedRef.current = true })
       })
@@ -1248,7 +1293,7 @@ export default function ScanReader({
           {audioSpots.map((a) => (
             <button
               key={a.id}
-              onClick={(e) => { e.stopPropagation(); play(a.src) }}
+              onClick={(e) => { e.stopPropagation(); play(a.src, a.label) }}
               className={`absolute flex items-center justify-center rounded-full text-[11px] font-bold text-white transition ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
               style={boxStyle(a)}
               title={a.label}
@@ -1390,7 +1435,7 @@ export default function ScanReader({
               {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : '0:00'}
             </span>
           </div>
-          <div className="flex items-center gap-3 pb-2 pt-1">
+          <div className="flex items-center gap-2 pb-2 pt-1">
             <button
               onClick={() => {
                 const el = audio.current
@@ -1412,10 +1457,29 @@ export default function ScanReader({
             >
               {loading ? <span className="block h-4 w-4 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" /> : paused || !playing ? <span className="ml-0.5 block h-0 w-0 border-y-[7px] border-l-[11px] border-y-transparent border-l-neutral-500" /> : <span className="block h-3 w-3 bg-neutral-500" />}
             </button>
+            <button
+              type="button"
+              onClick={toggleRate}
+              aria-label={rate === 1 ? 'Tempo 1×, tippen für 0,75×' : 'Tempo 0,75×, tippen für 1×'}
+              className="grid h-11 min-w-11 shrink-0 place-items-center"
+            >
+              <span className={`grid h-[30px] min-w-[38px] place-items-center rounded-lg px-1.5 text-[12px] font-semibold tabular-nums ${rate === 1 ? 'border border-neutral-300 text-neutral-500' : 'bg-nw text-white'}`}>{rate === 1 ? '1×' : '0.75×'}</span>
+            </button>
+            <button
+              type="button"
+              onClick={toggleTrackLoop}
+              aria-pressed={trackLoop}
+              aria-label={trackLoop ? 'Track-Wiederholung aus' : 'Track wiederholen'}
+              className="grid h-11 w-11 shrink-0 place-items-center"
+            >
+              <span className={`grid h-[30px] w-[30px] place-items-center rounded-lg ${trackLoop ? 'bg-nw text-white' : 'text-neutral-400'}`}>
+                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 013-3h15" /><path d="M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 01-3 3H3" /></svg>
+              </span>
+            </button>
             <input
               type="range" min={0} max={1000} value={Math.round(progress * 1000)} aria-label="Fortschritt"
               onChange={(e) => { const el = audio.current; if (!el || !el.duration) return; el.currentTime = (Number(e.target.value) / 1000) * el.duration }}
-              className="h-1.5 flex-1 accent-nw"
+              className="h-1.5 min-w-[80px] flex-1 accent-nw"
             />
           </div>
         </div>
