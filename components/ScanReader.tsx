@@ -223,6 +223,16 @@ export default function ScanReader({
   useEffect(() => {
     try { setTrOpen(localStorage.getItem('nw-transcript') === '1') } catch {}
   }, [])
+  // the Arabic line under each sentence can be hidden; shown by default, remembered per device
+  const [trAr, setTrAr] = useState(true)
+  useEffect(() => {
+    try { setTrAr(localStorage.getItem('nw-transcript-ar') !== '0') } catch {}
+  }, [])
+  const toggleTrAr = () => setTrAr((v) => {
+    const next = !v
+    try { localStorage.setItem('nw-transcript-ar', next ? '1' : '0') } catch {}
+    return next
+  })
   const toggleTr = () => setTrOpen((v) => {
     const next = !v
     if (!next) clearLoop() // closing the panel ends the loop
@@ -1274,8 +1284,20 @@ export default function ScanReader({
           <div className="max-h-[42vh] overflow-y-auto border-b border-neutral-200 bg-[#faf9f7]">
             <div className="mx-auto max-w-[1180px] px-3 py-2">
               <div className="mb-1.5 flex items-center justify-between gap-2">
-                <span className="text-[12px] font-semibold text-neutral-700">
-                  Transkript <span className="ar text-[12px] font-normal text-neutral-500">النص</span>
+                <span className="flex items-center gap-1">
+                  <span className="text-[12px] font-semibold text-neutral-700">
+                    Transkript <span className="ar text-[12px] font-normal text-neutral-500">النص</span>
+                  </span>
+                  <button
+                    type="button"
+                    onClick={toggleTrAr}
+                    aria-pressed={trAr}
+                    aria-label="Übersetzung anzeigen"
+                    className="-my-2 grid min-h-11 min-w-11 place-items-center"
+                  >
+                    {/* 44px hit box; on = filled, off = outlined with a struck-through label */}
+                    <span className={`ar rounded-md px-2 py-0.5 text-[12px] leading-5 ${trAr ? 'bg-nw text-white' : 'border border-neutral-300 text-neutral-400 line-through'}`}>ترجمة</span>
+                  </button>
                 </span>
                 <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>
                 <button onClick={toggleTr} aria-label="Transkript schließen" className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-neutral-400 hover:bg-neutral-200">
@@ -1296,7 +1318,7 @@ export default function ScanReader({
                         {fmt(g.start)} – {fmt(Math.ceil(g.end))}
                       </span>
                       <span className={`block text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</span>
-                      <span className="ar mt-0.5 block text-[15px] leading-snug text-neutral-600">{g.ar}</span>
+                      {trAr && <span className="ar mt-0.5 block text-[15px] leading-snug text-neutral-600">{g.ar}</span>}
                     </button>
                     {/* a sibling of the row button, never inside it: the row's accessible name stays the sentence */}
                     <button
