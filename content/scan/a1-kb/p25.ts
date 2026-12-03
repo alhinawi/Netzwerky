@@ -10,7 +10,7 @@ export const p25: ScanPage = {
   words: [
     { id: 'b1', x: 824, y: 88, w: 272, h: 34, text: 'ein Formular ausfüllen', ar: 'تملا استمارة' },
     { id: 'b2', x: 200, y: 173, w: 248, h: 44, text: 'Neu im Club', ar: 'جديد في النادي' },
-    { id: 'b3', x: 121, y: 223, w: 630, h: 39, text: '12 a Persönliche Angaben. Was passt zusammen? Notieren Sie.', ar: '١٢ أ بيانات شخصية. إيه اللي يتبعت مع إيه؟ اكتبوا.' },
+    { id: 'b3', x: 121, y: 223, w: 630, h: 39, text: '12 a Persönliche Angaben. Was passt zusammen? Notieren Sie.', ar: '١٢ أ بيانات شخصية. إيه اللي يروح مع إيه؟ اكتبوا.' },
     { id: 'b4', x: 210, y: 284, w: 300, h: 29, text: 'Nachname/Familienname', ar: 'اسم العيلة/اللقب' },
     { id: 'b5', x: 210, y: 312, w: 300, h: 27, text: 'Vorname', ar: 'الاسم الأول' },
     { id: 'b6', x: 210, y: 338, w: 300, h: 28, text: 'Geburtsdatum', ar: 'تاريخ الميلاد' },
@@ -22,7 +22,7 @@ export const p25: ScanPage = {
     { id: 'b12', x: 572, y: 341, w: 283, h: 30, text: 'Jonathan', ar: 'جوناثان' },
     { id: 'b13', x: 572, y: 369, w: 283, h: 27, text: '0171-12085614', ar: '٠١٧١-١٢٠٨٥٦١٤' },
     { id: 'b14', x: 572, y: 395, w: 283, h: 30, text: 'Goethestr. 7, 10711 Berlin', ar: 'شارع جوته ٧، ١٠٧١١ برلين' },
-    { id: 'b15', x: 572, y: 423, w: 283, h: 27, text: '01.04.1994', ar: '٠١٫٠٤٫١٩٩٤' },
+    { id: 'b15', x: 572, y: 423, w: 283, h: 27, text: '01.04.1994', ar: '٠١.٠٤.١٩٩٤' },
     { id: 'b16', x: 878, y: 274, w: 210, h: 32, text: 'Vorname: Jonathan', ar: 'الاسم الأول: جوناثان' },
     { id: 'b17', x: 198, y: 485, w: 945, h: 35, text: 'b Sportclub „Fit“. Wählen Sie einen Kurs und ergänzen Sie dann das Formular mit Ihren Informationen.', ar: 'ب نادي „Fit“. اختاروا كورس وكمّلوا الاستمارة بمعلوماتكم.' },
     { id: 'b18', x: 211, y: 540, w: 286, h: 37, text: 'Sportclub Fit — Kurse', ar: 'نادي Fit — كورسات' },
