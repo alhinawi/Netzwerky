@@ -8,9 +8,9 @@ export const p28: ScanPage = {
   width: 1241,
   height: 1753,
   words: [
-    { id: 'b1', x: 112, y: 17, w: 950, h: 33, text: 'Berichte über Veränderungen im Leben verstehen | über Vergangenes berichten | über Glück sprechen |', ar: 'نفهم تقارير عن التغييرات في الحياة | نحكي عن اللي فات | نتكلم عن الحظ |' },
-    { id: 'b2', x: 112, y: 43, w: 787, h: 29, text: 'Zeitangaben machen | eine Radiosendung verstehen | von Veränderungen erzählen |', ar: 'نقول مواعيد وأوقات | نفهم برنامج راديو | نحكي عن التغييرات |' },
-    { id: 'b3', x: 95, y: 130, w: 665, h: 70, text: 'Veränderungen', ar: 'التغييرات' },
+    { id: 'b1', x: 112, y: 17, w: 950, h: 27, text: 'Berichte über Veränderungen im Leben verstehen | über Vergangenes berichten | über Glück sprechen |', ar: 'نفهم تقارير عن التغييرات في الحياة | نحكي عن اللي فات | نتكلم عن الحظ |' },
+    { id: 'b2', x: 112, y: 46, w: 787, h: 24, text: 'Zeitangaben machen | eine Radiosendung verstehen | von Veränderungen erzählen |', ar: 'نقول مواعيد وأوقات | نفهم برنامج راديو | نحكي عن التغييرات |' },
+    { id: 'b3', x: 95, y: 135, w: 665, h: 89, text: 'Veränderungen', ar: 'التغييرات' },
     { id: 'b4', x: 475, y: 405, w: 290, h: 32, text: 'Medizin und Behandlung', ar: 'الطب والعلاج' },
     { id: 'b5', x: 487, y: 440, w: 364, h: 23, text: 'die Hygiene | als Pflegekraft arbeiten |', ar: 'النضافة | أشتغل ممرض/ة |' },
     { id: 'b6', x: 487, y: 467, w: 456, h: 26, text: 'die Ausbildung | medizinische Geräte bedienen |', ar: 'التدريب المهني | أشغّل أجهزة طبية |' },
