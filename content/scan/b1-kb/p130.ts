@@ -35,7 +35,7 @@ export const p130: ScanPage = {
     { id: 'b25', x: 255, y: 850, w: 885, h: 20, text: 'viele freie Flächen (öffentliche Plätze sowie Grünflächen und Parks) gibt es in der Stadt? Wie ist die', ar: 'فيه مساحات مفتوحة (ميادين عامة ومساحات خضرا وحدائق) في المدينة؟ وإيه' },
     { id: 'b26', x: 255, y: 877, w: 885, h: 19, text: 'Qualität der Luft? Wie gut sind die Möglichkeiten für Freizeit und Fitness? Diese Punkte betreffen', ar: 'جودة الهوا؟ وقد إيه إمكانيات الترفيه والرياضة كويسة؟ النقط دي بتخص' },
     { id: 'b27', x: 256, y: 904, w: 420, h: 20, text: 'ausschließlich die jeweilige Stadt.', ar: 'كل مدينة لوحدها بس.' },
-    { id: 'b28', x: 257, y: 946, w: 820, h: 21, text: 'Unter den zehn lebenswertesten Städten befinden sich auch vier Städte aus D-A-CH.', ar: 'من ضمن أحسن عشر مدن للعيشة فيه كمان أربع مدن من ألمانيا والنمسا وسويسرا.' },
+    { id: 'b28', x: 257, y: 929, w: 758, h: 19, text: 'Unter den zehn lebenswertesten Städten befinden sich auch vier Städte aus D-A-CH.', ar: 'من ضمن أحسن عشر مدن للعيشة فيه كمان أربع مدن من ألمانيا والنمسا وسويسرا.' },
     { id: 'b29', x: 174, y: 997, w: 985, h: 20, text: 'c Welche drei Städte liegen Ihrer Meinung nach ganz vorne? Arbeiten Sie in Gruppen. Diskutieren Sie die', ar: 'ج: أنهي تلات مدن في رأيكم في المقدمة؟ اشتغلوا في مجموعات. اتناقشوا في' },
     { id: 'b30', x: 218, y: 1025, w: 270, h: 16, text: 'Gründe für Ihre Entscheidung.', ar: 'أسباب اختياركم.' },
     { id: 'b31', x: 212, y: 1069, w: 95, h: 12, text: 'Barcelona', ar: 'برشلونة' },
