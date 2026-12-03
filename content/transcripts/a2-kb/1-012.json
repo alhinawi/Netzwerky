@@ -1,0 +1,106 @@
+{
+  "track": "1-012",
+  "book": "a2-kb",
+  "page": 18,
+  "label": "Aufgabe 1c (1.12)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "de": "Ach, Frida, wir haben uns ja lange nicht gesehen.",
+      "ar": "آه، فريدا! بقالنا كتير ما شفناش بعض."
+    },
+    {
+      "start": 6.0,
+      "end": 7.8,
+      "de": "Ja, das stimmt.",
+      "ar": "أيوه، صح."
+    },
+    {
+      "start": 7.8,
+      "end": 10.8,
+      "de": "Wolltest du nicht Medizin studieren?",
+      "ar": "إنتي مش كنتي عايزة تدرسي طب؟"
+    },
+    {
+      "start": 10.8,
+      "end": 11.2,
+      "de": "Doch.",
+      "ar": "أيوه فعلا."
+    },
+    {
+      "start": 11.2,
+      "end": 17.9,
+      "de": "Ich wollte gleich nach der Schule an die Uni, aber ich habe ja keinen Studienplatz bekommen.",
+      "ar": "كنت عايزة أدخل الجامعة على طول بعد المدرسة، بس ما خدتش مكان في الدراسة."
+    },
+    {
+      "start": 17.9,
+      "end": 18.5,
+      "de": "Echt?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 18.5,
+      "end": 19.7,
+      "de": "Wie schade!",
+      "ar": "حرام!"
+    },
+    {
+      "start": 19.7,
+      "end": 26.1,
+      "de": "Ja, aber dann habe ich einfach erst mal eine Ausbildung zur Krankenschwester gemacht.",
+      "ar": "أيوه، بس بعدين عملت تدريب مهني كممرضة في الأول."
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "de": "Und, hat dir das Spaß gemacht?",
+      "ar": "وعجبك؟"
+    },
+    {
+      "start": 28.1,
+      "end": 34.1,
+      "de": "Ja, das war gut und hat mir noch mal gezeigt, dass Medizin das Richtige für mich ist.",
+      "ar": "أيوه، كان كويس، وده وراني تاني إن الطب هو المناسب ليا."
+    },
+    {
+      "start": 34.1,
+      "end": 40.5,
+      "de": "Und nach drei Jahren Ausbildung habe ich endlich einen Studienplatz für Medizin bekommen.",
+      "ar": "وبعد تلات سنين تدريب خدت أخيرا مكان لدراسة الطب."
+    },
+    {
+      "start": 40.5,
+      "end": 41.1,
+      "de": "In Ulm.",
+      "ar": "في أولم."
+    },
+    {
+      "start": 41.1,
+      "end": 44.3,
+      "de": "Also, jetzt studiere ich doch noch.",
+      "ar": "يعني دلوقتي بدرس برضه في الآخر."
+    },
+    {
+      "start": 44.3,
+      "end": 46.4,
+      "de": "Ach, das ist ja super.",
+      "ar": "آه، ده حلو أوي."
+    },
+    {
+      "start": 46.4,
+      "end": 47.1,
+      "de": "Und du?",
+      "ar": "وإنتي؟"
+    },
+    {
+      "start": 47.1,
+      "end": 49.0,
+      "de": "Also, ich habe erst einmal …",
+      "ar": "أنا بقى في الأول …"
+    }
+  ]
+}

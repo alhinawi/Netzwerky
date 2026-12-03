@@ -1,0 +1,88 @@
+{
+  "track": "1-010",
+  "book": "a2-kb",
+  "page": 18,
+  "label": "Aufgabe 1c (1.10)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.9,
+      "de": "Hey Simone, was machst du denn jetzt?",
+      "ar": "أهلا سيمونه، بتعملي إيه دلوقتي؟"
+    },
+    {
+      "start": 4.9,
+      "end": 7.5,
+      "de": "Hast du nicht eine Ausbildung gemacht?",
+      "ar": "إنتي مش عملتي تدريب مهني؟"
+    },
+    {
+      "start": 7.5,
+      "end": 8.9,
+      "de": "Was war das noch mal?",
+      "ar": "كان إيه ده تاني؟"
+    },
+    {
+      "start": 8.9,
+      "end": 9.2,
+      "de": "Nee.",
+      "ar": "لا."
+    },
+    {
+      "start": 9.2,
+      "end": 14.0,
+      "de": "Nach der Schule war ich erst mal ein Jahr als Au-pair in England.",
+      "ar": "بعد المدرسة قعدت في الأول سنة أوبير في إنجلترا."
+    },
+    {
+      "start": 14.0,
+      "end": 16.7,
+      "de": "Ach, Au-pair in England.",
+      "ar": "آه، أوبير في إنجلترا."
+    },
+    {
+      "start": 16.7,
+      "end": 18.0,
+      "de": "Interessant.",
+      "ar": "أوه، حلو."
+    },
+    {
+      "start": 18.0,
+      "end": 23.0,
+      "de": "Ja, ich studiere Informatik und ohne Englisch geht da gar nichts.",
+      "ar": "أيوه، أنا بدرس حاسبات وبدون إنجليزي مفيش حاجة بتمشي."
+    },
+    {
+      "start": 23.0,
+      "end": 26.0,
+      "de": "Und in der Schule war ich ja nicht so gut in Englisch.",
+      "ar": "وفي المدرسة ما كنتش شاطرة في الإنجليزي."
+    },
+    {
+      "start": 26.0,
+      "end": 27.8,
+      "de": "Wo studierst du denn?",
+      "ar": "وبتدرسي فين؟"
+    },
+    {
+      "start": 27.8,
+      "end": 29.4,
+      "de": "In Dresden.",
+      "ar": "في درسدن."
+    },
+    {
+      "start": 29.4,
+      "end": 32.7,
+      "de": "Sag mal, hast du eigentlich mal Leo getroffen?",
+      "ar": "قوليلي، قابلتي ليو قبل كده؟"
+    },
+    {
+      "start": 32.7,
+      "end": 35.0,
+      "de": "Ja, letzte Woche erst …",
+      "ar": "أيوه، الأسبوع اللي فات بس."
+    }
+  ]
+}

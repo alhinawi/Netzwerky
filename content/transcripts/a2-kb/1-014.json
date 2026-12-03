@@ -1,0 +1,82 @@
+{
+  "track": "1-014",
+  "book": "a2-kb",
+  "page": 21,
+  "label": "Aufgabe 6a (1.14)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "de": "1 Schule",
+      "ar": "١ مدرسة"
+    },
+    {
+      "start": 5.0,
+      "end": 10.6,
+      "de": "2 heute",
+      "ar": "٢ النهارده"
+    },
+    {
+      "start": 10.6,
+      "end": 16.8,
+      "de": "3 Medizin",
+      "ar": "٣ طب"
+    },
+    {
+      "start": 16.8,
+      "end": 20.9,
+      "de": "4 Weg",
+      "ar": "٤ طريق"
+    },
+    {
+      "start": 20.9,
+      "end": 27.0,
+      "de": "5 Hausaufgabe",
+      "ar": "٥ واجب منزلي"
+    },
+    {
+      "start": 27.0,
+      "end": 31.5,
+      "de": "6 sehr",
+      "ar": "٦ جدا"
+    },
+    {
+      "start": 31.5,
+      "end": 37.3,
+      "de": "7 Geschichte",
+      "ar": "٧ تاريخ / قصة"
+    },
+    {
+      "start": 37.3,
+      "end": 41.8,
+      "de": "8 Note",
+      "ar": "٨ درجة"
+    },
+    {
+      "start": 41.8,
+      "end": 45.4,
+      "de": "9 Idee",
+      "ar": "٩ فكرة"
+    },
+    {
+      "start": 45.4,
+      "end": 50.4,
+      "de": "10 Beruf",
+      "ar": "١٠ مهنة"
+    },
+    {
+      "start": 50.4,
+      "end": 55.9,
+      "de": "11 Gespräch",
+      "ar": "١١ محادثة"
+    },
+    {
+      "start": 55.9,
+      "end": 62.0,
+      "de": "12 wollte",
+      "ar": "١٢ كنت عايز"
+    }
+  ]
+}
