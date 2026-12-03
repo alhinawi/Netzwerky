@@ -58,7 +58,7 @@ export const p120: ScanPage = {
     { id: 'b48', x: 219, y: 1269, w: 17, h: 22, text: '25', ar: '٢٥' },
     { id: 'b49', x: 242, y: 1268, w: 551, h: 22, text: 'alles kaufen, z. B. in der Bäckerei (da werden frische Brezen', ar: 'يشتري أي حاجة، مثلًا في المخبز (بتتعمل فيه بريتزل طازة' },
     { id: 'b50', x: 242, y: 1295, w: 896, h: 28, text: 'und Semmeln selbst gebacken), im Restaurant oder im Kaufhaus. Und dann gibt es viele weitere', ar: 'وخبز صغير بنفسهم)، أو في المطعم أو المول. وبعدين فيه شركات تانية كتير' },
-    { id: 'b51', x: 242, y: 1321, w: 897, h: 28, text: 'Betriebe: von A wie Architekturbüro bis Z wie die Zeitung MiMüZ, die täglich erscheint. Sie informiert', ar: 'شركات: من الألف زي مكتب الهندسة المعمارية للياء زي جريدة ميموز اللي بتصدر كل يوم. وبتعرّف' },
+    { id: 'b51', x: 242, y: 1324, w: 897, h: 24, text: 'Betriebe: von A wie Architekturbüro bis Z wie die Zeitung MiMüZ, die täglich erscheint. Sie informiert', ar: 'شركات: من الألف زي مكتب الهندسة المعمارية للياء زي جريدة ميموز اللي بتصدر كل يوم. وبتعرّف' },
     { id: 'b52', x: 241, y: 1350, w: 842, h: 27, text: 'ebenso über die Neuigkeiten wie die Online-Redaktion in ihrem Weblog oder das Radio Mikro.', ar: 'بالأخبار برضه زي تحرير الأونلاين في مدونته أو راديو ميكرو.' },
     { id: 'b53', x: 241, y: 1403, w: 897, h: 26, text: 'Natürlich gibt es auch Institutionen wie Polizei, Müllabfuhr oder Gerichte. Auch das machen selbst-', ar: 'وطبعًا فيه مؤسسات زي الشرطة وجمع الزبالة والمحاكم. وده كمان بيعملوه' },
     { id: 'b54', x: 218, y: 1431, w: 16, h: 22, text: '30', ar: '٣٠' },

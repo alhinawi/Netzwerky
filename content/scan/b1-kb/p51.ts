@@ -50,7 +50,7 @@ export const p51: ScanPage = {
     { id: 'b40', x: 686, y: 698, w: 452, h: 24, text: 'anderer wichtiger Faktor bei der Beurteilung Ihrer', ar: 'عامل مهم تاني في تقييم' },
     { id: 'b41', x: 687, y: 726, w: 432, h: 21, text: 'Persönlichkeit ist Ihr Benehmen. Auch bei unan-', ar: 'شخصيتكم هو تصرفكم. حتى مع الأسئلة' },
     { id: 'b42', x: 686, y: 753, w: 424, h: 25, text: 'genehmen Fragen sollten Sie nicht zornig oder', ar: 'المزعجة متبقوش متعصبين أو' },
-    { id: 'b43', x: 686, y: 775, w: 451, h: 30, text: 'aggressiv werden – bleiben Sie immer höflich und', ar: 'عدوانيين – فضّلوا دايما مهذبين و' },
+    { id: 'b43', x: 686, y: 781, w: 451, h: 20, text: 'aggressiv werden – bleiben Sie immer höflich und', ar: 'عدوانيين – فضّلوا دايما مهذبين و' },
     { id: 'b44', x: 686, y: 807, w: 433, h: 21, text: 'freundlich. Und nicht zuletzt: Eine optimistische', ar: 'ودودين. ومش أخيرا: التفاؤل' },
     { id: 'b45', x: 687, y: 834, w: 421, h: 22, text: 'und realistische Einstellung hilft. Es ist absolut', ar: 'والواقعية بيساعدوا. طبيعي جدا' },
     { id: 'b46', x: 688, y: 861, w: 428, h: 24, text: 'normal, dass Sie in einem Vorstellungsgespräch', ar: 'إنكم تكونوا متوترين في' },
