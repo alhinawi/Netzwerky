@@ -244,6 +244,19 @@ export default function ScanReader({
     return () => window.removeEventListener('resize', measure)
   }, [zoom, layout])
 
+  // the page's rendered width, for spacing the play buttons in CSS px
+  const [pageCssW, setPageCssW] = useState(0)
+  useEffect(() => {
+    const el = sheetRef.current
+    if (!el) return
+    const measure = () => setPageCssW(el.clientWidth)
+    measure()
+    const ro = new ResizeObserver(measure)
+    ro.observe(el)
+    window.addEventListener('resize', measure)
+    return () => { ro.disconnect(); window.removeEventListener('resize', measure) }
+  }, [zoom, layout, page.book, page.printed])
+
   // pinch-to-zoom applies to the book page only: the header and the bottom bar keep their size
   const zoomRef = useRef(1)
   const pinchFocus = useRef<{ fx: number; fy: number; cx: number; cy: number } | null>(null)
@@ -1010,6 +1023,27 @@ export default function ScanReader({
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
   })
+  // Play buttons sit outside the printed page, half over the left edge: the printed
+  // play icon is only ~14 CSS px wide and the left text column starts 12-30 px in,
+  // so any circle that stays on the page covers words. Half of a 40px circle hangs in
+  // the page gutter instead (measured over all 146 spots: 0 touch a word).
+  const PLAY_SIZE = 40
+  const PLAY_TAP = 44
+  const PLAY_PAD = PLAY_SIZE / 2
+  const playSpots = useMemo(() => {
+    const sc = pageCssW > 0 ? pageCssW / W : 0
+    const items = audioSpots.filter((a) => !a.pill).map((a) => ({ a, cy: a.y + a.h / 2 })).sort((p, q) => p.cy - q.cy)
+    let prev = -Infinity
+    return items.map((it) => {
+      let dy = 0
+      if (sc) {
+        let css = it.cy * sc
+        if (css - prev < PLAY_TAP) { css = prev + PLAY_TAP; dy = css - it.cy * sc }
+        prev = css
+      }
+      return { a: it.a, dy }
+    })
+  }, [audioSpots, pageCssW, W])
   // Text inputs get a 22px floor for tap-ability, but on dense stacked rows
   // (a1-kb/130 f-an*, p118 f2..f7b, p140 7c, a2-kb/13/16/108/117/128/133/134)
   // the pitch between blanks is only ~10-14 rendered px, so any floor taller
@@ -1295,11 +1329,12 @@ export default function ScanReader({
         </div>
       ) : (
       <div className="overflow-x-auto bg-[#f0eeec] paper" style={{ touchAction: 'pan-x pan-y' }} ref={wrap}>
+        <div className="relative mx-auto" style={{ width: `${zoom * 100}%`, paddingLeft: PLAY_PAD, paddingRight: PLAY_PAD, boxSizing: 'border-box' }}>
         <div
           ref={sheetRef}
-          className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : entered ? '' : 'fade-in'}`}
+          className={`relative select-none overflow-hidden bg-white ${shake ? 'shake' : flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : entered ? '' : 'fade-in'}`}
           onAnimationEnd={(e) => { if (e.animationName === 'fade') setEntered(true) }}
-          style={{ width: `${zoom * 100}%`, aspectRatio: `${W} / ${H}` }}
+          style={{ aspectRatio: `${W} / ${H}` }}
           onClick={() => setActiveWord(null)}
           onTouchStart={(e) => { const t = e.touches[0]; touch.current = { x: t.clientX, y: t.clientY } }}
           onTouchEnd={(e) => {
@@ -1653,22 +1688,16 @@ export default function ScanReader({
             </div>
           )}
 
-          {audioSpots.map((a) => (
+          {audioSpots.filter((a) => a.pill).map((a) => (
             <button
               key={a.id}
               onClick={(e) => { e.stopPropagation(); setActiveSpotId(a.id); play(a.src, a.label, a.srcLabels) }}
-              className={`absolute flex items-center justify-center font-bold text-white transition ${a.pill ? 'h-[22px] min-w-[46px] rounded-full px-2 text-[11px] tabular-nums' : 'rounded-full text-[11px]'} ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
-              style={a.pill ? { left: pct(a.x, W), top: pct(a.y, H) } : boxStyle(a)}
+              className={`absolute flex items-center justify-center font-bold text-white transition h-[22px] min-w-[46px] rounded-full px-2 text-[11px] tabular-nums ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
+              style={{ left: pct(a.x, W), top: pct(a.y, H) }}
               title={a.label}
               aria-label={a.label}
             >
-              {a.pill ? a.label : (
-                <>
-                  {/* the mark on the scan is small; the tap area reaches past it so a thumb hits it */}
-                  <span aria-hidden className="absolute" style={{ inset: '-45%' }} />
-                  <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="currentColor" aria-hidden><path d="M8 5.5v13l11-6.5z" /></svg>
-                </>
-              )}
+              {a.label}
             </button>
           ))}
 
@@ -1685,6 +1714,27 @@ export default function ScanReader({
               t={t}
             />
           ))}
+        </div>
+        {/* play buttons live in the page gutter so they never cover printed text */}
+        <div className="pointer-events-none absolute inset-0 z-20">
+          {playSpots.map(({ a, dy }) => {
+            const active = !!playing && a.src.includes(playing)
+            return (
+            <button
+              key={a.id}
+              onClick={(e) => { e.stopPropagation(); setActiveSpotId(a.id); play(a.src, a.label, a.srcLabels) }}
+              className="pointer-events-auto absolute grid place-items-center rounded-full"
+              style={{ left: PLAY_PAD, top: `calc(${pct(a.y + a.h / 2, H)} + ${dy.toFixed(1)}px)`, width: PLAY_TAP, height: PLAY_TAP, transform: 'translate(-50%, -50%)' }}
+              title={a.label}
+              aria-label={a.label}
+            >
+              <span className={`grid place-items-center rounded-full text-white shadow-sm ring-1 ring-black/10 transition ${active ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`} style={{ width: PLAY_SIZE, height: PLAY_SIZE }}>
+                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="currentColor" aria-hidden><path d="M8 5.5v13l11-6.5z" /></svg>
+              </span>
+            </button>
+            )
+          })}
+        </div>
         </div>
       </div>
       )}
