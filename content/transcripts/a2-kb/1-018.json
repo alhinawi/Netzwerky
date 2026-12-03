@@ -1,0 +1,226 @@
+{
+  "track": "1-018",
+  "book": "a2-kb",
+  "page": 28,
+  "label": "Aufgabe 2a (1.18)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.7,
+      "de": "Hi Sven!",
+      "ar": "أهلا سفن!"
+    },
+    {
+      "start": 0.7,
+      "end": 3.1,
+      "de": "Willst du auch einen Tee?",
+      "ar": "عايز شاي إنت كمان؟"
+    },
+    {
+      "start": 3.1,
+      "end": 4.3,
+      "de": "Danke, gern.",
+      "ar": "شكرا، بكل سرور."
+    },
+    {
+      "start": 4.3,
+      "end": 6.9,
+      "de": "Was machst du denn gerade?",
+      "ar": "بتعمل إيه دلوقتي؟"
+    },
+    {
+      "start": 6.9,
+      "end": 11.1,
+      "de": "Ach, da gibt es so eine Online-Umfrage zum Thema „Medien“.",
+      "ar": "آه، فيه استبيان أونلاين عن موضوع «الميديا»."
+    },
+    {
+      "start": 11.1,
+      "end": 11.6,
+      "de": "Echt?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 11.6,
+      "end": 14.0,
+      "de": "Und was sind das für Fragen?",
+      "ar": "وإيه نوع الأسئلة دي؟"
+    },
+    {
+      "start": 14.0,
+      "end": 18.1,
+      "de": "Na, zum Beispiel, was ich gestern online gemacht habe.",
+      "ar": "مثلا، عملت إيه امبارح على الإنترنت."
+    },
+    {
+      "start": 18.1,
+      "end": 18.9,
+      "de": "Und?",
+      "ar": "وبعدين؟"
+    },
+    {
+      "start": 18.9,
+      "end": 26.0,
+      "de": "Na, beim Frühstück lese ich ja immer die Zeitung online und in der Arbeit musste ich Artikel recherchieren und lesen.",
+      "ar": "أنا وقت الفطار دايما بقرا الجرنال أونلاين، وفي الشغل كان لازم أدور على مقالات وأقراها."
+    },
+    {
+      "start": 26.0,
+      "end": 28.9,
+      "de": "Und wahrscheinlich E-Mails schreiben.",
+      "ar": "وغالبا بتكتبي إيميلات."
+    },
+    {
+      "start": 28.9,
+      "end": 35.1,
+      "de": "Genau, in der Arbeit lese und schreibe ich bestimmt so ein bis zwei Stunden E-Mails.",
+      "ar": "بالظبط، في الشغل باقرا وأكتب إيميلات من ساعة لساعتين أكيد."
+    },
+    {
+      "start": 35.1,
+      "end": 35.9,
+      "de": "Mindestens!",
+      "ar": "على الأقل!"
+    },
+    {
+      "start": 35.9,
+      "end": 40.1,
+      "de": "Und in der Freizeit checke ich auch noch meine privaten Mails …",
+      "ar": "وفي وقت فراغي بشوف إيميلاتي الشخصية كمان …"
+    },
+    {
+      "start": 40.1,
+      "end": 42.1,
+      "de": "Machst du das auch in der Arbeit?",
+      "ar": "بتعملي ده في الشغل كمان؟"
+    },
+    {
+      "start": 42.1,
+      "end": 45.1,
+      "de": "Nee, dafür habe ich gar keine Zeit.",
+      "ar": "لا، معنديش وقت لده خالص."
+    },
+    {
+      "start": 45.1,
+      "end": 51.1,
+      "de": "Aber in der Pause oder wenn ich mit der U-Bahn fahre, da habe ich ja mein Smartphone.",
+      "ar": "بس في الاستراحة أو لما بركب المترو، معايا الموبايل."
+    },
+    {
+      "start": 51.1,
+      "end": 53.0,
+      "de": "Oder abends auf meinem Tablet.",
+      "ar": "أو بالليل على التابلت."
+    },
+    {
+      "start": 53.0,
+      "end": 57.1,
+      "de": "Und abends hast du wahrscheinlich wieder eine Serie geschaut und dein Handyspiel gespielt?",
+      "ar": "وبالليل غالبا اتفرجتي على مسلسل تاني ولعبتي لعبة الموبايل؟"
+    },
+    {
+      "start": 57.1,
+      "end": 61.1,
+      "de": "Gestern Abend nicht, aber eigentlich hast du ja recht.",
+      "ar": "امبارح بالليل لأ، بس في الحقيقة معاك حق."
+    },
+    {
+      "start": 61.1,
+      "end": 68.4,
+      "de": "Gestern war ich mit Matthias essen, aber ein paar Minuten habe ich bestimmt auch mal was gespielt …",
+      "ar": "امبارح كنت باكل مع ماتياس، بس أكيد لعبت حاجة كام دقيقة …"
+    },
+    {
+      "start": 68.4,
+      "end": 71.5,
+      "de": "Und du, bist du immer online?",
+      "ar": "وإنت، دايما أونلاين؟"
+    },
+    {
+      "start": 71.5,
+      "end": 73.2,
+      "de": "Immer online?",
+      "ar": "دايما أونلاين؟"
+    },
+    {
+      "start": 73.2,
+      "end": 78.6,
+      "de": "Na ja, also gestern habe ich ein paar Fotos gepostet und Nachrichten geschrieben.",
+      "ar": "امبارح نزلت كام صورة وكتبت رسايل."
+    },
+    {
+      "start": 78.6,
+      "end": 80.2,
+      "de": "Und sonst?",
+      "ar": "وغير كده؟"
+    },
+    {
+      "start": 80.2,
+      "end": 84.2,
+      "de": "Ach ja, ich habe mir ein paar Songs runtergeladen.",
+      "ar": "آه صح، نزلت كام أغنية."
+    },
+    {
+      "start": 84.2,
+      "end": 87.1,
+      "de": "Und du hast doch bestimmt eine Serie gesehen?",
+      "ar": "وإنت أكيد اتفرجت على مسلسل؟"
+    },
+    {
+      "start": 87.1,
+      "end": 87.8,
+      "de": "Ja, schon.",
+      "ar": "أيوه فعلا."
+    },
+    {
+      "start": 87.8,
+      "end": 89.1,
+      "de": "Kevin war abends da.",
+      "ar": "كيفن كان عندي بالليل."
+    },
+    {
+      "start": 89.1,
+      "end": 94.1,
+      "de": "Wir haben zuerst ein paar Videos angesehen und danach noch so eine coole Serie.",
+      "ar": "اتفرجنا الأول على كام فيديو وبعدين على مسلسل جامد."
+    },
+    {
+      "start": 94.1,
+      "end": 95.9,
+      "de": "Und das war alles.",
+      "ar": "وده كان كل حاجة."
+    },
+    {
+      "start": 95.9,
+      "end": 97.0,
+      "de": "Nicht mehr?",
+      "ar": "مفيش غير كده؟"
+    },
+    {
+      "start": 97.0,
+      "end": 102.0,
+      "de": "Puh, also natürlich habe ich was im Internet gelesen.",
+      "ar": "أوف، طبعا قريت حاجات على الإنترنت."
+    },
+    {
+      "start": 102.0,
+      "end": 106.0,
+      "de": "Ach ja, Kevin und ich haben noch Kinotickets gekauft.",
+      "ar": "آه صح، أنا وكيفن اشترينا تذاكر سينما كمان."
+    },
+    {
+      "start": 106.0,
+      "end": 110.0,
+      "de": "Na, also bist du ja auch ganz schön viel online.",
+      "ar": "يعني إنت كمان أونلاين كتير أوي."
+    },
+    {
+      "start": 110.0,
+      "end": 114.0,
+      "de": "Klar, ich habe ja auch nie was anderes gesagt!",
+      "ar": "أكيد، أنا ما قلتش غير كده أصلا!"
+    }
+  ]
+}

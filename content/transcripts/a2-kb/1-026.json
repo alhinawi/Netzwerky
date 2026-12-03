@@ -1,0 +1,46 @@
+{
+  "track": "1-026",
+  "book": "a2-kb",
+  "page": 33,
+  "label": "Aufgabe 11b (1.26)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "de": "1 Wann willst du das Buch bezahlen?",
+      "ar": "١ امتى عايز تدفع تمن الكتاب؟"
+    },
+    {
+      "start": 4.5,
+      "end": 12.1,
+      "de": "2 Wahrscheinlich will er wieder ein E-Book.",
+      "ar": "٢ غالبا عايز كتاب إلكتروني تاني."
+    },
+    {
+      "start": 12.1,
+      "end": 21.5,
+      "de": "3 Warum willst du den Blogbeitrag nicht lesen?",
+      "ar": "٣ ليه مش عايز تقرا بوست المدونة؟"
+    },
+    {
+      "start": 21.5,
+      "end": 27.8,
+      "de": "4 Wer braucht wie oft sein Handy?",
+      "ar": "٤ مين محتاج موبايله كام مرة؟"
+    },
+    {
+      "start": 27.8,
+      "end": 33.6,
+      "de": "5 Wo bist du am Wochenende?",
+      "ar": "٥ هتكون فين آخر الأسبوع؟"
+    },
+    {
+      "start": 33.6,
+      "end": 38.6,
+      "de": "6 Warum hat Ben die Nachricht nicht beantwortet?",
+      "ar": "٦ ليه بن ما ردش على الرسالة؟"
+    }
+  ]
+}

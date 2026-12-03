@@ -1,0 +1,142 @@
+{
+  "track": "1-024",
+  "book": "a2-kb",
+  "page": 32,
+  "label": "Aufgabe 8a (1.24)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.1,
+      "de": "So, hier ist einmal das Schnitzel mit Pommes und Salat.",
+      "ar": "اتفضل، ده الشنيتزل مع البطاطس المقلية والسلطة."
+    },
+    {
+      "start": 5.1,
+      "end": 8.1,
+      "de": "Ja, das ist für mich – danke.",
+      "ar": "أيوه، ده ليا – شكرا."
+    },
+    {
+      "start": 8.1,
+      "end": 10.4,
+      "de": "Und die Spaghetti mit Lachs für Sie.",
+      "ar": "والسباجتي بالسلمون ليك."
+    },
+    {
+      "start": 10.4,
+      "end": 12.2,
+      "de": "Vielen Dank.",
+      "ar": "متشكر جدا."
+    },
+    {
+      "start": 12.2,
+      "end": 14.8,
+      "de": "Hm, das sieht ja lecker aus.",
+      "ar": "همم، شكله لذيذ."
+    },
+    {
+      "start": 14.8,
+      "end": 16.1,
+      "de": "Guten Appetit!",
+      "ar": "بالهنا والشفا!"
+    },
+    {
+      "start": 16.1,
+      "end": 18.0,
+      "de": "Ja, ich habe echt Hunger!",
+      "ar": "أيوه، أنا جعانة بجد!"
+    },
+    {
+      "start": 18.0,
+      "end": 19.1,
+      "de": "Guten Appetit.",
+      "ar": "بالهنا والشفا."
+    },
+    {
+      "start": 19.1,
+      "end": 20.1,
+      "de": "Ach, Moment.",
+      "ar": "آه، لحظة."
+    },
+    {
+      "start": 20.1,
+      "end": 28.2,
+      "de": "Warte mal kurz, noch nicht essen, ich mache noch ein Foto von deinem Schnitzel.",
+      "ar": "استني شوية، ما تاكليش لسه، هاصوّر الشنيتزل بتاعك."
+    },
+    {
+      "start": 28.2,
+      "end": 31.1,
+      "de": "Ach, jetzt leg doch das Handy weg.",
+      "ar": "يا شيخ سيب الموبايل بقى."
+    },
+    {
+      "start": 31.1,
+      "end": 33.2,
+      "de": "Ich habe Hunger und will jetzt essen.",
+      "ar": "أنا جعانة وعايزة آكل دلوقتي."
+    },
+    {
+      "start": 33.2,
+      "end": 36.3,
+      "de": "Nur ganz kurz, das sieht so lecker aus!",
+      "ar": "ثواني بس، شكله لذيذ أوي!"
+    },
+    {
+      "start": 36.3,
+      "end": 39.2,
+      "de": "So, können wir jetzt essen?",
+      "ar": "خلاص، نقدر ناكل بقى؟"
+    },
+    {
+      "start": 39.2,
+      "end": 43.3,
+      "de": "Ja, fang ruhig an, ich poste das nur noch schnell.",
+      "ar": "أيوه ابدئي عادي، هانزل ده بسرعة بس."
+    },
+    {
+      "start": 43.3,
+      "end": 46.2,
+      "de": "Oh Mann, Konsti, das nervt echt!",
+      "ar": "يا راجل يا كونستي، ده بيعصبني بجد!"
+    },
+    {
+      "start": 46.2,
+      "end": 50.3,
+      "de": "Willst du hier mit mir essen oder deinen Freunden Fotos schicken?",
+      "ar": "عايز تاكل معايا هنا ولا تبعت صور لأصحابك؟"
+    },
+    {
+      "start": 50.3,
+      "end": 53.3,
+      "de": "Glaubst du wirklich, dass die das interessant finden?",
+      "ar": "فاكر بجد إن ده هايهمهم؟"
+    },
+    {
+      "start": 53.3,
+      "end": 54.9,
+      "de": "Ach, jetzt sei doch nicht so!",
+      "ar": "يا ستي ما تبقيش كده!"
+    },
+    {
+      "start": 54.9,
+      "end": 56.6,
+      "de": "Ich bin doch schon fertig.",
+      "ar": "أنا خلصت خلاص."
+    },
+    {
+      "start": 56.6,
+      "end": 58.8,
+      "de": "Also, guten Appetit.",
+      "ar": "طيب، بالهنا والشفا."
+    },
+    {
+      "start": 58.8,
+      "end": 60.0,
+      "de": "N‘ Guten!",
+      "ar": "بالهنا!"
+    }
+  ]
+}

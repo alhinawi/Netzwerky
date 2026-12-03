@@ -1,0 +1,40 @@
+{
+  "track": "1-023",
+  "book": "a2-kb",
+  "page": 31,
+  "label": "Gut gesagt (1.23)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.7,
+      "de": "Gut gesagt: Beim Sprechen Zeit gewinnen.",
+      "ar": "قلتها صح: كسب وقت وانت بتتكلم."
+    },
+    {
+      "start": 4.7,
+      "end": 14.2,
+      "de": "Er macht lieber Fotos von Tieren als von – ähm …, wie sagt man gleich? – Landschaften.",
+      "ar": "هو بيفضّل يصور الحيوانات أكتر من – ممم …، إزاي بنقولها؟ – المناظر الطبيعية."
+    },
+    {
+      "start": 14.2,
+      "end": 21.6,
+      "de": "Für das Projekt haben sie – warte mal – eine, eine Umfrage gemacht.",
+      "ar": "عملوا للمشروع – استنى – است... استبيان."
+    },
+    {
+      "start": 24.6,
+      "end": 30.3,
+      "de": "Sie entwickeln gerade, ein, ein Dings, für das Smartphone.",
+      "ar": "بيطوروا دلوقتي، حاجة، حاجة كده للموبايل."
+    },
+    {
+      "start": 31.0,
+      "end": 31.9,
+      "de": "Wie heißt das?",
+      "ar": "اسمها إيه؟"
+    }
+  ]
+}

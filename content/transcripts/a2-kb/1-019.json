@@ -1,0 +1,100 @@
+{
+  "track": "1-019",
+  "book": "a2-kb",
+  "page": 30,
+  "label": "Aufgabe 4b (1.19-21)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.4,
+      "de": "1.",
+      "ar": "١."
+    },
+    {
+      "start": 0.4,
+      "end": 4.3,
+      "de": "Mhm, das sind aber viele Laptops hier.",
+      "ar": "ممم، فيه لابتوبات كتير أوي هنا."
+    },
+    {
+      "start": 4.3,
+      "end": 9.3,
+      "de": "Da weiß man ja gar nicht, was man nehmen soll.",
+      "ar": "الواحد مش عارف ياخد إيه."
+    },
+    {
+      "start": 9.3,
+      "end": 10.7,
+      "de": "Kauf doch ein Tablet.",
+      "ar": "اشتري تابلت أحسن."
+    },
+    {
+      "start": 10.7,
+      "end": 13.2,
+      "de": "Das ist viel leichter als ein Laptop.",
+      "ar": "ده أخف بكتير من اللابتوب."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "de": "Und praktischer ist es auch.",
+      "ar": "وكمان عملي أكتر."
+    },
+    {
+      "start": 15.2,
+      "end": 16.0,
+      "de": "Findest du?",
+      "ar": "شايفة كده؟"
+    },
+    {
+      "start": 16.0,
+      "end": 22.0,
+      "de": "Auf dem Laptop kann man aber besser schreiben und der Bildschirm ist größer.",
+      "ar": "بس على اللابتوب الكتابة أحسن والشاشة أكبر."
+    },
+    {
+      "start": 22.0,
+      "end": 24.8,
+      "de": "Aber ein Laptop kostet mehr als ein Tablet.",
+      "ar": "بس اللابتوب أغلى من التابلت."
+    },
+    {
+      "start": 24.8,
+      "end": 26.9,
+      "de": "Tablets sind billiger als Laptops.",
+      "ar": "التابلت أرخص من اللابتوب."
+    },
+    {
+      "start": 26.9,
+      "end": 27.8,
+      "de": "Das stimmt.",
+      "ar": "صح."
+    },
+    {
+      "start": 27.8,
+      "end": 31.1,
+      "de": "Aber ich arbeite lieber mit einem Laptop.",
+      "ar": "بس أنا بفضّل أشتغل على لابتوب."
+    },
+    {
+      "start": 31.1,
+      "end": 33.9,
+      "de": "Also, ich glaube, der hier ist gut.",
+      "ar": "أنا شايفة إن ده كويس."
+    },
+    {
+      "start": 33.9,
+      "end": 36.8,
+      "de": "Wo ist denn hier ein Verkäufer?",
+      "ar": "فين البايع هنا؟"
+    },
+    {
+      "start": 36.8,
+      "end": 40.0,
+      "de": "Ah, hallo, Entschuldigung, …?",
+      "ar": "آه، مرحبا، لو سمحت، …؟"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "track": "1-022",
+  "book": "a2-kb",
+  "page": 30,
+  "label": "Aufgabe 4c (1.22)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.5,
+      "de": "Kauf doch ein Tablet.",
+      "ar": "اشتري تابلت أحسن."
+    },
+    {
+      "start": 1.5,
+      "end": 4.1,
+      "de": "Das ist viel leichter als ein Laptop.",
+      "ar": "ده أخف بكتير من اللابتوب."
+    },
+    {
+      "start": 4.1,
+      "end": 6.0,
+      "de": "Und praktischer ist es auch.",
+      "ar": "وكمان عملي أكتر."
+    },
+    {
+      "start": 6.0,
+      "end": 6.9,
+      "de": "Findest du?",
+      "ar": "شايفة كده؟"
+    },
+    {
+      "start": 6.9,
+      "end": 13.0,
+      "de": "Auf dem Laptop kann man aber besser schreiben und der Bildschirm ist größer.",
+      "ar": "بس على اللابتوب الكتابة أحسن والشاشة أكبر."
+    },
+    {
+      "start": 13.0,
+      "end": 15.8,
+      "de": "Aber ein Laptop kostet mehr als ein Tablet.",
+      "ar": "بس اللابتوب أغلى من التابلت."
+    },
+    {
+      "start": 15.8,
+      "end": 18.1,
+      "de": "Tablets sind billiger als Laptops.",
+      "ar": "التابلت أرخص من اللابتوب."
+    },
+    {
+      "start": 18.1,
+      "end": 19.1,
+      "de": "Das stimmt.",
+      "ar": "صح."
+    },
+    {
+      "start": 19.1,
+      "end": 23.0,
+      "de": "Aber ich arbeite lieber mit einem Laptop.",
+      "ar": "بس أنا بفضّل أشتغل على لابتوب."
+    }
+  ]
+}
