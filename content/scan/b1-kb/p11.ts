@@ -12,7 +12,7 @@ export const p11: ScanPage = {
     { id: 'b2', x: 179, y: 141, w: 247, h: 31, text: 'Im Reisebüro', ar: 'في مكتب السفر' },
     { id: 'b3', x: 105, y: 188, w: 900, h: 26, text: '6 a Hören Sie Annas und Paulas Gespräch im Reisebüro und ergänzen Sie die Informationen.', ar: 'اسمعوا محادثة آنا وباولا في مكتب السفر وكمّلوا المعلومات.' },
     { id: 'b5', x: 330, y: 237, w: 160, h: 21, text: 'Ferienwohnung', ar: 'شقة عطلة' },
-    { id: 'b6', x: 338, y: 266, w: 120, h: 17, text: 'auf Rügen', ar: 'على جزيرة روجن' },
+    { id: 'b6', x: 338, y: 266, w: 120, h: 19, text: 'auf Rügen', ar: 'على جزيرة روجن' },
     { id: 'b7', x: 650, y: 237, w: 140, h: 21, text: 'Wellnesshotel', ar: 'فندق صحي' },
     { id: 'b8', x: 654, y: 266, w: 110, h: 17, text: 'in Berlin', ar: 'في برلين' },
     { id: 'b9', x: 976, y: 226, w: 90, h: 21, text: 'Schifffahrt', ar: 'جولة بالسفينة' },
