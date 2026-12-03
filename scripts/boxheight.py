@@ -132,7 +132,6 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '157', '24'): 'two-line body text with tight leading: descenders of line 1 touch ascenders of line 2, so the gate cluster spans both lines; each box covers its own line only (segmented per line by connected components).',
     ('b1-kb', '157', '25'): 'two-line body text with tight leading: descenders of line 1 touch ascenders of line 2, so the gate cluster spans both lines; each box covers its own line only (segmented per line by connected components).',
     ('b1-kb', '40', '26'): 'hand-lettered caption on the cartoon panel: the dark-ink cluster 1284-1373 is the drawing around it; the lettering runs y1300-1340, which is what the box covers.',
-    ('a1-kb', '7', '33'): 'grammar row of the chapter overview beside the town photo: the two-line overview row (1270-1362) merges with the next line and the photo edge in the gate cluster; box y1300-1334 covers its own Grammatik line, verified on crop.',
     ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 
@@ -144,7 +143,8 @@ def check(pg, book='b1-kb', image_aware=False):
         if (book, str(pg), bid) in KNOWN_EXCEPTIONS: continue
         # label chips (chapter numerals, exercise numbers, letter chips): the tap
         # box is fitted to the glyph core by design; edge checks own their coverage.
-        if w <= 40 and len(texts.get(bid, 'xx')) <= 2: continue
+        tx = texts.get(bid, 'xx')
+        if w <= 40 and (len(tx) <= 2 or (tx.isdigit() and len(tx) <= 3)): continue
         x1, x2 = int(x * S), min(int((x + w) * S), im.width)
         y1i, y2i = max(int(y * S), 0), min(int((y + h) * S), im.height - 1)
         # image-field mode (opt-in, --image-aware): on a box whose background is
