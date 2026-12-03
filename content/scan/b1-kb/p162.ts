@@ -32,7 +32,7 @@ export const p162: ScanPage = {
     { id: 'b22', x: 440, y: 413, w: 33, h: 21, text: 'Wir', ar: 'إحنا' },
     { id: 'b23', x: 509, y: 413, w: 125, h: 22, text: 'erklären sie', ar: 'بنشرحها' },
     { id: 'b24', x: 777, y: 415, w: 106, h: 21, text: 'den Gästen.', ar: 'للضيوف.' },
-    { id: 'b25', x: 208, y: 439, w: 104, h: 21, text: 'Die Helme?', ar: 'الخوذات؟' },
+    { id: 'b25', x: 208, y: 439, w: 104, h: 21, text: 'Die Helme?', ar: 'الخوذات' },
     { id: 'b26', x: 439, y: 440, w: 34, h: 21, text: 'Wir', ar: 'إحنا' },
     { id: 'b27', x: 510, y: 440, w: 56, h: 21, text: 'leihen', ar: 'بنسلّف' },
     { id: 'b28', x: 606, y: 445, w: 28, h: 17, text: 'sie', ar: 'هي' },
