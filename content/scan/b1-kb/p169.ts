@@ -86,7 +86,7 @@ export const p169: ScanPage = {
     { id: 'b76', x: 690, y: 814, w: 180, h: 18, text: 'zwischen die Stühle', ar: 'لبين الكراسي' },
     { id: 'b77', x: 474, y: 1163, w: 251, h: 21, text: 'Worüber ärgert sich Milan?', ar: 'ميلان متضايق من إيه؟' },
     { id: 'b78', x: 846, y: 1158, w: 163, h: 21, text: 'Über die Prüfung.', ar: 'من الامتحان.' },
-    { id: 'b79', x: 474, y: 1190, w: 227, h: 18, text: 'Worauf freut sich Milan?', ar: 'ميلان مستني إيه بفرحة؟' },
+    { id: 'b79', x: 474, y: 1190, w: 227, h: 18, text: 'Worauf freut sich Milan?', ar: 'ميلان مستني إيه بحماس؟' },
     { id: 'b80', x: 847, y: 1186, w: 153, h: 20, text: 'Auf den Ausflug.', ar: 'الرحلة.' },
     { id: 'b81', x: 475, y: 1230, w: 259, h: 22, text: 'Über wen ärgert sich Milan?', ar: 'ميلان متضايق من مين؟' },
     { id: 'b82', x: 847, y: 1226, w: 176, h: 19, text: 'Über einen Freund.', ar: 'من صاحب.' },

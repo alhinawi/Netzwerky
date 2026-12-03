@@ -110,7 +110,7 @@ export const p167: ScanPage = {
     { id: 'b100', x: 410, y: 502, w: 49, h: 15, text: 'Ihnen', ar: 'لحضرتك' },
     { id: 'b101', x: 237, y: 597, w: 24, h: 16, text: 'ich', ar: 'أنا' },
     { id: 'b102', x: 313, y: 597, w: 21, h: 16, text: 'du', ar: 'إنت' },
-    { id: 'b103', x: 390, y: 597, w: 80, h: 18, text: 'er/es/sie', ar: 'هو/هي (للشيء)' },
+    { id: 'b103', x: 390, y: 597, w: 80, h: 18, text: 'er/es/sie', ar: 'هو / (للشيء) / هي' },
     { id: 'b104', x: 485, y: 597, w: 29, h: 15, text: 'wir', ar: 'إحنا' },
     { id: 'b105', x: 562, y: 597, w: 23, h: 14, text: 'ihr', ar: 'إنتو' },
     { id: 'b106', x: 638, y: 597, w: 61, h: 17, text: 'sie/Sie', ar: 'هم / حضرتك' },

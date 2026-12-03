@@ -77,7 +77,7 @@ export const p170: ScanPage = {
     { id: 'b67', x: 688, y: 921, w: 345, h: 17, text: 'erscheinen, er erscheint, erschien, ist erschienen', ar: 'يظهر / يصدر' },
     { id: 'b68', x: 188, y: 940, w: 350, h: 18, text: 'aus|halten, er hält aus, hielt aus, hat ausgehalten', ar: 'يتحمّل' },
     { id: 'b69', x: 687, y: 943, w: 356, h: 17, text: 'erschießen, er erschießt, erschoss, hat erschossen', ar: 'يضرب بالنار' },
-    { id: 'b70', x: 188, y: 962, w: 345, h: 18, text: 'aus|sehen, er sieht aus, sah aus, hat ausgesehen', ar: 'شكله' },
+    { id: 'b70', x: 188, y: 962, w: 345, h: 18, text: 'aus|sehen, er sieht aus, sah aus, hat ausgesehen', ar: 'شكله بيبان' },
     { id: 'b71', x: 687, y: 965, w: 373, h: 17, text: 'erschließen, er erschließt, erschloss, hat erschlossen', ar: 'يستنتج' },
     { id: 'b72', x: 188, y: 984, w: 426, h: 19, text: 'aus|sprechen, er spricht aus, sprach aus, hat ausgesprochen', ar: 'ينطق' },
     { id: 'b73', x: 687, y: 987, w: 220, h: 16, text: 'essen, er isst, aß, hat gegessen', ar: 'ياكل' },
