@@ -11,6 +11,7 @@ import { pronounceUrl } from '@/lib/pronounce'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { trackIdOf, transcriptFor } from '@/content/transcripts'
+import { CHECK_POS } from '@/lib/checkpos'
 
 type LibBook = {
   id: string
@@ -1036,17 +1037,19 @@ export default function ScanReader({
             const sc = scores[g.key]
             const done = sc && sc.answered > 0
             const good = done && sc.ok === sc.answered
-            // check button always in the right margin (pre-#215 position);
-            // word boxes are never shrunk; accepted overlaps: button over the
-            // last letters of a box (a1-kb p118 g3b, p130 g8b, p131 g10a)
-            const bx = W - 72
+            // round check button, placed by scripts/place-checks.py on a spot that covers no
+            // word, audio button, field or printed ink; fallback: right margin at the group top
+            const D = W * 0.0516
+            const pos = CHECK_POS[`${page.book}/${page.printed}/${g.key}`]
+            const bx = pos ? pos[0] : W - D * 1.1
+            const by = pos ? pos[1] : g.y - 6
             return (
               <button
                 key={'chk-' + g.key}
                 onClick={(e) => { e.stopPropagation(); checkGroup(g.key, g.fields, g.matchings) }}
                 aria-label={t('checkTask', { k: g.key })}
                 className={`absolute z-20 grid place-items-center rounded-full border-2 ${done ? (good ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-nw bg-nw text-white') : 'border-nw bg-white/95 text-nw'}`}
-                style={{ left: pct(bx, W), top: pct(g.y - 6, H), width: pct(64, W), height: pct(64, W) }}
+                style={{ left: pct(bx, W), top: pct(by, H), width: pct(D, W), aspectRatio: '1 / 1' }}
               >
                 <svg viewBox="0 0 24 24" className="h-[64%] w-[64%]" fill="none" stroke="currentColor" strokeWidth="3.4"><path d="M4.5 12.5l5 5 10-11" strokeLinecap="round" strokeLinejoin="round" /></svg>
               </button>
