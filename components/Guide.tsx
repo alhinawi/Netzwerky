@@ -10,10 +10,7 @@ export default function Guide() {
   const [book, setBook] = useState('/')
   useEffect(() => {
     try { const v = localStorage.getItem(LANG_KEY); if (isLang(v)) setLang(v) } catch {}
-    try {
-      const r = document.referrer ? new URL(document.referrer) : null
-      if (r && r.origin === location.origin && r.pathname.startsWith('/read/')) setBook(r.pathname)
-    } catch {}
+    try { const v = localStorage.getItem('nw-last'); if (v && /^\/read\/[a-z0-9-]+\/\d+\/$/.test(v)) setBook(v) } catch {}
   }, [])
   const g = GUIDE[lang]
   const ar = lang === 'ar'
