@@ -62,6 +62,8 @@ export const p54: ScanPage = {
     { id: 'w52', x: 950, y: 1620, w: 143, h: 23, text: 'die Mülltonne', ar: 'صندوق الزبالة' },
     { id: 'w53', x: 720, y: 1622, w: 266, h: 24, text: 'der Beamte / die Beamtin', ar: 'الموظف / الموظفة الحكومية' },
     { id: 'w54', x: 322, y: 1625, w: 362, h: 59, text: 'Die Müllabfuhr macht sauber und …', ar: 'جامعي الزبالة بينضّفوا و …' },
+    { id: 'A', x: 479, y: 1142, w: 28, h: 29, text: 'A', ar: 'أ' },
+    { id: 'B', x: 583, y: 1145, w: 28, h: 29, text: 'B', ar: 'ب' },
   ],
   audio: [
   ],
