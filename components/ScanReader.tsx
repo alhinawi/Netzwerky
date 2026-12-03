@@ -66,6 +66,9 @@ export default function ScanReader({
     return null
   })
   const [shake, setShake] = useState(false)
+  // the entrance fade runs once per page: re-adding the class after a shake restarts it
+  // and the page flashes white, so the class is dropped once the fade has played
+  const [entered, setEntered] = useState(false)
   const [playing, setPlaying] = useState<string | null>(null)
   const [progress, setProgress] = useState(0)
   const [duration, setDuration] = useState(0)
@@ -466,6 +469,9 @@ export default function ScanReader({
     setAp(st.autoplay)
   }, [])
 
+  // a new page gets its entrance fade again
+  useEffect(() => { setEntered(false) }, [page.book, page.printed])
+
   // Clear the turn class once the animation has played.
   useEffect(() => {
     if (flip === 'none') return
@@ -794,7 +800,8 @@ export default function ScanReader({
       <div className="overflow-x-auto bg-[#f0eeec] paper" style={{ touchAction: 'pan-x pan-y' }} ref={wrap}>
         <div
           ref={sheetRef}
-          className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : ''} ${flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : 'fade-in'}`}
+          className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : ''} ${flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : entered ? '' : 'fade-in'}`}
+          onAnimationEnd={(e) => { if (e.animationName === 'fade') setEntered(true) }}
           style={{ width: `${zoom * 100}%`, aspectRatio: `${W} / ${H}` }}
           onClick={() => setActiveWord(null)}
           onTouchStart={(e) => { const t = e.touches[0]; touch.current = { x: t.clientX, y: t.clientY } }}
