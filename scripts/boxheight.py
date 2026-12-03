@@ -144,7 +144,19 @@ KNOWN_EXCEPTIONS = {
     ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 
+# Exceptions that apply to --image-aware measurement only (the default model passes these boxes).
+IMAGE_AWARE_EXCEPTIONS = {
+    ('b1-kb', '116', '1'): 'two tight white lines on one teal band (ink rows y6-32 and y34-58, slanted): bright-pixel rows merge into one cluster 0-58 so line 1 reads 23px of bottom overhang. Box y1-38 covers line 1; verified on a crop. Dead check: without this entry --image-aware reports FAIL; the default model passes the box.',
+    ('b1-kb', '116', '2'): 'two tight white lines on one teal band (ink rows y6-32 and y34-58, slanted): bright-pixel rows merge into one cluster 0-58 so line 2 reads 26px of top overhang. Box y31-61 covers line 2; verified on a crop. Dead check: without this entry --image-aware reports FAIL; the default model passes the box.',
+}
+
+# Pages measured with the image-aware model even in a default run, so a plain run is reproducible:
+# coloured bars and photos make the default model read the band as ink. Each page was checked on
+# crops; boxes stay glyph-fitted.
+IMAGE_AWARE_PAGES = {('a1-kb', n) for n in (1, 3, 4, 5, 6, 7, 175)}
+
 def check(pg, book='b1-kb', image_aware=False):
+    image_aware = image_aware or (book, pg) in IMAGE_AWARE_PAGES
     im = Image.open(f'public/pages/{book}/{pg:03d}-900.webp').convert('L')
     fails, skipped = [], 0
     # y scale: the webp keeps the scan's real aspect ratio while the page .ts frame is
@@ -154,6 +166,7 @@ def check(pg, book='b1-kb', image_aware=False):
     texts = {m.group(1): m.group(2) for m in re.finditer(r"\{ id: 'b(\d+)'[^}]*text: '((?:[^'\\]|\\.)*)'", open(f'content/scan/{book}/p{pg}.ts').read())}
     for bid, x, y, w, h in boxes(f'content/scan/{book}/p{pg}.ts'):
         if (book, str(pg), bid) in KNOWN_EXCEPTIONS: continue
+        if image_aware and (book, str(pg), bid) in IMAGE_AWARE_EXCEPTIONS: continue
         # label chips (chapter numerals, exercise numbers, letter chips): the tap
         # box is fitted to the glyph core by design; edge checks own their coverage.
         if w <= 40 and len(texts.get(bid, 'xx')) <= 2: continue
