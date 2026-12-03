@@ -8,12 +8,12 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 4.1,
+      "end": 4.09,
       "de": "Gespräch 2.",
       "ar": "المحادثة ٢."
     },
     {
-      "start": 4.0,
+      "start": 4.44,
       "end": 7.7,
       "de": "Firma IT Perfekt, mein Name ist Christina Mönch.",
       "ar": "شركة «IT Perfekt»، اسمي كريستينا مونش."
@@ -110,12 +110,12 @@
     },
     {
       "start": 64.4,
-      "end": 73.3,
+      "end": 72.4,
       "de": "Ich wiederhole noch mal die Nummer: 0162 – 901 301 492.",
       "ar": "هعيد الرقم تاني: ٠١٦٢ – ٩٠١ ٣٠١ ٤٩٢."
     },
     {
-      "start": 72.6,
+      "start": 72.75,
       "end": 73.7,
       "de": "Ja, genau.",
       "ar": "أيوه، بالظبط."

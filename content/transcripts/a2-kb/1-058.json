@@ -20,12 +20,12 @@
     },
     {
       "start": 9.7,
-      "end": 11.1,
+      "end": 10.97,
       "de": "Was kann ich für Sie tun?",
       "ar": "أقدر أساعدك إزاي؟"
     },
     {
-      "start": 10.2,
+      "start": 11.72,
       "end": 13.6,
       "de": "Äh ja, hallo, kann ich Herrn Weis sprechen?",
       "ar": "آه أيوه، مرحبا، ينفع أتكلم مع السيد فايس؟"
@@ -38,12 +38,12 @@
     },
     {
       "start": 16.6,
-      "end": 18.4,
+      "end": 18.76,
       "de": "Lindner, Lars Lindner.",
       "ar": "ليندنر، لارس ليندنر."
     },
     {
-      "start": 17.6,
+      "start": 19.12,
       "end": 19.7,
       "de": "Einen Moment, bitte.",
       "ar": "لحظة من فضلك."
@@ -122,12 +122,12 @@
     },
     {
       "start": 61.8,
-      "end": 63.4,
+      "end": 63.31,
       "de": "Haben Sie etwas zu schreiben?",
       "ar": "معاك حاجة تكتب عليها؟"
     },
     {
-      "start": 62.9,
+      "start": 64.31,
       "end": 67.1,
       "de": "Äh, Moment, gleich.",
       "ar": "آه، لحظة، حالا."
