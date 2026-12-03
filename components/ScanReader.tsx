@@ -244,6 +244,7 @@ export default function ScanReader({
     const nxt = queue.current.shift()
     if (nxt && audio.current) {
       setPlaying(nxt)
+      setTrTrack(nxt) // a spot can list several clips: the panel follows the clip that is playing
       const el = audio.current
       void seekableSrc(audioUrl(nxt, audioBase)).then((src) => {
         if (audio.current !== el) return
@@ -542,7 +543,7 @@ export default function ScanReader({
   // a track that is not on this page is ignored, so the panel can never show another page's script
   const pageTracks = audioSpots.flatMap((a) => a.src)
   const transcript = (trTrack && pageTracks.includes(trTrack) ? transcriptFor(page.book, trTrack) : null)
-    ?? audioSpots.map((a) => transcriptFor(page.book, a.src[0])).find(Boolean)
+    ?? pageTracks.map((src) => transcriptFor(page.book, src)).find(Boolean)
     ?? null
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
