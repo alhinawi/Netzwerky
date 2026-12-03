@@ -1,0 +1,34 @@
+{
+  "track": "1-057",
+  "book": "a2-kb",
+  "page": 69,
+  "label": "Aufgabe 10b (1.57)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "de": "1 Der Mann von Marlies hilft im Geschäft mit.",
+      "ar": "١ جوز مارليس بيساعد في المحل."
+    },
+    {
+      "start": 12.2,
+      "end": 16.9,
+      "de": "2 Manchmal fährt Marlies mit dem Auto nach Memmingen.",
+      "ar": "٢ ساعات مارليس بتسافر بالعربية لمّينجن."
+    },
+    {
+      "start": 23.3,
+      "end": 28.6,
+      "de": "3 Mit seinem neuen Lastwagen fährt Markus in andere Länder.",
+      "ar": "٣ ماركوس بيسافر بلاد تانية بعربية النقل الجديدة بتاعته."
+    },
+    {
+      "start": 36.2,
+      "end": 42.2,
+      "de": "4 Seinen schönen Lastwagen möchte er nicht mehr gegen den alten Job tauschen.",
+      "ar": "٤ مش عايز يبدل عربية النقل الحلوة بتاعته بالشغلانة القديمة."
+    }
+  ]
+}
