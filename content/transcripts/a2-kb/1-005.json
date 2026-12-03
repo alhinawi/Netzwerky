@@ -1,40 +1,40 @@
 {
- "track": "1-005",
- "book": "a2-kb",
- "page": 12,
- "label": "Aufgabe 6b (1.5)",
- "status": "draft-unreviewed",
- "timing": "approximate",
- "segments": [
-  {
-   "start": 0.0,
-   "end": 6.1,
-   "de": "Gut gesagt! Kurzformen in Nachrichten",
-   "ar": "قلتها صح! الصيغ المختصرة في الرسائل"
-  },
-  {
-   "start": 6.1,
-   "end": 10.6,
-   "de": "Das mache ich. – Mache ich.",
-   "ar": "هعمل كده. – هعملها."
-  },
-  {
-   "start": 10.6,
-   "end": 15.8,
-   "de": "Ich komme gern. – Komme gern.",
-   "ar": "هاجي بكل سرور. – هاجي بسرور."
-  },
-  {
-   "start": 15.8,
-   "end": 27.5,
-   "de": "Ich habe dich lange nicht gesehen. – Lange nicht gesehen.",
-   "ar": "ما شفتكش من زمان. – من زمان ما شفناش بعض."
-  },
-  {
-   "start": 27.5,
-   "end": 33.2,
-   "de": "Es ist alles da. – Alles da.",
-   "ar": "كل حاجة موجودة. – كله موجود."
-  }
- ]
+  "track": "1-005",
+  "book": "a2-kb",
+  "page": 12,
+  "label": "Aufgabe 6b (1.5)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "de": "Gut gesagt: Kurzformen in Nachrichten",
+      "ar": "قلتها صح! الصيغ المختصرة في الرسائل"
+    },
+    {
+      "start": 6.1,
+      "end": 10.6,
+      "de": "Das mache ich. Mach ich.",
+      "ar": "هعمل كده. – هعملها."
+    },
+    {
+      "start": 10.6,
+      "end": 15.8,
+      "de": "Ich komme gern. – Komme gern.",
+      "ar": "هاجي بكل سرور. – هاجي بسرور."
+    },
+    {
+      "start": 15.8,
+      "end": 27.5,
+      "de": "Ich habe dich lang nicht gesehen. Lang nicht gesehen.",
+      "ar": "ما شفتكش من زمان. – من زمان ما شفتك."
+    },
+    {
+      "start": 27.5,
+      "end": 33.2,
+      "de": "Es ist alles da. – Alles da.",
+      "ar": "كل حاجة موجودة. – كله موجود."
+    }
+  ]
 }
