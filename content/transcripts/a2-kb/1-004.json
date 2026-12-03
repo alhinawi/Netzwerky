@@ -1,0 +1,82 @@
+{
+  "track": "1-004",
+  "book": "a2-kb",
+  "page": 11,
+  "label": "Aufgabe 5b (1.4)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.9,
+      "de": "Ch wie ich:",
+      "ar": "ch زي ich"
+    },
+    {
+      "start": 2.9,
+      "end": 5.7,
+      "de": "durch",
+      "ar": "من خلال"
+    },
+    {
+      "start": 5.7,
+      "end": 8.7,
+      "de": "sprechen",
+      "ar": "يتكلم"
+    },
+    {
+      "start": 8.7,
+      "end": 11.5,
+      "de": "manchmal",
+      "ar": "ساعات"
+    },
+    {
+      "start": 11.5,
+      "end": 14.6,
+      "de": "vielleicht",
+      "ar": "يمكن"
+    },
+    {
+      "start": 14.6,
+      "end": 18.6,
+      "de": "Bücher",
+      "ar": "كتب"
+    },
+    {
+      "start": 18.6,
+      "end": 22.4,
+      "de": "Ch wie acht:",
+      "ar": "ch زي acht"
+    },
+    {
+      "start": 22.4,
+      "end": 24.9,
+      "de": "Wochenende",
+      "ar": "أجازة آخر الأسبوع"
+    },
+    {
+      "start": 24.9,
+      "end": 27.5,
+      "de": "Sprache",
+      "ar": "لغة"
+    },
+    {
+      "start": 27.5,
+      "end": 29.8,
+      "de": "Hochzeit",
+      "ar": "فرح / زفاف"
+    },
+    {
+      "start": 29.8,
+      "end": 33.0,
+      "de": "Buch",
+      "ar": "كتاب"
+    },
+    {
+      "start": 33.0,
+      "end": 36.3,
+      "de": "kochen",
+      "ar": "يطبخ"
+    }
+  ]
+}
