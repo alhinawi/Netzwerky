@@ -44,6 +44,10 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '137', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 21-39, box 15-45).',
     ('b1-kb', '137', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 48-62, box 45-67).',
     ('b1-kb', '137', '3'): 'white chapter numeral on blue tab: verified with bright-pixel detection (band 131-226, box 128-230).',
+    ('b1-kb', '1', '1'): 'white title on the blue cover band: verified with bright-pixel detection (band y476-558 x345-988, box y473-561 x342-991).',
+    ('b1-kb', '1', '2'): 'white level mark on the blue cover band: verified with bright-pixel detection (band y658-713 x352-421, box y655-716 x349-424).',
+    ('b1-kb', '1', '3'): 'white-on-blue cover line: verified with bright-pixel detection (band y661-680 x498-610, box y658-683 x495-613).',
+    ('b1-kb', '1', '4'): 'white-on-blue cover line: verified with bright-pixel detection (band y696-712 x498-741, box y693-715 x495-744).',
 }
 
 def check(pg, book='b1-kb'):
