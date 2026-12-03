@@ -49,7 +49,7 @@ export const p173: ScanPage = {
     { id: 'b39', x: 292, y: 433, w: 47, h: 13, text: 'zu + D.', ar: 'zu + D. (الجر)' },
     { id: 'b40', x: 431, y: 422, w: 329, h: 19, text: 'Die Diskussion kam leider zu keinem Ergebnis.', ar: 'للأسف النقاش ماوصلش لنتيجة.' },
     { id: 'b41', x: 115, y: 457, w: 132, h: 15, text: 'sich konzentrieren', ar: 'يركّز' },
-    { id: 'b42', x: 293, y: 455, w: 52, h: 13, text: 'auf + A..', ar: 'auf + A. (النصب).' },
+    { id: 'b42', x: 293, y: 455, w: 52, h: 13, text: 'auf + A.', ar: 'auf + A. (النصب)' },
     { id: 'b43', x: 431, y: 444, w: 419, h: 19, text: 'Konzentrieren Sie sich auf wichtige Informationen im Text.', ar: 'ركّز على المعلومات المهمة في النص.' },
     { id: 'b44', x: 115, y: 480, w: 101, h: 15, text: 'sich kümmern', ar: 'يهتم بـ / يرعى' },
     { id: 'b45', x: 293, y: 476, w: 52, h: 13, text: 'um + A.', ar: 'um + A. (النصب)' },
