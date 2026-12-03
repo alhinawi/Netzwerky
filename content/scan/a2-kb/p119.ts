@@ -18,7 +18,7 @@ export const p119: ScanPage = {
     { id: 's3', x: 172, y: 326, w: 947, h: 16, text: 'Jeder kann etwas zum Essen oder Trinken mitbringen: Salat, Torte, Wasser, Bier, Wein ...', ar: 'كل واحد يقدر يجيب حاجة للأكل أو الشرب: سلطة، تورتة، مية، بيرة، نبيذ ...' },
     { id: 's4', x: 172, y: 361, w: 932, h: 17, text: 'Wer hilft aufräumen? Der Hof ist noch schmutzig. Bitte melden bei Schmidt (3. Stock).', ar: 'مين يساعد في التنضيف؟ الحوش لسه وسخ. من فضلكم كلموا شميدت (الدور التالت).' },
     { id: 'n5b', x: 118, y: 423, w: 32, h: 28, text: 'b', ar: 'ب' },
-    { id: 'b1', x: 160, y: 418, w: 654, h: 29, text: 'Sehen Sie das Bild an. Was ist wo im Hof? Sprechen Sie zu zweit.', ar: 'بصّوا على الصورة. إيه فين في الحوش؟ اتكلموا اتنين اتنين.' },
+    { id: 'b1', x: 160, y: 431, w: 654, h: 16, text: 'Sehen Sie das Bild an. Was ist wo im Hof? Sprechen Sie zu zweit.', ar: 'بصّوا على الصورة. إيه فين في الحوش؟ اتكلموا اتنين اتنين.' },
     { id: 'wa', x: 162, y: 467, w: 54, h: 13, text: 'Was?', ar: 'إيه؟' },
     { id: 'w10', x: 250, y: 465, w: 106, h: 14, text: 'das Kissen', ar: 'المخدة' },
     { id: 'w11', x: 386, y: 465, w: 81, h: 14, text: 'der Ball', ar: 'الكورة' },

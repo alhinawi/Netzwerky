@@ -43,7 +43,7 @@ export const p116: ScanPage = {
     { id: 'e1', x: 523, y: 1387, w: 336, h: 32, text: 'Mir gefällt der Bauernhof, weil ...', ar: 'عاجبني المزرعة لأن ...' },
     { id: 'n1b', x: 178, y: 1454, w: 20, h: 28, text: 'b', ar: 'ب' },
     { id: 'ic', x: 93, y: 1453, w: 26, h: 28, text: '📄', ar: 'نص' },
-    { id: 'b1', x: 222, y: 1457, w: 717, h: 39, text: 'Lesen Sie die Texte. Was ist besonders an den verschiedenen Wohnorten?', ar: 'اقروا النصوص. إيه المميز في أماكن السكن المختلفة؟' },
+    { id: 'b1', x: 222, y: 1458, w: 717, h: 38, text: 'Lesen Sie die Texte. Was ist besonders an den verschiedenen Wohnorten?', ar: 'اقروا النصوص. إيه المميز في أماكن السكن المختلفة؟' },
     { id: 'e2', x: 543, y: 1521, w: 291, h: 28, text: 'Die Insel ist sehr klein und ...', ar: 'الجزيرة صغيرة أوي و ...' },
   ],
   audio: [

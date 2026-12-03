@@ -14,7 +14,7 @@ export const p118: ScanPage = {
     { id: 'n3a', x: 138, y: 206, w: 48, h: 28, text: '3 a', ar: '٣ أ' },
     { id: 'a1', x: 208, y: 189, w: 1042, h: 39, text: 'Wie gut kennen Sie Ihre Nachbarn? In welchen Situationen haben Sie Kontakt mit ihnen? Erzählen Sie.', ar: 'تعرف جيرانك أد إيه؟ في مواقف إيه بتتواصل معاهم؟ احكوا.' },
     { id: 'n3b', x: 164, y: 284, w: 21, h: 28, text: 'b', ar: 'ب' },
-    { id: 'b1', x: 212, y: 266, w: 732, h: 40, text: 'Hören Sie die Gespräche. Welches Gespräch passt zu welcher Situation?', ar: 'اسمعوا المحادثات. أنهي محادثة بتناسب أنهي موقف؟' },
+    { id: 'b1', x: 212, y: 272, w: 732, h: 34, text: 'Hören Sie die Gespräche. Welches Gespräch passt zu welcher Situation?', ar: 'اسمعوا المحادثات. أنهي محادثة بتناسب أنهي موقف؟' },
     { id: 'au', x: 78, y: 278, w: 30, h: 28, text: '🔊', ar: 'صوت' },
     { id: 'LA', x: 218, y: 516, w: 22, h: 28, text: 'A', ar: 'أ' },
     { id: 'LB', x: 732, y: 511, w: 20, h: 28, text: 'B', ar: 'ب' },
