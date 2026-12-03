@@ -9,6 +9,7 @@ import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, set
 import { pronounceUrl } from '@/lib/pronounce'
 import { stripLabel, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
+import { transcriptFor } from '@/content/transcripts'
 
 type LibBook = {
   id: string
@@ -78,6 +79,9 @@ export default function ScanReader({
   const [showWords, setShowWords] = useState(true)
   const [paused, setPaused] = useState(false)
   const [audioLabel, setAudioLabel] = useState<string | null>(null)
+  // listening transcript: follows the track that was last played, collapsed by default
+  const [trOpen, setTrOpen] = useState(false)
+  const [trTrack, setTrTrack] = useState<string | null>(null)
   const [sheetW, setSheetW] = useState(0)
   const [navOpen, setNavOpen] = useState(false)
   const [pagesOpen, setPagesOpen] = useState(false)
@@ -206,6 +210,15 @@ export default function ScanReader({
 
   const save = (id: string, v: string) => setAnswers((a) => ({ ...a, [id]: v }))
 
+  useEffect(() => {
+    try { setTrOpen(localStorage.getItem('nw-transcript') === '1') } catch {}
+  }, [])
+  const toggleTr = () => setTrOpen((v) => {
+    const next = !v
+    try { localStorage.setItem('nw-transcript', next ? '1' : '0') } catch {}
+    return next
+  })
+
   const play = (src: string[], label?: string) => {
     queue.current = [...src]
     const first = queue.current.shift()
@@ -213,6 +226,7 @@ export default function ScanReader({
     setAudioLabel(label ?? null)
     setPaused(false)
     setPlaying(first)
+    setTrTrack(first)
     requestAnimationFrame(() => {
       const el = audio.current
       if (!el) return
@@ -521,6 +535,14 @@ export default function ScanReader({
   const audioBase = `/audio/${level.toLowerCase()}/kb`
   // spots whose track file is not deployed yet stay in the data but render no button
   const audioSpots = page.audio.filter((a) => !a.disabled)
+
+  // transcript for the track that was last played, else the page's first track with data
+  const transcript = transcriptFor(page.book, trTrack)
+    ?? audioSpots.map((a) => transcriptFor(page.book, a.src[0])).find(Boolean)
+    ?? null
+  // the segment being heard: segments carry start/end in seconds
+  const trNow = duration > 0 ? progress * duration : 0
+  const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
 
   /** one check button per exercise, positioned at that exercise's first field */
   const exerciseGroups = useMemo(() => {
@@ -1151,6 +1173,29 @@ export default function ScanReader({
       <audio ref={pron} preload="none" onEnded={() => setSpoken(null)} onError={() => { if (pendingText.current) speakFallback(pendingText.current) }} className="hidden" />
 
       <div ref={barRef} className="fixed inset-x-0 bottom-0 z-30 border-t border-neutral-200 bg-white">
+        {transcript && trOpen && (
+          <div className="max-h-[42vh] overflow-y-auto border-b border-neutral-200 bg-[#faf9f7]">
+            <div className="mx-auto max-w-[1180px] px-3 py-2">
+              <div className="mb-1.5 flex items-center justify-between gap-2">
+                <span className="text-[12px] font-semibold text-neutral-700">
+                  Transkript <span className="ar text-[12px] font-normal text-neutral-500">النص</span>
+                </span>
+                <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>
+                <button onClick={toggleTr} aria-label="Transkript schließen" className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-neutral-400 hover:bg-neutral-200">
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2"><path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /></svg>
+                </button>
+              </div>
+              <ol className="space-y-2">
+                {transcript.segments.map((g, i) => (
+                  <li key={`${g.start}-${i}`} className={`rounded px-1.5 py-1 ${i === trActive ? 'bg-nw-soft' : ''}`}>
+                    <p className={`text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</p>
+                    <p className="ar mt-0.5 text-[15px] leading-snug text-neutral-600">{g.ar}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        )}
         {msg && (
           <div className={`flex items-center justify-center gap-1.5 border-b px-3 py-1.5 text-[12px] font-semibold ${msg.ok ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-nw/20 bg-nw-soft text-nw-dark'}`}>
             {msg.ok ? (
@@ -1164,7 +1209,19 @@ export default function ScanReader({
         )}
         <div className={`mx-auto max-w-[1180px] px-3 pt-2 ${audioSpots.length ? '' : 'hidden'}`}>
           <div className="flex items-center justify-between text-[12px] text-neutral-600">
-            <span className="truncate">{audioLabel ?? audioSpots[0]?.label ?? 'CD1 · Track —'}</span>
+            <span className="flex min-w-0 items-center gap-1.5">
+              <span className="truncate">{audioLabel ?? audioSpots[0]?.label ?? 'CD1 · Track —'}</span>
+              {transcript && (
+                <button
+                  onClick={toggleTr}
+                  aria-pressed={trOpen}
+                  aria-label="Transkript anzeigen"
+                  className={`shrink-0 rounded border px-1.5 py-0.5 text-[11px] font-semibold ${trOpen ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
+                >
+                  Transkript
+                </button>
+              )}
+            </span>
             <span className="shrink-0 tabular-nums text-neutral-400">
               {fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : '0:00'}
             </span>
