@@ -1134,7 +1134,8 @@ export default function ScanReader({
                 aria-label={f.label || f.id}
                 autoComplete="off"
                 spellCheck={false}
-                className={`absolute z-10 rounded-sm bg-white/85 px-1 text-center text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
+                dir="ltr"
+                className={`absolute z-10 rounded-sm bg-white/85 px-1 text-left text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
                   status === undefined
                     ? 'border-b-2 border-dashed border-nw/60 focus:border-nw focus:bg-white'
                     : status
