@@ -1348,17 +1348,17 @@ export default function ScanReader({
               <div className="mb-1.5 flex items-center justify-between gap-2">
                 <span className="flex items-center gap-1">
                   <span className="text-[12px] font-semibold text-neutral-700">
-                    Transkript <span className="ar text-[12px] font-normal text-neutral-500">النص</span>
+                    Transkript
                   </span>
                   <button
                     type="button"
                     onClick={toggleTrAr}
                     aria-pressed={trAr}
-                    aria-label="Übersetzung anzeigen"
+                    aria-label="Übersetzung"
                     className="-my-2 grid min-h-11 min-w-11 place-items-center"
                   >
                     {/* 44px hit box; on = filled, off = outlined with a struck-through label */}
-                    <span className={`ar rounded-md px-2 py-0.5 text-[12px] leading-5 ${trAr ? 'bg-nw text-white' : 'border border-neutral-300 text-neutral-400 line-through'}`}>ترجمة</span>
+                    <span className={`rounded-md px-2 py-0.5 text-[12px] leading-5 ${trAr ? 'bg-nw text-white' : 'border border-neutral-300 text-neutral-400 line-through'}`}>Übersetzung</span>
                   </button>
                 </span>
                 <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>
