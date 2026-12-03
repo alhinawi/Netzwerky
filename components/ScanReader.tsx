@@ -274,7 +274,7 @@ export default function ScanReader({
       e.preventDefault()
       const next = Math.min(4, Math.max(1, Math.round(start.z * (dist(e.touches) / start.d) * 100) / 100))
       if (next === zoomRef.current) return
-      const sheet = el.firstElementChild as HTMLElement | null
+      const sheet = sheetRef.current
       const r = sheet?.getBoundingClientRect()
       const cx = (e.touches[0].clientX + e.touches[1].clientX) / 2
       const cy = (e.touches[0].clientY + e.touches[1].clientY) / 2
@@ -298,7 +298,7 @@ export default function ScanReader({
   useLayoutEffect(() => {
     const f = pinchFocus.current
     const el = wrap.current
-    const sheet = el?.firstElementChild as HTMLElement | null
+    const sheet = sheetRef.current
     if (!f || !el || !sheet) return
     const r = sheet.getBoundingClientRect()
     el.scrollLeft += r.left + f.fx * r.width - f.cx
@@ -1033,17 +1033,30 @@ export default function ScanReader({
   const playSpots = useMemo(() => {
     const sc = pageCssW > 0 ? pageCssW / W : 0
     const items = audioSpots.filter((a) => !a.pill).map((a) => ({ a, cy: a.y + a.h / 2 })).sort((p, q) => p.cy - q.cy)
+    // the circle keeps its CSS size while the page shrinks, so on narrow phones it reaches
+    // further into the page: halfPage is that reach in page px
+    const halfPage = sc > 0 ? PLAY_SIZE / 2 / sc : 0
+    const words = page.words ?? []
+    const clearAt = (cyPage: number) => !words.some((w) => w.x < halfPage
+      && w.y < cyPage + halfPage && w.y + w.h > cyPage - halfPage)
     let prev = -Infinity
     return items.map((it) => {
       let dy = 0
       if (sc) {
-        let css = it.cy * sc
-        if (css - prev < PLAY_TAP) { css = prev + PLAY_TAP; dy = css - it.cy * sc }
-        prev = css
+        const css = it.cy * sc
+        if (css - prev < PLAY_TAP) dy = prev + PLAY_TAP - css
+        // if the circle would cover a word (the printed "b" markers sit close to the edge),
+        // step it up or down to the nearest clear band instead of shrinking it
+        if (halfPage > 0 && !clearAt(it.cy + dy / sc)) {
+          for (const step of [6, -6, 12, -12, 18, -18, 24, -24, 30, -30, 36, -36, 42, -42]) {
+            if (clearAt(it.cy + (dy + step) / sc)) { dy += step; break }
+          }
+        }
+        prev = css + dy
       }
       return { a: it.a, dy }
     })
-  }, [audioSpots, pageCssW, W])
+  }, [audioSpots, pageCssW, W, page])
   // Text inputs get a 22px floor for tap-ability, but on dense stacked rows
   // (a1-kb/130 f-an*, p118 f2..f7b, p140 7c, a2-kb/13/16/108/117/128/133/134)
   // the pitch between blanks is only ~10-14 rendered px, so any floor taller
