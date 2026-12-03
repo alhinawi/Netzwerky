@@ -16,7 +16,7 @@ export const p12: ScanPage = {
     { id: 'b6', x: 233, y: 268, w: 340, h: 22, text: 'mit zwei Farben und vergleichen Sie.', ar: 'بلونين مختلفين وقارنوا.' },
     { id: 'b7', x: 259, y: 323, w: 727, h: 34, text: 'Die zwanzig schönsten Reiseziele in Deutschland', ar: 'أحلى عشرين مكان سفر في ألمانيا' },
     { id: 'b8', x: 258, y: 365, w: 833, h: 28, text: 'Wir alle kennen solche Listen. Die Städte Berlin, Hamburg und München liegen meistens vorn', ar: 'كلنا عارفين الليستات دي. مدن برلين وهامبورج وميونخ بتيجي في المقدمة' },
-    { id: 'b9', x: 258, y: 393, w: 829, h: 33, text: 'und dann kommen kleinere Orte, z. B. Rothenburg ob der Tauber. Was sind eure Erfahrungen?', ar: 'وبعدين بييجوا أماكن أصغر، زي روتنبورج أوب در تاوبر. إيه تجاربكم؟' },
+    { id: 'b9', x: 258, y: 392, w: 829, h: 27, text: 'und dann kommen kleinere Orte, z. B. Rothenburg ob der Tauber. Was sind eure Erfahrungen?', ar: 'وبعدين بييجوا أماكن أصغر، زي روتنبورج أوب در تاوبر. إيه تجاربكم؟' },
     { id: 'b10', x: 259, y: 420, w: 199, h: 22, text: 'Habt ihr andere Tipps?', ar: 'عندكم اقتراحات تانية؟' },
     { id: 'b11', x: 443, y: 469, w: 130, h: 24, text: 'Anton Richter', ar: 'Anton Richter' },
     { id: 'b12', x: 591, y: 469, w: 560, h: 24, text: 'Ich habe Rothenburg in diesem Jahr besucht. Da die kleine', ar: 'أنا زرت روتنبورج السنة دي. لأن المدينة' },

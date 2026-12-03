@@ -8,9 +8,9 @@ export const p18: ScanPage = {
   width: 1240,
   height: 1753,
   words: [
-    { id: 'b1', x: 110, y: 11, w: 980, h: 20, text: 'über Kaufverhalten und Dienstleistungen sprechen | Folgen ausdrücken | etwas reklamieren |', ar: 'نتكلم عن سلوك الشراء والخدمات | نعبّر عن النتايج | نشتكي من حاجة |' },
-    { id: 'b2', x: 110, y: 33, w: 980, h: 20, text: 'Informationen über neue Technik verstehen | Gründe und Gegendgründe ausdrücken | einen Kommentar schreiben |', ar: 'نفهم معلومات عن التكنولوجيا الجديدة | نعبّر عن أسباب وأسباب مضادة | نكتب تعليق |' },
-    { id: 'b3', x: 103, y: 135, w: 800, h: 80, text: 'Das ist ja praktisch!', ar: 'ده عملي والله!' },
+    { id: 'b1', x: 110, y: 12, w: 980, h: 27, text: 'über Kaufverhalten und Dienstleistungen sprechen | Folgen ausdrücken | etwas reklamieren |', ar: 'نتكلم عن سلوك الشراء والخدمات | نعبّر عن النتايج | نشتكي من حاجة |' },
+    { id: 'b2', x: 110, y: 40, w: 980, h: 27, text: 'Informationen über neue Technik verstehen | Gründe und Gegendgründe ausdrücken | einen Kommentar schreiben |', ar: 'نفهم معلومات عن التكنولوجيا الجديدة | نعبّر عن أسباب وأسباب مضادة | نكتب تعليق |' },
+    { id: 'b3', x: 103, y: 131, w: 800, h: 89, text: 'Das ist ja praktisch!', ar: 'ده عملي والله!' },
     { id: 'b4', x: 506, y: 265, w: 135, h: 20, text: 'Lastenfahrrad', ar: 'دراجة نقل' },
     { id: 'b5', x: 1088, y: 272, w: 131, h: 17, text: 'Steh-Sitz-Tisch', ar: 'ترابيزة وقوف-قعدة' },
     { id: 'b6', x: 601, y: 1027, w: 22, h: 22, text: 'A', ar: 'أ' },
