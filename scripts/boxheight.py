@@ -15,7 +15,8 @@ Method (per box, coord space 1241x1753, measured on the -900.webp scan):
    a box shorter than its own line (e.g. 11px box on a 20px line).
 Multi-cluster boxes (more than one line inside the box) are skipped:
 they are multi-line by design and owned by the foreign-band check.
-Usage: boxheight.py <first_page> <last_page>   (exit 1 on any FAIL)
+Usage: boxheight.py <first_page> <last_page> [book]   (exit 1 on any FAIL)
+       book defaults to b1-kb; pass a1-kb (etc.) for other books.
 """
 import re, sys
 from PIL import Image
@@ -43,6 +44,8 @@ KNOWN_EXCEPTIONS = {
     ('137', '1'): 'white-on-blue banner line: verified with bright-pixel detection (band 21-39, box 15-45).',
     ('137', '2'): 'white-on-blue banner line: verified with bright-pixel detection (band 48-62, box 45-67).',
     ('137', '3'): 'white chapter numeral on blue tab: verified with bright-pixel detection (band 131-226, box 128-230).',
+    ('26', '28'): 'a1-kb tight leading: the ink of list items 3 and 4 is 3 px apart, so the tool merges them into one cluster and reports a false overhang; the box is fitted to its own line (overlay verified) and cannot be enlarged to swallow the merged cluster without overlapping the next box.',
+    ('26', '29'): 'a1-kb tight leading: same merged cluster as b28 (items 3 and 4, 3 px apart); box fitted to its own line, overlay verified.',
 }
 
 def check(pg, book='b1-kb'):
@@ -103,8 +106,9 @@ def check(pg, book='b1-kb'):
 
 if __name__ == '__main__':
     bad = 0
+    book = sys.argv[3] if len(sys.argv) > 3 else 'b1-kb'
     for pg in range(int(sys.argv[1]), int(sys.argv[2]) + 1):
-        f, sk = check(pg)
+        f, sk = check(pg, book)
         if f:
             bad += len(f)
             print(f'p{pg}: HEIGHT FAIL {f}')
