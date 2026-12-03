@@ -17,6 +17,10 @@ Multi-cluster boxes (more than one line inside the box) are skipped:
 they are multi-line by design and owned by the foreign-band check.
 The page image path is built from the book and page number ({book}/{pg:03d}-900.webp);
 the page's own `image` field is not read.
+Limits: this gate checks VERTICAL coverage only. It does not read the text, so a box shifted by
+exactly one line pitch lands on the neighbouring line and passes; a box that straddles two ink
+clusters is skipped (see above). A box with no glyph pixels inside fails (empty paper). Crops
+remain the proof of a fit.
 Usage: boxheight.py [--image-aware] <first_page> <last_page> [book]   (exit 1 on any FAIL)
        book defaults to b1-kb; pass a1-kb (etc.) for other books.
 """
