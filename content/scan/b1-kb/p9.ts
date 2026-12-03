@@ -8,7 +8,7 @@ export const p9: ScanPage = {
   width: 1240,
   height: 1753,
   words: [
-    { id: 'b1', x: 45, y: 22, w: 280, h: 22, text: 'einen Blogeintrag verstehen', ar: 'نفهم تدوينة' },
+    { id: 'b1', x: 45, y: 28, w: 280, h: 22, text: 'einen Blogeintrag verstehen', ar: 'نفهم تدوينة' },
     { id: 'b2', x: 66, y: 727, w: 62, h: 32, text: 'D', ar: 'د' },
     { id: 'b3', x: 60, y: 770, w: 118, h: 24, text: 'in Salzburg', ar: 'في سالزبورج' },
     { id: 'b4', x: 514, y: 861, w: 64, h: 34, text: 'E', ar: 'هـ' },

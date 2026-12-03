@@ -75,7 +75,7 @@ export const p17: ScanPage = {
     { id: 'b65', x: 131, y: 1359, w: 202, h: 20, text: 'Widerspruch/Kontrast', ar: 'التناقض/الاستدراك' },
     { id: 'b66', x: 132, y: 1383, w: 371, h: 22, text: 'Melina hatte schöne Tage in Heringsdorf,', ar: 'ميلينا قضت أيام حلوة في هرينجسدورف،' },
     { id: 'b67', x: 598, y: 1379, w: 298, h: 19, text: 'obwohl das Wetter schlecht war.', ar: 'مع إن الجو كان وحش.' },
-    { id: 'b68', x: 131, y: 1401, w: 853, h: 30, text: 'Obwohl die Geschäfte und Restaurants teuer sind, kommen viele Touristen nach Rothenburg.', ar: 'مع إن المحلات والمطاعم غالية، بيجي سياح كتير لروتنبورج.' },
+    { id: 'b68', x: 131, y: 1403, w: 853, h: 28, text: 'Obwohl die Geschäfte und Restaurants teuer sind, kommen viele Touristen nach Rothenburg.', ar: 'مع إن المحلات والمطاعم غالية، بيجي سياح كتير لروتنبورج.' },
   ],
   audio: [],
   fields: [],
