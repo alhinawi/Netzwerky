@@ -41,7 +41,7 @@ export const p171: ScanPage = {
     { id: 'b31', x: 629, y: 521, w: 173, h: 17, text: 'tun, er tut, tat, hat getan', ar: 'يعمل' },
     { id: 'b32', x: 130, y: 547, w: 271, h: 18, text: 'kennen, er kennt, kannte, hat gekannt', ar: 'يعرف (حد)' },
     { id: 'b33', x: 629, y: 540, w: 408, h: 19, text: 'übernehmen, er übernimmt, übernahm, hat übernommen', ar: 'يتولّى' },
-    { id: 'b34', x: 130, y: 569, w: 275, h: 19, text: 'klingen, er klingt, klang, hat geklungen', ar: 'صوته' },
+    { id: 'b34', x: 130, y: 569, w: 275, h: 19, text: 'klingen, er klingt, klang, hat geklungen', ar: 'بيبان صوته' },
     { id: 'b35', x: 629, y: 561, w: 375, h: 20, text: 'übertreiben, er übertreibt, übertrieb, hat übertrieben', ar: 'يبالغ' },
     { id: 'b36', x: 130, y: 591, w: 286, h: 18, text: 'kommen, er kommt, kam, ist gekommen', ar: 'يجي' },
     { id: 'b37', x: 629, y: 584, w: 370, h: 19, text: 'überweisen, er überweist, überwies, hat überwiesen', ar: 'يحوّل (فلوس)' },
