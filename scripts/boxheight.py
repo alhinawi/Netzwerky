@@ -17,10 +17,14 @@ Multi-cluster boxes (more than one line inside the box) are skipped:
 they are multi-line by design and owned by the foreign-band check.
 The page image path is built from the book and page number ({book}/{pg:03d}-900.webp);
 the page's own `image` field is not read.
+Limits: this gate checks VERTICAL coverage only. It does not read the text, so a box shifted by
+exactly one line pitch lands on the neighbouring line and passes; a box that straddles two ink
+clusters is skipped (see above). A box with no glyph pixels inside fails (empty paper). Crops
+remain the proof of a fit.
 Usage: boxheight.py [--image-aware] <first_page> <last_page> [book]   (exit 1 on any FAIL)
        book defaults to b1-kb; pass a1-kb (etc.) for other books.
 """
-import re, sys
+import os, re, sys
 from PIL import Image
 S = 900 / 1241   # x scale: the reader stretches the 900 px webp over the 1241 px page frame
 PAPER = 215      # --image-aware: a box whose median luminance is below this is on a photo/colour field
@@ -41,6 +45,7 @@ def boxes(path):
 # its ink is the white glyph pixels (> BRIGHT), and rows that are almost all bright (paper
 # beside the band) are not counted. Other non-paper boxes keep the local-contrast model.
 BRIGHT_BG, BRIGHT = 150, 190
+EMPTY_DEV = 25   # a box whose pixels never deviate from its median by more than this holds no glyphs
 
 KNOWN_EXCEPTIONS = {
     ('b1-kb', '176', '1'): 'white text on the blue back cover: dark-pixel detection measures the cover, not glyphs; box height set from bright-pixel detection (white text rows) and verified on the overlay.',
@@ -192,7 +197,16 @@ def check(pg, book='b1-kb', image_aware=False):
         for xi in range(x1, x2):
             m = sum(1 for yi in range(y1i, y2i + 1) if isink(im.getpixel((xi, yi))))
             if m: colmass[xi] = m
-        if not colmass: continue
+        if not colmass:
+            # No ink under the active model. Probe with a model-free test: any pixel that
+            # deviates from the box's median luminance by more than EMPTY_DEV (white text on a
+            # pale band, photo text). If even that finds nothing, the box sits on empty
+            # paper and is a misfit.
+            vals = [im.getpixel((xi, yi)) for xi in range(x1, x2) for yi in range(y1i, y2i + 1)]
+            med0 = sorted(vals)[len(vals) // 2] if vals else 255
+            if not any(abs(v - med0) > EMPTY_DEV for v in vals):
+                fails.append((bid, (y, h), None, None, None))
+            continue
         cols = sorted(colmass)
         runs, st, pv, mass, best = [], cols[0], cols[0], colmass[cols[0]], None
         for c in cols[1:]:
@@ -243,6 +257,7 @@ if __name__ == '__main__':
     if not re.fullmatch(r'[A-Za-z0-9_-]+', book):
         sys.exit(f'boxheight: invalid book name {book!r} - expected letters, digits, "_" or "-" (the name is used as a path segment)')
     for pg in range(int(sys.argv[1]), int(sys.argv[2]) + 1):
+        if not os.path.exists(f'public/pages/{book}/{pg:03d}-900.webp'): continue  # page absent from the book
         f, sk = check(pg, book, image_aware)
         if f:
             bad += len(f)
