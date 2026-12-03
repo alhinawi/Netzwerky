@@ -48,6 +48,7 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '1', '2'): 'white level mark on the blue cover band: verified with bright-pixel detection (band y658-713 x352-421, box y655-716 x349-424).',
     ('b1-kb', '1', '3'): 'white-on-blue cover line: verified with bright-pixel detection (band y661-680 x498-610, box y658-683 x495-613).',
     ('b1-kb', '1', '4'): 'white-on-blue cover line: verified with bright-pixel detection (band y696-712 x498-741, box y693-715 x495-744).',
+    ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 
 def check(pg, book='b1-kb'):
