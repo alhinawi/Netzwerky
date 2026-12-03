@@ -84,6 +84,8 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '29', '2'): 'keyword heading on the white card beside the photo: the gate reads the photo and the blue band; box y1066-1098 verified on a 1.3x page crop.',
     ('b1-kb', '29', '4'): 'keyword line on the white card beside the photo: gate reads the photo/band; box y1102-1130 verified on crop.',
     ('b1-kb', '29', '5'): 'keyword line on the white card beside the photo: gate reads the photo/band; box y1133-1161 verified on crop.',
+    ('b1-kb', '35', '57'): 'paragraph text with tight leading: cluster 1322-1378 merges three lines; box y1352-1380 covers its own line only.',
+    ('b1-kb', '40', '26'): 'hand-lettered caption on the cartoon panel: the dark-ink cluster 1284-1373 is the drawing around it; the lettering runs y1300-1340, which is what the box covers.',
     ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 

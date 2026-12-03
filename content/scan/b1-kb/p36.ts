@@ -28,7 +28,7 @@ export const p36: ScanPage = {
     { id: 'b18', x: 225, y: 639, w: 775, h: 26, text: 'bessere Noten bekommen | die eigene Stärke finden | Unterstützung bekommen |', ar: 'تجيب درجات أحسن | تلاقي قوتها | تلاقي دعم |' },
     { id: 'b19', x: 225, y: 666, w: 658, h: 23, text: 'Freunde treffen | nicht gut genug sein | Probleme in der Schule haben', ar: 'تقابل أصحاب | مش كويسة كفاية | عندها مشاكل في المدرسة' },
     { id: 'b20', x: 229, y: 700, w: 80, h: 22, text: 'früher', ar: 'زمان' },
-    { id: 'b21', x: 695, y: 700, w: 80, h: 22, text: 'heute', ar: 'دلوقتي' },
+    { id: 'b21', x: 695, y: 714, w: 80, h: 14, text: 'heute', ar: 'دلوقتي' },
     { id: 'b22', x: 108, y: 860, w: 40, h: 24, text: '7', ar: '٧' },
     { id: 'b23', x: 190, y: 865, w: 24, h: 28, text: 'd', ar: 'د' },
     { id: 'b24', x: 222, y: 857, w: 834, h: 28, text: 'Egal, was die Gesellschaft davon hält. Sehen Sie Szene 7 und ergänzen Sie die Begriffe für', ar: 'مهما كان رأي المجتمع. اتفرجوا على المشهد ٧ وكمّلوا كلمات خانة' },
