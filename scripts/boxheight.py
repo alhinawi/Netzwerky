@@ -15,7 +15,7 @@ Method (per box, coord space 1241x1753, measured on the -900.webp scan):
    a box shorter than its own line (e.g. 11px box on a 20px line).
 Multi-cluster boxes (more than one line inside the box) are skipped:
 they are multi-line by design and owned by the foreign-band check.
-Usage: boxheight.py <first_page> <last_page> [book]   (exit 1 on any FAIL)
+Usage: boxheight.py [--image-aware] <first_page> <last_page> [book]   (exit 1 on any FAIL)
        book defaults to b1-kb; pass a1-kb (etc.) for other books.
 """
 import re, sys
@@ -25,6 +25,7 @@ TH = 150
 TOL = 5
 EXT = 30
 FRAC = 0.25
+CONTRAST = 70
 
 def boxes(path):
     t = open(path).read()
@@ -134,7 +135,7 @@ KNOWN_EXCEPTIONS = {
     ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 
-def check(pg, book='b1-kb'):
+def check(pg, book='b1-kb', image_aware=False):
     im = Image.open(f'public/pages/{book}/{pg:03d}-900.webp').convert('L')
     fails, skipped = [], 0
     texts = {m.group(1): m.group(2) for m in re.finditer(r"\{ id: 'b(\d+)'[^}]*text: '((?:[^'\\]|\\.)*)'", open(f'content/scan/{book}/p{pg}.ts').read())}
@@ -145,10 +146,20 @@ def check(pg, book='b1-kb'):
         if w <= 40 and len(texts.get(bid, 'xx')) <= 2: continue
         x1, x2 = int(x * S), min(int((x + w) * S), im.width)
         y1i, y2i = max(int(y * S), 0), min(int((y + h) * S), im.height - 1)
+        # image-field mode (opt-in, --image-aware): on a box whose background is
+        # not paper white (photo, colour field), ink = pixels that differ from the
+        # box's own median luminance by > CONTRAST in either direction, so dark
+        # text on a photo and white text on blue are both measured.
+        isink = lambda v: v < TH
+        if image_aware:
+            bgl = sorted(im.getpixel((xi, yi)) for xi in range(x1, x2) for yi in range(y1i, y2i + 1))
+            bg = bgl[len(bgl) // 2] if bgl else 255
+            if bg < 215:
+                isink = lambda v, bg=bg: abs(v - bg) > CONTRAST
         # 1. interior ink column run
         colmass = {}
         for xi in range(x1, x2):
-            m = sum(1 for yi in range(y1i, y2i + 1) if im.getpixel((xi, yi)) < TH)
+            m = sum(1 for yi in range(y1i, y2i + 1) if isink(im.getpixel((xi, yi))))
             if m: colmass[xi] = m
         if not colmass: continue
         cols = sorted(colmass)
@@ -162,7 +173,7 @@ def check(pg, book='b1-kb'):
         # 2. bands in the window over extended range
         rows = {}
         for yi in range(max(y1i - int(EXT * S), 0), min(y2i + int(EXT * S), im.height - 1) + 1):
-            cnt = sum(1 for xi in range(cx1, cx2 + 1) if im.getpixel((xi, yi)) < TH)
+            cnt = sum(1 for xi in range(cx1, cx2 + 1) if isink(im.getpixel((xi, yi))))
             if cnt > 3: rows[yi] = cnt
         if not rows: continue
         clus, st, pv = [], None, None
@@ -191,12 +202,14 @@ def check(pg, book='b1-kb'):
     return fails, skipped
 
 if __name__ == '__main__':
+    image_aware = '--image-aware' in sys.argv
+    sys.argv = [a for a in sys.argv if a != '--image-aware']
     bad = 0
     book = sys.argv[3] if len(sys.argv) > 3 else 'b1-kb'
     if not re.fullmatch(r'[A-Za-z0-9_-]+', book):
         sys.exit(f'boxheight: invalid book name {book!r} - expected letters, digits, "_" or "-" (the name is used as a path segment)')
     for pg in range(int(sys.argv[1]), int(sys.argv[2]) + 1):
-        f, sk = check(pg, book)
+        f, sk = check(pg, book, image_aware)
         if f:
             bad += len(f)
             print(f'p{pg}: HEIGHT FAIL {f}')
