@@ -143,8 +143,7 @@ def check(pg, book='b1-kb', image_aware=False):
         if (book, str(pg), bid) in KNOWN_EXCEPTIONS: continue
         # label chips (chapter numerals, exercise numbers, letter chips): the tap
         # box is fitted to the glyph core by design; edge checks own their coverage.
-        tx = texts.get(bid, 'xx')
-        if w <= 40 and (len(tx) <= 2 or (tx.isdigit() and len(tx) <= 3)): continue
+        if w <= 40 and len(texts.get(bid, 'xx')) <= 2: continue
         x1, x2 = int(x * S), min(int((x + w) * S), im.width)
         y1i, y2i = max(int(y * S), 0), min(int((y + h) * S), im.height - 1)
         # image-field mode (opt-in, --image-aware): on a box whose background is
