@@ -17,6 +17,7 @@ type LibBook = {
   level: string
   kind: string
   cover: string | null
+  start?: number
   chapters: { n: number | string; first: number; last: number; title: string }[]
 }
 
@@ -88,6 +89,7 @@ export default function ScanReader({
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const setLang = (l: Lang) => { setLangState(l); try { localStorage.setItem(LANG_KEY, l) } catch {} }
   const t = (k: Key, params?: Record<string, string | number>) => tr(lang, k, params)
+  useEffect(() => { try { localStorage.setItem('nw-last', `/read/${page.book}/${page.printed}/`) } catch {} }, [page.book, page.printed])
   const lc = lang === 'ar' ? 'ar' : '' // Arabic text gets the Arabic font; the layout stays left-to-right
   // listening transcript: follows the track that was last played, collapsed by default
   // the panel belongs to the page it was opened on: the key below closes it on any page change
@@ -1557,7 +1559,7 @@ export default function ScanReader({
                   return (
                     <button
                       key={b.id}
-                      onClick={() => { const first = b.chapters[0]?.first; if (first && !active) { setNavOpen(false); router.push(`/read/${b.id}/${first}/`) } }}
+                      onClick={() => { const first = b.start ?? b.chapters[0]?.first; if (first && !active) { setNavOpen(false); router.push(`/read/${b.id}/${first}/`) } }}
                       className={`flex items-center gap-2 rounded-xl border px-2 py-2 text-left ${active ? 'border-nw bg-nw/5' : b.chapters.length ? 'border-neutral-200' : 'border-neutral-200 opacity-50'}`}
                     >
                       {b.cover ? (

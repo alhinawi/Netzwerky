@@ -26,6 +26,7 @@ function library() {
       level: b.level,
       kind: b.kind,
       cover: bookById(b.id)?.cover ?? pages[0]?.image.replace('.jpg', '-cover.webp') ?? null,
+      start: b.firstPage,
       chapters: groups,
     }
   })
