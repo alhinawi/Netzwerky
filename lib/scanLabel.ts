@@ -60,3 +60,28 @@ export function stripSentenceLabels(text: string, ar: string): { text: string; a
   const stripped = stripLabel(text)
   return { text: stripped, ar: stripped === text ? ar : stripLabelAr(ar) }
 }
+
+/** print furniture left in front of a sentence: "1 a · Die Verabredung" keeps the middle dot
+ *  once its label is gone, and a dash or a bullet marks a list item ("- Kennen Sie ...").
+ *  The book keeps them; a voice reads them as a pause or a noise, so speech drops them. */
+const LEAD_MARK = /^[·•–—-]+(?=\s|$)\s*/
+
+const stripMark = (t: string) => t.replace(LEAD_MARK, '').trim()
+
+/** Speech input: the same strip, plus the label shapes the popup keeps on purpose.
+ *  A device voice reading "3 a" or "A" aloud is never wanted, so a leading exercise
+ *  number with a single letter ("3 a", "1 A", "(4)", "8a)") goes too, and a box that
+ *  is nothing but a label returns '' so the caller stays silent instead of reading it. */
+const LABEL_TOKEN = /^(?:[A-Za-z]|\d{1,2}[a-zA-Z]?[.)]?|\(\s*\d{1,2}\s*\))$/
+
+export function stripLabelForSpeech(text: string): string {
+  let t = stripLabel(stripMark(text)).trim()
+  // only a lone letter after the number is a label ("3 a", "1 A"): "15. Mai" stays content
+  const extra = /^(?:\(\s*\d{1,2}\s*\)|\d{1,2}\s*[.)]?\s+[A-Za-z][.)]?)\s+(\S.*)$/.exec(t)
+  if (extra && LETTER.test(extra[1]) && !/^\d/.test(extra[1])) t = extra[1].trim()
+  t = stripMark(t) // the label can be what was hiding the mark: "1 a · Die Verabredung"
+  const tokens = t.split(/\s+/).filter(Boolean)
+  // "3 a", "A", "1." and "(4)" are printed labels, not sentences: say nothing
+  if (tokens.length && tokens.every((w) => LABEL_TOKEN.test(w))) return ''
+  return t
+}

@@ -7,7 +7,7 @@ import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
 import { pronounceUrl } from '@/lib/pronounce'
-import { stripLabel, stripSentenceLabels } from '@/lib/scanLabel'
+import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { transcriptFor } from '@/content/transcripts'
 
@@ -261,8 +261,11 @@ export default function ScanReader({
   const speakFallback = (text: string) => {
     if (fellBack.current) return // the play() rejection and the audio error event both land here
     fellBack.current = true
+    // the device voice never reads a printed label ("A", "1.", "3 a"): the book keeps it
+    const clean = stripLabelForSpeech(text)
+    if (!clean) return
     try {
-      const u = new SpeechSynthesisUtterance(text.replace(/\s*\|\s*/g, ', ').replace(/\s+/g, ' ').trim())
+      const u = new SpeechSynthesisUtterance(clean.replace(/\s*\|\s*/g, ', ').replace(/\s+/g, ' ').trim())
       u.lang = 'de-DE'
       u.rate = 0.9
       u.onend = () => setSpoken((cur) => (cur === text ? null : cur))
@@ -279,6 +282,7 @@ export default function ScanReader({
    *  looks the clip up under that same text: the clip filed under the printed text reads the label
    *  aloud ("A Meine Hochzeit ..."), so it is never used. */
   const speak = (text: string, clipKey: string = text) => {
+    if (!text) return
     const el = pron.current
     if (!el) return
     setSpoken(text)
@@ -671,15 +675,18 @@ export default function ScanReader({
   // the sentence clip is looked up under the stripped text only: the clip filed under the
   // printed text reads the label aloud, so it is never played
   const clipText = sentenceView ? sentenceView.text : popupText
+  // what the speaker actually says: a printed label is never spoken, and a box that is
+  // only a label says nothing at all (the clip filed under it would read the label aloud)
+  const speechText = sentenceView ? stripLabelForSpeech(sentenceView.text) : popupText
 
   // auto-play: a sentence popup that opens (or changes to another sentence) plays its clip,
   // same path as the speaker button, so the clip-or-device-voice fallback is shared.
   // Word taps are played by speakWord in the tap handler. The popup itself is never gated.
   useEffect(() => {
-    if (!ap || !sound || !activeWord || effectiveTab !== 'sentence' || !popupText) return
-    speak(popupText, clipText)
+    if (!ap || !sound || !activeWord || effectiveTab !== 'sentence' || !speechText) return
+    speak(speechText, speechText)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [activeWord, effectiveTab, popupText])
+  }, [activeWord, effectiveTab, speechText])
 
   /** keep the popup inside the page: shift it left when the word sits near an edge */
   const popupStyle = (w: { x: number; y: number; w: number; h: number }): React.CSSProperties => {
@@ -1125,10 +1132,10 @@ export default function ScanReader({
               <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
               <div className="ar mt-1 text-[13px] leading-snug text-amber-200">{popupAr || '—'}</div>
               <button
-                onClick={() => speak(popupText, clipText)}
+                onClick={() => speak(speechText, speechText)}
                 aria-label="اسمع"
                 title="اسمع"
-                className={`mt-2 grid h-9 w-9 place-items-center rounded-full ${spoken === popupText ? 'bg-emerald-600 text-white' : 'bg-white/15 text-white hover:bg-white/25'}`}
+                className={`mt-2 grid h-9 w-9 place-items-center rounded-full ${spoken === speechText ? 'bg-emerald-600 text-white' : 'bg-white/15 text-white hover:bg-white/25'}`}
               >
                 <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7">
                   <path d="M4 9.5h3l4.5-3.5v12L7 14.5H4z" strokeLinejoin="round" />
