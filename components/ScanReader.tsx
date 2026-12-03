@@ -7,6 +7,7 @@ import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
 import { pronounceUrl } from '@/lib/pronounce'
+import { stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 
 type LibBook = {
@@ -612,13 +613,16 @@ export default function ScanReader({
   const boxIsSentence = Boolean(sentence && word && norm(sentence.text) === norm(word.text))
   const effectiveTab: 'word' | 'sentence' =
     forceSent && sentence ? 'sentence' : tab === 'sentence' && !sentence ? 'word' : tab === 'word' && !wordHit && sentence ? 'sentence' : tab
-  const popupText = effectiveTab === 'sentence' && sentence
-    ? sentence.text
+  // the popup shows and speaks the sentence itself: a printed label or item number
+  // ("A", "1.", "8a") stays in the book, never in the popup text or the TTS input
+  const sentenceView = effectiveTab === 'sentence' && sentence ? stripSentenceLabels(sentence.text, sentence.ar) : null
+  const popupText = sentenceView
+    ? sentenceView.text
     : (wordHit?.text ?? word?.text ?? '')
   // the word tab shows word-level glosses only; a sentence-length box ar is
   // never a word gloss (it belongs to the sentence tab)
-  const popupAr = effectiveTab === 'sentence' && sentence
-    ? sentence.ar
+  const popupAr = sentenceView
+    ? sentenceView.ar
     : (wordHit?.ar ?? (word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar : '') ?? '')
 
   // auto-play: a sentence popup that opens (or changes to another sentence) plays its clip,
