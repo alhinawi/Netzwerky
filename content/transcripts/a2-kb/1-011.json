@@ -1,0 +1,88 @@
+{
+  "track": "1-011",
+  "book": "a2-kb",
+  "page": 18,
+  "label": "Aufgabe 1c (1.11)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.9,
+      "de": "Na, was hast du denn nach der Schule gemacht, Pablo?",
+      "ar": "طيب؟ عملت إيه بعد المدرسة يا بابلو؟"
+    },
+    {
+      "start": 4.9,
+      "end": 7.9,
+      "de": "Na ja, ich wollte schnell Geld verdienen.",
+      "ar": "كنت عايز أكسب فلوس بسرعة."
+    },
+    {
+      "start": 7.9,
+      "end": 12.0,
+      "de": "Deshalb habe ich als Verkäufer in einem großen Sportgeschäft gearbeitet.",
+      "ar": "علشان كده اشتغلت بايع في محل رياضة كبير."
+    },
+    {
+      "start": 12.0,
+      "end": 13.8,
+      "de": "Und bist du da immer noch?",
+      "ar": "وإنت لسه هناك؟"
+    },
+    {
+      "start": 13.8,
+      "end": 17.8,
+      "de": "Nee, nach drei Jahren wollte ich doch etwas anderes tun.",
+      "ar": "لا، بعد تلات سنين كنت عايز أعمل حاجة تانية."
+    },
+    {
+      "start": 17.8,
+      "end": 18.4,
+      "de": "Und was?",
+      "ar": "وإيه هي؟"
+    },
+    {
+      "start": 18.4,
+      "end": 21.6,
+      "de": "Ich mache jetzt eine Ausbildung zum Hotelkaufmann.",
+      "ar": "باعمل دلوقتي تدريب مهني كموظف فنادق."
+    },
+    {
+      "start": 21.6,
+      "end": 22.5,
+      "de": "Das ist klasse!",
+      "ar": "ده رائع!"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "de": "Und ich reise ja selbst auch gern.",
+      "ar": "وأنا كمان بحب أسافر."
+    },
+    {
+      "start": 24.5,
+      "end": 25.9,
+      "de": "In welchem Hotel denn?",
+      "ar": "في أنهي فندق؟"
+    },
+    {
+      "start": 25.9,
+      "end": 27.2,
+      "de": "Hier in der Stadt?",
+      "ar": "هنا في المدينة؟"
+    },
+    {
+      "start": 27.2,
+      "end": 29.7,
+      "de": "Ja, im Hotel am Marktplatz.",
+      "ar": "أيوه، في فندق ميدان السوق."
+    },
+    {
+      "start": 29.7,
+      "end": 31.0,
+      "de": "Kennst du …?",
+      "ar": "تعرف …؟"
+    }
+  ]
+}

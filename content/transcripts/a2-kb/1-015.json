@@ -1,0 +1,28 @@
+{
+  "track": "1-015",
+  "book": "a2-kb",
+  "page": 21,
+  "label": "Aufgabe 6b (1.15)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.5,
+      "de": "Nach der Schule durfte ich meine Freunde besuchen.",
+      "ar": "بعد المدرسة كان مسموحلي أزور أصحابي."
+    },
+    {
+      "start": 6.5,
+      "end": 9.4,
+      "de": "Ich habe am Nachmittag viele Kurse gemacht.",
+      "ar": "عملت كورسات كتير بعد الضهر."
+    },
+    {
+      "start": 9.4,
+      "end": 14.7,
+      "de": "Ich musste auch am Wochenende lernen.",
+      "ar": "كان لازم أذاكر في الويك إند كمان."
+    }
+  ]
+}

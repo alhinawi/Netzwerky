@@ -1,0 +1,226 @@
+{
+  "track": "1-017",
+  "book": "a2-kb",
+  "page": 23,
+  "label": "Aufgabe 8b (1.17)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "de": "Na, Vida, wie ist es denn eigentlich an der Universität?",
+      "ar": "طيب يا فيدا، الجامعة عاملة إيه أصلا؟"
+    },
+    {
+      "start": 4.0,
+      "end": 6.9,
+      "de": "Ach, eigentlich ist alles gut.",
+      "ar": "آه، كله كويس في الحقيقة."
+    },
+    {
+      "start": 6.9,
+      "end": 9.9,
+      "de": "Ich finde das Studentenleben in Leipzig toll.",
+      "ar": "شايفة حياة الطلبة في لايبزيج حلوة."
+    },
+    {
+      "start": 9.9,
+      "end": 15.0,
+      "de": "Ich habe viele neue Freunde gefunden und meine Kurse sind spannend.",
+      "ar": "لقيت أصحاب جداد كتير والمحاضرات بتاعتي مثيرة."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "de": "Warum fragst du denn, Alex?",
+      "ar": "ليه بتسأل يا أليكس؟"
+    },
+    {
+      "start": 17.0,
+      "end": 21.1,
+      "de": "Ach, Fabian und ich überlegen gerade, was wir nach der Schule machen.",
+      "ar": "آه، أنا وفابيان بنفكر دلوقتي هنعمل إيه بعد المدرسة."
+    },
+    {
+      "start": 21.1,
+      "end": 25.2,
+      "de": "Ach ja, ihr seid ja in zwei Monaten mit der Schule fertig.",
+      "ar": "آه صح، إنتو هتخلصوا المدرسة كمان شهرين."
+    },
+    {
+      "start": 25.2,
+      "end": 29.1,
+      "de": "Das stimmt, und ich möchte eigentlich bald eine Ausbildung anfangen.",
+      "ar": "وأنا في الحقيقة عايز أبدأ تدريب مهني قريب."
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "de": "Alex findet das nicht gut.",
+      "ar": "أليكس مش شايف ده حلو."
+    },
+    {
+      "start": 31.1,
+      "end": 31.4,
+      "de": "Genau!",
+      "ar": "بالظبط!"
+    },
+    {
+      "start": 31.4,
+      "end": 37.1,
+      "de": "Nach dem Schulstress braucht man doch eine Pause, zum Beispiel kann man eine Reise machen.",
+      "ar": "بعد ضغط المدرسة الواحد محتاج راحة، مثلا ممكن يعمل رحلة."
+    },
+    {
+      "start": 37.1,
+      "end": 38.1,
+      "de": "Das sehe ich anders.",
+      "ar": "أنا شايف غير كده."
+    },
+    {
+      "start": 38.1,
+      "end": 42.1,
+      "de": "Man macht doch nach der Schule sowieso etwas ganz anderes.",
+      "ar": "بعد المدرسة الواحد بيعمل حاجة مختلفة خالص على أي حال."
+    },
+    {
+      "start": 42.1,
+      "end": 44.1,
+      "de": "Deshalb braucht man keine Pause.",
+      "ar": "علشان كده مش محتاج راحة."
+    },
+    {
+      "start": 44.1,
+      "end": 46.0,
+      "de": "Wie war das bei dir, Vida?",
+      "ar": "وإنتي كان عندك إزاي يا فيدا؟"
+    },
+    {
+      "start": 46.0,
+      "end": 48.0,
+      "de": "Du hast doch auch gleich studiert.",
+      "ar": "إنتي برضه درستي على طول."
+    },
+    {
+      "start": 48.0,
+      "end": 55.2,
+      "de": "Also, ich habe schon acht Wochen Urlaub gemacht, danach etwas gejobbt und im Herbst dann gleich studiert.",
+      "ar": "أنا خدت ٨ أسابيع إجازة، وبعدين اشتغلت شوية، وفي الخريف بدأت دراسة على طول."
+    },
+    {
+      "start": 55.2,
+      "end": 58.1,
+      "de": "Das war für mich richtig, denke ich.",
+      "ar": "أعتقد إن ده كان صح ليا."
+    },
+    {
+      "start": 58.1,
+      "end": 60.1,
+      "de": "Was willst du denn machen, Alex?",
+      "ar": "وإنت عايز تعمل إيه يا أليكس؟"
+    },
+    {
+      "start": 60.1,
+      "end": 63.2,
+      "de": "Also, ich weiß noch gar nicht, was ich machen will.",
+      "ar": "أنا لسه مش عارف أصلا عايز أعمل إيه."
+    },
+    {
+      "start": 63.2,
+      "end": 64.2,
+      "de": "Studieren?",
+      "ar": "دراسة؟"
+    },
+    {
+      "start": 64.2,
+      "end": 65.3,
+      "de": "Ausbildung?",
+      "ar": "تدريب مهني؟"
+    },
+    {
+      "start": 65.3,
+      "end": 66.0,
+      "de": "Urlaub?",
+      "ar": "إجازة؟"
+    },
+    {
+      "start": 66.0,
+      "end": 72.0,
+      "de": "Hm, du kannst ja einfach jobben und reisen, da gibt es viele Programme.",
+      "ar": "همم، ممكن تشتغل وتسافر وخلاص، فيه برامج كتير."
+    },
+    {
+      "start": 72.0,
+      "end": 76.0,
+      "de": "Das ist eine gute Alternative zum Studium, finde ich.",
+      "ar": "ده بديل حلو عن الدراسة في رأيي."
+    },
+    {
+      "start": 76.0,
+      "end": 78.0,
+      "de": "So einfach ist das nicht.",
+      "ar": "مش بالسهولة دي."
+    },
+    {
+      "start": 78.0,
+      "end": 84.2,
+      "de": "Man verliert Zeit und alle Freunde haben später schon eine Arbeit und nur du, Alex, bist noch nicht fertig.",
+      "ar": "الواحد بيضيّع وقت، وكل أصحابه بعدين يكونوا اشتغلوا خلاص، وإنت لوحدك يا أليكس لسه ما خلصتش."
+    },
+    {
+      "start": 84.2,
+      "end": 87.2,
+      "de": "Dann bist du traurig und unzufrieden.",
+      "ar": "ساعتها هتبقى زعلان وغير راضي."
+    },
+    {
+      "start": 87.2,
+      "end": 89.0,
+      "de": "Das stört mich nicht.",
+      "ar": "ده مش مضايقني."
+    },
+    {
+      "start": 89.0,
+      "end": 91.2,
+      "de": "Studieren und arbeiten, das kommt früh genug.",
+      "ar": "الدراسة والشغل هييجوا بدري كفاية."
+    },
+    {
+      "start": 91.2,
+      "end": 93.0,
+      "de": "Das ist meine Meinung.",
+      "ar": "ده رأيي."
+    },
+    {
+      "start": 93.0,
+      "end": 95.0,
+      "de": "Du kannst das ja anders machen.",
+      "ar": "إنت تقدر تعملها بطريقة تانية."
+    },
+    {
+      "start": 95.0,
+      "end": 97.0,
+      "de": "Ich habe eine Idee.",
+      "ar": "عندي فكرة."
+    },
+    {
+      "start": 97.0,
+      "end": 101.2,
+      "de": "Ihr könnt mich ja in Leipzig besuchen und ich zeige euch mein Studentenleben dort.",
+      "ar": "ممكن تزوروني في لايبزيج وأنا أوريكم حياتي كطالبة هناك."
+    },
+    {
+      "start": 101.2,
+      "end": 103.0,
+      "de": "Das ist eine super Idee.",
+      "ar": "فكرة جامدة."
+    },
+    {
+      "start": 103.0,
+      "end": 105.0,
+      "de": "Fabian, hast du auch Zeit?",
+      "ar": "فابيان، عندك وقت إنت كمان؟"
+    }
+  ]
+}

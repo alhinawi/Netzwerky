@@ -1,0 +1,106 @@
+{
+  "track": "1-009",
+  "book": "a2-kb",
+  "page": 18,
+  "label": "Aufgabe 1c (1.9)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 6.5,
+      "de": "Du, Luis, was hast du eigentlich nach der Schule gemacht?",
+      "ar": "اسمع يا لويس، إنت عملت إيه بعد المدرسة أصلا؟"
+    },
+    {
+      "start": 6.5,
+      "end": 9.0,
+      "de": "Hast du gleich eine Ausbildung angefangen?",
+      "ar": "بدأت تدريب مهني على طول؟"
+    },
+    {
+      "start": 9.0,
+      "end": 17.9,
+      "de": "Nee, nach der Schule habe ich erst mal überhaupt nicht gewusst, was ich machen soll: eine Ausbildung oder studieren.",
+      "ar": "لا، بعد المدرسة ما كنتش عارف أعمل إيه خالص: تدريب مهني ولا دراسة؟"
+    },
+    {
+      "start": 17.9,
+      "end": 20.2,
+      "de": "Ich hatte keine Ahnung.",
+      "ar": "ماكانش عندي أي فكرة."
+    },
+    {
+      "start": 20.2,
+      "end": 23.8,
+      "de": "Dann bin ich ein Jahr durch Südamerika gereist.",
+      "ar": "بعدين سافرت سنة في أمريكا الجنوبية."
+    },
+    {
+      "start": 23.8,
+      "end": 24.2,
+      "de": "Echt?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "de": "Klingt ja interessant.",
+      "ar": "شكلها حلوة."
+    },
+    {
+      "start": 26.2,
+      "end": 27.6,
+      "de": "Wie war das?",
+      "ar": "كانت عاملة إزاي؟"
+    },
+    {
+      "start": 27.6,
+      "end": 29.0,
+      "de": "Echt cool.",
+      "ar": "جامدة بجد."
+    },
+    {
+      "start": 29.0,
+      "end": 33.1,
+      "de": "Ich habe viel gesehen und viele Leute aus der ganzen Welt kennengelernt.",
+      "ar": "شفت حاجات كتير واتعرفت على ناس كتير من العالم كله."
+    },
+    {
+      "start": 33.1,
+      "end": 35.0,
+      "de": "Und was machst du jetzt?",
+      "ar": "وبتعملي إيه دلوقتي؟"
+    },
+    {
+      "start": 35.0,
+      "end": 40.3,
+      "de": "Na ja, ich bin zurückgekommen und habe erst noch zwei Jahre auf Messen gejobbt.",
+      "ar": "رجعت واشتغلت شغل مؤقت سنتين كمان في المعارض."
+    },
+    {
+      "start": 40.3,
+      "end": 44.3,
+      "de": "Und jetzt mache ich eine Ausbildung zum Altenpfleger.",
+      "ar": "ودلوقتي باعمل تدريب مهني كمُمرّض لكبار السن."
+    },
+    {
+      "start": 44.3,
+      "end": 46.3,
+      "de": "Das gefällt mir total gut.",
+      "ar": "وده عاجبني جدا."
+    },
+    {
+      "start": 46.3,
+      "end": 49.4,
+      "de": "Und sag mal, was machst du denn jetzt?",
+      "ar": "وقولي إنتي بقى بتعملي إيه دلوقتي؟"
+    },
+    {
+      "start": 46.1,
+      "end": 52.0,
+      "de": "Ich bin seit ein paar Jahren …",
+      "ar": "أنا بقالي كام سنة …"
+    }
+  ]
+}

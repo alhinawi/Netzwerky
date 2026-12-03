@@ -1,0 +1,280 @@
+{
+  "track": "1-016",
+  "book": "a2-kb",
+  "page": 22,
+  "label": "Aufgabe 7b (1.16)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "de": "Hallo zu unserer Sendung zum Thema Schule aus – und nun?",
+      "ar": "أهلا بيكم في حلقتنا عن موضوع «خلصت المدرسة، وبعدين؟»"
+    },
+    {
+      "start": 5.3,
+      "end": 11.4,
+      "de": "Letzte Woche haben wir Ihnen Schülerinnen und Schüler präsentiert, die erst einmal ein Jahr Pause gemacht haben.",
+      "ar": "الأسبوع اللي فات عرضنا عليكم طلبة خدوا سنة راحة في الأول."
+    },
+    {
+      "start": 11.4,
+      "end": 15.3,
+      "de": "Diese Woche erzählen Maike, Vida und Sara von ihrer Entscheidung.",
+      "ar": "الأسبوع ده مايكه وفيدا وسارة بيحكوا عن قرارهم."
+    },
+    {
+      "start": 15.3,
+      "end": 19.4,
+      "de": "Alle drei haben gleich mit einer Arbeit oder einem Studium begonnen.",
+      "ar": "التلاتة بدأوا على طول شغل أو دراسة."
+    },
+    {
+      "start": 19.4,
+      "end": 23.2,
+      "de": "Maike, du hast eine Ausbildung angefangen, oder?",
+      "ar": "مايكه، إنتي بدأتي تدريب مهني، مش كده؟"
+    },
+    {
+      "start": 23.2,
+      "end": 28.4,
+      "de": "Genau, ich mache jetzt seit einem Jahr eine Ausbildung als Gärtnerin.",
+      "ar": "بالظبط. بقالي دلوقتي سنة باعمل تدريب مهني كبستانية."
+    },
+    {
+      "start": 28.4,
+      "end": 31.1,
+      "de": "Die dauert insgesamt drei Jahre.",
+      "ar": "وبتاخد تلات سنين كلها."
+    },
+    {
+      "start": 31.1,
+      "end": 33.4,
+      "de": "Warum hast du dich dafür entschieden?",
+      "ar": "ليه اخترتي كده؟"
+    },
+    {
+      "start": 33.4,
+      "end": 40.3,
+      "de": "Das hat mehrere Gründe. Erstens wollte ich gern gleich nach der Schule Geld verdienen und allein wohnen.",
+      "ar": "فيه أسباب كتير: أولا كنت عايزة أكسب فلوس وأسكن لوحدي على طول بعد المدرسة."
+    },
+    {
+      "start": 40.3,
+      "end": 45.3,
+      "de": "Und zweitens liebe ich die Natur und Blumen und bin gern draußen.",
+      "ar": "وتاني حاجة بحب الطبيعة والورد وبحب أكون بره."
+    },
+    {
+      "start": 45.3,
+      "end": 50.6,
+      "de": "Ich muss auch lernen und am Ende eine Prüfung machen, aber das ist schon okay.",
+      "ar": "وكمان لازم أذاكر وأعمل امتحان في الآخر، بس ده عادي."
+    },
+    {
+      "start": 50.6,
+      "end": 53.2,
+      "de": "Was gefällt dir besonders gut?",
+      "ar": "إيه اللي عاجبك أكتر؟"
+    },
+    {
+      "start": 53.2,
+      "end": 57.4,
+      "de": "Die Ausbildung ist sehr praktisch, das ist perfekt für mich.",
+      "ar": "التدريب عملي جدا. ده مثالي ليا."
+    },
+    {
+      "start": 57.4,
+      "end": 58.3,
+      "de": "Und du, Sara?",
+      "ar": "وإنتي يا سارة؟"
+    },
+    {
+      "start": 58.3,
+      "end": 64.4,
+      "de": "Im FSJ, also dem Freiwilligen Sozialen Jahr, bekommst du auch schon etwas Geld, oder?",
+      "ar": "في الـFSJ، يعني السنة الاجتماعية التطوعية، بتاخدي شوية فلوس كمان، مش كده؟"
+    },
+    {
+      "start": 64.4,
+      "end": 70.2,
+      "de": "Ja, aber nur ein bisschen, und das war nicht der Grund für meine Entscheidung.",
+      "ar": "أيوه، بس شوية قليل. ومكانش ده سبب قراري."
+    },
+    {
+      "start": 70.2,
+      "end": 74.3,
+      "de": "Ich wollte einfach nicht gleich nach der Schule wieder lernen.",
+      "ar": "أنا بس ما كنتش عايزة أذاكر تاني على طول بعد المدرسة."
+    },
+    {
+      "start": 74.3,
+      "end": 79.4,
+      "de": "Später mache ich dann wahrscheinlich eine Ausbildung oder vielleicht studiere ich.",
+      "ar": "بعدين غالبا هاعمل تدريب مهني أو يمكن أدرس."
+    },
+    {
+      "start": 79.4,
+      "end": 81.1,
+      "de": "Ich weiß es noch nicht.",
+      "ar": "لسه مش عارفة."
+    },
+    {
+      "start": 81.1,
+      "end": 85.4,
+      "de": "Ich habe ja jetzt noch ein Jahr Zeit für die Entscheidung.",
+      "ar": "عندي سنة كمان للقرار."
+    },
+    {
+      "start": 85.4,
+      "end": 88.6,
+      "de": "Erzähl uns doch mal kurz, was du so machst.",
+      "ar": "احكيلنا باختصار بتعملي إيه."
+    },
+    {
+      "start": 88.6,
+      "end": 91.6,
+      "de": "Also, ich mache ein Soziales Jahr.",
+      "ar": "أنا باعمل سنة اجتماعية."
+    },
+    {
+      "start": 91.6,
+      "end": 96.1,
+      "de": "Ich betreue Tatjana, sie ist zwölf und sitzt im Rollstuhl.",
+      "ar": "باعتني بتاتيانا، عندها ١٢ سنة وعلى كرسي متحرك."
+    },
+    {
+      "start": 96.1,
+      "end": 99.2,
+      "de": "Sie ist witzig und wir verstehen uns gut.",
+      "ar": "هي مرحة واحنا متفاهمين كويس."
+    },
+    {
+      "start": 99.2,
+      "end": 103.4,
+      "de": "Ich bringe sie zur Schule und helfe ihr in der Freizeit.",
+      "ar": "باوصلها المدرسة وباساعدها في وقت فراغها."
+    },
+    {
+      "start": 103.4,
+      "end": 109.0,
+      "de": "Ihre Eltern arbeiten beide und haben noch einen fünf Jahre alten Sohn.",
+      "ar": "أهلها الاتنين بيشتغلوا وعندهم كمان ابن عنده ٥ سنين."
+    },
+    {
+      "start": 109.0,
+      "end": 112.6,
+      "de": "Für mich ist die soziale Arbeit eine tolle Erfahrung.",
+      "ar": "بالنسبالي الشغل الاجتماعي تجربة حلوة."
+    },
+    {
+      "start": 112.6,
+      "end": 113.4,
+      "de": "Danke, Sara.",
+      "ar": "شكرا يا سارة."
+    },
+    {
+      "start": 113.4,
+      "end": 116.9,
+      "de": "Darüber sprechen wir gleich noch länger.",
+      "ar": "هنتكلم عن ده أكتر بعد شوية."
+    },
+    {
+      "start": 116.9,
+      "end": 118.9,
+      "de": "Aber jetzt erst mal zu Vida.",
+      "ar": "بس دلوقتي نروح لفيدا في الأول."
+    },
+    {
+      "start": 118.9,
+      "end": 122.7,
+      "de": "Vida, du hast direkt nach der Schule dein Studium begonnen.",
+      "ar": "فيدا، إنتي بدأتي دراستك على طول بعد المدرسة."
+    },
+    {
+      "start": 122.7,
+      "end": 125.6,
+      "de": "Jetzt bist du schon seit zwei Jahren an der Uni.",
+      "ar": "دلوقتي بقالك سنتين في الجامعة."
+    },
+    {
+      "start": 125.6,
+      "end": 127.9,
+      "de": "Wolltest du keine Pause nach der Schule?",
+      "ar": "ما كنتيش عايزة راحة بعد المدرسة؟"
+    },
+    {
+      "start": 127.9,
+      "end": 131.5,
+      "de": "Nein, ich habe gleich mit dem Studium angefangen.",
+      "ar": "لا، بدأت الدراسة على طول."
+    },
+    {
+      "start": 131.5,
+      "end": 137.5,
+      "de": "Also, ein paar Monate hatte ich schon Pause, da war ich mit Freunden in Kroatien.",
+      "ar": "خدت راحة كام شهر فعلا، كنت وقتها مع أصحابي في كرواتيا."
+    },
+    {
+      "start": 137.5,
+      "end": 142.5,
+      "de": "Aber dann bin ich von München nach Leipzig gezogen, da war für mich alles neu.",
+      "ar": "بس بعدين انتقلت من ميونخ للايبزيج، وكل حاجة كانت جديدة عليا."
+    },
+    {
+      "start": 142.5,
+      "end": 146.9,
+      "de": "Nächstes Jahr mache ich ein Auslandssemester in den Niederlanden.",
+      "ar": "السنة الجاية هاعمل فصل دراسي في الخارج في هولندا."
+    },
+    {
+      "start": 146.9,
+      "end": 149.6,
+      "de": "Also, langweilig ist mir nicht.",
+      "ar": "يعني مش بزهق."
+    },
+    {
+      "start": 149.6,
+      "end": 151.2,
+      "de": "Das glaube ich.",
+      "ar": "مصدقاكي."
+    },
+    {
+      "start": 151.2,
+      "end": 153.3,
+      "de": "Und was studierst du?",
+      "ar": "وبتدرسي إيه؟"
+    },
+    {
+      "start": 153.3,
+      "end": 156.2,
+      "de": "Internationales Recht, also Jura.",
+      "ar": "قانون دولي، يعني حقوق."
+    },
+    {
+      "start": 156.2,
+      "end": 163.4,
+      "de": "Das klingt für andere vielleicht anstrengend, und ich muss wirklich viel lernen, aber für mich ist es perfekt.",
+      "ar": "ممكن يبان للناس مجهد، وفعلا لازم أذاكر كتير، بس بالنسبالي مثالي."
+    },
+    {
+      "start": 163.4,
+      "end": 169.6,
+      "de": "Meine Eltern unterstützen mich und finanzieren die Wohnung, denn für einen Job habe ich eigentlich keine Zeit.",
+      "ar": "أهلي بيدعموني وبيدفعوا فلوس الشقة، لأن معنديش وقت لشغل أصلا."
+    },
+    {
+      "start": 169.6,
+      "end": 172.4,
+      "de": "Ihr seid alle drei glücklich mit eurer Wahl.",
+      "ar": "التلاتة مبسوطين باختياركم."
+    },
+    {
+      "start": 172.4,
+      "end": 176.0,
+      "de": "Habt ihr denn Tipps für die Schülerinnen und Schüler, die …?",
+      "ar": "عندكم نصايح للطلبة اللي …؟"
+    }
+  ]
+}
