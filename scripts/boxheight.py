@@ -51,11 +51,8 @@ KNOWN_EXCEPTIONS = {
     ('b1-kb', '4', '1'): 'white chapter banner on the blue bar: verified with bright-pixel detection (reviewer-measured band y117-140, box y113-145).',
     ('b1-kb', '4', '12'): 'white chapter banner on the blue bar: verified with bright-pixel detection (reviewer-measured band y538-568, box y534-570).',
     ('b1-kb', '4', '25'): 'white chapter banner on the blue bar: verified with bright-pixel detection (reviewer-measured band y1013-1042, box y1013-1046).',
-    ('b1-kb', '34', '37'): 'paragraph text with tight leading: the gate cluster spans this line and the next (1209-1249); box y1209-1231 covers its own line only.',
     ('b1-kb', '35', '57'): 'paragraph text with tight leading: cluster 1322-1378 merges three lines; box y1352-1380 covers its own line only.',
-    ('b1-kb', '40', '14'): 'speech-bubble number on the cartoon artwork: the gate reads the drawing (cluster 619-713); box y644-684 verified on a 1.4x page crop.',
-    ('b1-kb', '40', '24'): 'speech-bubble number on the cartoon artwork: the gate reads the drawing (cluster 1320-1351); box y1349-1389 verified on a 1.4x page crop.',
-    ('b1-kb', '40', '26'): 'hand-lettered caption on the cartoon panel: cluster 1281-1368 is the drawing; box y1310-1340 verified on a 1.4x page crop.',
+    ('b1-kb', '40', '26'): 'hand-lettered caption on the cartoon panel: the dark-ink cluster 1284-1373 is the drawing around it; the lettering runs y1300-1340, which is what the box covers.',
     ('a1-kb', '26', '29'): 'items 3 and 4 of the a/b checklist merge into one ink band (1246-1293) in this box x-window: ascenders of item 4 touch descenders of item 3. Box covers its own line 1277-1293; the gate reads the merged cluster as its own and reports 16.5px of top overhang from item 3.',
 }
 
