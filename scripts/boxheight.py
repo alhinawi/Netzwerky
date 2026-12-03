@@ -158,7 +158,9 @@ IMAGE_AWARE_EXCEPTIONS = {
 # Pages measured with the image-aware model even in a default run, so a plain run is reproducible:
 # coloured bars and photos make the default model read the band as ink. Each page was checked on
 # crops; boxes stay glyph-fitted.
-IMAGE_AWARE_PAGES = {('a1-kb', n) for n in (1, 3, 4, 5, 6, 7, 175)}
+IMAGE_AWARE_PAGES = {('a1-kb', n) for n in (1, 3, 4, 5, 6, 7, 175)} | {
+    ('b1-kb', 105),  # b7 'Gesucht': white text on the blue nav tile; the default model reads the tile as ink
+}
 
 def check(pg, book='b1-kb', image_aware=False):
     image_aware = image_aware or (book, pg) in IMAGE_AWARE_PAGES
