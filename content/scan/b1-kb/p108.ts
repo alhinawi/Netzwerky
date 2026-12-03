@@ -54,7 +54,7 @@ export const p108: ScanPage = {
     { id: 'b44', x: 272, y: 1201, w: 840, h: 27, text: 'G Wenn die Bühne zum ersten Mal eingerichtet ist, überprüft der technische Direktor alles.', ar: 'ز أول ما المسرح يتجهز، المدير الفني بيراجع كل حاجة.' },
     { id: 'b45', x: 135, y: 1251, w: 960, h: 31, text: '16 a Der Besuch der alten Dame. Lesen Sie die Beschreibung des Theaterstücks und sehen Sie dann', ar: '١٦ أ زيارة السيدة العجوز. اقراوا وصف المسرحية وبعدين شوفوا' },
     { id: 'b46', x: 213, y: 1281, w: 485, h: 28, text: 'Szene 25. Sprechen Sie in Gruppen über die Fragen.', ar: 'مشهد ٢٥. اتكلموا في مجموعات عن الأسئلة.' },
-    { id: 'b47', x: 226, y: 1328, w: 900, h: 27, text: 'Die Hauptfigur ist eine ältere Frau, Claire Zachanassian, die in ihren früheren Wohnort Güllen', ar: 'البطلة ست كبيرة، كلير زاخاناسيان، بترجع لبلدتها القديمة جولِّن' },
+    { id: 'b47', x: 226, y: 1333, w: 900, h: 22, text: 'Die Hauptfigur ist eine ältere Frau, Claire Zachanassian, die in ihren früheren Wohnort Güllen', ar: 'البطلة ست كبيرة، كلير زاخاناسيان، بترجع لبلدتها القديمة جولِّن' },
     { id: 'b48', x: 226, y: 1355, w: 900, h: 27, text: 'zurückkommt, wo man sie ungerecht behandelt hatte. Die Leute im Ort sind arm, viele sind', ar: 'اللي كانوا عاملوها فيها بظلم. أهل البلدة فقرا، وكتير منهم' },
     { id: 'b49', x: 226, y: 1381, w: 900, h: 29, text: 'arbeitslos. Sie ist inzwischen sehr reich und will den Bewohnern viel Geld schenken, wenn sie ihre', ar: 'عاطلين. هي بقت غنية جدًا وعايزة تدي لأهل البلدة فلوس كتير لو ساعدوها' },
     { id: 'b50', x: 226, y: 1409, w: 530, h: 27, text: 'Rache unterstützen: Ihr früherer Liebhaber muss sterben.', ar: 'تاخد حقها: حبيبها القديم لازم يموت.' },

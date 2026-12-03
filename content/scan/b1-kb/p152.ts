@@ -66,7 +66,7 @@ export const p152: ScanPage = {
     { id: 'b56', x: 363, y: 789, w: 91, h: 21, text: 'Position 2', ar: 'الخانة ٢' },
     { id: 'b57', x: 682, y: 793, w: 87, h: 22, text: 'Satzende', ar: 'آخر الجملة' },
     { id: 'b58', x: 147, y: 834, w: 936, h: 34, text: 'In der W-Frage steht das W-Wort auf Position 1. Das konjugierte Verb steht auf Position 2. Am Satzende', ar: 'في سؤال الاستفهام كلمة السؤال بتبقى في الخانة ١. والفعل المتصرّف في الخانة ٢. وفي آخر الجملة' },
-    { id: 'b59', x: 145, y: 862, w: 651, h: 30, text: 'stehen Infinitiv, Partizip II oder Präfix. Das Subjekt steht nach dem Verb.', ar: 'بييجي المصدر أو التصريف الثالث أو البادئة. والفاعل بيبقى بعد الفعل.' },
+    { id: 'b59', x: 145, y: 867, w: 651, h: 22, text: 'stehen Infinitiv, Partizip II oder Präfix. Das Subjekt steht nach dem Verb.', ar: 'بييجي المصدر أو التصريف الثالث أو البادئة. والفاعل بيبقى بعد الفعل.' },
     { id: 'b60', x: 144, y: 922, w: 148, h: 27, text: 'Ja-/Nein-Fragen', ar: 'أسئلة بنعم أو لأ' },
     { id: 'b61', x: 941, y: 933, w: 175, h: 24, text: 'A1 K2, K5, K6, K7, K10', ar: 'A١ الفصول ٢ و٥ و٦ و٧ و١٠' },
     { id: 'b62', x: 158, y: 954, w: 61, h: 22, text: 'Gehen', ar: 'نروح' },
