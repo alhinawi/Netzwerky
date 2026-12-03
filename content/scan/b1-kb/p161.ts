@@ -63,7 +63,7 @@ export const p161: ScanPage = {
     { id: 'b53', x: 699, y: 415, w: 66, h: 21, text: 'wolltet', ar: 'عايزين' },
     { id: 'b54', x: 799, y: 414, w: 60, h: 21, text: 'solltet', ar: 'المفروض' },
     { id: 'b55', x: 893, y: 414, w: 139, h: 21, text: 'würdet denken', ar: 'كنتوا تفكروا' },
-    { id: 'b56', x: 104, y: 446, w: 62, h: 24, text: 'sie/Sie', ar: 'هم | حضرتك' },
+    { id: 'b56', x: 104, y: 446, w: 62, h: 24, text: 'sie/Sie', ar: 'هم / حضرتك' },
     { id: 'b57', x: 208, y: 445, w: 147, h: 21, text: 'wären | hätten', ar: 'يكونوا | يبقى عندهم' },
     { id: 'b58', x: 387, y: 444, w: 75, h: 21, text: 'könnten', ar: 'يقدروا' },
     { id: 'b59', x: 492, y: 445, w: 80, h: 20, text: 'müssten', ar: 'لازم' },
