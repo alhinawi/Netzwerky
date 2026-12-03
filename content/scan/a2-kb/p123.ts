@@ -59,7 +59,7 @@ export const p123: ScanPage = {
     { id: 'B19', x: 878, y: 866, w: 238, h: 13, text: 'Familie Nickel und ihren', ar: 'عيلة نيكل وخرافهم' },
     { id: 'B20', x: 876, y: 894, w: 164, h: 13, text: 'Schafen bleiben.', ar: '.' },
     { id: 'nb', x: 103, y: 1004, w: 30, h: 28, text: 'b', ar: 'ب' },
-    { id: 'b1', x: 146, y: 1016, w: 1015, h: 14, text: 'Lesen Sie jetzt auch den anderen Text. Vergleichen Sie die beiden Texte mit der Checkliste. Was passt zu', ar: 'اقرا النص التاني كمان. قارن النصين بالقايمة. إيه بيناسب' },
+    { id: 'b1', x: 146, y: 1005, w: 1015, h: 24, text: 'Lesen Sie jetzt auch den anderen Text. Vergleichen Sie die beiden Texte mit der Checkliste. Was passt zu', ar: 'اقرا النص التاني كمان. قارن النصين بالقايمة. إيه بيناسب' },
     { id: 'b2', x: 146, y: 1032, w: 576, h: 28, text: 'Text A, was zu Text B? Welcher Text hat den besseren Stil?', ar: 'النص A وإيه النص B؟ أنهي نص أسلوبه أحسن؟' },
     { id: 'ck', x: 162, y: 1096, w: 342, h: 17, text: 'Checkliste „Texte besser schreiben“', ar: 'قايمة تحقق «نكتب نصوص أحسن»' },
     { id: 'ta', x: 662, y: 1096, w: 64, h: 13, text: 'Text A', ar: 'نص A' },
