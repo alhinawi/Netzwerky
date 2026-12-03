@@ -7,6 +7,12 @@
   "timing": "approximate",
   "segments": [
     {
+      "start": 0.0,
+      "end": 2.6,
+      "de": "Gespräch 2.",
+      "ar": "المحادثة ٢."
+    },
+    {
       "start": 2.6,
       "end": 6.4,
       "de": "Oh, Linus, du hast aber eine schöne Schultüte.",

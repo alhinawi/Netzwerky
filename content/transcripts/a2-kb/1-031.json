@@ -7,6 +7,12 @@
   "timing": "approximate",
   "segments": [
     {
+      "start": 0.0,
+      "end": 3.1,
+      "de": "Gespräch 3.",
+      "ar": "المحادثة ٣."
+    },
+    {
       "start": 3.1,
       "end": 8.3,
       "de": "Ja, also ich freue mich sehr, dass Sie alle gekommen sind und ich möchte mich bei Ihnen bedanken.",
