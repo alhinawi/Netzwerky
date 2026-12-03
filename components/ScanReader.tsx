@@ -9,7 +9,7 @@ import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, set
 import { pronounceUrl } from '@/lib/pronounce'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
-import { transcriptFor } from '@/content/transcripts'
+import { trackIdOf, transcriptFor } from '@/content/transcripts'
 
 type LibBook = {
   id: string
@@ -83,6 +83,8 @@ export default function ScanReader({
   const [trOpen, setTrOpen] = useState(false)
   const [trTrack, setTrTrack] = useState<string | null>(null)
   const trActiveRef = useRef<HTMLLIElement | null>(null)
+  // a tap on a segment's time jumps there: when the clip still has to load, the seek waits for its metadata
+  const trSeek = useRef<number | null>(null)
   const [sheetW, setSheetW] = useState(0)
   const [navOpen, setNavOpen] = useState(false)
   const [pagesOpen, setPagesOpen] = useState(false)
@@ -202,6 +204,7 @@ export default function ScanReader({
     setFlip('none')
     setAskClear(false)
     setTrTrack(null) // the panel must never carry the previous page's track
+    trSeek.current = null // a seek still waiting for a clip must not jump the next page's audio
   }, [storageKey])
 
   useEffect(() => {
@@ -232,11 +235,14 @@ export default function ScanReader({
     requestAnimationFrame(() => {
       const el = audio.current
       if (!el) return
-      void seekableSrc(audioUrl(first, audioBase)).then((src) => {
-        if (audio.current !== el) return
-        el.src = src
-        void el.play().catch(() => {})
-      })
+      void seekableSrc(audioUrl(first, audioBase)).then(
+        (src) => {
+          if (audio.current !== el) return
+          el.src = src
+          void el.play().catch(() => { trSeek.current = null })
+        },
+        () => { trSeek.current = null },
+      )
     })
   }
 
@@ -255,6 +261,27 @@ export default function ScanReader({
       setPlaying(null)
       setProgress(0)
     }
+  }
+
+  /** jump the audio to a segment: same clip seeks straight away, another clip loads and seeks on metadata */
+  const seekTo = (t: number) => {
+    const tr = transcript
+    if (!tr) return
+    const spot = audioSpots.find((a) => a.src.some((s) => trackIdOf(s) === tr.track))
+    if (!spot) return
+    // a spot can list several clips: start the queue at the clip this segment belongs to,
+    // so playback still rolls on into the next clip instead of stopping at its end
+    const at = Math.max(0, spot.src.findIndex((s) => trackIdOf(s) === tr.track))
+    const src = spot.src[at] ?? spot.src[0]
+    const el = audio.current
+    if (el && playing === src && el.readyState >= 1) {
+      el.currentTime = Math.max(0, Math.min(t, Number.isFinite(el.duration) ? el.duration : t))
+      setProgress(el.duration ? el.currentTime / el.duration : 0)
+      void el.play().catch(() => {})
+      return
+    }
+    trSeek.current = t
+    play(spot.src.slice(at), spot.label)
   }
 
   /** device German voice, used only when no pre-generated clip exists or it fails to play */
@@ -1179,6 +1206,14 @@ export default function ScanReader({
         ref={audio}
         preload="none"
         onEnded={onEnded}
+        onError={() => { trSeek.current = null }}
+        onLoadedMetadata={(e) => {
+          const el = e.currentTarget
+          if (trSeek.current == null) return
+          el.currentTime = Math.max(0, Math.min(trSeek.current, Number.isFinite(el.duration) ? el.duration : trSeek.current))
+          trSeek.current = null
+          void el.play().catch(() => {})
+        }}
         onTimeUpdate={(e) => {
           const el = e.currentTarget
           setProgress(el.duration ? el.currentTime / el.duration : 0)
@@ -1203,9 +1238,19 @@ export default function ScanReader({
               </div>
               <ol className="space-y-2">
                 {transcript.segments.map((g, i) => (
-                  <li key={`${g.start}-${i}`} ref={i === trActive ? trActiveRef : undefined} className={`rounded px-1.5 py-1 ${i === trActive ? 'bg-nw-soft' : ''}`}>
-                    <p className={`text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</p>
-                    <p className="ar mt-0.5 text-[15px] leading-snug text-neutral-600">{g.ar}</p>
+                  <li key={`${g.start}-${i}`} ref={i === trActive ? trActiveRef : undefined} className={`rounded ${i === trActive ? 'bg-nw-soft' : ''}`}>
+                    {/* the whole row is the tap target: German, Arabic and the time all jump to the sentence */}
+                    <button
+                      type="button"
+                      onClick={() => seekTo(g.start)}
+                      className="block w-full rounded px-1.5 py-1 text-left"
+                    >
+                      <span dir="ltr" className="mb-0.5 block tabular-nums text-[10px] leading-none text-neutral-500">
+                        {fmt(g.start)} – {fmt(g.end)}
+                      </span>
+                      <span className={`block text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</span>
+                      <span className="ar mt-0.5 block text-[15px] leading-snug text-neutral-600">{g.ar}</span>
+                    </button>
                   </li>
                 ))}
               </ol>
