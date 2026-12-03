@@ -49,4 +49,6 @@ export const p4: ScanPage = {
   fields: [],
   matchings: [],
   groups: [],
+  sentences: [],
+  patches: [],
 }

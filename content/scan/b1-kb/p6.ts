@@ -50,4 +50,6 @@ export const p6: ScanPage = {
   fields: [],
   matchings: [],
   groups: [],
+  sentences: [],
+  patches: [],
 }
