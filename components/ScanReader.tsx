@@ -85,6 +85,10 @@ export default function ScanReader({
   const trActiveRef = useRef<HTMLLIElement | null>(null)
   // a tap on a segment's time jumps there: when the clip still has to load, the seek waits for its metadata
   const trSeek = useRef<number | null>(null)
+  // one sentence can repeat until it is turned off: the clip, and the segment's start and end in seconds
+  const [loop, setLoop] = useState<{ track: string; start: number; end: number } | null>(null)
+  const loopRef = useRef<{ track: string; start: number; end: number } | null>(null)
+  const clearLoop = () => { loopRef.current = null; setLoop(null) }
   const [sheetW, setSheetW] = useState(0)
   const [navOpen, setNavOpen] = useState(false)
   const [pagesOpen, setPagesOpen] = useState(false)
@@ -205,6 +209,7 @@ export default function ScanReader({
     setAskClear(false)
     setTrTrack(null) // the panel must never carry the previous page's track
     trSeek.current = null // a seek still waiting for a clip must not jump the next page's audio
+    clearLoop() // a loop never follows the reader onto another page
   }, [storageKey])
 
   useEffect(() => {
@@ -220,6 +225,7 @@ export default function ScanReader({
   }, [])
   const toggleTr = () => setTrOpen((v) => {
     const next = !v
+    if (!next) clearLoop() // closing the panel ends the loop
     try { localStorage.setItem('nw-transcript', next ? '1' : '0') } catch {}
     return next
   })
@@ -228,6 +234,7 @@ export default function ScanReader({
     queue.current = [...src]
     const first = queue.current.shift()
     if (!first) return
+    if (loopRef.current && trackIdOf(first) !== loopRef.current.track) clearLoop() // another track ends the loop
     setAudioLabel(label ?? null)
     setPaused(false)
     setPlaying(first)
@@ -239,14 +246,23 @@ export default function ScanReader({
         (src) => {
           if (audio.current !== el) return
           el.src = src
-          void el.play().catch(() => { trSeek.current = null })
+          void el.play().catch(() => { trSeek.current = null; clearLoop() })
         },
-        () => { trSeek.current = null },
+        () => { trSeek.current = null; clearLoop() },
       )
     })
   }
 
   const onEnded = () => {
+    const lp = loopRef.current
+    if (lp && audio.current && playing && trackIdOf(playing) === lp.track) {
+      // the looping segment reached the end of its clip: go back to its start instead of rolling on
+      queue.current = []
+      const el = audio.current
+      el.currentTime = lp.start
+      void el.play().catch(() => clearLoop())
+      return
+    }
     const nxt = queue.current.shift()
     if (nxt && audio.current) {
       setPlaying(nxt)
@@ -255,7 +271,7 @@ export default function ScanReader({
       void seekableSrc(audioUrl(nxt, audioBase)).then((src) => {
         if (audio.current !== el) return
         el.src = src
-        void el.play().catch(() => {})
+        void el.play().catch(() => { clearLoop() })
       })
     } else {
       setPlaying(null)
@@ -283,6 +299,34 @@ export default function ScanReader({
     trSeek.current = t
     play(spot.src.slice(at), spot.label)
   }
+
+  /** repeat one sentence: starting another moves the loop, tapping the same one turns it off */
+  const toggleLoop = (g: { start: number; end: number }) => {
+    const tr = transcript
+    if (!tr) return
+    if (loopRef.current && loopRef.current.track === tr.track && loopRef.current.start === g.start && loopRef.current.end === g.end) { clearLoop(); return }
+    const next = { track: tr.track, start: g.start, end: g.end }
+    loopRef.current = next
+    setLoop(next)
+    seekTo(g.start)
+  }
+
+  // timeupdate fires only a few times a second, so while a loop runs the end is checked on a short timer
+  useEffect(() => {
+    if (!loop) return
+    const id = window.setInterval(() => {
+      const lp = loopRef.current
+      const el = audio.current
+      if (!lp || !el || el.paused || el.seeking || el.readyState < 2) return
+      if (trSeek.current != null) return // still waiting for the clip to load
+      if (!playing || trackIdOf(playing) !== lp.track) return
+      if (el.currentTime >= lp.end) {
+        el.currentTime = lp.start
+        setProgress(el.duration ? lp.start / el.duration : 0)
+      }
+    }, 40)
+    return () => window.clearInterval(id)
+  }, [loop, playing])
 
   /** device German voice, used only when no pre-generated clip exists or it fails to play */
   const speakFallback = (text: string) => {
@@ -579,6 +623,8 @@ export default function ScanReader({
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
   const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
+  const looping = (g: { start: number; end: number }) =>
+    !!loop && !!transcript && loop.track === transcript.track && loop.start === g.start && loop.end === g.end
   // follow the audio inside the panel without moving the page
   useEffect(() => {
     if (trOpen && trActive >= 0) trActiveRef.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
@@ -1206,13 +1252,13 @@ export default function ScanReader({
         ref={audio}
         preload="none"
         onEnded={onEnded}
-        onError={() => { trSeek.current = null }}
+        onError={() => { trSeek.current = null; clearLoop() }}
         onLoadedMetadata={(e) => {
           const el = e.currentTarget
           if (trSeek.current == null) return
           el.currentTime = Math.max(0, Math.min(trSeek.current, Number.isFinite(el.duration) ? el.duration : trSeek.current))
           trSeek.current = null
-          void el.play().catch(() => {})
+          void el.play().catch(() => { clearLoop() })
         }}
         onTimeUpdate={(e) => {
           const el = e.currentTarget
@@ -1238,12 +1284,12 @@ export default function ScanReader({
               </div>
               <ol className="space-y-2">
                 {transcript.segments.map((g, i) => (
-                  <li key={`${g.start}-${i}`} ref={i === trActive ? trActiveRef : undefined} className={`rounded ${i === trActive ? 'bg-nw-soft' : ''}`}>
+                  <li key={`${g.start}-${i}`} ref={i === trActive ? trActiveRef : undefined} className={`flex items-stretch rounded ${i === trActive ? 'bg-nw-soft' : ''} ${looping(g) ? 'ring-2 ring-nw' : ''}`}>
                     {/* the whole row is the tap target: German, Arabic and the time all jump to the sentence */}
                     <button
                       type="button"
-                      onClick={() => seekTo(g.start)}
-                      className="block w-full rounded px-1.5 py-1 text-left"
+                      onClick={() => { if (!looping(g)) clearLoop(); seekTo(g.start) }}
+                      className="block min-w-0 flex-1 rounded px-1.5 py-1 text-left"
                     >
                       <span dir="ltr" className="mb-0.5 block tabular-nums text-[10px] leading-none text-neutral-500">
                         {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
@@ -1251,6 +1297,16 @@ export default function ScanReader({
                       </span>
                       <span className={`block text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</span>
                       <span className="ar mt-0.5 block text-[15px] leading-snug text-neutral-600">{g.ar}</span>
+                    </button>
+                    {/* a sibling of the row button, never inside it: the row's accessible name stays the sentence */}
+                    <button
+                      type="button"
+                      onClick={() => toggleLoop(g)}
+                      aria-pressed={looping(g)}
+                      aria-label={looping(g) ? 'Wiederholung aus' : 'Satz wiederholen'}
+                      className={`m-1 grid min-h-11 w-11 shrink-0 place-items-center rounded-lg border ${looping(g) ? 'border-nw bg-nw text-white' : 'border-neutral-300 bg-white text-neutral-600'}`}
+                    >
+                      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 013-3h15" /><path d="M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 01-3 3H3" /></svg>
                     </button>
                   </li>
                 ))}
