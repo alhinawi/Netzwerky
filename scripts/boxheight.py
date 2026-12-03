@@ -15,12 +15,15 @@ Method (per box, coord space 1241x1753, measured on the -900.webp scan):
    a box shorter than its own line (e.g. 11px box on a 20px line).
 Multi-cluster boxes (more than one line inside the box) are skipped:
 they are multi-line by design and owned by the foreign-band check.
+The page image path is built from the book and page number ({book}/{pg:03d}-900.webp);
+the page's own `image` field is not read.
 Usage: boxheight.py [--image-aware] <first_page> <last_page> [book]   (exit 1 on any FAIL)
        book defaults to b1-kb; pass a1-kb (etc.) for other books.
 """
 import re, sys
 from PIL import Image
-S = 900 / 1241
+S = 900 / 1241   # x scale: the reader stretches the 900 px webp over the 1241 px page frame
+PAPER = 215      # --image-aware: a box whose median luminance is below this is on a photo/colour field
 TH = 150
 TOL = 5
 EXT = 30
@@ -140,6 +143,10 @@ KNOWN_EXCEPTIONS = {
 def check(pg, book='b1-kb', image_aware=False):
     im = Image.open(f'public/pages/{book}/{pg:03d}-900.webp').convert('L')
     fails, skipped = [], 0
+    # y scale: the webp keeps the scan's real aspect ratio while the page .ts frame is
+    # 1241 x height, so y is im.height / page height, not S.
+    ph = int(re.search(r'height: (\d+)', open(f'content/scan/{book}/p{pg}.ts').read()).group(1))
+    SY = im.height / ph
     texts = {m.group(1): m.group(2) for m in re.finditer(r"\{ id: 'b(\d+)'[^}]*text: '((?:[^'\\]|\\.)*)'", open(f'content/scan/{book}/p{pg}.ts').read())}
     for bid, x, y, w, h in boxes(f'content/scan/{book}/p{pg}.ts'):
         if (book, str(pg), bid) in KNOWN_EXCEPTIONS: continue
@@ -147,7 +154,7 @@ def check(pg, book='b1-kb', image_aware=False):
         # box is fitted to the glyph core by design; edge checks own their coverage.
         if w <= 40 and len(texts.get(bid, 'xx')) <= 2: continue
         x1, x2 = int(x * S), min(int((x + w) * S), im.width)
-        y1i, y2i = max(int(y * S), 0), min(int((y + h) * S), im.height - 1)
+        y1i, y2i = max(int(y * SY), 0), min(int((y + h) * SY), im.height - 1)
         # image-field mode (opt-in, --image-aware): on a box whose background is
         # not paper white (photo, colour field), ink = pixels that differ from the
         # box's own median luminance by > CONTRAST in either direction, so dark
@@ -156,7 +163,7 @@ def check(pg, book='b1-kb', image_aware=False):
         if image_aware:
             bgl = sorted(im.getpixel((xi, yi)) for xi in range(x1, x2) for yi in range(y1i, y2i + 1))
             bg = bgl[len(bgl) // 2] if bgl else 255
-            if bg < 215:
+            if bg < PAPER:
                 isink = lambda v, bg=bg: abs(v - bg) > CONTRAST
         # 1. interior ink column run
         colmass = {}
@@ -174,7 +181,7 @@ def check(pg, book='b1-kb', image_aware=False):
         _, cx1, cx2 = max(runs)
         # 2. bands in the window over extended range
         rows = {}
-        for yi in range(max(y1i - int(EXT * S), 0), min(y2i + int(EXT * S), im.height - 1) + 1):
+        for yi in range(max(y1i - int(EXT * SY), 0), min(y2i + int(EXT * SY), im.height - 1) + 1):
             cnt = sum(1 for xi in range(cx1, cx2 + 1) if isink(im.getpixel((xi, yi))))
             if cnt > 3: rows[yi] = cnt
         if not rows: continue
@@ -196,15 +203,17 @@ def check(pg, book='b1-kb', image_aware=False):
             for yi in ys:
                 if rows.get(yi, 0) >= FRAC * med: n += 1
                 else: break
-            return n / S
+            return n / SY
         top_over = real(range(y1i - 1, own[0] - 1, -1))
         bot_over = real(range(y2i + 1, own[1] + 1))
         if top_over > TOL or bot_over > TOL:
-            fails.append((bid, (y, h), (round(own[0]/S), round(own[1]/S)), round(top_over, 1), round(bot_over, 1)))
+            fails.append((bid, (y, h), (round(own[0]/SY), round(own[1]/SY)), round(top_over, 1), round(bot_over, 1)))
     return fails, skipped
 
 if __name__ == '__main__':
     image_aware = '--image-aware' in sys.argv
+    unknown = [a for a in sys.argv[1:] if a.startswith('-') and a != '--image-aware']
+    if unknown: sys.exit(f'boxheight: unknown flag(s) {unknown}; only --image-aware is supported')
     sys.argv = [a for a in sys.argv if a != '--image-aware']
     bad = 0
     book = sys.argv[3] if len(sys.argv) > 3 else 'b1-kb'
