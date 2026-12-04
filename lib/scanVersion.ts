@@ -12,10 +12,10 @@ type Replaced = { book: string; from: number; to: number; ver: number; full?: nu
 
 const REPLACED: Replaced[] = [
   { book: 'b1-kb', from: 127, to: 134, ver: 3 }, // de-rotated scans
-  // a1-kb 44..52 were the last 900 px pages on the site (109 dpi). Re-rendered from the
-  // 300 dpi PDF: full webp 2481, plus a 1400 step. The .jpg stays at its old size, so the
-  // flip's under-image keeps working without adding weight to the repo.
-  { book: 'a1-kb', from: 44, to: 52, ver: 3, full: 2481, hi: true },
+  // a1-kb 14..175 re-rendered from the 300 dpi PDF: full webp 1400 (a 3x phone needs
+  // about 1236), a 900 step and a tiny stand-in. The .jpg stays at 1241, since it is only
+  // the flip's under-image. Pages 1..13 come from a different source and are not in here.
+  { book: 'a1-kb', from: 14, to: 175, ver: 4, full: 1400, hi: true },
 ]
 
 function replaced(book: string, printed: number | null | undefined) {
