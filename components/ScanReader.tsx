@@ -478,7 +478,9 @@ export default function ScanReader({
     if (fellBack.current) return // the play() rejection and the audio error event both land here
     fellBack.current = true
     // the device voice never reads a printed label ("A", "1.", "3 a"): the book keeps it
-    const clean = stripLabelForSpeech(text)
+    // a gap in the sentence ("(2) ________") is not spoken: reading it out is noise,
+    // and on some phone voices it never reports an end
+    const clean = stripLabelForSpeech(text).replace(/\(\d+\)/g, ' ').replace(/[_\u2026]+/g, ' ').replace(/\s{2,}/g, ' ').trim()
     if (!clean) return
     try {
       const u = new SpeechSynthesisUtterance(clean.replace(/\s*\|\s*/g, ', ').replace(/\s+/g, ' ').trim())
@@ -497,6 +499,9 @@ export default function ScanReader({
    *  `clipKey` is the text the clip is filed under. A sentence popup speaks the stripped text and
    *  looks the clip up under that same text: the clip filed under the printed text reads the label
    *  aloud ("A Meine Hochzeit ..."), so it is never used. */
+  /** clips that answered 404: a sentence with a gap has no clip of its own, and asking
+   *  for it again on every tap only repeats the failed request */
+  const deadClips = useRef<Set<string>>(new Set())
   const speak = (text: string, clipKey: string = text) => {
     if (!text) return
     const el = pron.current
@@ -506,7 +511,9 @@ export default function ScanReader({
     speakTok.current++ // cancels any word clip still trying its urls
     pendingText.current = text
     fellBack.current = false
-    el.src = pronounceUrl(clipKey)
+    const url = pronounceUrl(clipKey)
+    if (deadClips.current.has(url)) { speakFallback(text); return }
+    el.src = url
     el.currentTime = 0
     void el.play().catch(() => speakFallback(text))
   }
@@ -1482,7 +1489,17 @@ export default function ScanReader({
         }}
         className="hidden"
       />
-      <audio ref={pron} preload="none" onEnded={() => setSpoken(null)} onError={() => { if (pendingText.current) speakFallback(pendingText.current) }} className="hidden" />
+      <audio
+        ref={pron}
+        preload="none"
+        onEnded={() => setSpoken(null)}
+        onError={(e) => {
+          const el = e.currentTarget
+          if (el.src) deadClips.current.add(el.src)
+          if (pendingText.current) speakFallback(pendingText.current)
+        }}
+        className="hidden"
+      />
 
       <div ref={barRef} className="fixed inset-x-0 bottom-0 z-30 border-t border-neutral-200 bg-white">
         {transcript && trOpen && (
