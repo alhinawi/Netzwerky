@@ -7,6 +7,7 @@ import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
+import ProfileAccount from '@/components/ProfileAccount'
 import { getToken } from '@/lib/auth/api'
 import { startProgressSync } from '@/lib/auth/progress-sync'
 import { pronounceUrl } from '@/lib/pronounce'
@@ -1656,6 +1657,14 @@ export default function ScanReader({
                   )
                 })}
               </div>
+
+              {/* The user guide used to sit in the profile panel; it lives here
+                  now that the panel is the account. */}
+              <div className="mt-3 border-t border-neutral-200 pt-2">
+                <button onClick={() => { setNavOpen(false); router.push('/hilfe/') }} className="flex w-full items-center justify-between rounded-lg px-2 py-2 text-left text-[13px] text-neutral-700">
+                  <span className={lc}>{t('guide')}</span><span className="text-neutral-400">›</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -1669,14 +1678,7 @@ export default function ScanReader({
               <span className={`text-[15px] font-semibold text-neutral-800 ${lc}`}>{t('profile')}</span>
               <button onClick={() => setProfileOpen(false)} aria-label={t('close')} className="text-lg text-neutral-500">×</button>
             </div>
-            <div className="mb-3 flex flex-col items-center">
-              <span className="grid h-14 w-14 place-items-center rounded-full bg-neutral-100 text-[18px] font-bold text-neutral-500">MA</span>
-              <span className="mt-2 text-[15px] font-semibold text-neutral-800">Mohamed Alhinawi</span>
-              <span className="text-[12px] text-neutral-500">alhinaawi@gmail.com</span>
-              <span className="mt-1 flex items-center gap-1 text-[12px] text-neutral-500">
-                {t('savedHere')} <span className="inline-block h-2 w-2 rounded-full bg-emerald-500" />
-              </span>
-            </div>
+            <ProfileAccount />
             <div className="mb-3 border-t border-neutral-200 pt-2">
               <div className={`mb-1 text-[12px] font-semibold text-neutral-400 ${lc}`}>{t('settings')}</div>
               <div className="flex items-center justify-between py-2">
@@ -1730,14 +1732,7 @@ export default function ScanReader({
                 </div>
               </div>
             </div>
-            <div className="space-y-1 border-t border-neutral-200 pt-2">
-              <button onClick={() => { setProfileOpen(false); setNavOpen(true) }} className="flex w-full items-center justify-between rounded-lg px-2 py-2 text-left text-[13px] text-neutral-700">
-                <span className={lc}>{t('chooseBook')}</span><span className="text-neutral-400">›</span>
-              </button>
-              <button onClick={() => { setProfileOpen(false); router.push('/hilfe/') }} className="flex w-full items-center justify-between rounded-lg px-2 py-2 text-left text-[13px] text-neutral-700">
-                <span className={lc}>{t('guide')}</span><span className="text-neutral-400">›</span>
-              </button>
-            </div>
+
           </div>
         </div>
       )}
