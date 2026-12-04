@@ -5,7 +5,7 @@ import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
 import { detectLang } from '@/lib/lang-default'
-import { machineTranslate, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
+import { machineTranslate, cachedTranslation, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
@@ -896,25 +896,28 @@ export default function ScanReader({
     : (wordHit?.ar ?? (word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar : '') ?? '')
   // the explanation under a tapped word or sentence: the curated Arabic gloss, or a
   // machine translation of the German into English / of the Arabic gloss into German
-  const [meaning, setMeaning] = useState<{ text: string; pending: boolean }>({ text: '', pending: false })
+  // The explanation is keyed to the popup it belongs to, so a translation can never
+  // flash on top of a different word, and a translation already on the device shows on
+  // the first frame: nothing appears, disappears and comes back.
+  const meaningSource = meaningLang === 'en' ? popupText : popupAr
+  const meaningFrom = meaningLang === 'en' ? 'de' : 'ar'
+  const meaningKey = `${meaningLang}|${meaningSource}`
+  const [meaning, setMeaning] = useState<{ key: string; text: string }>({ key: '', text: '' })
   useEffect(() => {
-    if (meaningLang === 'ar' || !popupAr) {
-      setMeaning({ text: popupAr, pending: false })
-      return
-    }
-    const source = meaningLang === 'en' ? popupText : popupAr
-    if (!source) {
-      setMeaning({ text: popupAr, pending: false })
-      return
-    }
+    if (meaningLang === 'ar' || !meaningSource) return
     let live = true
-    setMeaning({ text: '', pending: true })
-    machineTranslate(source, meaningLang === 'en' ? 'de' : 'ar', meaningLang)
-      .then((text) => { if (live) setMeaning({ text, pending: false }) })
-      .catch(() => { if (live) setMeaning({ text: popupAr, pending: false }) })
+    machineTranslate(meaningSource, meaningFrom, meaningLang)
+      .then((text) => { if (live) setMeaning({ key: meaningKey, text }) })
+      .catch(() => { /* the curated gloss stays under the word */ })
     return () => { live = false }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [popupAr, popupText, meaningLang])
+  }, [meaningKey])
+  const shownMeaning =
+    meaningLang === 'ar'
+      ? popupAr
+      : meaning.key === meaningKey && meaning.text
+        ? meaning.text
+        : cachedTranslation(meaningSource, meaningFrom, meaningLang) ?? ''
 
   // the sentence clip is looked up under the stripped text only: the clip filed under the
   // printed text reads the label aloud, so it is never played
@@ -1393,7 +1396,7 @@ export default function ScanReader({
               </div>
               <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
               <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' ? 'ar' : ''}`}>
-                {meaning.pending ? <span className="opacity-60">…</span> : meaning.text || '—'}
+                {shownMeaning || <span className="opacity-60">…</span>}
               </div>
               <button
                 onClick={() => speak(speechText, speechText)}
