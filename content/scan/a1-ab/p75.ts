@@ -82,7 +82,6 @@ export const p75: ScanPage = {
     { id: 'b72', x: 755, y: 1365, w: 300, h: 16, text: 'Nein, heute nicht. Julia ist krank.', ar: 'لأ، النهارده لأ. جوليا عيانة.' },
     { id: 'b73', x: 756, y: 1407, w: 76, h: 9, text: 'Ich will', ar: 'عايز' },
     { id: 'b74', x: 931, y: 1407, w: 98, h: 9, text: 'besuchen.', ar: 'أزور.' },
-    { id: 'b75', x: 212, y: 1464, w: 1, h: 1, text: '3.', ar: '—' },
     { id: 'b76', x: 285, y: 1460, w: 298, h: 20, text: 'Luis kommt! Maja und ich holen', ar: 'لويس جاي! أنا ومايا هنستلم' },
     { id: 'b77', x: 677, y: 1466, w: 44, h: 11, text: 'um', ar: 'الساعة' },
     { id: 'b78', x: 283, y: 1496, w: 237, h: 24, text: '18 Uhr am Flughafen ab.', ar: '٦ بالليل من المطار.' },

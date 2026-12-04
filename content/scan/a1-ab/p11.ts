@@ -15,7 +15,7 @@ export const p11: ScanPage = {
     { id: 'b5', x: 214, y: 181, w: 260, h: 19, text: '1. in Berlin / wohnen / ich / .', ar: '١. في برلين / يسكن / أنا / .' },
     { id: 'b6', x: 214, y: 208, w: 211, h: 20, text: '2. Sie / heißen / wie / ?', ar: '٢. حضرتك / تُسمّى / إزاي / ؟' },
     { id: 'b7', x: 215, y: 235, w: 182, h: 20, text: '3. sein / wer / du / ?', ar: '٣. يكون / مين / إنت / ؟' },
-    { id: 'b8', x: 215, y: 262, w: 296, h: 21, text: '4. ich / aus Moskau / kommen / .', ar: '٤. أنا / من موسكو / أجيل / .' },
+    { id: 'b8', x: 215, y: 262, w: 296, h: 21, text: '4. ich / aus Moskau / kommen / .', ar: '٤. أنا / من موسكو / أجي / .' },
     { id: 'b9', x: 701, y: 180, w: 211, h: 18, text: '5. heißen / er / Peter / .', ar: '٥. يُسمّى / هو / بيتر / .' },
     { id: 'b10', x: 700, y: 207, w: 248, h: 18, text: '6. kommen / woher / du / ?', ar: '٦. تجي / منين / إنت / ؟' },
     { id: 'b11', x: 700, y: 234, w: 267, h: 18, text: '7. sein / mein Name / Nina / .', ar: '٧. يكون / اسمي / نينا / .' },

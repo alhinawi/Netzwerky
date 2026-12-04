@@ -54,7 +54,6 @@ export const p65: ScanPage = {
     { id: 'b44', x: 196, y: 1273, w: 57, h: 18, text: '○ (5)', ar: '○ (5)' },
     { id: 'b45', x: 446, y: 1274, w: 193, h: 16, text: '! Und am Mittwoch?', ar: '! وبكرة الأربع؟' },
     { id: 'b46', x: 196, y: 1313, w: 95, h: 19, text: '● Das (6)', ar: '● ده (6)' },
-    { id: 'b47', x: 482, y: 1328, w: 16, h: 2, text: '.', ar: '.' },
     { id: 'b48', x: 195, y: 1354, w: 168, h: 19, text: '○ Wir können (7)', ar: '○ نقدر (7)' },
     { id: 'b49', x: 554, y: 1355, w: 75, h: 20, text: 'gehen.', ar: 'نروح.' },
     { id: 'b50', x: 195, y: 1394, w: 106, h: 19, text: '● Gute (8)', ar: '● حلو (8)' },

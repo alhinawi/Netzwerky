@@ -79,7 +79,7 @@ export const p25: ScanPage = {
     { id: 'b69', x: 242, y: 884, w: 300, h: 16, text: 'Und Sie? Schreiben Sie die Sätze.', ar: 'وحضرتك؟ اكتبوا الجمل.' },
     { id: 'b70', x: 703, y: 886, w: 10, h: 15, text: 'B', ar: 'ب' },
     { id: 'b71', x: 725, y: 886, w: 336, h: 16, text: 'Schreiben Sie mit den Informationen', ar: 'اكتبوا نص قصير بالمعلومات دي' },
-    { id: 'b72', x: 725, y: 913, w: 165, h: 15, text: 'einen kurzen Text.', ar: '' },
+    { id: 'b72', x: 725, y: 913, w: 165, h: 15, text: 'einen kurzen Text.', ar: 'نص قصير.' },
     { id: 'b73', x: 242, y: 924, w: 67, h: 15, text: 'Ich bin', ar: 'أنا —' },
     { id: 'b74', x: 242, y: 964, w: 138, h: 16, text: 'Ich arbeite bei', ar: 'أنا بشتغل في —' },
     { id: 'b75', x: 242, y: 1005, w: 143, h: 16, text: 'Ich arbeite von', ar: 'أنا بشتغل من —' },

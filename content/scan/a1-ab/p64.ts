@@ -60,7 +60,7 @@ export const p64: ScanPage = {
     { id: 'b50', x: 716, y: 788, w: 430, h: 23, text: 'Liebe Grüße aus Hamburg! Ich muss gleich', ar: 'أطيب التحيات من هامبورج! أنا لازم حالا' },
     { id: 'b51', x: 716, y: 817, w: 413, h: 18, text: 'ins Büro fahren - ich kann nur kurz schreiben.', ar: 'أروح المكتب - أقدر أكتب بس بسرعة.' },
     { id: 'b52', x: 714, y: 877, w: 325, h: 20, text: 'Guten Morgen! Müsst ihr heute viel', ar: 'صباح الخير! لازم تشتغلوا كتير النهارده؟' },
-    { id: 'b53', x: 713, y: 904, w: 83, h: 16, text: 'arbeiten?', ar: '' },
+    { id: 'b53', x: 713, y: 904, w: 83, h: 16, text: 'arbeiten?', ar: 'تشتغل؟' },
     { id: 'b54', x: 714, y: 955, w: 361, h: 19, text: 'Ja, aber am Abend wollen wir noch eine', ar: 'أيوه، بس بالليل عايزين نعمل' },
     { id: 'b55', x: 714, y: 982, w: 337, h: 20, text: 'Stadtour machen - ohne den Chef!', ar: 'جولة في المدينة - من غير المدير!' },
     { id: 'b56', x: 713, y: 1009, w: 165, h: 20, text: 'Wie geht es euch?', ar: 'عاملين إيه؟' },

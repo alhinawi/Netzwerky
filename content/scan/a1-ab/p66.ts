@@ -28,7 +28,6 @@ export const p66: ScanPage = {
     { id: 'b18', x: 160, y: 684, w: 14, h: 19, text: 'b', ar: 'b' },
     { id: 'b19', x: 201, y: 689, w: 906, h: 16, text: 'Ordnen Sie den Dialog in die richtige Reihenfolge. Nummerieren Sie in 13a von 1-10. Hören Sie zur', ar: 'رتّبوا الحوار بالترتيب الصح. رقّموا في 13a من 1 ل10. اسمعوا' },
     { id: 'b20', x: 202, y: 716, w: 440, h: 20, text: 'Kontrolle. Spielen Sie den Dialog dann zu zweit.', ar: 'للتأكد. مثّلوا الحوار بعدين مع زميل.' },
-    { id: 'b21', x: 83, y: 820, w: 25, h: 4, text: '1.52', ar: '1.52' },
     { id: 'b22', x: 142, y: 778, w: 32, h: 20, text: '14', ar: '١٤' },
     { id: 'b23', x: 201, y: 783, w: 855, h: 17, text: 'Sie möchten einen Termin beim Arzt und rufen dort an. Der Terminkalender hilft. Wählen Sie.', ar: 'إنتوا عايزين ميعاد عند الدكتور وبتتصلوا هناك. جدول المواعيد هيساعد. اختاروا.' },
     { id: 'b24', x: 200, y: 824, w: 31, h: 15, text: 'A', ar: 'A' },
