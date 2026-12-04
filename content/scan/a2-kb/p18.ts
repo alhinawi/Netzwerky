@@ -49,11 +49,11 @@ export const p18: ScanPage = {
     { id: 'w12', x: 878, y: 1661, w: 185, h: 29, text: 'Medizin studieren', ar: 'يدرس طب' },
   ],
   audio: [
-    { id: 'a1c_008', x: 84, y: 1672, w: 48, h: 36, src: ['NWn_A2_KB_Audio_1-008.mp3'], label: '1.8' },
-    { id: 'a1c_009', x: 140, y: 1672, w: 48, h: 36, src: ['NWn_A2_KB_Audio_1-009.mp3'], label: '1.9' },
-    { id: 'a1c_010', x: 196, y: 1672, w: 48, h: 36, src: ['NWn_A2_KB_Audio_1-010.mp3'], label: '1.10' },
-    { id: 'a1c_011', x: 252, y: 1672, w: 48, h: 36, src: ['NWn_A2_KB_Audio_1-011.mp3'], label: '1.11' },
-    { id: 'a1c_012', x: 308, y: 1672, w: 48, h: 36, src: ['NWn_A2_KB_Audio_1-012.mp3'], label: '1.12' },
+    { id: 'a1c_008', x: 372, y: 1686, w: 168, h: 30, pill: true, src: ['NWn_A2_KB_Audio_1-008.mp3'], label: '1.8' },
+    { id: 'a1c_009', x: 540, y: 1686, w: 168, h: 30, pill: true, src: ['NWn_A2_KB_Audio_1-009.mp3'], label: '1.9' },
+    { id: 'a1c_010', x: 708, y: 1686, w: 168, h: 30, pill: true, src: ['NWn_A2_KB_Audio_1-010.mp3'], label: '1.10' },
+    { id: 'a1c_011', x: 876, y: 1686, w: 168, h: 30, pill: true, src: ['NWn_A2_KB_Audio_1-011.mp3'], label: '1.11' },
+    { id: 'a1c_012', x: 1044, y: 1686, w: 168, h: 30, pill: true, src: ['NWn_A2_KB_Audio_1-012.mp3'], label: '1.12' },
   ],
   fields: [
     { id: 'f1', group: '1c', x: 280, y: 380, w: 108, h: 26, answer: 'Grafik studieren', label: '1c Ayla nach der Schule' },
