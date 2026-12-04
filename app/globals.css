@@ -51,3 +51,15 @@ body {
 .paper { scrollbar-width: none; -ms-overflow-style: none; }
 .paper::-webkit-scrollbar { width: 0; height: 0; display: none; }
 html, body { overflow-x: hidden; }
+
+/* Printed word and sentence boxes are a few rendered px tall on a phone. Each one grows
+   an invisible tap area (see tapPad in ScanReader) to the midpoint of the gap to its
+   nearest neighbour, so two neighbours meet exactly at the boundary and never overlap. */
+.tap-grow::after {
+  content: '';
+  position: absolute;
+  top: calc(-1 * var(--tap-t, 0%));
+  right: calc(-1 * var(--tap-r, 0%));
+  bottom: calc(-1 * var(--tap-b, 0%));
+  left: calc(-1 * var(--tap-l, 0%));
+}
