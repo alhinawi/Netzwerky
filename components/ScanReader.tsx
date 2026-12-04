@@ -1470,7 +1470,11 @@ export default function ScanReader({
               aria-label={a.label}
             >
               {a.pill ? a.label : (
-                <svg viewBox="0 0 24 24" className="h-3 w-3" fill="currentColor" aria-hidden><path d="M8 5.5v13l11-6.5z" /></svg>
+                <>
+                  {/* the mark on the scan is small; the tap area reaches past it so a thumb hits it */}
+                  <span aria-hidden className="absolute" style={{ inset: '-45%' }} />
+                  <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="currentColor" aria-hidden><path d="M8 5.5v13l11-6.5z" /></svg>
+                </>
               )}
             </button>
           ))}
