@@ -1,0 +1,46 @@
+{
+  "track": "1-081",
+  "book": "a1-kb",
+  "page": 60,
+  "label": "13b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.5,
+      "de": "Gut gesagt.",
+      "ar": "قلتها صح!"
+    },
+    {
+      "start": 2.5,
+      "end": 3.4,
+      "de": "Höflichkeit.",
+      "ar": "الأدب."
+    },
+    {
+      "start": 4.8,
+      "end": 6.5,
+      "de": "Ich will einen Termin.",
+      "ar": "عايز ميعاد."
+    },
+    {
+      "start": 9.0,
+      "end": 10.8,
+      "de": "Kann ich bitte einen Termin haben?",
+      "ar": "ممكن آخد ميعاد لو سمحت؟"
+    },
+    {
+      "start": 13.9,
+      "end": 15.6,
+      "de": "Ich möchte bitte einen Termin.",
+      "ar": "أنا عايز ميعاد لو سمحت."
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "de": "Ich hätte gern einen Termin.",
+      "ar": "كنت عايز أخد ميعاد لو سمحت."
+    }
+  ]
+}

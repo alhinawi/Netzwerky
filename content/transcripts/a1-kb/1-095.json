@@ -1,0 +1,52 @@
+{
+  "track": "1-095",
+  "book": "a1-kb",
+  "page": 69,
+  "label": "12a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 6.8,
+      "de": "Entschuldigung, können wir bitte zahlen?",
+      "ar": "لو سمحت، ممكن نحاسب؟"
+    },
+    {
+      "start": 6.8,
+      "end": 9.9,
+      "de": "Einen Moment bitte.",
+      "ar": "لحظة واحدة لو سمحت."
+    },
+    {
+      "start": 9.9,
+      "end": 14.0,
+      "de": "So, zusammen oder getrennt?",
+      "ar": "طيب، سوا ولا كل واحد لوحده؟"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "de": "Zusammen.",
+      "ar": "سوا."
+    },
+    {
+      "start": 15.0,
+      "end": 20.1,
+      "de": "Das macht dann 25,30 €.",
+      "ar": "يبقى الحساب 25،30 يورو."
+    },
+    {
+      "start": 20.1,
+      "end": 22.2,
+      "de": "Stimmt so.",
+      "ar": "الباقي لك."
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "de": "Danke.",
+      "ar": "شكراً."
+    }
+  ]
+}

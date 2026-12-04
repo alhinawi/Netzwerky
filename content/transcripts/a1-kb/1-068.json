@@ -1,0 +1,58 @@
+{
+  "track": "1-068",
+  "book": "a1-kb",
+  "page": 56,
+  "label": "4a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.6,
+      "de": "1 Julian, aufstehen.",
+      "ar": "1 يوليان، قوم."
+    },
+    {
+      "start": 6.9,
+      "end": 8.7,
+      "de": "Aufstehen, Julian.",
+      "ar": "قوم يا يوليان."
+    },
+    {
+      "start": 8.7,
+      "end": 9.5,
+      "de": "Aufstehen?",
+      "ar": "أقوم؟"
+    },
+    {
+      "start": 9.5,
+      "end": 10.4,
+      "de": "Aufstehen.",
+      "ar": "قوم."
+    },
+    {
+      "start": 10.4,
+      "end": 16.7,
+      "de": "Oh nee, wie spät ist es denn?",
+      "ar": "أوف، الساعة كام دلوقتي؟"
+    },
+    {
+      "start": 16.7,
+      "end": 19.3,
+      "de": "6:30 Uhr.",
+      "ar": "6:30."
+    },
+    {
+      "start": 19.3,
+      "end": 21.1,
+      "de": "Na gut.",
+      "ar": "طيب."
+    },
+    {
+      "start": 21.1,
+      "end": 23.8,
+      "de": "Ich komme gleich.",
+      "ar": "جاي حالاً."
+    }
+  ]
+}

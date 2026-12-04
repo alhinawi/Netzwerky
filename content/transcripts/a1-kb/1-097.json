@@ -1,0 +1,154 @@
+{
+  "track": "1-097",
+  "book": "a1-kb",
+  "page": 69,
+  "label": "13a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.6,
+      "de": "Hallo Lela, hier ist Caro.",
+      "ar": "أهلاً يا ليلى، أنا كارو."
+    },
+    {
+      "start": 3.2,
+      "end": 5.0,
+      "de": "Hi Caro, wie geht's?",
+      "ar": "أهلاً يا كارو، عاملة إيه؟"
+    },
+    {
+      "start": 5.0,
+      "end": 6.1,
+      "de": "Super und dir?",
+      "ar": "كويسة جداً، وإنتي؟"
+    },
+    {
+      "start": 6.1,
+      "end": 8.3,
+      "de": "Wie war das Essen mit Jan?",
+      "ar": "العشا مع يان كان عامل إزاي؟"
+    },
+    {
+      "start": 8.8,
+      "end": 10.5,
+      "de": "Ist das Restaurant toll?",
+      "ar": "المطعم حلو؟"
+    },
+    {
+      "start": 10.5,
+      "end": 12.6,
+      "de": "Also, der Abend war super.",
+      "ar": "بصراحة، السهرة كانت حلوة جداً."
+    },
+    {
+      "start": 13.1,
+      "end": 17.0,
+      "de": "Das Essen war nicht so gut, aber es war billig.",
+      "ar": "الأكل مكانش حلو أوي، بس كان رخيص."
+    },
+    {
+      "start": 17.0,
+      "end": 17.3,
+      "de": "Was?",
+      "ar": "إيه؟"
+    },
+    {
+      "start": 17.9,
+      "end": 19.8,
+      "de": "Ist das Figaro nicht teuer?",
+      "ar": "مش فيجارو غالي؟"
+    },
+    {
+      "start": 19.8,
+      "end": 22.8,
+      "de": "Das Figaro schon, aber wir waren nicht dort.",
+      "ar": "فيجارو آه، بس إحنا ماكناش هناك."
+    },
+    {
+      "start": 22.8,
+      "end": 24.6,
+      "de": "Wir waren im Café Europa.",
+      "ar": "إحنا كنا في كافيه أوروبا."
+    },
+    {
+      "start": 25.2,
+      "end": 26.5,
+      "de": "Warum das denn?",
+      "ar": "ليه كده؟"
+    },
+    {
+      "start": 26.5,
+      "end": 31.8,
+      "de": "Jan hatte Tobi, seinen Hund dabei und im Figaro sind Hunde verboten.",
+      "ar": "يان كان معاه توبي، كلبه، والكلاب ممنوعة في فيجارو."
+    },
+    {
+      "start": 32.5,
+      "end": 33.7,
+      "de": "Das ist ja schade.",
+      "ar": "يا خسارة."
+    },
+    {
+      "start": 33.7,
+      "end": 35.6,
+      "de": "Und wie war es im Café?",
+      "ar": "وكان عامل إزاي في الكافيه؟"
+    },
+    {
+      "start": 36.4,
+      "end": 40.3,
+      "de": "Naja, das Essen war okay, aber die Pizza war kalt.",
+      "ar": "والله، الأكل كان معقول، بس البيتزا كانت باردة."
+    },
+    {
+      "start": 40.8,
+      "end": 44.0,
+      "de": "Und die Getränke waren warm, aber der Kellner war nett.",
+      "ar": "والمشروبات كانت دافية، بس الجرسون كان لطيف."
+    },
+    {
+      "start": 44.5,
+      "end": 46.6,
+      "de": "Oje, hattet ihr denn Spaß?",
+      "ar": "يا ساتر، وانبسطتوا؟"
+    },
+    {
+      "start": 47.3,
+      "end": 54.7,
+      "de": "Ja, zuerst hatten wir so Hunger und der Hund hatte Durst und war nervös, aber dann war es schön.",
+      "ar": "أيوه، في الأول كنا جعانين أوي والكلب كان عطشان وعصبي، بس بعدين كانت حلوة."
+    },
+    {
+      "start": 55.4,
+      "end": 57.7,
+      "de": "Jan ist sehr lustig und wir hatten viel Spaß.",
+      "ar": "يان مضحك جداً وانبسطنا كتير."
+    },
+    {
+      "start": 58.5,
+      "end": 59.5,
+      "de": "Das klingt gut.",
+      "ar": "ده يبان حلو."
+    },
+    {
+      "start": 59.5,
+      "end": 61.2,
+      "de": "Wann trefft ihr euch wieder?",
+      "ar": "هتتقابلوا إمتى تاني؟"
+    },
+    {
+      "start": 62.0,
+      "end": 67.7,
+      "de": "Heute leider nicht, aber am Wochenende, da gehen wir spazieren, mit Tobi in den Park.",
+      "ar": "النهارده للأسف لأ، بس في الويك إند، هنتمشى مع توبي في الحديقة."
+    },
+    {
+      "start": 67.7,
+      "end": 69.6,
+      "de": "Da sind Hunde nicht verboten.",
+      "ar": "الكلاب هناك مش ممنوعة."
+    }
+  ]
+}

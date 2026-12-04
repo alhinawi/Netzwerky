@@ -1,0 +1,46 @@
+{
+  "track": "1-070",
+  "book": "a1-kb",
+  "page": 56,
+  "label": "4a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.7,
+      "de": "Wann beginnt denn das Seminar?",
+      "ar": "الدورة هتبدأ إمتى؟"
+    },
+    {
+      "start": 3.7,
+      "end": 6.2,
+      "de": "Um Viertel nach neun.",
+      "ar": "الساعة تسعة وربع."
+    },
+    {
+      "start": 6.2,
+      "end": 9.8,
+      "de": "Wie spät ist es denn jetzt?",
+      "ar": "الساعة كام دلوقتي؟"
+    },
+    {
+      "start": 9.8,
+      "end": 11.6,
+      "de": "Zehn nach neun.",
+      "ar": "تسعة وعشر دقايق."
+    },
+    {
+      "start": 11.6,
+      "end": 12.2,
+      "de": "Was?",
+      "ar": "إيه؟"
+    },
+    {
+      "start": 12.2,
+      "end": 15.2,
+      "de": "Oh Gott, jetzt aber schnell.",
+      "ar": "يا نهار! بسرعة بقى."
+    }
+  ]
+}

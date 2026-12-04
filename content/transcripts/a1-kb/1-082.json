@@ -1,0 +1,76 @@
+{
+  "track": "1-082",
+  "book": "a1-kb",
+  "page": 61,
+  "label": "15b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.3,
+      "de": "1 Guten Morgen.",
+      "ar": "1 صباح الخير."
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "de": "Mein Name ist Spiegel.",
+      "ar": "اسمي شبيجل."
+    },
+    {
+      "start": 4.3,
+      "end": 8.5,
+      "de": "Ich habe einen Termin bei Frau Dr. Schwarz.",
+      "ar": "عندي ميعاد مع الدكتورة شفارتس."
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "de": "Guten Tag, Herr Spiegel.",
+      "ar": "صباح الخير يا سيد شبيجل."
+    },
+    {
+      "start": 10.5,
+      "end": 11.6,
+      "de": "Ja, stimmt.",
+      "ar": "أيوه، صح."
+    },
+    {
+      "start": 11.6,
+      "end": 15.2,
+      "de": "Der Termin war um 10:45 Uhr.",
+      "ar": "الميعاد كان الساعة 10:45."
+    },
+    {
+      "start": 15.2,
+      "end": 18.3,
+      "de": "Es ist schon 10:50 Uhr.",
+      "ar": "دلوقتي الساعة 10:50 خلاص."
+    },
+    {
+      "start": 18.3,
+      "end": 19.8,
+      "de": "Ja, ich weiß.",
+      "ar": "أيوه، عارف."
+    },
+    {
+      "start": 19.8,
+      "end": 22.4,
+      "de": "Entschuldigen Sie, die U-Bahn.",
+      "ar": "آسف، المترو."
+    },
+    {
+      "start": 22.4,
+      "end": 26.0,
+      "de": "Ja, ja, ist schon gut, Herr Spiegel.",
+      "ar": "أيوه أيوه، مفيش مشكلة يا سيد شبيجل."
+    },
+    {
+      "start": 26.0,
+      "end": 31.7,
+      "de": "Gehen Sie bitte noch kurz ins Wartezimmer, die Doktorin kommt gleich.",
+      "ar": "اتفضل استنى في أوضة الانتظار شوية، الدكتورة جاية حالاً."
+    }
+  ]
+}

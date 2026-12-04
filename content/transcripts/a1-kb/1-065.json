@@ -1,0 +1,28 @@
+{
+  "track": "1-065",
+  "book": "a1-kb",
+  "page": 54,
+  "label": "1b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 6.8,
+      "de": "6 Mmh, der Kuchen ist echt lecker, Oma.",
+      "ar": "6 الكيك طعمها حلو فعلاً يا تيتة."
+    },
+    {
+      "start": 6.8,
+      "end": 7.5,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 7.5,
+      "end": 13.6,
+      "de": "Jetzt erzähl mal, wie geht es dir, Kaan?",
+      "ar": "يلا احكيلي بقى، عامل إيه يا كان؟"
+    }
+  ]
+}
