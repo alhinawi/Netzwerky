@@ -35,6 +35,9 @@ const pct = (v: number, total: number) => `${(v / total) * 100}%`
 type Answers = Record<string, string>
 type Results = Record<string, boolean>
 
+// the transcript panel stays open across pages once opened; remembered per device (collapsed on a first visit)
+let trWantedMem = false
+
 export default function ScanReader({
   page, total, prev, next, pages, chapters, pageChapters, library, backdrop,
 }: {
@@ -129,7 +132,10 @@ export default function ScanReader({
   const lc = lang === 'ar' ? 'ar' : '' // Arabic text gets the Arabic font; the layout stays left-to-right
   // listening transcript: follows the track that was last played, collapsed by default
   // the panel belongs to the page it was opened on: the key below closes it on any page change
-  const [trOpenFor, setTrOpenFor] = useState<string | null>(null)
+  const [trWanted, setTrWanted] = useState<boolean>(trWantedMem)
+  useEffect(() => {
+    try { if (localStorage.getItem('nw-transcript') === '1') { trWantedMem = true; setTrWanted(true) } } catch {}
+  }, [])
   const [trTrack, setTrTrack] = useState<string | null>(null)
   const trActiveRef = useRef<HTMLLIElement | null>(null)
   // a tap on a segment's time jumps there: when the clip still has to load, the seek waits for its metadata
@@ -284,7 +290,7 @@ export default function ScanReader({
   const queue = useRef<string[]>([])
   const storageKey = `netzwerky-${page.book}-${page.printed}`
   // open only on the page that opened it: a page change closes the panel at render time, with no flash
-  const trOpen = trOpenFor === storageKey
+  const trOpen = trWanted
 
   useEffect(() => {
     try {
@@ -347,9 +353,11 @@ export default function ScanReader({
     return next
   })
   const toggleTr = () => {
-    const next = trOpenFor !== storageKey
+    const next = !trWanted
     if (!next) clearLoop() // closing the panel ends the loop
-    setTrOpenFor(next ? storageKey : null)
+    trWantedMem = next
+    try { localStorage.setItem('nw-transcript', next ? '1' : '0') } catch {}
+    setTrWanted(next)
   }
 
   const play = (src: string[], label?: string) => {
