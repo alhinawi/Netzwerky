@@ -835,6 +835,39 @@ export default function ScanReader({
   // phone-sized webp variant (900px wide) next to the full-size scan
   const webBase = page.image.replace(/\.jpg$/, '')
   const ver = scanQ(page.book, page.printed)
+  // Printed word and sentence boxes are only a few rendered px tall on a phone. Each one
+  // grows an invisible tap area to the midpoint of the gap to its nearest neighbour on
+  // every side, so neighbours meet exactly and never overlap. A side with no neighbour
+  // grows by a small fixed amount.
+  const tapPad = useMemo(() => {
+    const rects = (page.words ?? []).map((w) => ({ id: w.id, x: w.x, y: w.y, w: w.w, h: w.h }))
+    const out = new Map<string, { t: number; b: number; l: number; r: number }>()
+    const MAX_GAP = 26 // content units, about 8 rendered px at phone width
+    for (const r of rects) {
+      let up = MAX_GAP, down = MAX_GAP, left = MAX_GAP, right = MAX_GAP
+      for (const o of rects) {
+        if (o.id === r.id) continue
+        const vOverlap = Math.min(r.x + r.w, o.x + o.w) - Math.max(r.x, o.x)
+        const hOverlap = Math.min(r.y + r.h, o.y + o.h) - Math.max(r.y, o.y)
+        if (vOverlap > 0) {
+          if (o.y + o.h <= r.y + 0.5) up = Math.min(up, r.y - (o.y + o.h))
+          else if (o.y >= r.y + r.h - 0.5) down = Math.min(down, o.y - (r.y + r.h))
+        }
+        if (hOverlap > 0) {
+          if (o.x + o.w <= r.x + 0.5) left = Math.min(left, r.x - (o.x + o.w))
+          else if (o.x >= r.x + r.w - 0.5) right = Math.min(right, o.x - (r.x + r.w))
+        }
+      }
+      out.set(r.id, {
+        t: Math.max(0, up) / 2 / Math.max(1, r.h),
+        b: Math.max(0, down) / 2 / Math.max(1, r.h),
+        l: Math.max(0, left) / 2 / Math.max(1, r.w),
+        r: Math.max(0, right) / 2 / Math.max(1, r.w),
+      })
+    }
+    return out
+  }, [page.words])
+
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
   })
@@ -1405,8 +1438,8 @@ export default function ScanReader({
                 else ensureGloss().then((gg) => { if (open(gg)) toggle() })
                 playTap()
               }}
-              className={`absolute rounded-sm transition ${activeWord === w.id ? 'bg-amber-200/60 ring-2 ring-amber-400' : 'hover:bg-amber-100/50'}`}
-              style={boxStyle(w)}
+              className={`tap-grow absolute rounded-sm transition ${activeWord === w.id ? 'bg-amber-200/60 ring-2 ring-amber-400' : 'hover:bg-amber-100/50'}`}
+              style={{ ...boxStyle(w), '--tap-t': `${(tapPad.get(w.id)?.t ?? 0) * 100}%`, '--tap-b': `${(tapPad.get(w.id)?.b ?? 0) * 100}%`, '--tap-l': `${(tapPad.get(w.id)?.l ?? 0) * 100}%`, '--tap-r': `${(tapPad.get(w.id)?.r ?? 0) * 100}%` } as React.CSSProperties}
               aria-label={t('meaning', { w: w.text })}
             />
           ))}
