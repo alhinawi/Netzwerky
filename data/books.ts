@@ -2,7 +2,7 @@ export type Chapter = { n: number | string; title: string; pages: string; gramma
 export type Book = {
   id: string
   level: 'A1' | 'A2' | 'B1'
-  kind: 'Kursbuch' | 'Arbeitsbuch'
+  kind: 'Kursbuch' | 'Übungsbuch'
   title: string
   chapters: Chapter[]
   ready: boolean
@@ -110,11 +110,11 @@ const empty = (level: string): Chapter[] => [
 
 export const books: Book[] = [
   { id: 'a1-kb', level: 'A1', kind: 'Kursbuch', title: 'Netzwerk neu A1 · Kursbuch', chapters: a1kb, ready: true, note: 'Interaktive Seiten folgen Kapitel für Kapitel — mit Wort-Taps, Lösungen und Audio.', cover: '/pages/a1-kb/001.jpg', firstPage: 8 },
-  { id: 'a1-ab', level: 'A1', kind: 'Arbeitsbuch', title: 'Netzwerk neu A1 · Arbeitsbuch', chapters: empty('A1'), ready: false, cover: '/covers/a1-ab.webp' },
+  { id: 'a1-ab', level: 'A1', kind: 'Übungsbuch', title: 'Netzwerk neu A1 · Übungsbuch', chapters: empty('A1'), ready: false, cover: '/covers/a1-ab.webp' },
   { id: 'a2-kb', level: 'A2', kind: 'Kursbuch', title: 'Netzwerk neu A2 · Kursbuch', chapters: a2kb, ready: true, cover: '/covers/a2-kb.webp', note: 'Interaktive Seiten folgen Kapitel für Kapitel — mit Wort-Taps, Lösungen und Audio.', firstPage: 8 },
-  { id: 'a2-ab', level: 'A2', kind: 'Arbeitsbuch', title: 'Netzwerk neu A2 · Arbeitsbuch', chapters: a2ab, ready: true, note: 'Reader – nur Seiten: Kapitel 1–12 und Prüfungstraining 1–4 sind lesbar, Lösungen, Wort-Taps und Audio fehlen noch.', cover: '/covers/a2-ab.webp', firstPage: 6 },
+  { id: 'a2-ab', level: 'A2', kind: 'Übungsbuch', title: 'Netzwerk neu A2 · Übungsbuch', chapters: a2ab, ready: true, note: 'Reader – nur Seiten: Kapitel 1–12 und Prüfungstraining 1–4 sind lesbar, Lösungen, Wort-Taps und Audio fehlen noch.', cover: '/covers/a2-ab.webp', firstPage: 6 },
   { id: 'b1-kb', level: 'B1', kind: 'Kursbuch', title: 'Netzwerk neu B1 · Kursbuch', chapters: b1kb, ready: true, note: 'Reader – nur Seiten: Kapitel 1–12 und Plattform 1–4 sind lesbar, Wort-Taps, Lösungen und Audio folgen Kapitel für Kapitel.', cover: '/pages/b1-kb/001.jpg', firstPage: 8 },
-  { id: 'b1-ab', level: 'B1', kind: 'Arbeitsbuch', title: 'Netzwerk neu B1 · Arbeitsbuch', chapters: b1ab, ready: true, note: 'Reader – Kapitel 1–4 und der Anfang von Kapitel 5 sind lesbar, die restlichen Kapitel folgen Kapitel für Kapitel.', cover: '/covers/b1-ab.webp', firstPage: 6 },
+  { id: 'b1-ab', level: 'B1', kind: 'Übungsbuch', title: 'Netzwerk neu B1 · Übungsbuch', chapters: b1ab, ready: true, note: 'Reader – Kapitel 1–4 und der Anfang von Kapitel 5 sind lesbar, die restlichen Kapitel folgen Kapitel für Kapitel.', cover: '/covers/b1-ab.webp', firstPage: 6 },
 ]
 
 export const bookById = (id: string) => books.find((b) => b.id === id)

@@ -694,7 +694,7 @@ export default function ScanReader({
   useEffect(() => { try { localStorage.setItem('nw-book', page.book) } catch {} }, [page.book])
 
   const level = (page.book.split('-')[0] || 'a1').toUpperCase()
-  const kindLabel = (k?: string) => (k === 'Arbeitsbuch' ? t('kindArbeitsbuch') : t('kindKursbuch'))
+  const kindLabel = (k?: string) => (k === 'Arbeitsbuch' ? t('kindArbeitsbuch') : k === 'Übungsbuch' ? t('kindUebungsbuch') : t('kindKursbuch'))
   // Plattform pages carry a half chapter (6.5 = Plattform 2, 9.5 = Plattform 3)
   const chapterLabel = (n: number | string) => {
     if (typeof n === 'string' && /^P\d$/.test(n)) return `PT${n.slice(1)}`
