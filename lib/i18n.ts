@@ -89,6 +89,8 @@ const de = {
   accErrName: 'Schreib deinen Namen (mindestens zwei Buchstaben).',
   accErrPassword: 'Das Passwort braucht mindestens 8 Zeichen.',
   accErrGeneric: 'Etwas ist schiefgelaufen, versuch es noch einmal.',
+  accGoogle: 'Mit Google anmelden',
+  accOr: 'oder',
 }
 type Dict = Record<keyof typeof de, string>
 
@@ -177,6 +179,8 @@ const en: Dict = {
   accErrName: 'Write your name (at least two letters).',
   accErrPassword: 'The password needs at least 8 characters.',
   accErrGeneric: 'Something went wrong, try again.',
+  accGoogle: 'Continue with Google',
+  accOr: 'or',
 }
 
 const ar: Dict = {
@@ -264,6 +268,8 @@ const ar: Dict = {
   accErrName: 'اكتب اسمك (حرفين على الأقل).',
   accErrPassword: 'الباسورد لازم ٨ حروف على الأقل.',
   accErrGeneric: 'حصلت مشكلة، جرّب تاني.',
+  accGoogle: 'الدخول بحساب جوجل',
+  accOr: 'أو',
 }
 
 export type Key = keyof typeof de

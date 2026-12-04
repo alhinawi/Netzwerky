@@ -9,7 +9,7 @@ import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
 import ProfileAccount from '@/components/ProfileAccount'
-import { getToken } from '@/lib/auth/api'
+import { getToken, consumeGoogleAuthCallback } from '@/lib/auth/api'
 import { startProgressSync } from '@/lib/auth/progress-sync'
 import { pronounceUrl } from '@/lib/pronounce'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
@@ -300,6 +300,11 @@ export default function ScanReader({
   // opens with what was already done. Writes after that push themselves (see
   // lib/auth/progress-sync). Signed out this is a no-op.
   useEffect(() => {
+    // a Google sign-in lands back on this page as #auth-callback?token=…: take it and
+    // open the panel so the reader sees who they are signed in as
+    try {
+      if (consumeGoogleAuthCallback()) setProfileOpen(true)
+    } catch {}
     if (!getToken()) return
     let live = true
     void startProgressSync().then(() => {
