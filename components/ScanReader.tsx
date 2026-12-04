@@ -733,12 +733,18 @@ export default function ScanReader({
   // until the sharp one has painted, then dissolves. The 5s cap is the floor for a scan
   // that never loads: better the old page than a blank one.
   const [underGone, setUnderGone] = useState(false)
-  useEffect(() => { setUnderGone(false) }, [page.book, page.printed])
+  const [underReady, setUnderReady] = useState(false)
+  const underImg = useRef<HTMLImageElement | null>(null)
+  useEffect(() => { setUnderGone(false); setUnderReady(false) }, [page.book, page.printed])
+  useEffect(() => {
+    const el = underImg.current
+    if (el && el.complete && el.naturalWidth > 0) setUnderReady(true)
+  }, [under])
   useEffect(() => {
     if (!under || underGone) return
-    const t = window.setTimeout(() => setUnderGone(true), imgReady ? 120 : 5000)
+    const t = window.setTimeout(() => setUnderGone(true), imgReady && underReady ? 120 : 5000)
     return () => window.clearTimeout(t)
-  }, [under, underGone, imgReady])
+  }, [under, underGone, imgReady, underReady])
   useEffect(() => {
     if (!under || !underGone) return
     const t = window.setTimeout(() => setUnder(null), 400)
@@ -748,8 +754,12 @@ export default function ScanReader({
   const go = (target?: number) => {
     if (!target) return
     const dir = target > page.printed ? 'next' : 'prev'
-    setUnder({ image: page.image, printed: page.printed })
-    try { sessionStorage.setItem('nw-under', `${page.image}|${page.printed}`) } catch {}
+    // The page that is on screen right now, by the exact URL the browser has already
+    // painted. A fresh .jpg would have to be downloaded first, and while it arrived the
+    // sheet showed its white background through the layer meant to cover the turn.
+    const shown = pageImg.current?.currentSrc || `${page.image}?v=${scanVer(page.book, page.printed)}`
+    setUnder({ image: shown, printed: page.printed })
+    try { sessionStorage.setItem('nw-under', `${shown}|${page.printed}`) } catch {}
     try { sessionStorage.setItem('nw-flip', dir) } catch {}
     router.push(`/read/${page.book}/${target}/`)
   }
@@ -1137,7 +1147,7 @@ export default function ScanReader({
         >
           {under && under.printed !== page.printed && (
             /* eslint-disable-next-line @next/next/no-img-element */
-            <img src={`${under.image}${scanQ(page.book, under.printed)}`} alt="" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-300 ease-out" style={{ opacity: underGone ? 0 : 1 }} draggable={false} />
+            <img ref={underImg} src={under.image} alt="" aria-hidden onLoad={() => setUnderReady(true)} className="pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-300 ease-out" style={{ opacity: underGone ? 0 : 1 }} draggable={false} />
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -1162,7 +1172,7 @@ export default function ScanReader({
             src={backdrop ?? `${webBase}-tiny.webp${ver}`}
             alt=""
             aria-hidden
-            className={`pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] transition-opacity duration-200 ${imgReady || (under && !underGone) ? 'opacity-0' : 'opacity-100'}`}
+            className={`pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] transition-opacity duration-200 ${imgReady || (under && underReady && !underGone) ? 'opacity-0' : 'opacity-100'}`}
             draggable={false}
           />
 
