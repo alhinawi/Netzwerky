@@ -1,0 +1,34 @@
+{
+  "track": "1-020",
+  "book": "a1-kb",
+  "page": 22,
+  "label": "Aufgabe 7b (1.20)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.8,
+      "de": "Wir fahren jetzt durch den Hafen von Hamburg.",
+      "ar": "إحنا دلوقتي معدّيين على ميناء هامبورج."
+    },
+    {
+      "start": 5.8,
+      "end": 10.8,
+      "de": "12. 000 Schiffe kommen pro Jahr nach Hamburg.",
+      "ar": "12000 سفينة بتيجي هامبورج كل سنة."
+    },
+    {
+      "start": 10.8,
+      "end": 16.5,
+      "de": "Die Schiffe fahren in 900 Städte in 175 Länder.",
+      "ar": "السفن بتروح 900 مدينة في 175 دولة."
+    },
+    {
+      "start": 16.5,
+      "end": 21.0,
+      "de": "Der Hafen ist über 72 Quadratkilometer groß.",
+      "ar": "الميناء مساحته أكتر من 72 كيلومتر مربع."
+    }
+  ]
+}

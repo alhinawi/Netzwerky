@@ -1,0 +1,82 @@
+{
+  "track": "1-012",
+  "book": "a1-kb",
+  "page": 13,
+  "label": "Aufgabe 7b hören",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.7,
+      "de": "Musikschule Stadt Frankfurt, guten Tag.",
+      "ar": "مدرسة موسيقى مدينة فرانكفورت، صباح الخير."
+    },
+    {
+      "start": 4.5,
+      "end": 10.7,
+      "de": "Wir können Ihren Anruf leider nicht persönlich entgegennehmen, aber Sie können uns gern eine Nachricht hinterlassen.",
+      "ar": "للأسف مش هنقدر نرد على مكالمتك شخصياً، لكن ممكن تسيب لنا رسالة."
+    },
+    {
+      "start": 11.3,
+      "end": 15.7,
+      "de": "Hier ist Mara Dobert, die Mutter von Florian und Lena.",
+      "ar": "معاكم مارا دوبيرت، أم فلوريان ولينا."
+    },
+    {
+      "start": 15.7,
+      "end": 20.1,
+      "de": "Meine Kinder können diese Woche leider nicht zum Musikunterricht kommen.",
+      "ar": "ولادي للأسف مش هيقدروا يجوا لدرس الموسيقى الأسبوع ده."
+    },
+    {
+      "start": 20.1,
+      "end": 22.3,
+      "de": "Meine Tochter Lena ist krank.",
+      "ar": "بنتي لينا عيانة."
+    },
+    {
+      "start": 22.3,
+      "end": 25.8,
+      "de": "Sie kann auch nicht in die Schule gehen.",
+      "ar": "وكمان ماتقدرش تروح المدرسة."
+    },
+    {
+      "start": 25.8,
+      "end": 31.1,
+      "de": "Und mein Sohn Florian kann am Dienstag auch nicht zum Trompetenunterricht kommen.",
+      "ar": "وابني فلوريان كمان مش هيقدر يجي يوم الثلاثاء لدرس البوق."
+    },
+    {
+      "start": 31.1,
+      "end": 34.7,
+      "de": "Er ist den ganzen Tag in der Schule.",
+      "ar": "هو في المدرسة اليوم كله."
+    },
+    {
+      "start": 34.7,
+      "end": 38.2,
+      "de": "Die Klasse macht ein Projekt bis 18 Uhr.",
+      "ar": "الفصل بيعمل مشروع لحد الساعة 6 مساءً."
+    },
+    {
+      "start": 38.2,
+      "end": 39.5,
+      "de": "Tut mir leid.",
+      "ar": "آسفة."
+    },
+    {
+      "start": 39.5,
+      "end": 42.2,
+      "de": "Können Sie bitte die Lehrer informieren?",
+      "ar": "ممكن حضرتكم تبلّغوا المدرسين؟"
+    },
+    {
+      "start": 42.2,
+      "end": 42.6,
+      "de": "Danke.",
+      "ar": "شكراً."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "track": "1-010",
+  "book": "a1-kb",
+  "page": 13,
+  "label": "Aufgabe 6b hören",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 9.0,
+      "de": "2 Guten Tag, Hotel Zentral.",
+      "ar": "2 مساء الخير، فندق سنترال."
+    },
+    {
+      "start": 9.7,
+      "end": 11.5,
+      "de": "Guten Tag, Petra Groß.",
+      "ar": "مساء الخير، بترا جروس."
+    },
+    {
+      "start": 11.5,
+      "end": 13.7,
+      "de": "Ich möchte Frau Müller sprechen.",
+      "ar": "عايزة أكلم مدام مولر."
+    },
+    {
+      "start": 14.4,
+      "end": 16.2,
+      "de": "Frau Müller ist nicht da.",
+      "ar": "مدام مولر مش موجودة."
+    },
+    {
+      "start": 16.2,
+      "end": 17.2,
+      "de": "Kann sie zurückrufen?",
+      "ar": "ممكن ترد عليا؟"
+    },
+    {
+      "start": 18.1,
+      "end": 19.0,
+      "de": "Ja, bitte.",
+      "ar": "أيوه، من فضلك."
+    },
+    {
+      "start": 19.0,
+      "end": 21.2,
+      "de": "Wie ist Ihre Telefonnummer, bitte?",
+      "ar": "رقم تليفونك كام لو سمحت؟"
+    },
+    {
+      "start": 21.9,
+      "end": 30.7,
+      "de": "0157 8316924",
+      "ar": "0157 8316924."
+    },
+    {
+      "start": 31.2,
+      "end": 37.7,
+      "de": "0157 8316924",
+      "ar": "0157 8316924؟"
+    },
+    {
+      "start": 38.5,
+      "end": 40.1,
+      "de": "Ja, das ist richtig.",
+      "ar": "أيوه، ده صح."
+    },
+    {
+      "start": 40.1,
+      "end": 40.9,
+      "de": "Vielen Dank.",
+      "ar": "شكراً جزيلاً."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "track": "1-037",
+  "book": "a1-kb",
+  "page": 35,
+  "label": "Aufgabe 10c (1.34–37)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.9,
+      "de": "4 Frau Ries aus Altenwerder ruft an.",
+      "ar": "4 مدام ريس من ألتنفيردر بتتصل."
+    },
+    {
+      "start": 5.4,
+      "end": 6.8,
+      "de": "Hallo Frau Risch.",
+      "ar": "أهلاً يا مدام ريش."
+    },
+    {
+      "start": 6.8,
+      "end": 7.2,
+      "de": "Hallo.",
+      "ar": "أهلاً."
+    },
+    {
+      "start": 7.8,
+      "end": 9.6,
+      "de": "Meine Jahreszeit ist der Winter.",
+      "ar": "فصلي هو الشتا."
+    },
+    {
+      "start": 10.3,
+      "end": 14.4,
+      "de": "Ich gehe oft spazieren und ich gehe gerne ins Museum, besonders im Winter.",
+      "ar": "بمشي كتير وبحب أروح المتحف، خصوصاً في الشتا."
+    },
+    {
+      "start": 15.2,
+      "end": 18.3,
+      "de": "In Hamburg sind so viele Museen, das ist einfach super.",
+      "ar": "في هامبورج متاحف كتير أوي، وده حلو جداً."
+    },
+    {
+      "start": 19.1,
+      "end": 21.6,
+      "de": "Draußen ist es kalt und drinnen ist es warm.",
+      "ar": "برة الجو برد وجوه دافي."
+    }
+  ]
+}

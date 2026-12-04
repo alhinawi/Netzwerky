@@ -1,0 +1,64 @@
+{
+  "track": "1-009",
+  "book": "a1-kb",
+  "page": 13,
+  "label": "Aufgabe 6b hören",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 10.4,
+      "de": "1 Guten Tag, Hotel Central.",
+      "ar": "1 مساء الخير، فندق سنترال."
+    },
+    {
+      "start": 11.1,
+      "end": 12.8,
+      "de": "Guten Tag, Philipp Klein.",
+      "ar": "مساء الخير، فيليب كلاين."
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "de": "Ich möchte Frau Berg sprechen.",
+      "ar": "عايز أكلم مدام بيرج."
+    },
+    {
+      "start": 15.4,
+      "end": 17.3,
+      "de": "Frau Berg ist nicht da.",
+      "ar": "مدام بيرج مش موجودة."
+    },
+    {
+      "start": 17.3,
+      "end": 18.4,
+      "de": "Kann sie zurückrufen?",
+      "ar": "ممكن ترد عليا؟"
+    },
+    {
+      "start": 19.1,
+      "end": 19.9,
+      "de": "Ja, bitte.",
+      "ar": "أيوه، من فضلك."
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "de": "Wie ist Ihre Nummer, bitte?",
+      "ar": "رقمك كام لو سمحت؟"
+    },
+    {
+      "start": 22.9,
+      "end": 37.2,
+      "de": "01598234 607 Also 0159 8 2 3 4 607?",
+      "ar": "01598234607 – يعني 0159 8234 607؟"
+    },
+    {
+      "start": 37.2,
+      "end": 39.7,
+      "de": "Ja, vielen Dank.",
+      "ar": "أيوه، شكراً جزيلاً."
+    }
+  ]
+}

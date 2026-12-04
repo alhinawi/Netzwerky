@@ -1,0 +1,52 @@
+{
+  "track": "1-017",
+  "book": "a1-kb",
+  "page": 21,
+  "label": "Aufgabe 4a (1.17)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.5,
+      "de": "Gehen wir ins Kino?",
+      "ar": "نروح السينما؟"
+    },
+    {
+      "start": 2.5,
+      "end": 3.5,
+      "de": "Ja, gern.",
+      "ar": "أيوه، بكل سرور."
+    },
+    {
+      "start": 4.0,
+      "end": 4.5,
+      "de": "Wann?",
+      "ar": "إمتى؟"
+    },
+    {
+      "start": 4.5,
+      "end": 5.6,
+      "de": "Am Samstag?",
+      "ar": "يوم السبت؟"
+    },
+    {
+      "start": 6.3,
+      "end": 8.1,
+      "de": "Nee, das geht leider nicht.",
+      "ar": "لا، للأسف مش هينفع."
+    },
+    {
+      "start": 8.8,
+      "end": 9.8,
+      "de": "Am Mittwoch?",
+      "ar": "يوم الأربع؟"
+    },
+    {
+      "start": 9.8,
+      "end": 10.8,
+      "de": "Ja, super.",
+      "ar": "أيوه، تمام."
+    }
+  ]
+}

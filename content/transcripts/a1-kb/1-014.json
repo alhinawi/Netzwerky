@@ -1,0 +1,28 @@
+{
+  "track": "1-014",
+  "book": "a1-kb",
+  "page": 18,
+  "label": "Aufgabe 1 hören (1.14–1.16)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.0,
+      "de": "Hallo Emily, ich mache ein Interview über Hobbys.",
+      "ar": "أهلاً يا إيميلي، أنا بعمل مقابلة عن الهوايات."
+    },
+    {
+      "start": 5.0,
+      "end": 7.1,
+      "de": "Was machst du gern?",
+      "ar": "بتحبي تعملي إيه؟"
+    },
+    {
+      "start": 8.2,
+      "end": 13.1,
+      "de": "Also, ich schwimme gern und ich jogge oft, besonders im Sommer.",
+      "ar": "بصراحة، أنا بحب أعوم وبجري كتير، خصوصاً في الصيف."
+    }
+  ]
+}

@@ -9,26 +9,26 @@
     {
       "start": 0.0,
       "end": 6.1,
-      "de": "1 lalalalalala (ärgerlich)",
-      "ar": "١ لا-لا-لا-لا (غاضب)"
+      "de": "1 lalalalalala",
+      "ar": "١ لا-لا-لا-لا"
     },
     {
       "start": 6.1,
       "end": 11.1,
-      "de": "2 lalalalalala (gestresst)",
-      "ar": "٢ لا-لا-لا-لا (متوتر)"
+      "de": "2 lalalalalala",
+      "ar": "٢ لا-لا-لا-لا"
     },
     {
       "start": 11.1,
       "end": 17.0,
-      "de": "3 lalalalalala (traurig)",
-      "ar": "٣ لا-لا-لا-لا (حزين)"
+      "de": "3 lalalalalala",
+      "ar": "٣ لا-لا-لا-لا"
     },
     {
       "start": 17.0,
       "end": 20.6,
-      "de": "4 lalalalalala (fröhlich)",
-      "ar": "٤ لا-لا-لا-لا (فرحان)"
+      "de": "4 lalalalalala",
+      "ar": "٤ لا-لا-لا-لا"
     }
   ]
 }

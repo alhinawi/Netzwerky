@@ -1,0 +1,88 @@
+{
+  "track": "1-030",
+  "book": "a1-kb",
+  "page": 33,
+  "label": "Aufgabe 7a (1.30–32)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.0,
+      "de": "Entschuldigung, wo ist das Theater?",
+      "ar": "لو سمحت، فين المسرح؟"
+    },
+    {
+      "start": 4.0,
+      "end": 7.3,
+      "de": "Sie suchen das Thalia Theater?",
+      "ar": "حضرتك بتدور على مسرح تاليا؟"
+    },
+    {
+      "start": 7.3,
+      "end": 8.0,
+      "de": "Ja.",
+      "ar": "أيوه."
+    },
+    {
+      "start": 8.0,
+      "end": 10.7,
+      "de": "Das ist ganz einfach.",
+      "ar": "ده سهل جداً."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "de": "Gehen Sie links.",
+      "ar": "امشي شمال."
+    },
+    {
+      "start": 12.7,
+      "end": 16.0,
+      "de": "Sie kommen zu einer Straße.",
+      "ar": "هتوصل شارع."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "de": "Sie heißt Alstertor.",
+      "ar": "اسمه ألستورتور."
+    },
+    {
+      "start": 18.0,
+      "end": 22.7,
+      "de": "Da gehen Sie links und immer geradeaus.",
+      "ar": "هناك امشي شمال وبعدين على طول دوغري."
+    },
+    {
+      "start": 22.7,
+      "end": 26.7,
+      "de": "Da kommen Sie direkt zum Theater.",
+      "ar": "وهتوصل المسرح مباشرة."
+    },
+    {
+      "start": 26.7,
+      "end": 33.4,
+      "de": "Also links bis Alstertor, dort links und dann immer geradeaus.",
+      "ar": "يعني شمال لحد ألستورتور، وهناك شمال وبعدين دوغري على طول."
+    },
+    {
+      "start": 33.4,
+      "end": 34.7,
+      "de": "Ja, genau.",
+      "ar": "أيوه، بالظبط."
+    },
+    {
+      "start": 34.7,
+      "end": 36.1,
+      "de": "Vielen Dank.",
+      "ar": "شكراً جزيلاً."
+    },
+    {
+      "start": 36.1,
+      "end": 37.4,
+      "de": "Bitte, gern.",
+      "ar": "العفو، بكل سرور."
+    }
+  ]
+}

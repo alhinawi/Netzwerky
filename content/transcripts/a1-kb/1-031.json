@@ -1,0 +1,58 @@
+{
+  "track": "1-031",
+  "book": "a1-kb",
+  "page": 33,
+  "label": "Aufgabe 7a (1.30–32)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.4,
+      "de": "Entschuldigung, wo ist bitte die U-Bahn?",
+      "ar": "لو سمحت، فين المترو؟"
+    },
+    {
+      "start": 5.4,
+      "end": 8.1,
+      "de": "Das ist ganz einfach.",
+      "ar": "ده سهل جداً."
+    },
+    {
+      "start": 8.1,
+      "end": 12.8,
+      "de": "Gehen Sie rechts, da ist die Heinestraße.",
+      "ar": "امشي يمين، هتلاقي شارع هاينه."
+    },
+    {
+      "start": 12.8,
+      "end": 20.9,
+      "de": "Gehen Sie rechts und dann gleich links, da ist die U-Bahn.",
+      "ar": "امشي يمين وبعدين على طول شمال، هناك المترو."
+    },
+    {
+      "start": 20.9,
+      "end": 27.7,
+      "de": "Also rechts bis Heinestraße und wieder rechts und dann links?",
+      "ar": "يعني يمين لحد شارع هاينه ويمين تاني وبعدين شمال؟"
+    },
+    {
+      "start": 27.7,
+      "end": 28.4,
+      "de": "Ja.",
+      "ar": "أيوه."
+    },
+    {
+      "start": 28.4,
+      "end": 29.0,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 29.0,
+      "end": 30.4,
+      "de": "Bitte gern.",
+      "ar": "العفو، بكل سرور."
+    }
+  ]
+}

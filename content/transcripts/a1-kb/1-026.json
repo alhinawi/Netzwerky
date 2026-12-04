@@ -1,0 +1,118 @@
+{
+  "track": "1-026",
+  "book": "a1-kb",
+  "page": 30,
+  "label": "Aufgabe 2a (1.26)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "de": "Hello?",
+      "ar": "ألو؟"
+    },
+    {
+      "start": 7.4,
+      "end": 9.2,
+      "de": "Hey Khan, hier ist Tobi.",
+      "ar": "أهلاً يا خان، أنا توبي."
+    },
+    {
+      "start": 9.2,
+      "end": 11.6,
+      "de": "Sag mal, was machst du am Sonntag?",
+      "ar": "قولي، هتعمل إيه يوم الأحد؟"
+    },
+    {
+      "start": 12.3,
+      "end": 13.6,
+      "de": "Treffen wir uns?",
+      "ar": "نتقابل؟"
+    },
+    {
+      "start": 13.6,
+      "end": 14.8,
+      "de": "Hast du Zeit?",
+      "ar": "عندك وقت؟"
+    },
+    {
+      "start": 15.7,
+      "end": 21.8,
+      "de": "Also, warte mal, am Sonntag, da will ich erstmal lange schlafen.",
+      "ar": "استنى بقى، يوم الأحد أنا عايز أنام كتير الأول."
+    },
+    {
+      "start": 22.4,
+      "end": 25.3,
+      "de": "Okay, dann vielleicht so um 12 Uhr?",
+      "ar": "طيب، يمكن الساعة 12 تقريباً؟"
+    },
+    {
+      "start": 26.1,
+      "end": 33.6,
+      "de": "Nee, am Sonntagmittag esse ich immer mit meiner Familie und dann spiele ich mit ein paar Freunden im Park Fußball.",
+      "ar": "لا، ضهر الأحد دايماً باكل مع أهلي، وبعدين بلعب كورة مع شوية أصحاب في الحديقة."
+    },
+    {
+      "start": 34.3,
+      "end": 35.5,
+      "de": "Und am Nachmittag?",
+      "ar": "وبعد الضهر؟"
+    },
+    {
+      "start": 35.5,
+      "end": 39.9,
+      "de": "Um 3 Uhr treffe ich Felix und Sarah im Café Centro.",
+      "ar": "الساعة 3 هقابل فيليكس وزارة في كافيه سنترو."
+    },
+    {
+      "start": 40.7,
+      "end": 42.8,
+      "de": "Gut, dann vielleicht um vier?",
+      "ar": "حلو، يبقى يمكن الساعة أربعة؟"
+    },
+    {
+      "start": 43.5,
+      "end": 48.7,
+      "de": "Also, da gehe ich mit Marie spazieren und danach gehen wir noch ins Kino, hoffentlich.",
+      "ar": "بصراحة، ساعتها هتمشى مع ماري، وبعدين هنروح السينما إن شاء الله."
+    },
+    {
+      "start": 49.2,
+      "end": 50.0,
+      "de": "Aha.",
+      "ar": "آها."
+    },
+    {
+      "start": 50.0,
+      "end": 51.7,
+      "de": "Ja, schade.",
+      "ar": "أيوه، للأسف."
+    },
+    {
+      "start": 52.5,
+      "end": 54.6,
+      "de": "Dann vielleicht nächstes Wochenende.",
+      "ar": "يبقى يمكن الأسبوع الجاي."
+    },
+    {
+      "start": 54.6,
+      "end": 56.7,
+      "de": "Ja, tut mir leid.",
+      "ar": "أيوه، آسف."
+    },
+    {
+      "start": 56.7,
+      "end": 58.3,
+      "de": "Wir telefonieren, ja?",
+      "ar": "نتكلم في التليفون، ماشي؟"
+    },
+    {
+      "start": 58.8,
+      "end": 61.1,
+      "de": "Okay, also bis dann.",
+      "ar": "تمام، يبقى لحد وقتها."
+    }
+  ]
+}
