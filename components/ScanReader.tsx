@@ -1183,7 +1183,7 @@ export default function ScanReader({
             const good = done && sc.ok === sc.answered
             // round check button, placed by scripts/place-checks.py on a spot that covers no
             // word, audio button, field or printed ink; fallback: right margin at the group top
-            const D = W * 0.0516
+            const D = W * 0.0572 // a touch bigger than before: the circle read small on a phone, and its tap area grows with it
             const pos = CHECK_POS[`${page.book}/${page.printed}/${g.key}`]
             const bx = pos ? pos[0] : W - D * 1.1
             const by = pos ? pos[1] : g.y - 6
