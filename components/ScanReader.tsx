@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
-import { detectLang } from '@/lib/lang-default'
+import { applyGeoDefault, detectLang } from '@/lib/lang-default'
 import { machineTranslate, cachedTranslation, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ, scanSrcSet } from '@/lib/scanVersion'
@@ -110,6 +110,8 @@ export default function ScanReader({
     const first = detectLang()
     setLangState(first)
     setMeaningLangState(readMeaningLang() ?? first)
+    // a visitor who has not picked yet follows their country; nothing is saved
+    void applyGeoDefault((l) => { setLangState(l); setMeaningLangState(readMeaningLang() ?? l) })
   }, [])
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const setLang = (l: Lang) => {

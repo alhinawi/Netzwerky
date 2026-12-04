@@ -68,3 +68,42 @@ export function detectLang(): Lang {
   }
   return deviceLang() ?? 'en'
 }
+
+/** Most common language of a country, limited to the languages the site ships.
+ *  The UAE opens in English on purpose, as on Menschen. */
+const ARABIC_COUNTRY = new Set(['EG', 'SA', 'IQ', 'JO', 'KW', 'LB', 'LY', 'MA', 'DZ', 'TN', 'SD', 'SY', 'YE', 'OM', 'QA', 'BH', 'PS', 'MR'])
+const GERMAN_COUNTRY = new Set(['DE', 'AT', 'LI', 'CH'])
+
+export function languageForCountry(country: string): Lang {
+  const c = country.trim().toUpperCase()
+  return ARABIC_COUNTRY.has(c) ? 'ar' : GERMAN_COUNTRY.has(c) ? 'de' : 'en'
+}
+
+/** True when the visitor has picked a language themselves. That choice always wins. */
+export function hasSavedLang(): boolean {
+  try {
+    const stored = localStorage.getItem(LANG_KEY)
+    if (isLang(stored)) return true
+  } catch { /* private mode */ }
+  try {
+    return /(?:^|;\s*)nw-lang=([a-z]{2})/.test(document.cookie)
+  } catch { return false }
+}
+
+/** A visitor who has never chosen follows the country they are in, not the device
+ *  clock: the time zone is wrong behind a VPN and right only by luck when the phone
+ *  was bought elsewhere. The country comes from the edge (/api/geo). The result is
+ *  applied, never saved, so it follows the visitor instead of sticking to the device. */
+export async function applyGeoDefault(apply: (l: Lang) => void): Promise<void> {
+  if (hasSavedLang()) return
+  try {
+    const ctl = new AbortController()
+    const timer = setTimeout(() => ctl.abort(), 4000)
+    const r = await fetch('/api/geo', { signal: ctl.signal, cache: 'no-store' })
+    clearTimeout(timer)
+    const body = (await r.json()) as { country?: string }
+    if (!body?.country) return
+    if (hasSavedLang()) return // a pick made while the request was in flight wins
+    apply(languageForCountry(body.country))
+  } catch { /* offline, or no endpoint: keep what detectLang chose */ }
+}
