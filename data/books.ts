@@ -104,13 +104,23 @@ const b1ab: Chapter[] = [
   { n: 5, title: 'Umweltfreundlich?', pages: '54–55', grammar: 'über Umwelt und Ressourcen sprechen · Informationen über den ökologischen Fußabdruck verstehen', ar: 'الاستدامة' },
 ]
 
+const a1ab: Chapter[] = [
+  { n: 1, title: 'Guten Tag!', pages: '7–17', grammar: 'grüßen, sich vorstellen, nach dem Befinden fragen · W-Frage · Aussagesatz', ar: 'التحيات والتعريف بالنفس' },
+  { n: 2, title: 'Freunde, Kollegen und ich', pages: '18–31', grammar: 'unregelmäßige Verben · Artikel · haben und sein', ar: 'الأصدقاء والزملاء' },
+  { n: 3, title: 'In Hamburg', pages: '32–41', grammar: 'unbestimmter Artikel · kein, keine · Imperativ mit Sie', ar: 'في هامبورج' },
+  { n: 'P1', title: 'Plattform 1', pages: '42–45', grammar: 'wiederholen und trainieren', ar: 'مراجعة' },
+  { n: 4, title: 'Guten Appetit!', pages: '46–57', grammar: 'Akkusativ · Verben mit Akkusativ · mögen und möchten', ar: 'بالهنا والشفا' },
+  { n: 5, title: 'Alltag und Familie', pages: '58–69', grammar: 'Possessivartikel · Modalverben · Satzklammer', ar: 'اليوميات والعيلة' },
+  { n: 6, title: 'Zeit mit Freunden', pages: '70–78', grammar: 'Temporalangaben · trennbare Verben', ar: 'وقت مع الأصحاب' },
+]
+
 const empty = (level: string): Chapter[] => [
   { n: 1, title: 'Kapitel 1', pages: '—', grammar: 'in Vorbereitung', ar: 'قيد التجهيز' },
 ]
 
 export const books: Book[] = [
   { id: 'a1-kb', level: 'A1', kind: 'Kursbuch', title: 'Netzwerk neu A1 · Kursbuch', chapters: a1kb, ready: true, note: 'Interaktive Seiten folgen Kapitel für Kapitel — mit Wort-Taps, Lösungen und Audio.', cover: '/pages/a1-kb/001.jpg', firstPage: 8 },
-  { id: 'a1-ab', level: 'A1', kind: 'Übungsbuch', title: 'Netzwerk neu A1 · Übungsbuch', chapters: empty('A1'), ready: false, cover: '/covers/a1-ab.webp' },
+  { id: 'a1-ab', level: 'A1', kind: 'Übungsbuch', title: 'Netzwerk neu A1 · Übungsbuch', chapters: a1ab, ready: true, note: 'Reader – Kapitel 1–6 und Plattform 1 sind lesbar, der Rest des Buchs folgt Kapitel für Kapitel.', cover: '/covers/a1-ab.webp', firstPage: 7 },
   { id: 'a2-kb', level: 'A2', kind: 'Kursbuch', title: 'Netzwerk neu A2 · Kursbuch', chapters: a2kb, ready: true, cover: '/covers/a2-kb.webp', note: 'Interaktive Seiten folgen Kapitel für Kapitel — mit Wort-Taps, Lösungen und Audio.', firstPage: 8 },
   { id: 'a2-ab', level: 'A2', kind: 'Übungsbuch', title: 'Netzwerk neu A2 · Übungsbuch', chapters: a2ab, ready: true, note: 'Reader – nur Seiten: Kapitel 1–12 und Prüfungstraining 1–4 sind lesbar, Lösungen, Wort-Taps und Audio fehlen noch.', cover: '/covers/a2-ab.webp', firstPage: 6 },
   { id: 'b1-kb', level: 'B1', kind: 'Kursbuch', title: 'Netzwerk neu B1 · Kursbuch', chapters: b1kb, ready: true, note: 'Reader – nur Seiten: Kapitel 1–12 und Plattform 1–4 sind lesbar, Wort-Taps, Lösungen und Audio folgen Kapitel für Kapitel.', cover: '/pages/b1-kb/001.jpg', firstPage: 8 },
