@@ -68,6 +68,7 @@ const de = {
   guide: 'Anleitung',
   noneYet: 'Noch nichts eingetragen',
   score: '{ok} von {n} richtig',
+  entered: '{n} eingetragen',
 }
 type Dict = Record<keyof typeof de, string>
 
@@ -135,6 +136,7 @@ const en: Dict = {
   guide: 'User guide',
   noneYet: 'Nothing entered yet',
   score: '{ok} of {n} correct',
+  entered: '{n} entered',
 }
 
 const ar: Dict = {
@@ -201,6 +203,7 @@ const ar: Dict = {
   guide: 'دليل الاستخدام',
   noneYet: 'لم تكتب شيئًا بعد',
   score: '{ok} من {n} صحيحة',
+  entered: 'تم إدخال {n}',
 }
 
 export type Key = keyof typeof de
@@ -216,7 +219,7 @@ export function tr(lang: Lang, key: Key, params?: Record<string, string | number
   return s.replace(/\{(\w+)\}/g, (_, k) => {
     const v = params[k]
     if (v === undefined) return ''
-    return lang === 'ar' && (k === 'ok' || k === 'n') && typeof v === 'number' && key === 'score' ? arNum(v) : String(v)
+    return lang === 'ar' && (k === 'ok' || k === 'n') && typeof v === 'number' && (key === 'score' || key === 'entered') ? arNum(v) : String(v)
   })
 }
 
