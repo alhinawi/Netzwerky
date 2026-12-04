@@ -46,7 +46,7 @@ export default function ScanReader({
   const [answers, setAnswers] = useState<Answers>({})
   const [results, setResults] = useState<Results>({})
   /** one line of plain feedback under the page */
-  const [msg, setMsg] = useState<{ k: 'noneYet' | 'score'; ok: boolean; right?: number; n?: number } | null>(null)
+  const [msg, setMsg] = useState<{ k: 'noneYet' | 'score' | 'entered'; ok: boolean; right?: number; n?: number } | null>(null)
   /** per exercise: how many answers were right, shown next to its check button */
   const [scores, setScores] = useState<Record<string, { ok: number; answered: number; open: number }>>({})
   const [activeWord, setActiveWord] = useState<string | null>(null)
@@ -530,6 +530,9 @@ export default function ScanReader({
     setResults((prev) => ({ ...prev, ...res }))
     setScores((prev) => ({ ...prev, [key]: { ok, answered, open } }))
     if (answered === 0) {
+      // free-writing blanks have no answer key, so nothing is graded: say how many were filled, no right/wrong
+      const typed = fields.filter((f) => f.kind !== 'check' && !f.answer && (answers[f.id] || '').trim()).length
+      if (typed > 0) { setMsg({ k: 'entered', ok: false, n: typed }); return }
       setMsg({ k: 'noneYet', ok: false })
       doShake()
       return
@@ -1430,7 +1433,7 @@ export default function ScanReader({
             ) : (
               <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.6"><circle cx="12" cy="12" r="9" /><path d="M12 7.5v6" strokeLinecap="round" /><path d="M12 16.5h.01" strokeLinecap="round" /></svg>
             )}
-            <span dir="auto" className={lc}>{msg.k === 'score' ? tr(lang, 'score', { ok: msg.right ?? 0, n: msg.n ?? 0 }) : t('noneYet')}</span>
+            <span dir="auto" className={lc}>{msg.k === 'score' ? tr(lang, 'score', { ok: msg.right ?? 0, n: msg.n ?? 0 }) : msg.k === 'entered' ? tr(lang, 'entered', { n: msg.n ?? 0 }) : t('noneYet')}</span>
           </div>
         )}
         <div className={`mx-auto max-w-[1180px] px-3 pt-2 ${audioSpots.length ? '' : 'hidden'}`}>
