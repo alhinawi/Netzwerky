@@ -720,12 +720,30 @@ export default function ScanReader({
   // turn class would hand the sheet to the fade and the page would blink white
   useEffect(() => { if (flip === 'none') setEntered(false) }, [page.book, page.printed])
 
-  // Clear the turn class once the animation has played.
+  // Clear the turn class once the animation has played. The page underneath leaves
+  // separately, and only once the new scan has replaced it.
   useEffect(() => {
     if (flip === 'none') return
-    const t = window.setTimeout(() => { setFlip('none'); setUnder(null) }, 700)
+    const t = window.setTimeout(() => setFlip('none'), 700)
     return () => window.clearTimeout(t)
   }, [flip])
+
+  // A turn on a phone outlasts the 580ms animation: the scan is still decoding, and the
+  // blurred stand-in under it read as the page flashing. So the old page stays on top
+  // until the sharp one has painted, then dissolves. The 5s cap is the floor for a scan
+  // that never loads: better the old page than a blank one.
+  const [underGone, setUnderGone] = useState(false)
+  useEffect(() => { setUnderGone(false) }, [page.book, page.printed])
+  useEffect(() => {
+    if (!under || underGone) return
+    const t = window.setTimeout(() => setUnderGone(true), imgReady ? 120 : 5000)
+    return () => window.clearTimeout(t)
+  }, [under, underGone, imgReady])
+  useEffect(() => {
+    if (!under || !underGone) return
+    const t = window.setTimeout(() => setUnder(null), 400)
+    return () => window.clearTimeout(t)
+  }, [under, underGone])
 
   const go = (target?: number) => {
     if (!target) return
@@ -1119,7 +1137,7 @@ export default function ScanReader({
         >
           {under && under.printed !== page.printed && (
             /* eslint-disable-next-line @next/next/no-img-element */
-            <img src={`${under.image}${scanQ(page.book, under.printed)}`} alt="" aria-hidden className="turn-under pointer-events-none absolute inset-0 h-full w-full" draggable={false} />
+            <img src={`${under.image}${scanQ(page.book, under.printed)}`} alt="" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-300 ease-out" style={{ opacity: underGone ? 0 : 1 }} draggable={false} />
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -1144,7 +1162,7 @@ export default function ScanReader({
             src={backdrop ?? `${webBase}-tiny.webp${ver}`}
             alt=""
             aria-hidden
-            className={`pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] transition-opacity duration-200 ${imgReady ? 'opacity-0' : 'opacity-100'}`}
+            className={`pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] transition-opacity duration-200 ${imgReady || (under && !underGone) ? 'opacity-0' : 'opacity-100'}`}
             draggable={false}
           />
 
