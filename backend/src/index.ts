@@ -75,6 +75,13 @@ const USER_COLS = 'id, name, email, created_at, avatar, google_avatar, email_ver
 
 app.get('/api/ping', (c) => c.json({ ok: true, app: 'menscheny-api' }))
 
+// The visitor's country, from the edge. The site uses it to pick the language of a
+// first visit: the country the visitor is in, not the clock on the device.
+app.get('/api/geo', (c) => {
+  const cf = (c.req.raw as Request & { cf?: { country?: string } }).cf
+  return c.json({ country: (cf?.country ?? '').toUpperCase() })
+})
+
 // Public feature flags for the auth UI (Google button stays hidden until the
 // OAuth secrets are configured on the worker).
 app.get('/api/auth/config', (c) =>
