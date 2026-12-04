@@ -7,6 +7,8 @@ import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
+import { getToken } from '@/lib/auth/api'
+import { startProgressSync } from '@/lib/auth/progress-sync'
 import { pronounceUrl } from '@/lib/pronounce'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
@@ -274,6 +276,26 @@ export default function ScanReader({
       localStorage.setItem(storageKey, JSON.stringify(answers))
     } catch {}
   }, [answers, storageKey])
+
+  // Signed in: pull the account's answers for this page once, so a new device
+  // opens with what was already done. Writes after that push themselves (see
+  // lib/auth/progress-sync). Signed out this is a no-op.
+  useEffect(() => {
+    if (!getToken()) return
+    let live = true
+    void startProgressSync().then(() => {
+      if (!live) return
+      try {
+        const raw = localStorage.getItem(storageKey)
+        if (raw) setAnswers(JSON.parse(raw) as Answers)
+      } catch {
+        // unreadable row: keep what the reader already has
+      }
+    })
+    return () => {
+      live = false
+    }
+  }, [storageKey])
 
   const save = (id: string, v: string) => setAnswers((a) => ({ ...a, [id]: v }))
 

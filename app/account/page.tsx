@@ -6,6 +6,7 @@
 
 import { useEffect, useState } from 'react'
 import * as api from '@/lib/auth/api'
+import { startProgressSync } from '@/lib/auth/progress-sync'
 
 type Mode = 'login' | 'register'
 
@@ -44,6 +45,12 @@ export default function AccountPage() {
 
   const afterAuth = async (u: api.ApiUser) => {
     setUser(u)
+    // bring this device's answers into the account, and the account's onto it
+    try {
+      await startProgressSync()
+    } catch {
+      /* sync retries on the next write */
+    }
     try {
       setBoard(await api.getLeaderboard())
     } catch {
