@@ -13,6 +13,7 @@ export default function Guide() {
     setLang(detectLang())
     try { const v = localStorage.getItem('nw-last'); if (v && /^\/read\/[a-z0-9-]+\/\d+\/$/.test(v)) setBook(v) } catch {}
   }, [])
+  useEffect(() => { document.documentElement.lang = lang }, [lang])
   const g = GUIDE[lang]
   const ar = lang === 'ar'
   return (
