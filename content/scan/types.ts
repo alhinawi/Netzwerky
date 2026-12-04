@@ -5,6 +5,9 @@ export type ScanAudio = Box & {
   id: string
   src: string[]
   label: string
+  /** draw the button as a pill with the label inside it (track names on a listening
+      exercise), instead of the bare round play glyph */
+  pill?: boolean
   /** track file not deployed yet: keep the data, hide the play button until it exists */
   disabled?: boolean
 }

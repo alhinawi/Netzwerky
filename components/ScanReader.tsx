@@ -1317,12 +1317,14 @@ export default function ScanReader({
             <button
               key={a.id}
               onClick={(e) => { e.stopPropagation(); play(a.src, a.label) }}
-              className={`absolute flex items-center justify-center rounded-full text-[11px] font-bold text-white transition ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
-              style={boxStyle(a)}
+              className={`absolute flex items-center justify-center font-bold text-white transition ${a.pill ? 'h-[22px] min-w-[46px] rounded-full px-2 text-[11px] tabular-nums' : 'rounded-full text-[11px]'} ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
+              style={a.pill ? { left: pct(a.x, W), top: pct(a.y, H) } : boxStyle(a)}
               title={a.label}
               aria-label={a.label}
             >
-              <svg viewBox="0 0 24 24" className="h-3 w-3" fill="currentColor" aria-hidden><path d="M8 5.5v13l11-6.5z" /></svg>
+              {a.pill ? a.label : (
+                <svg viewBox="0 0 24 24" className="h-3 w-3" fill="currentColor" aria-hidden><path d="M8 5.5v13l11-6.5z" /></svg>
+              )}
             </button>
           ))}
 
