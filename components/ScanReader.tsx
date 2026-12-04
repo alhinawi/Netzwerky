@@ -7,7 +7,7 @@ import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
 import { detectLang } from '@/lib/lang-default'
 import { machineTranslate, cachedTranslation, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
 import { audioUrl, seekableSrc } from '@/lib/audio'
-import { scanVer, scanQ } from '@/lib/scanVersion'
+import { scanVer, scanQ, scanSrcSet } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
 import ProfileAccount from '@/components/ProfileAccount'
 import { getToken, consumeGoogleAuthCallback } from '@/lib/auth/api'
@@ -1125,7 +1125,7 @@ export default function ScanReader({
           <img
               ref={pageImg}
               src={zoom > 1 ? `${webBase}.webp${ver}` : `${webBase}-900.webp${ver}`}
-              srcSet={zoom > 1 ? undefined : `${webBase}-900.webp${ver} 900w, ${webBase}.webp${ver} ${W}w`}
+              srcSet={zoom > 1 ? undefined : scanSrcSet(page.book, page.printed, W)}
               sizes={zoom > 1 ? undefined : '(max-width: 760px) 100vw, 760px'}
               alt={t('pageAlt', { lvl: page.book.split('-')[0].toUpperCase(), p: page.printed })}
               className="pointer-events-none absolute inset-0 h-full w-full"
