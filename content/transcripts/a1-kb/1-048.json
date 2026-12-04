@@ -1,0 +1,40 @@
+{
+  "track": "1-048",
+  "book": "a1-kb",
+  "page": 47,
+  "label": "6a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 8.8,
+      "de": "1 Entschuldigung, ich brauche einen Euro für den Einkaufswagen.",
+      "ar": "1 لو سمحت، محتاج يورو لعربية التسوق."
+    },
+    {
+      "start": 8.8,
+      "end": 12.5,
+      "de": "Können Sie wechseln, bitte?",
+      "ar": "ممكن حضرتك تفكّلي؟"
+    },
+    {
+      "start": 12.5,
+      "end": 14.3,
+      "de": "Ja, Moment.",
+      "ar": "أيوه، ثانية واحدة."
+    },
+    {
+      "start": 14.3,
+      "end": 16.2,
+      "de": "Hier, bitte.",
+      "ar": "اتفضل."
+    },
+    {
+      "start": 16.2,
+      "end": 17.1,
+      "de": "Danke.",
+      "ar": "شكراً."
+    }
+  ]
+}

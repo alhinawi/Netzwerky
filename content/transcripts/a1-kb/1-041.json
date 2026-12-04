@@ -1,0 +1,40 @@
+{
+  "track": "1-041",
+  "book": "a1-kb",
+  "page": 44,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.4,
+      "de": "1 Guten Tag, was möchten Sie bitte?",
+      "ar": "1 صباح الخير، تحب تاخد إيه لو سمحت؟"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "de": "Etwas Wurst bitte.",
+      "ar": "شوية سجق لو سمحت."
+    },
+    {
+      "start": 7.4,
+      "end": 8.8,
+      "de": "Welche Wurst?",
+      "ar": "أنهي سجق؟"
+    },
+    {
+      "start": 8.8,
+      "end": 12.8,
+      "de": "Wir haben heute Schinken im Angebot.",
+      "ar": "عندنا النهارده لحمة الخنزير المقدد بعرض."
+    },
+    {
+      "start": 12.8,
+      "end": 17.5,
+      "de": "Ja, dann nehme ich 100 g bitte.",
+      "ar": "أيوه، يبقى هاخد 100 جرام لو سمحت."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "track": "1-050",
+  "book": "a1-kb",
+  "page": 47,
+  "label": "6a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.5,
+      "de": "3 Wer kommt dran?",
+      "ar": "3 مين الدور عليه؟"
+    },
+    {
+      "start": 4.5,
+      "end": 6.3,
+      "de": "Ich bitte.",
+      "ar": "أنا لو سمحت."
+    },
+    {
+      "start": 6.3,
+      "end": 9.1,
+      "de": "Was möchten Sie?",
+      "ar": "تحب تاخد إيه؟"
+    },
+    {
+      "start": 9.1,
+      "end": 14.7,
+      "de": "Ich möchte ein Stück Emmentaler, bitte.",
+      "ar": "عايز قطعة جبنة إيمنتال لو سمحت."
+    },
+    {
+      "start": 14.7,
+      "end": 17.5,
+      "de": "Sonst noch etwas?",
+      "ar": "حاجة تانية؟"
+    },
+    {
+      "start": 17.5,
+      "end": 24.1,
+      "de": "Ja, ich nehme noch 150 g Schinken.",
+      "ar": "أيوه، هاخد كمان 150 جرام لحمة خنزير مقدد."
+    },
+    {
+      "start": 24.1,
+      "end": 26.9,
+      "de": "Ist das alles?",
+      "ar": "ده كله؟"
+    },
+    {
+      "start": 26.9,
+      "end": 28.7,
+      "de": "Ja, danke.",
+      "ar": "أيوه، شكراً."
+    }
+  ]
+}

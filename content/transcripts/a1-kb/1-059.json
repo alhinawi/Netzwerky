@@ -1,0 +1,58 @@
+{
+  "track": "1-059",
+  "book": "a1-kb",
+  "page": 48,
+  "label": "8a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.0,
+      "de": "Endlich Pause.",
+      "ar": "أخيراً استراحة."
+    },
+    {
+      "start": 2.0,
+      "end": 6.0,
+      "de": "Möchtest du auch ein Stück Schokolade?",
+      "ar": "تحب تاخد قطعة شوكولاتة كمان؟"
+    },
+    {
+      "start": 6.0,
+      "end": 7.3,
+      "de": "Nein, danke.",
+      "ar": "لا، شكراً."
+    },
+    {
+      "start": 7.3,
+      "end": 7.9,
+      "de": "Was?",
+      "ar": "إيه؟"
+    },
+    {
+      "start": 7.9,
+      "end": 10.6,
+      "de": "Du magst keine Schokolade?",
+      "ar": "إنت مش بتحب الشوكولاتة؟"
+    },
+    {
+      "start": 10.6,
+      "end": 18.4,
+      "de": "Doch, ich esse sehr gerne Schokolade, aber ich mache gerade eine Diät.",
+      "ar": "لا، بالعكس، أنا بحب آكل شوكولاتة جداً، بس أنا دلوقتي عامل ريجيم."
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "de": "Oh, du Armer.",
+      "ar": "يا حرام عليك."
+    },
+    {
+      "start": 20.4,
+      "end": 25.0,
+      "de": "Na gut, dann kann ich mehr essen.",
+      "ar": "طيب خلاص، يبقى أقدر أكل أنا أكتر."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "track": "1-056",
+  "book": "a1-kb",
+  "page": 48,
+  "label": "Gut gesagt",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.3,
+      "de": "Gut gesagt beim Essen.",
+      "ar": "قلتها صح عند الأكل."
+    },
+    {
+      "start": 5.5,
+      "end": 6.1,
+      "de": "Prost.",
+      "ar": "في صحتك."
+    },
+    {
+      "start": 6.1,
+      "end": 7.3,
+      "de": "Zum Wohl.",
+      "ar": "في صحتك."
+    },
+    {
+      "start": 7.3,
+      "end": 8.5,
+      "de": "Guten Appetit.",
+      "ar": "بالهنا والشفا."
+    },
+    {
+      "start": 8.5,
+      "end": 9.7,
+      "de": "Guten Appetit.",
+      "ar": "بالهنا والشفا."
+    },
+    {
+      "start": 11.2,
+      "end": 12.3,
+      "de": "Mahlzeit.",
+      "ar": "وقت الأكل."
+    },
+    {
+      "start": 12.3,
+      "end": 13.4,
+      "de": "Mahlzeit.",
+      "ar": "وقت الأكل."
+    }
+  ]
+}

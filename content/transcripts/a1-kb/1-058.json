@@ -1,0 +1,58 @@
+{
+  "track": "1-058",
+  "book": "a1-kb",
+  "page": 48,
+  "label": "8a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.7,
+      "de": "Hallo Maria, komm doch rein.",
+      "ar": "أهلاً يا ماريا، تعالي ادخلي."
+    },
+    {
+      "start": 4.7,
+      "end": 7.8,
+      "de": "Wie geht's denn?",
+      "ar": "عاملة إيه؟"
+    },
+    {
+      "start": 7.8,
+      "end": 12.6,
+      "de": "Gut, ich komme gerade vom Sport.",
+      "ar": "كويسة، أنا لسه راجعة من الرياضة."
+    },
+    {
+      "start": 12.6,
+      "end": 15.7,
+      "de": "Mensch, habe ich Durst.",
+      "ar": "يا نهار، أنا عطشانة أوي."
+    },
+    {
+      "start": 15.7,
+      "end": 19.7,
+      "de": "Was möchtest du denn trinken?",
+      "ar": "تحبي تشربي إيه؟"
+    },
+    {
+      "start": 19.7,
+      "end": 22.0,
+      "de": "Magst du Orangensaft?",
+      "ar": "بتحبي عصير البرتقال؟"
+    },
+    {
+      "start": 22.0,
+      "end": 25.2,
+      "de": "Ja, Orangensaft wäre super.",
+      "ar": "أيوه، عصير البرتقال هيبقى حلو جداً."
+    },
+    {
+      "start": 25.2,
+      "end": 29.1,
+      "de": "Moment, bin gleich wieder da.",
+      "ar": "ثانية واحدة، هرجع على طول."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "track": "1-051",
+  "book": "a1-kb",
+  "page": 47,
+  "label": "6a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 7.0,
+      "de": "Entschuldigung, wo finde ich Reis?",
+      "ar": "لو سمحت، فين ألاقي الرز؟"
+    },
+    {
+      "start": 7.0,
+      "end": 9.5,
+      "de": "Dort rechts.",
+      "ar": "هناك على اليمين."
+    },
+    {
+      "start": 9.5,
+      "end": 10.7,
+      "de": "Danke.",
+      "ar": "شكراً."
+    }
+  ]
+}

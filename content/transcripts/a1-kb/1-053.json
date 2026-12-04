@@ -1,0 +1,40 @@
+{
+  "track": "1-053",
+  "book": "a1-kb",
+  "page": 48,
+  "label": "7a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.0,
+      "de": "Guten Appetit.",
+      "ar": "بالهنا والشفا."
+    },
+    {
+      "start": 3.0,
+      "end": 5.2,
+      "de": "Danke, gleichfalls.",
+      "ar": "شكراً، وإنت كمان."
+    },
+    {
+      "start": 5.2,
+      "end": 7.5,
+      "de": "Schmeckt's?",
+      "ar": "حلو الأكل؟"
+    },
+    {
+      "start": 7.5,
+      "end": 8.6,
+      "de": "Ja.",
+      "ar": "أيوه."
+    },
+    {
+      "start": 8.6,
+      "end": 14.3,
+      "de": "Das Fleisch schmeckt sehr gut.",
+      "ar": "اللحمة طعمها حلو جداً."
+    }
+  ]
+}
