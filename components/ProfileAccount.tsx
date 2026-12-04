@@ -11,9 +11,30 @@ import { startProgressSync } from '@/lib/auth/progress-sync'
 
 type Mode = 'login' | 'register'
 
+// The last profile the API returned, so a returning learner sees their own name,
+// email and points on the first frame instead of a spinner while /auth/me answers.
+const PROFILE_CACHE = 'nw-profile'
+function cachedUser(): api.ApiUser | null {
+  try {
+    const raw = localStorage.getItem(PROFILE_CACHE)
+    return raw ? (JSON.parse(raw) as api.ApiUser) : null
+  } catch {
+    return null
+  }
+}
+function rememberUser(u: api.ApiUser | null) {
+  try {
+    if (u) localStorage.setItem(PROFILE_CACHE, JSON.stringify(u))
+    else localStorage.removeItem(PROFILE_CACHE)
+  } catch {
+    /* private mode */
+  }
+}
+
 export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void }) {
-  const [user, setUser] = useState<api.ApiUser | null>(null)
-  const [loading, setLoading] = useState(true)
+  const [user, setUser] = useState<api.ApiUser | null>(() =>
+    typeof window !== 'undefined' && api.getToken() ? cachedUser() : null,
+  )
   const [mode, setMode] = useState<Mode>('login')
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -22,14 +43,22 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
   const [error, setError] = useState<string | null>(null)
   const [board, setBoard] = useState<{ top: api.LeaderboardRow[]; me: { rank: number; points: number } | null }>({ top: [], me: null })
 
+  // Signed out the panel needs no request at all: the form renders on the first frame.
+  // Signed in, the cached profile shows at once and the live one replaces it when it lands.
   useEffect(() => {
+    if (!api.getToken()) return
     let live = true
     ;(async () => {
       try {
         const d = await api.me()
-        if (live) setUser(d.user)
+        if (!live) return
+        setUser(d.user)
+        rememberUser(d.user)
       } catch {
-        if (live) setUser(null)
+        if (live) {
+          setUser(null)
+          rememberUser(null)
+        }
       }
       try {
         const b = await api.getLeaderboard()
@@ -37,7 +66,6 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
       } catch {
         /* board stays empty */
       }
-      if (live) setLoading(false)
     })()
     return () => {
       live = false
@@ -46,6 +74,7 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
 
   const afterAuth = async (u: api.ApiUser) => {
     setUser(u)
+    rememberUser(u)
     try {
       await startProgressSync()
     } catch {
@@ -93,14 +122,13 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
   const signOut = async () => {
     await api.logout()
     setUser(null)
+    rememberUser(null)
     try {
       setBoard(await api.getLeaderboard())
     } catch {
       /* ignore */
     }
   }
-
-  if (loading) return <p className="py-4 text-center text-[12px] text-neutral-500">لحظة…</p>
 
   if (!user) {
     return (

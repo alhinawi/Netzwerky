@@ -34,7 +34,7 @@ type Answers = Record<string, string>
 type Results = Record<string, boolean>
 
 export default function ScanReader({
-  page, total, prev, next, pages, chapters, pageChapters, library,
+  page, total, prev, next, pages, chapters, pageChapters, library, backdrop,
 }: {
   page: ScanPage
   total: number
@@ -44,6 +44,8 @@ export default function ScanReader({
   chapters: { n: number | string; first: number }[]
   pageChapters: { printed: number; chapter: number | string }[]
   library: LibBook[]
+  /** inlined 28x40 stand-in of this page, painted before any request returns */
+  backdrop?: string | null
 }) {
   const router = useRouter()
   const [answers, setAnswers] = useState<Answers>({})
@@ -76,6 +78,14 @@ export default function ScanReader({
   // the entrance fade runs once per page: re-adding the class after a shake restarts it
   // and the page flashes white, so the class is dropped once the fade has played
   const [entered, setEntered] = useState(false)
+  // the scan fades in over the inlined stand-in instead of painting in row by row
+  const pageImg = useRef<HTMLImageElement | null>(null)
+  const [imgReady, setImgReady] = useState(false)
+  useEffect(() => {
+    setImgReady(false)
+    const el = pageImg.current
+    if (el && el.complete && el.naturalWidth > 0) setImgReady(true)
+  }, [page.book, page.printed, zoom])
   const [playing, setPlaying] = useState<string | null>(null)
   const [progress, setProgress] = useState(0)
   const [duration, setDuration] = useState(0)
@@ -1049,12 +1059,14 @@ export default function ScanReader({
             <img src={`${under.image}${scanQ(page.book, under.printed)}`} alt="" aria-hidden className="turn-under pointer-events-none absolute inset-0 h-full w-full" draggable={false} />
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${webBase}-tiny.webp${ver}`} alt="" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full object-cover blur-[2px] scale-[1.02] opacity-90" draggable={false} />
+          <img src={backdrop ?? `${webBase}-tiny.webp${ver}`} alt="" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] opacity-90" draggable={false} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
+              ref={pageImg}
               src={zoom > 1 ? `${webBase}.webp${ver}` : `${webBase}-900.webp${ver}`}
               alt={t('pageAlt', { lvl: page.book.split('-')[0].toUpperCase(), p: page.printed })}
-              className="pointer-events-none absolute inset-0 h-full w-full"
+              className={`pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-200 ${imgReady ? 'opacity-100' : 'opacity-0'}`}
+              onLoad={() => setImgReady(true)}
               width={page.width}
               height={page.height}
               decoding="async"
