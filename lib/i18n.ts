@@ -91,6 +91,7 @@ const de = {
   accErrGeneric: 'Etwas ist schiefgelaufen, versuch es noch einmal.',
   accGoogle: 'Mit Google anmelden',
   accOr: 'oder',
+  meaningLang: 'Übersetzung',
 }
 type Dict = Record<keyof typeof de, string>
 
@@ -181,6 +182,7 @@ const en: Dict = {
   accErrGeneric: 'Something went wrong, try again.',
   accGoogle: 'Continue with Google',
   accOr: 'or',
+  meaningLang: 'Translation',
 }
 
 const ar: Dict = {
@@ -270,6 +272,7 @@ const ar: Dict = {
   accErrGeneric: 'حصلت مشكلة، جرّب تاني.',
   accGoogle: 'الدخول بحساب جوجل',
   accOr: 'أو',
+  meaningLang: 'لغة الترجمة',
 }
 
 export type Key = keyof typeof de
