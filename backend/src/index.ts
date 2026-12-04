@@ -4,7 +4,7 @@ import { Hono, type MiddlewareHandler } from 'hono'
 import { cors } from 'hono/cors'
 import { hashPassword, newToken, sha256Hex, verifyPassword } from './crypto'
 import { asBody, email, str, ValidationError } from './validate'
-import { finishGoogleLogin, googleConfigured, startGoogleLogin } from './google'
+import { finishGoogleLogin, googleConfigured, relayGoogleLogin, startGoogleLogin } from './google'
 import { debugOutboxOn, sendVerificationEmail } from './email'
 
 type Env = {
@@ -83,6 +83,7 @@ app.get('/api/auth/config', (c) =>
 
 // Google OAuth: start (302 to Google) and callback (302 back to the site).
 app.get('/api/auth/google/start', (c) => startGoogleLogin(c.req.raw, c.env))
+app.post('/api/auth/google/relay', (c) => relayGoogleLogin(c.req.raw, c.env, openSession))
 app.get('/api/auth/google/callback', (c) => finishGoogleLogin(c.req.raw, c.env, openSession))
 
 // ---------- email verification ----------
