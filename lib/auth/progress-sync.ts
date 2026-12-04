@@ -16,6 +16,9 @@ const SYNCED_PREFIXES = ['netzwerky-'];
 const SYNCED_EXACT = new Set(['nw-last', 'nw-book', 'nw-transcript-ar', 'nw-sound', 'nw-feedback', 'nw-autoplay', 'nw-rate', 'nw-trackloop', 'nw-gloss-v37']);
 
 export function isSyncedKey(key: string): boolean {
+  // The auth token and the dev API-base override are device state, never
+  // progress: they must never be uploaded or copied to another device.
+  if (key === 'netzwerky-token' || key === 'netzwerky-api-base') return false;
   return SYNCED_EXACT.has(key) || SYNCED_PREFIXES.some((p) => key.startsWith(p));
 }
 
