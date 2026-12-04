@@ -588,6 +588,11 @@ export default function ScanReader({
     if (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     window.clearTimeout(shakeTimer.current)
     setShake(false)
+    // A shake replaces the entrance fade on the same element, so the fade's animationend
+    // never fires and `entered` would stay false: once the shake ended the fade class came
+    // back and the page blanked and faded in again under the press. Mark the page entered
+    // first, so a press can never restart the entrance fade.
+    setEntered(true)
     // restart the animation when a previous shake is still running
     window.requestAnimationFrame(() => {
       setShake(true)
@@ -1163,7 +1168,7 @@ export default function ScanReader({
       <div className="overflow-x-auto bg-[#f0eeec] paper" style={{ touchAction: 'pan-x pan-y' }} ref={wrap}>
         <div
           ref={sheetRef}
-          className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : ''} ${flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : entered ? '' : 'fade-in'}`}
+          className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : entered ? '' : 'fade-in'}`}
           onAnimationEnd={(e) => { if (e.animationName === 'fade') setEntered(true) }}
           style={{ width: `${zoom * 100}%`, aspectRatio: `${W} / ${H}` }}
           onClick={() => setActiveWord(null)}
