@@ -61,6 +61,9 @@ export function pointsOf(data: string): number {
       const done = entries.filter(([k, val]) => k.startsWith('done-') && val === true).map(([k]) => k)
       const parents = new Set(done.filter((k) => k.includes(':f-')).map((k) => k.slice(0, k.indexOf(':f-'))))
       n += done.filter((k) => !parents.has(k)).length
+      // Netzwerky marks a finished check field with the string 'x' inside the
+      // page's answer object (one object per page key). One point each.
+      n += entries.filter(([k, val]) => val === 'x' && !k.startsWith('done-')).length
       for (const [k, val] of entries) {
         if (!(k.startsWith('done-') && val === true)) walk(val)
       }
