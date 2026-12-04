@@ -1397,7 +1397,7 @@ export default function ScanReader({
               </div>
               {/* the English and German glosses come from machine translation, not the book */}
               {meaningLang !== 'ar' && (
-                <div className={`mt-0.5 text-[11px] leading-snug text-white/45 ${lc}`}>{t('machineTranslation')}</div>
+                <div className={`mt-0.5 text-[11px] leading-snug text-white/55 ${lc}`}>{t('machineTranslation')}</div>
               )}
               <button
                 onClick={() => speak(speechText, speechText)}
