@@ -166,7 +166,8 @@ app.post('/api/auth/register', async (c) => {
     if (data.length > MAX_PROGRESS_BYTES) throw new ValidationError({ progress: 'too large' })
     await saveProgress(c.env.DB, userId, data, new Date().toISOString())
   }
-  // A new learner joins the board (zero-score rows fill it below 10 users).
+  // A new learner is not on the board until they have points (buildTop
+  // ranks scored learners only), so the cached top slice is dropped anyway.
   dropLeaderboardCache(c)
 
   // Password sign-ups start unverified: send the confirmation link without
