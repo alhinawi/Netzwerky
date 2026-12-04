@@ -180,12 +180,25 @@ export async function finishGoogleLogin(request: Request, env: GoogleEnv, openSe
   return redirectBack(row.origin, { token, provider: 'google' })
 }
 
+// Constant-time compare: hash both sides to equal-length digests, then XOR-fold them.
+async function safeEqual(a: string, b: string): Promise<boolean> {
+  const enc = new TextEncoder()
+  const [da, db] = await Promise.all([
+    crypto.subtle.digest('SHA-256', enc.encode(a)),
+    crypto.subtle.digest('SHA-256', enc.encode(b)),
+  ])
+  const x = new Uint8Array(da), y = new Uint8Array(db)
+  let diff = 0
+  for (let i = 0; i < x.length; i++) diff |= x[i] ^ y[i]
+  return diff === 0
+}
+
 // Relay entry: the Menschen worker (which owns the Google redirect URI) posts
 // the verified identity here. Shared secret + a state we issued are both required.
 export async function relayGoogleLogin(request: Request, env: GoogleEnv, openSession: (db: D1Database, userId: number) => Promise<string>): Promise<Response> {
   const secret = env.NW_RELAY_SECRET
   const given = request.headers.get('X-Relay-Secret') ?? ''
-  if (!secret || given.length !== secret.length || given !== secret) return jsonError('forbidden', 403)
+  if (!secret || !(await safeEqual(given, secret))) return jsonError('forbidden', 403)
   let b: { state?: string; sub?: string; email?: string; name?: string | null; picture?: string | null }
   try { b = await request.json() } catch { return jsonError('bad_body', 400) }
   if (!b.state || !b.sub || !b.email) return jsonError('bad_body', 400)
