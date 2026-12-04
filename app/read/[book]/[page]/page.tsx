@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import path from 'node:path'
 import ScanReader from '@/components/ScanReader'
 import { pageOf, pageNumbers, pagesOf } from '@/content/scan'
 import { books, bookById } from '@/data/books'
@@ -38,6 +40,17 @@ export function generateStaticParams() {
   )
 }
 
+/** The 28x40 stand-in of the page, inlined into the HTML so the first paint already
+ *  shows the page's shape instead of an empty white frame: no request, no shift. */
+function backdropOf(book: string, printed: number): string | null {
+  try {
+    const f = path.join(process.cwd(), 'public', 'pages', book, `${String(printed).padStart(3, '0')}-tiny.webp`)
+    return `data:image/webp;base64,${readFileSync(f).toString('base64')}`
+  } catch {
+    return null
+  }
+}
+
 export default async function Page({ params }: { params: Promise<{ book: string; page: string }> }) {
   const { book, page } = await params
   const current = pageOf(book, Number(page))
@@ -52,8 +65,12 @@ export default async function Page({ params }: { params: Promise<{ book: string;
   }
   chapters.sort((a, b) => a.first - b.first)
   const i = numbers.indexOf(current.printed)
+  const webBase = current.image.replace(/\.jpg$/, '')
   return (
-    <ScanReader
+    <>
+      {/* start the page scan downloading with the HTML, not after hydration */}
+      <link rel="preload" as="image" href={`${webBase}-900.webp`} fetchPriority="high" />
+      <ScanReader
       page={current}
       total={numbers.length}
       pages={numbers}
@@ -62,6 +79,8 @@ export default async function Page({ params }: { params: Promise<{ book: string;
       prev={numbers[i - 1]}
       next={numbers[i + 1]}
       library={library()}
-    />
+      backdrop={backdropOf(book, current.printed)}
+      />
+    </>
   )
 }
