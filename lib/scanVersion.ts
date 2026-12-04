@@ -4,8 +4,18 @@
  *  Bump the entry here whenever the image files of those pages are replaced in place.
  *  Pages not listed keep v=2 on the .jpg and no query on the webp variants, so nothing already cached is invalidated. */
 const DEFAULT_VER = 2
-const REPLACED: { book: string; from: number; to: number; ver: number }[] = [
+
+/** A replaced page range. `full` is the pixel width of the full {page}.webp when it differs
+ *  from the .jpg (a 300 dpi render behind a 150 dpi .jpg); `hi` says a -1400.webp exists too,
+ *  which is the step a 3x phone needs between -900 and the full scan. */
+type Replaced = { book: string; from: number; to: number; ver: number; full?: number; hi?: boolean }
+
+const REPLACED: Replaced[] = [
   { book: 'b1-kb', from: 127, to: 134, ver: 3 }, // de-rotated scans
+  // a1-kb 44..52 were the last 900 px pages on the site (109 dpi). Re-rendered from the
+  // 300 dpi PDF: full webp 2481, plus a 1400 step. The .jpg stays at its old size, so the
+  // flip's under-image keeps working without adding weight to the repo.
+  { book: 'a1-kb', from: 44, to: 52, ver: 3, full: 2481, hi: true },
 ]
 
 function replaced(book: string, printed: number | null | undefined) {
@@ -21,4 +31,24 @@ export function scanVer(book: string, printed: number | null | undefined): numbe
 export function scanQ(book: string, printed: number | null | undefined): string {
   const r = replaced(book, printed)
   return r ? `?v=${r.ver}` : ''
+}
+
+/** Width of the full {page}.webp in pixels: the .jpg width unless the page was re-rendered sharper. */
+export function scanFullW(book: string, printed: number | null | undefined, jpgW: number): number {
+  return replaced(book, printed)?.full ?? jpgW
+}
+
+/** True when the page also has a -1400.webp (a 3x screen wants it before the full scan). */
+export function scanHasHi(book: string, printed: number | null | undefined): boolean {
+  return Boolean(replaced(book, printed)?.hi)
+}
+
+/** The srcset for the scan at zoom 1: a 3x phone takes the sharpest file it can use. */
+export function scanSrcSet(book: string, printed: number | null | undefined, jpgW: number): string {
+  const base = `/pages/${book}/${String(printed ?? 0).padStart(3, '0')}`
+  const q = scanQ(book, printed)
+  const parts = [`${base}-900.webp${q} 900w`]
+  if (scanHasHi(book, printed)) parts.push(`${base}-1400.webp${q} 1400w`)
+  parts.push(`${base}.webp${q} ${scanFullW(book, printed, jpgW)}w`)
+  return parts.join(', ')
 }
