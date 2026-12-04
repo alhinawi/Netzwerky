@@ -601,12 +601,11 @@ export default function ScanReader({
   /** pronounce a tapped word: the book's own word audio first, then German TTS */
   const speakWord = (text: string, boxText: string) => {
     if (!sound || !ap) return
-    const slug = (w: string) => w.toLowerCase().replace(/[^a-zäöüß0-9]+/g, '-').replace(/^-+|-+$/g, '')
     // the clip filed under the printed box text reads the label aloud ("A Meine Hochzeit ..."),
     // so the box clip is looked up under the clean text only; a miss falls to the device voice
     const clipText = stripLabel(boxText)
-    const urls = [audioUrl(`/audio/de/${slug(text)}.mp3`)]
-    if (clipText !== text) urls.push(audioUrl(`/audio/de/${slug(clipText)}.mp3`))
+    const urls = [pronounceUrl(text)]
+    if (clipText !== text) urls.push(pronounceUrl(clipText))
     const say = () => {
       try {
         const u = new SpeechSynthesisUtterance(text.replace(/[^A-Za-zÄÖÜäöüßß -]/g, ''))
