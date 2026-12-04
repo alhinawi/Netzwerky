@@ -1,0 +1,58 @@
+{
+  "track": "1-075",
+  "book": "a1-kb",
+  "page": 56,
+  "label": "5b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.9,
+      "de": "Was machen wir heute Abend?",
+      "ar": "هنعمل إيه النهارده بالليل؟"
+    },
+    {
+      "start": 3.9,
+      "end": 5.2,
+      "de": "Weiß nicht.",
+      "ar": "معرفش."
+    },
+    {
+      "start": 5.2,
+      "end": 9.1,
+      "de": "Was gibt es denn im Fernsehen?",
+      "ar": "فيه إيه في التليفزيون؟"
+    },
+    {
+      "start": 9.1,
+      "end": 9.8,
+      "de": "Moment.",
+      "ar": "ثانية واحدة."
+    },
+    {
+      "start": 9.8,
+      "end": 14.3,
+      "de": "Um 20:15 Uhr kommt ein Krimi.",
+      "ar": "الساعة 8:15 فيه فيلم جريمة."
+    },
+    {
+      "start": 14.3,
+      "end": 17.6,
+      "de": "Das hört sich gut an.",
+      "ar": "ده شكله حلو."
+    },
+    {
+      "start": 17.6,
+      "end": 18.9,
+      "de": "Ja, super.",
+      "ar": "أيوه، حلو أوي."
+    },
+    {
+      "start": 18.9,
+      "end": 22.1,
+      "de": "Den können wir uns ansehen.",
+      "ar": "ممكن نتفرج عليه."
+    }
+  ]
+}

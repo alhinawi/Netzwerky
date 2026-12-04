@@ -1,0 +1,88 @@
+{
+  "track": "1-089",
+  "book": "a1-kb",
+  "page": 65,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.2,
+      "de": "Was machst du heute Abend?",
+      "ar": "هتعمل إيه النهارده بالليل؟"
+    },
+    {
+      "start": 3.2,
+      "end": 5.7,
+      "de": "Hast du schon was vor?",
+      "ar": "عندك حاجة معمولة؟"
+    },
+    {
+      "start": 5.7,
+      "end": 7.1,
+      "de": "Nein, nichts Besonderes.",
+      "ar": "لا، مفيش حاجة مخصوص."
+    },
+    {
+      "start": 7.1,
+      "end": 10.1,
+      "de": "Ich möchte heute einen Film sehen.",
+      "ar": "أنا عايز أتفرج على فيلم النهارده."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "de": "Hast du auch Lust?",
+      "ar": "تحب تيجي؟"
+    },
+    {
+      "start": 12.1,
+      "end": 14.0,
+      "de": "Kommst du zu mir?",
+      "ar": "هتيجي عندي؟"
+    },
+    {
+      "start": 14.0,
+      "end": 17.5,
+      "de": "Oh ja, das ist eine gute Idee.",
+      "ar": "أوه أيوه، دي فكرة حلوة."
+    },
+    {
+      "start": 17.5,
+      "end": 18.0,
+      "de": "Wann?",
+      "ar": "إمتى؟"
+    },
+    {
+      "start": 18.0,
+      "end": 19.5,
+      "de": "In zwei Stunden?",
+      "ar": "بعد ساعتين؟"
+    },
+    {
+      "start": 19.5,
+      "end": 20.5,
+      "de": "Um sieben?",
+      "ar": "الساعة سبعة؟"
+    },
+    {
+      "start": 20.5,
+      "end": 21.5,
+      "de": "Ja, gut.",
+      "ar": "أيوه، تمام."
+    },
+    {
+      "start": 21.5,
+      "end": 23.9,
+      "de": "Was möchtest du denn sehen?",
+      "ar": "عايز تتفرج على إيه؟"
+    },
+    {
+      "start": 23.9,
+      "end": 26.4,
+      "de": "Und kann ich etwas mitbringen?",
+      "ar": "وأقدر أجيب حاجة معايا؟"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "track": "1-083",
+  "book": "a1-kb",
+  "page": 61,
+  "label": "15b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.9,
+      "de": "Hallo zusammen.",
+      "ar": "أهلاً بالكل."
+    },
+    {
+      "start": 1.9,
+      "end": 2.4,
+      "de": "Hallo.",
+      "ar": "أهلاً."
+    },
+    {
+      "start": 2.4,
+      "end": 3.6,
+      "de": "Grüß dich.",
+      "ar": "أهلاً بيكي."
+    },
+    {
+      "start": 3.6,
+      "end": 4.7,
+      "de": "Hallo Pia.",
+      "ar": "أهلاً يا بيا."
+    },
+    {
+      "start": 4.7,
+      "end": 5.3,
+      "de": "Servus.",
+      "ar": "أهلاً وسهلاً."
+    },
+    {
+      "start": 5.3,
+      "end": 11.1,
+      "de": "Es tut mir leid, ich bin 15 Minuten zu spät.",
+      "ar": "أنا آسفة، أنا متأخرة 15 دقيقة."
+    },
+    {
+      "start": 11.1,
+      "end": 13.4,
+      "de": "Wartet ihr schon lange?",
+      "ar": "مستنيين من زمان؟"
+    },
+    {
+      "start": 13.4,
+      "end": 14.6,
+      "de": "Kein Problem.",
+      "ar": "مفيش مشكلة."
+    },
+    {
+      "start": 14.6,
+      "end": 16.9,
+      "de": "Zum Wohl, auf Pia.",
+      "ar": "في صحتك يا بيا."
+    },
+    {
+      "start": 16.9,
+      "end": 18.0,
+      "de": "Zum Wohl.",
+      "ar": "في صحتك."
+    }
+  ]
+}

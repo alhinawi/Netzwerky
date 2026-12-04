@@ -1,0 +1,40 @@
+{
+  "track": "1-076",
+  "book": "a1-kb",
+  "page": 56,
+  "label": "5b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.5,
+      "de": "5 Wann fährt der Bus?",
+      "ar": "5 الأتوبيس بيمشي إمتى؟"
+    },
+    {
+      "start": 3.5,
+      "end": 4.6,
+      "de": "Warte mal.",
+      "ar": "استنى."
+    },
+    {
+      "start": 4.6,
+      "end": 9.1,
+      "de": "Der nächste Bus fährt um 21:53 Uhr.",
+      "ar": "الأتوبيس الجاي بيمشي الساعة 9:53."
+    },
+    {
+      "start": 9.1,
+      "end": 11.9,
+      "de": "Da haben wir noch Zeit.",
+      "ar": "لسه عندنا وقت."
+    },
+    {
+      "start": 11.9,
+      "end": 16.4,
+      "de": "Stimmt, das ist ja erst in 10 Minuten.",
+      "ar": "صح، ده كمان 10 دقايق بس."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "track": "1-088",
+  "book": "a1-kb",
+  "page": 65,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.3,
+      "de": "3 Pause machen, Freunde treffen, einen Kaffee trinken.",
+      "ar": "3 خد استراحة، قابل أصحابك، واشرب قهوة."
+    },
+    {
+      "start": 5.3,
+      "end": 12.2,
+      "de": "Das Café Anna in der Keplerstraße ist der richtige Ort für Sie.",
+      "ar": "كافيه آنا في شارع كيبلر هو المكان المناسب ليك."
+    },
+    {
+      "start": 12.2,
+      "end": 15.1,
+      "de": "Wir backen unsere Kuchen selbst.",
+      "ar": "إحنا بنخبز الكيك بنفسنا."
+    },
+    {
+      "start": 15.1,
+      "end": 20.8,
+      "de": "Im Café Anna bekommen Sie feine Sachen in bester Qualität.",
+      "ar": "في كافيه آنا هتلاقي حاجات حلوة بأعلى جودة."
+    }
+  ]
+}

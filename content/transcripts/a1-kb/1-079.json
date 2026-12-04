@@ -1,0 +1,76 @@
+{
+  "track": "1-079",
+  "book": "a1-kb",
+  "page": 59,
+  "label": "12",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.9,
+      "de": "Was machst du morgen?",
+      "ar": "هتعمل إيه بكره؟"
+    },
+    {
+      "start": 1.9,
+      "end": 2.7,
+      "de": "Hast du Zeit?",
+      "ar": "عندك وقت؟"
+    },
+    {
+      "start": 3.3,
+      "end": 6.2,
+      "de": "Oh, tut mir leid, morgen muss ich arbeiten.",
+      "ar": "أوه، آسف، بكره لازم أشتغل."
+    },
+    {
+      "start": 6.7,
+      "end": 7.2,
+      "de": "Schade.",
+      "ar": "للأسف."
+    },
+    {
+      "start": 7.2,
+      "end": 8.7,
+      "de": "Und am Dienstag?",
+      "ar": "ويوم التلات؟"
+    },
+    {
+      "start": 9.4,
+      "end": 10.2,
+      "de": "Das geht.",
+      "ar": "ده ينفع."
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "de": "Wir können ins Kino gehen.",
+      "ar": "نقدر نروح السينما."
+    },
+    {
+      "start": 12.8,
+      "end": 13.7,
+      "de": "Gute Idee.",
+      "ar": "فكرة حلوة."
+    },
+    {
+      "start": 13.7,
+      "end": 14.2,
+      "de": "Wann?",
+      "ar": "إمتى؟"
+    },
+    {
+      "start": 14.2,
+      "end": 15.6,
+      "de": "Um halb acht?",
+      "ar": "الساعة سبعة ونص؟"
+    },
+    {
+      "start": 15.6,
+      "end": 17.4,
+      "de": "Halb acht ist super.",
+      "ar": "سبعة ونص تمام."
+    }
+  ]
+}
