@@ -909,22 +909,28 @@ export default function ScanReader({
   const meaningSource = meaningLang === 'en' ? popupText : popupAr
   const meaningFrom = meaningLang === 'en' ? 'de' : 'ar'
   const meaningKey = `${meaningLang}|${meaningSource}`
-  const [meaning, setMeaning] = useState<{ key: string; text: string }>({ key: '', text: '' })
+  const [meaning, setMeaning] = useState<{ key: string; text: string; fallback?: boolean }>({ key: '', text: '' })
   useEffect(() => {
     if (meaningLang === 'ar' || !meaningSource) return
     let live = true
     machineTranslate(meaningSource, meaningFrom, meaningLang)
       .then((text) => { if (live) setMeaning({ key: meaningKey, text }) })
-      .catch(() => { /* the curated gloss stays under the word */ })
+      // both services failed: show the curated Arabic gloss (or a dash), never a spinner
+      .catch(() => { if (live) setMeaning({ key: meaningKey, text: popupAr || '—', fallback: true }) })
     return () => { live = false }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [meaningKey])
+  // what is shown is the Arabic gloss, not a machine translation: no source text to
+  // translate, or both translation services failed
+  const meaningIsFallback = meaningLang !== 'ar' && (!meaningSource || (meaning.key === meaningKey && !!meaning.fallback))
   const shownMeaning =
     meaningLang === 'ar'
-      ? popupAr
-      : meaning.key === meaningKey && meaning.text
-        ? meaning.text
-        : cachedTranslation(meaningSource, meaningFrom, meaningLang) ?? ''
+      ? popupAr || '—'
+      : !meaningSource
+        ? popupAr || '—'
+        : meaning.key === meaningKey && meaning.text
+          ? meaning.text
+          : cachedTranslation(meaningSource, meaningFrom, meaningLang) ?? ''
 
   // the sentence clip is looked up under the stripped text only: the clip filed under the
   // printed text reads the label aloud, so it is never played
@@ -1402,11 +1408,11 @@ export default function ScanReader({
                 <button onClick={() => { setActiveWord(null); setForceSent(false) }} aria-label={t('close')} className="ml-auto rounded px-1.5 text-white/60 hover:text-white">×</button>
               </div>
               <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
-              <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' ? 'ar' : ''}`}>
+              <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
                 {shownMeaning || <span className="opacity-60">…</span>}
               </div>
               {/* the English and German glosses come from machine translation, not the book */}
-              {meaningLang !== 'ar' && (
+              {meaningLang !== 'ar' && !meaningIsFallback && (
                 <div className={`mt-0.5 text-[11px] leading-snug text-white/55 ${lc}`}>{t('machineTranslation')}</div>
               )}
               <button
