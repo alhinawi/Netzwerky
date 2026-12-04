@@ -1147,7 +1147,7 @@ export default function ScanReader({
         >
           {under && under.printed !== page.printed && (
             /* eslint-disable-next-line @next/next/no-img-element */
-            <img ref={underImg} src={under.image} alt="" aria-hidden onLoad={() => setUnderReady(true)} className="pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-300 ease-out" style={{ opacity: underGone ? 0 : 1 }} draggable={false} />
+            <img ref={underImg} src={under.image} alt="" aria-hidden onLoad={() => setUnderReady(true)} className="pointer-events-none absolute inset-0 z-[2] h-full w-full transition-opacity duration-300 ease-out" style={{ opacity: underGone ? 0 : 1 }} draggable={false} />
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -1156,7 +1156,7 @@ export default function ScanReader({
               srcSet={zoom > 1 ? undefined : scanSrcSet(page.book, page.printed, W)}
               sizes={zoom > 1 ? undefined : '(max-width: 760px) 100vw, 760px'}
               alt={t('pageAlt', { lvl: page.book.split('-')[0].toUpperCase(), p: page.printed })}
-              className="pointer-events-none absolute inset-0 h-full w-full"
+              className="pointer-events-none absolute inset-0 z-0 h-full w-full"
               onLoad={() => setImgReady(true)}
               width={page.width}
               height={page.height}
@@ -1172,7 +1172,7 @@ export default function ScanReader({
             src={backdrop ?? `${webBase}-tiny.webp${ver}`}
             alt=""
             aria-hidden
-            className={`pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] transition-opacity duration-200 ${imgReady || (under && underReady && !underGone) ? 'opacity-0' : 'opacity-100'}`}
+            className={`pointer-events-none absolute inset-0 z-[1] h-full w-full object-cover blur-[12px] scale-[1.04] transition-opacity duration-200 ${imgReady || (under && underReady && !underGone) ? 'opacity-0' : 'opacity-100'}`}
             draggable={false}
           />
 
