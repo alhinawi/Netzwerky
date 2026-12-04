@@ -347,6 +347,8 @@ export default function ScanReader({
     }
     const nxt = queue.current.shift()
     if (nxt && audio.current) {
+      // remember which clip is loaded now, so an onError retry reloads this clip and not the first one
+      lastTrack.current = nxt
       setPlaying(nxt)
       setTrTrack(nxt) // a spot can list several clips: the panel follows the clip that is playing
       setLoading(nxt)
