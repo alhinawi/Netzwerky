@@ -5,6 +5,7 @@ import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
 import { detectLang } from '@/lib/lang-default'
+import { machineTranslate, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
@@ -100,8 +101,13 @@ export default function ScanReader({
   // time zone points at, else the device language, else English. Applied to every
   // label and aria-label without a reload.
   const [lang, setLangState] = useState<Lang>('de')
+  // the language a tapped word or sentence is explained in: curated Arabic, or a
+  // machine translation into English/German, cached on the device
+  const [meaningLang, setMeaningLangState] = useState<MeaningLang>('ar')
   useEffect(() => {
-    setLangState(detectLang())
+    const first = detectLang()
+    setLangState(first)
+    setMeaningLangState(readMeaningLang() ?? first)
   }, [])
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const setLang = (l: Lang) => {
@@ -111,6 +117,10 @@ export default function ScanReader({
     try { document.cookie = `${LANG_KEY}=${l}; path=/; max-age=31536000; samesite=lax` } catch {}
   }
   const t = (k: Key, params?: Record<string, string | number>) => tr(lang, k, params)
+  const setMeaningLang = (l: MeaningLang) => {
+    setMeaningLangState(l)
+    try { localStorage.setItem(MEANING_KEY, l) } catch {}
+  }
   useEffect(() => { try { localStorage.setItem('nw-last', `/read/${page.book}/${page.printed}/`) } catch {} }, [page.book, page.printed])
   const lc = lang === 'ar' ? 'ar' : '' // Arabic text gets the Arabic font; the layout stays left-to-right
   // listening transcript: follows the track that was last played, collapsed by default
@@ -884,6 +894,28 @@ export default function ScanReader({
   const popupAr = sentenceView
     ? sentenceView.ar
     : (wordHit?.ar ?? (word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar : '') ?? '')
+  // the explanation under a tapped word or sentence: the curated Arabic gloss, or a
+  // machine translation of the German into English / of the Arabic gloss into German
+  const [meaning, setMeaning] = useState<{ text: string; pending: boolean }>({ text: '', pending: false })
+  useEffect(() => {
+    if (meaningLang === 'ar' || !popupAr) {
+      setMeaning({ text: popupAr, pending: false })
+      return
+    }
+    const source = meaningLang === 'en' ? popupText : popupAr
+    if (!source) {
+      setMeaning({ text: popupAr, pending: false })
+      return
+    }
+    let live = true
+    setMeaning({ text: '', pending: true })
+    machineTranslate(source, meaningLang === 'en' ? 'de' : 'ar', meaningLang)
+      .then((text) => { if (live) setMeaning({ text, pending: false }) })
+      .catch(() => { if (live) setMeaning({ text: popupAr, pending: false }) })
+    return () => { live = false }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [popupAr, popupText, meaningLang])
+
   // the sentence clip is looked up under the stripped text only: the clip filed under the
   // printed text reads the label aloud, so it is never played
   const clipText = sentenceView ? sentenceView.text : popupText
@@ -1358,7 +1390,9 @@ export default function ScanReader({
                 <button onClick={() => { setActiveWord(null); setForceSent(false) }} aria-label={t('close')} className="ml-auto rounded px-1.5 text-white/60 hover:text-white">×</button>
               </div>
               <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
-              <div className="ar mt-1 text-[13px] leading-snug text-amber-200">{popupAr || '—'}</div>
+              <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' ? 'ar' : ''}`}>
+                {meaning.pending ? <span className="opacity-60">…</span> : meaning.text || '—'}
+              </div>
               <button
                 onClick={() => speak(speechText, speechText)}
                 aria-label={t('listen')}
@@ -1759,6 +1793,24 @@ export default function ScanReader({
                       aria-pressed={lang === l}
                       lang={l}
                       className={`h-11 flex-1 rounded-lg border text-center text-[13px] ${l === 'ar' ? 'ar' : ''} ${lang === l ? 'border-nw bg-nw/5 font-semibold text-nw' : 'border-neutral-300 text-neutral-600'}`}
+                    >
+                      {l === 'de' ? 'Deutsch' : l === 'en' ? 'English' : 'العربية'}
+                    </button>
+                  ))}
+                </div>
+                {/* the language a tapped word is explained in, independent of the
+                    interface: Arabic is the curated gloss that ships with the pages,
+                    English and German come from the machine translation */}
+                <div className={`mb-1 mt-3 text-[12px] font-semibold text-neutral-400 ${lc}`}>{t('meaningLang')}</div>
+                <div className="flex gap-2" role="group" aria-label={t('meaningLang')}>
+                  {(['ar', 'en', 'de'] as MeaningLang[]).map((l) => (
+                    <button
+                      key={l}
+                      type="button"
+                      onClick={() => setMeaningLang(l)}
+                      aria-pressed={meaningLang === l}
+                      lang={l}
+                      className={`h-11 flex-1 rounded-lg border text-center text-[13px] ${l === 'ar' ? 'ar' : ''} ${meaningLang === l ? 'border-nw bg-nw/5 font-semibold text-nw' : 'border-neutral-300 text-neutral-600'}`}
                     >
                       {l === 'de' ? 'Deutsch' : l === 'en' ? 'English' : 'العربية'}
                     </button>
