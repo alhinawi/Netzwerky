@@ -78,8 +78,10 @@ export default function ScanReader({
   })
   const [shake, setShake] = useState(false)
   // the entrance fade runs once per page: re-adding the class after a shake restarts it
-  // and the page flashes white, so the class is dropped once the fade has played
-  const [entered, setEntered] = useState(false)
+  // and the page flashes white, so the class is dropped once the fade has played.
+  // A page reached by a turn has its own animation, so it starts already entered:
+  // the turn class is what the sheet shows, and the fade never replays after it.
+  const [entered, setEntered] = useState(flip !== 'none')
   // the scan fades in over the inlined stand-in instead of painting in row by row
   const pageImg = useRef<HTMLImageElement | null>(null)
   const [imgReady, setImgReady] = useState(false)
@@ -293,7 +295,6 @@ export default function ScanReader({
     setMsg(null)
     setScores({})
     setActiveWord(null)
-    setFlip('none')
     setAskClear(false)
     setTrTrack(null) // the panel must never carry the previous page's track
     trSeek.current = null // a seek still waiting for a clip must not jump the next page's audio
@@ -715,8 +716,9 @@ export default function ScanReader({
     setAp(st.autoplay)
   }, [])
 
-  // a new page gets its entrance fade again
-  useEffect(() => { setEntered(false) }, [page.book, page.printed])
+  // a new page gets its entrance fade again, unless it arrived on a turn: clearing the
+  // turn class would hand the sheet to the fade and the page would blink white
+  useEffect(() => { if (flip === 'none') setEntered(false) }, [page.book, page.printed])
 
   // Clear the turn class once the animation has played.
   useEffect(() => {
