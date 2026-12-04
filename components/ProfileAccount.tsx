@@ -7,6 +7,7 @@
 
 import { useEffect, useState } from 'react'
 import * as api from '@/lib/auth/api'
+import { tr, type Lang } from '@/lib/i18n'
 import { startProgressSync } from '@/lib/auth/progress-sync'
 
 type Mode = 'login' | 'register'
@@ -31,7 +32,8 @@ function rememberUser(u: api.ApiUser | null) {
   }
 }
 
-export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void }) {
+export default function ProfileAccount({ onSignedIn, lang = 'ar' }: { onSignedIn?: () => void; lang?: Lang }) {
+  const t = (k: Parameters<typeof tr>[1]) => tr(lang, k)
   const [user, setUser] = useState<api.ApiUser | null>(() =>
     typeof window !== 'undefined' && api.getToken() ? cachedUser() : null,
   )
@@ -105,14 +107,14 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
       const code = err instanceof Error ? err.message : 'error'
       setError(
         code === 'email_taken'
-          ? 'الإيميل ده متسجل قبل كده، جرّب تدخل بيه.'
+          ? t('accErrTaken')
           : code === 'invalid_credentials'
-            ? 'الإيميل أو الباسورد مش مظبوطين.'
+            ? t('accErrCreds')
             : code === 'name'
-              ? 'اكتب اسمك (حرفين على الأقل).'
+              ? t('accErrName')
               : code === 'password'
-                ? 'الباسورد لازم ٨ حروف على الأقل.'
-                : 'حصلت مشكلة، جرّب تاني.',
+                ? t('accErrPassword')
+                : t('accErrGeneric'),
       )
     } finally {
       setBusy(false)
@@ -144,25 +146,25 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
               }}
               className={`flex-1 rounded-lg py-1.5 font-medium ${mode === m ? 'bg-white shadow-sm' : 'text-neutral-500'}`}
             >
-              {m === 'login' ? 'دخول' : 'حساب جديد'}
+              {m === 'login' ? t('accSignIn') : t('accSignUp')}
             </button>
           ))}
         </div>
 
         {mode === 'register' && (
           <label className="mb-2 block">
-            <span className="mb-1 block text-[12px] text-neutral-600">الاسم</span>
+            <span className="mb-1 block text-[12px] text-neutral-600">{t('accName')}</span>
             <input value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" className="w-full rounded-xl border border-neutral-300 px-3 py-2 text-[14px] outline-none focus:border-neutral-900" />
           </label>
         )}
 
         <label className="mb-2 block">
-          <span className="mb-1 block text-[12px] text-neutral-600">الإيميل</span>
+          <span className="mb-1 block text-[12px] text-neutral-600">{t('accEmail')}</span>
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" dir="ltr" className="w-full rounded-xl border border-neutral-300 px-3 py-2 text-[14px] outline-none focus:border-neutral-900" />
         </label>
 
         <label className="mb-1 block">
-          <span className="mb-1 block text-[12px] text-neutral-600">الباسورد</span>
+          <span className="mb-1 block text-[12px] text-neutral-600">{t('accPassword')}</span>
           <input
             type="password"
             value={password}
@@ -176,10 +178,10 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
         {error && <p className="mt-2 text-[12px] text-red-600">{error}</p>}
 
         <button type="submit" disabled={busy} className="mt-2 w-full rounded-xl bg-neutral-900 py-2 text-[14px] font-medium text-white disabled:opacity-50">
-          {busy ? '…' : mode === 'login' ? 'دخول' : 'اعمل حساب'}
+          {busy ? '…' : mode === 'login' ? t('accSubmitIn') : t('accSubmitUp')}
         </button>
 
-        <p className="mt-2 text-[11px] leading-4 text-neutral-500">الحساب بيحفظ إجاباتك على كل الأجهزة وبيظهرك في لوحة المتصدرين.</p>
+        <p className="mt-2 text-[11px] leading-4 text-neutral-500">{t('accNote')}</p>
       </form>
     )
   }
@@ -198,29 +200,29 @@ export default function ProfileAccount({ onSignedIn }: { onSignedIn?: () => void
         <span className="mt-2 text-[15px] font-semibold text-neutral-800">{user.name}</span>
         <span className="text-[12px] text-neutral-500" dir="ltr">{user.email}</span>
         <span className="mt-1 flex items-center gap-1 text-[12px] text-neutral-500">
-          متزامن على حسابك <span className="inline-block h-2 w-2 rounded-full bg-emerald-500" />
+          {t('accSynced')} <span className="inline-block h-2 w-2 rounded-full bg-emerald-500" />
         </span>
       </div>
 
       <div className="mt-3 grid grid-cols-2 gap-2 text-center">
         <div className="rounded-xl bg-neutral-50 p-2">
           <p className="text-lg font-semibold tabular-nums">{board.me?.points ?? 0}</p>
-          <p className="text-[11px] text-neutral-500">نقطة</p>
+          <p className="text-[11px] text-neutral-500">{t('accPoints')}</p>
         </div>
         <div className="rounded-xl bg-neutral-50 p-2">
           <p className="text-lg font-semibold tabular-nums">{board.me ? board.me.rank : '—'}</p>
-          <p className="text-[11px] text-neutral-500">ترتيبك</p>
+          <p className="text-[11px] text-neutral-500">{t('accRank')}</p>
         </div>
       </div>
 
       <button type="button" onClick={signOut} className="mt-2 w-full rounded-xl border border-neutral-300 py-1.5 text-[13px] font-medium text-neutral-700">
-        خروج
+        {t('accSignOut')}
       </button>
 
       <div className="mt-3 border-t border-neutral-200 pt-2">
-        <div className="mb-1 text-[12px] font-semibold text-neutral-400">أول ١٠ · Top 10</div>
+        <div className="mb-1 text-[12px] font-semibold text-neutral-400">{t('accTop10')}</div>
         {board.top.length === 0 ? (
-          <p className="text-[12px] text-neutral-500">لسه محدش على اللوحة.</p>
+          <p className="text-[12px] text-neutral-500">{t('accBoardEmpty')}</p>
         ) : (
           <ol className="divide-y divide-neutral-100">
             {board.top.map((r) => (

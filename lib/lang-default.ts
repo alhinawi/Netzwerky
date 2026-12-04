@@ -1,0 +1,70 @@
+import { LANG_KEY, isLang, type Lang } from './i18n'
+
+/** Interface language of a first visit: where the visitor is, then what the device
+ *  speaks, then English. A choice the visitor made is never overridden.
+ *
+ *  "Where the visitor is" comes from the device time zone, not an IP lookup: the
+ *  site is static, so a lookup would mean a request before the first paint, and a
+ *  VPN (which this owner runs) moves an IP to the wrong country anyway while the
+ *  time zone stays right. The zones below cover the countries the owner named plus
+ *  the rest of the German- and Arabic-speaking world; everything else opens in
+ *  English, which is the most common language left over. */
+const TZ_LANG: Record<string, Lang> = {
+  // German-speaking
+  'Europe/Berlin': 'de', 'Europe/Vienna': 'de', 'Europe/Zurich': 'de', 'Europe/Luxembourg': 'de',
+  'Europe/Liechtenstein': 'de', 'Europe/Busingen': 'de', 'Europe/Vaduz': 'de',
+  // Arabic-speaking
+  'Africa/Cairo': 'ar', 'Africa/Alexandria': 'ar', 'Africa/Khartoum': 'ar', 'Africa/Tripoli': 'ar',
+  'Africa/Tunis': 'ar', 'Africa/Algiers': 'ar', 'Africa/Casablanca': 'ar', 'Africa/El_Aaiun': 'ar',
+  'Asia/Riyadh': 'ar', 'Asia/Dubai': 'ar', 'Asia/Qatar': 'ar', 'Asia/Kuwait': 'ar',
+  'Asia/Bahrain': 'ar', 'Asia/Muscat': 'ar', 'Asia/Amman': 'ar', 'Asia/Beirut': 'ar',
+  'Asia/Damascus': 'ar', 'Asia/Baghdad': 'ar', 'Asia/Aden': 'ar', 'Asia/Gaza': 'ar',
+  'Asia/Hebron': 'ar', 'Africa/Mogadishu': 'ar', 'Africa/Nouakchott': 'ar',
+  // English is the common language: United Kingdom, Ireland, United States, Canada,
+  // Australia, New Zealand, Singapore, South Africa, Nigeria, Kenya, India, the Gulf
+  // states where English is the working language, and the rest of the world by default.
+  'Europe/London': 'en', 'Europe/Dublin': 'en', 'Europe/Isle_of_Man': 'en', 'Europe/Jersey': 'en',
+  'Europe/Guernsey': 'en', 'Europe/Gibraltar': 'en', 'America/New_York': 'en', 'America/Chicago': 'en',
+  'America/Denver': 'en', 'America/Los_Angeles': 'en', 'America/Phoenix': 'en', 'America/Anchorage': 'en',
+  'Pacific/Honolulu': 'en', 'America/Toronto': 'en', 'America/Vancouver': 'en', 'America/Edmonton': 'en',
+  'America/Winnipeg': 'en', 'America/Halifax': 'en', 'Australia/Sydney': 'en', 'Australia/Melbourne': 'en',
+  'Australia/Brisbane': 'en', 'Australia/Perth': 'en', 'Australia/Adelaide': 'en', 'Pacific/Auckland': 'en',
+  'Asia/Singapore': 'en', 'Africa/Johannesburg': 'en', 'Africa/Lagos': 'en', 'Africa/Nairobi': 'en',
+  'Asia/Kolkata': 'en', 'Asia/Karachi': 'en', 'Asia/Dhaka': 'en', 'Asia/Manila': 'en',
+  'Asia/Kuala_Lumpur': 'en', 'Asia/Hong_Kong': 'en',
+}
+
+const deviceLang = (): Lang | null => {
+  try {
+    for (const tag of navigator.languages ?? [navigator.language]) {
+      const base = String(tag).toLowerCase().split('-')[0]
+      if (base === 'ar' || base === 'de' || base === 'en') return base as Lang
+    }
+  } catch {
+    /* no navigator */
+  }
+  return null
+}
+
+/** The language this visit should open in. Runs in the browser only. */
+export function detectLang(): Lang {
+  try {
+    const stored = localStorage.getItem(LANG_KEY)
+    if (isLang(stored)) return stored
+  } catch {
+    /* private mode */
+  }
+  try {
+    const m = document.cookie.match(/(?:^|;\s*)nw-lang=([a-z]{2})/)
+    if (m && isLang(m[1])) return m[1]
+  } catch {
+    /* no cookies */
+  }
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone
+    if (tz && TZ_LANG[tz]) return TZ_LANG[tz]
+  } catch {
+    /* no Intl */
+  }
+  return deviceLang() ?? 'en'
+}

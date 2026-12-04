@@ -3,13 +3,14 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { LANG_KEY, isLang, type Lang } from '@/lib/i18n'
+import { detectLang } from '@/lib/lang-default'
 import { GUIDE } from '@/lib/guide'
 
 export default function Guide() {
   const [lang, setLang] = useState<Lang>('de')
   const [book, setBook] = useState('/')
   useEffect(() => {
-    try { const v = localStorage.getItem(LANG_KEY); if (isLang(v)) setLang(v) } catch {}
+    setLang(detectLang())
     try { const v = localStorage.getItem('nw-last'); if (v && /^\/read\/[a-z0-9-]+\/\d+\/$/.test(v)) setBook(v) } catch {}
   }, [])
   const g = GUIDE[lang]
