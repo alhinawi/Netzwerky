@@ -1395,6 +1395,10 @@ export default function ScanReader({
               <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' ? 'ar' : ''}`}>
                 {meaning.pending ? <span className="opacity-60">…</span> : meaning.text || '—'}
               </div>
+              {/* the English and German glosses come from machine translation, not the book */}
+              {meaningLang !== 'ar' && (
+                <div className={`mt-0.5 text-[11px] leading-snug text-white/45 ${lc}`}>{t('machineTranslation')}</div>
+              )}
               <button
                 onClick={() => speak(speechText, speechText)}
                 aria-label={t('listen')}

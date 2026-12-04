@@ -92,6 +92,7 @@ const de = {
   accGoogle: 'Mit Google anmelden',
   accOr: 'oder',
   meaningLang: 'Übersetzung',
+  machineTranslation: 'Automatische Übersetzung',
 }
 type Dict = Record<keyof typeof de, string>
 
@@ -183,6 +184,7 @@ const en: Dict = {
   accGoogle: 'Continue with Google',
   accOr: 'or',
   meaningLang: 'Translation',
+  machineTranslation: 'Automatic translation',
 }
 
 const ar: Dict = {
@@ -273,6 +275,7 @@ const ar: Dict = {
   accGoogle: 'الدخول بحساب جوجل',
   accOr: 'أو',
   meaningLang: 'لغة الترجمة',
+  machineTranslation: 'ترجمة آلية',
 }
 
 export type Key = keyof typeof de
