@@ -1,0 +1,88 @@
+{
+  "track": "1-052",
+  "book": "a1-kb",
+  "page": 47,
+  "label": "6a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 6.7,
+      "de": "5 Ich brauche noch eine Tüte, bitte.",
+      "ar": "5 محتاج كمان كيس لو سمحت."
+    },
+    {
+      "start": 6.7,
+      "end": 8.4,
+      "de": "Hier bitte.",
+      "ar": "اتفضل."
+    },
+    {
+      "start": 8.4,
+      "end": 11.9,
+      "de": "Die kostet 35 Cent.",
+      "ar": "ده بـ 35 سنت."
+    },
+    {
+      "start": 11.9,
+      "end": 13.6,
+      "de": "Wie bitte?",
+      "ar": "نعم؟"
+    },
+    {
+      "start": 13.6,
+      "end": 15.3,
+      "de": "35 Cent?",
+      "ar": "35 سنت؟"
+    },
+    {
+      "start": 15.3,
+      "end": 18.7,
+      "de": "Das ist aber teuer.",
+      "ar": "ده غالي بقى."
+    },
+    {
+      "start": 18.7,
+      "end": 20.4,
+      "de": "Also gut.",
+      "ar": "طيب ماشي."
+    },
+    {
+      "start": 20.4,
+      "end": 24.7,
+      "de": "Das macht dann 18,65 €.",
+      "ar": "يبقى الحساب 18،65 يورو."
+    },
+    {
+      "start": 24.7,
+      "end": 28.1,
+      "de": "Brauchen Sie den Kassenzettel?",
+      "ar": "هتحتاج الإيصال؟"
+    },
+    {
+      "start": 28.1,
+      "end": 29.9,
+      "de": "Ja, bitte.",
+      "ar": "أيوه، لو سمحت."
+    },
+    {
+      "start": 29.9,
+      "end": 30.7,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 30.7,
+      "end": 32.4,
+      "de": "Auf Wiedersehen.",
+      "ar": "مع السلامة."
+    },
+    {
+      "start": 32.4,
+      "end": 33.3,
+      "de": "Wiedersehen.",
+      "ar": "مع السلامة."
+    }
+  ]
+}

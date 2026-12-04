@@ -1,0 +1,100 @@
+{
+  "track": "1-044",
+  "book": "a1-kb",
+  "page": 44,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 6.7,
+      "de": "4 Kommen Sie nur näher, bei mir gibt es die besten Sachen.",
+      "ar": "4 اتفضلوا قربوا، عندي أحسن الحاجات."
+    },
+    {
+      "start": 6.7,
+      "end": 9.7,
+      "de": "Hier, probieren Sie mal das Obst.",
+      "ar": "اتفضل، دوق الفاكهة دي."
+    },
+    {
+      "start": 9.7,
+      "end": 12.3,
+      "de": "Alles superfrisch und nicht teuer.",
+      "ar": "كله فريش جداً وغير غالي."
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "de": "Ja, bitte?",
+      "ar": "أيوه، اتفضل؟"
+    },
+    {
+      "start": 13.3,
+      "end": 16.3,
+      "de": "Was kann ich für Sie tun?",
+      "ar": "أقدر أساعدك في إيه؟"
+    },
+    {
+      "start": 16.3,
+      "end": 19.3,
+      "de": "Wir brauchen Kartoffeln, 2 kg bitte.",
+      "ar": "عايزين بطاطس، 2 كيلو لو سمحت."
+    },
+    {
+      "start": 19.3,
+      "end": 23.3,
+      "de": "Ah ja, da haben wir gerade ein Angebot.",
+      "ar": "آه، أيوه، عندنا دلوقتي عرض عليها."
+    },
+    {
+      "start": 23.3,
+      "end": 24.3,
+      "de": "Hier, bitteschön.",
+      "ar": "اتفضل."
+    },
+    {
+      "start": 24.3,
+      "end": 25.3,
+      "de": "Noch etwas?",
+      "ar": "حاجة تانية؟"
+    },
+    {
+      "start": 25.3,
+      "end": 29.4,
+      "de": "Ja, noch vier Bananen und 1 kg Äpfel.",
+      "ar": "أيوه، وكمان أربع موزات وكيلو تفاح."
+    },
+    {
+      "start": 29.4,
+      "end": 30.9,
+      "de": "Bananen und Äpfel.",
+      "ar": "موز وتفاح."
+    },
+    {
+      "start": 30.9,
+      "end": 33.4,
+      "de": "Haben Sie noch einen Wunsch?",
+      "ar": "عايز حاجة تانية؟"
+    },
+    {
+      "start": 33.4,
+      "end": 35.4,
+      "de": "Nein, das ist alles.",
+      "ar": "لا، ده كل حاجة."
+    },
+    {
+      "start": 35.4,
+      "end": 35.9,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 35.9,
+      "end": 38.9,
+      "de": "Das macht dann zusammen 7,40 €.",
+      "ar": "يبقى الحساب 7،40 يورو كله."
+    }
+  ]
+}

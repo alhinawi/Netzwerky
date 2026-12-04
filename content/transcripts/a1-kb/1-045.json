@@ -1,0 +1,142 @@
+{
+  "track": "1-045",
+  "book": "a1-kb",
+  "page": 46,
+  "label": "3b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 7.8,
+      "de": "Wir machen den Salat und kaufen die Getränke und Katrin und Lukas kaufen das Fleisch und die Würstchen.",
+      "ar": "إحنا هنعمل السلطة ونشتري المشروبات، وكاترين ولوكاس هيشتروا اللحمة والسجق."
+    },
+    {
+      "start": 8.4,
+      "end": 12.0,
+      "de": "Okay, was brauchen wir noch für den Salat?",
+      "ar": "ماشي، لسه محتاجين إيه للسلطة؟"
+    },
+    {
+      "start": 12.0,
+      "end": 13.3,
+      "de": "Haben wir alles?",
+      "ar": "معانا كل حاجة؟"
+    },
+    {
+      "start": 14.0,
+      "end": 16.7,
+      "de": "Moment, Salat haben wir.",
+      "ar": "ثانية واحدة، الخس معانا."
+    },
+    {
+      "start": 17.5,
+      "end": 20.3,
+      "de": "Wir brauchen Tomaten.",
+      "ar": "محتاجين طماطم."
+    },
+    {
+      "start": 20.8,
+      "end": 23.7,
+      "de": "Eier, Öl und eine Gurke.",
+      "ar": "وبيض وزيت وخيارة."
+    },
+    {
+      "start": 24.7,
+      "end": 26.3,
+      "de": "Ach, und Käse.",
+      "ar": "آه، وجبنة."
+    },
+    {
+      "start": 26.3,
+      "end": 28.9,
+      "de": "Wir haben keinen Käse mehr.",
+      "ar": "مفيش جبنة عندنا تاني."
+    },
+    {
+      "start": 28.9,
+      "end": 29.4,
+      "de": "Hm.",
+      "ar": "همم."
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "de": "Ah, Getränke.",
+      "ar": "آه، المشروبات."
+    },
+    {
+      "start": 30.4,
+      "end": 33.0,
+      "de": "Wir haben auch keine Getränke.",
+      "ar": "ومفيش مشروبات عندنا كمان."
+    },
+    {
+      "start": 33.0,
+      "end": 33.5,
+      "de": "Gut.",
+      "ar": "حلو."
+    },
+    {
+      "start": 33.5,
+      "end": 40.3,
+      "de": "Ich gehe zum Markt und kaufe die Eier, die Tomaten und die Gurke.",
+      "ar": "أنا هروح السوق وأشتري البيض والطماطم والخيارة."
+    },
+    {
+      "start": 40.3,
+      "end": 43.4,
+      "de": "Und ein Brot kaufe ich auch.",
+      "ar": "وهشتري عيش كمان."
+    },
+    {
+      "start": 43.4,
+      "end": 46.5,
+      "de": "Der Käse ist da so teuer.",
+      "ar": "الجبنة هناك غالية."
+    },
+    {
+      "start": 46.5,
+      "end": 49.6,
+      "de": "Kaufst du den Käse im Supermarkt?",
+      "ar": "هتشتري الجبنة من السوبر ماركت؟"
+    },
+    {
+      "start": 49.6,
+      "end": 50.6,
+      "de": "Ja, stimmt.",
+      "ar": "أيوه، صح."
+    },
+    {
+      "start": 50.6,
+      "end": 56.3,
+      "de": "Ich gehe zum Supermarkt und kaufe Käse, Öl und die Getränke.",
+      "ar": "أنا هروح السوبر ماركت وأشتري جبنة وزيت والمشروبات."
+    },
+    {
+      "start": 56.9,
+      "end": 62.0,
+      "de": "Und dann gehen wir ins Café Amadeus und trinken einen Kaffee, okay?",
+      "ar": "وبعدين نروح كافيه أماديوس ونشرب قهوة، ماشي؟"
+    },
+    {
+      "start": 62.0,
+      "end": 62.4,
+      "de": "Ja.",
+      "ar": "أيوه."
+    },
+    {
+      "start": 63.1,
+      "end": 65.0,
+      "de": "Das ist eine gute Idee.",
+      "ar": "فكرة حلوة."
+    },
+    {
+      "start": 65.0,
+      "end": 66.5,
+      "de": "Also dann, bis gleich.",
+      "ar": "يلا يبقى، نتقابل بعد شوية."
+    }
+  ]
+}

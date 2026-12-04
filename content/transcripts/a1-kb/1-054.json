@@ -1,0 +1,46 @@
+{
+  "track": "1-054",
+  "book": "a1-kb",
+  "page": 48,
+  "label": "7a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.2,
+      "de": "Möchtet ihr noch ein Würstchen?",
+      "ar": "عايزين سجق كمان؟"
+    },
+    {
+      "start": 4.2,
+      "end": 5.6,
+      "de": "Ja, gerne.",
+      "ar": "أيوه، بكل سرور."
+    },
+    {
+      "start": 5.6,
+      "end": 9.0,
+      "de": "Die Würstchen sind wirklich lecker.",
+      "ar": "السجق لذيذ فعلاً."
+    },
+    {
+      "start": 9.0,
+      "end": 11.1,
+      "de": "Und du, Lukas?",
+      "ar": "وإنت يا لوكاس؟"
+    },
+    {
+      "start": 11.1,
+      "end": 12.5,
+      "de": "Nein, danke.",
+      "ar": "لا، شكراً."
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "de": "Ich bin satt.",
+      "ar": "أنا شبعان."
+    }
+  ]
+}

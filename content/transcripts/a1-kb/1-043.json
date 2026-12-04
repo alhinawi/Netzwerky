@@ -1,0 +1,52 @@
+{
+  "track": "1-043",
+  "book": "a1-kb",
+  "page": 44,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.5,
+      "de": "3 Guten Morgen.",
+      "ar": "3 صباح الخير."
+    },
+    {
+      "start": 2.5,
+      "end": 4.9,
+      "de": "Guten Morgen, Herr Förster.",
+      "ar": "صباح الخير يا سيد فورستر."
+    },
+    {
+      "start": 4.9,
+      "end": 7.9,
+      "de": "Was darf's denn sein?",
+      "ar": "تحب تاخد إيه؟"
+    },
+    {
+      "start": 7.9,
+      "end": 13.3,
+      "de": "Geben Sie mir doch bitte das Brot da, links.",
+      "ar": "ممكن تديني الخبز ده اللي على الشمال لو سمحت."
+    },
+    {
+      "start": 13.3,
+      "end": 13.9,
+      "de": "Gerne.",
+      "ar": "بكل سرور."
+    },
+    {
+      "start": 13.9,
+      "end": 16.3,
+      "de": "Und sonst noch was?",
+      "ar": "وحاجة تانية؟"
+    },
+    {
+      "start": 16.3,
+      "end": 19.3,
+      "de": "Ja, noch drei Brötchen bitte.",
+      "ar": "أيوه، وكمان تلات عيش صغير لو سمحت."
+    }
+  ]
+}

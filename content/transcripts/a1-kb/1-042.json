@@ -1,0 +1,34 @@
+{
+  "track": "1-042",
+  "book": "a1-kb",
+  "page": 44,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 7.7,
+      "de": "Heute besonders billig: Erdbeermarmelade, 450 g für nur 1,49 €.",
+      "ar": "النهارده رخيص بشكل خاص: مربى الفراولة، 450 جرام بس بـ 1،49 يورو."
+    },
+    {
+      "start": 7.7,
+      "end": 13.3,
+      "de": "Essen Sie auch so gerne Käse zum Abendbrot?",
+      "ar": "هل بتحبوا تاكلوا الجبنة مع العشا كمان؟"
+    },
+    {
+      "start": 13.3,
+      "end": 27.3,
+      "de": "Wir haben für Sie 100 g Emmentaler für nur 1,19 € oder 100 g französischer Camembert für nur 99 Cent.",
+      "ar": "عندنا ليكم 100 جرام إيمنتال بـ 1،19 يورو بس، أو 100 جرام كممبير فرنسي بـ 99 سنت بس."
+    },
+    {
+      "start": 27.3,
+      "end": 36.4,
+      "de": "Probieren Sie dazu auch unser Öko-Bauernbrot, 500 g für nur 2,15 €.",
+      "ar": "وجربوا معاهم كمان خبز الفلاحين العضوي بتاعنا، 500 جرام بـ 2،15 يورو بس."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "track": "1-057",
+  "book": "a1-kb",
+  "page": 48,
+  "label": "8a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.4,
+      "de": "Guten Tag, was darf ich Ihnen bringen?",
+      "ar": "مساء الخير، أجيب لحضرتك إيه؟"
+    },
+    {
+      "start": 4.4,
+      "end": 7.1,
+      "de": "Tja, ich weiß auch nicht.",
+      "ar": "والله مش عارف."
+    },
+    {
+      "start": 7.1,
+      "end": 10.3,
+      "de": "Wir haben heute ganz frischen Fisch.",
+      "ar": "النهارده عندنا سمك فريش جداً."
+    },
+    {
+      "start": 10.3,
+      "end": 14.0,
+      "de": "Ach nein, ich esse nicht gerne Fisch.",
+      "ar": "لا، أنا مش بحب أكل السمك."
+    },
+    {
+      "start": 14.0,
+      "end": 16.6,
+      "de": "Ich nehme lieber das Steak.",
+      "ar": "أفضل آخد الستيك."
+    },
+    {
+      "start": 17.1,
+      "end": 17.6,
+      "de": "Gerne.",
+      "ar": "بكل سرور."
+    },
+    {
+      "start": 17.6,
+      "end": 19.3,
+      "de": "Und zu trinken?",
+      "ar": "وللشرب؟"
+    },
+    {
+      "start": 19.3,
+      "end": 20.9,
+      "de": "Eine Cola, bitte.",
+      "ar": "كولا لو سمحت."
+    }
+  ]
+}
