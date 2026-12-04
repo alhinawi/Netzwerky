@@ -99,6 +99,12 @@ async function viaMyMemory(part: string, from: string, to: string): Promise<stri
 
 const inFlight = new Map<string, Promise<string>>()
 
+/** A translation already on this device, for a render that must not wait. */
+export function cachedTranslation(text: string, from: 'de' | 'ar', to: 'en' | 'de'): string | null {
+  if (!text.trim()) return null
+  return readCache()[key(from, to, text)] ?? null
+}
+
 /** Translate one short text. Cached on the device; concurrent asks share one request. */
 export function machineTranslate(text: string, from: 'de' | 'ar', to: 'en' | 'de'): Promise<string> {
   const k = key(from, to, text)
