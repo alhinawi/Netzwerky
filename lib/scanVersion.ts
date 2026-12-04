@@ -12,13 +12,6 @@ type Replaced = { book: string; from: number; to: number; ver: number; full?: nu
 
 const REPLACED: Replaced[] = [
   { book: 'b1-kb', from: 127, to: 134, ver: 3 }, // de-rotated scans
-  // First match wins, so 44..52 keep their sharp 2481 scan (and a -1400 step) ahead of the range below.
-  // ver 5 because v=4 of these nine URLs was briefly served as the 1400 file.
-  { book: 'a1-kb', from: 44, to: 52, ver: 5, full: 2481, hi: true },
-  // a1-kb 14..175 re-rendered from the 300 dpi PDF: full webp 1400 (a 3x phone needs
-  // about 1236), a 900 step and a tiny stand-in. The .jpg stays at 1241, since it is only
-  // the flip's under-image. Pages 1..13 come from a different source and are not in here.
-  { book: 'a1-kb', from: 14, to: 175, ver: 4, full: 1400 },
   // b1-ab pages 1..40 re-rendered from the 300 dpi Uebungsbuch PDF (Netzwerk_B1_UB_S1-40).
   // Same shape as the a1-kb roll: 1400 full, 900 step, .jpg kept.
   { book: 'b1-ab', from: 1, to: 40, ver: 3, full: 1400 },
