@@ -1,0 +1,46 @@
+{
+  "track": "1-035",
+  "book": "a1-kb",
+  "page": 35,
+  "label": "Aufgabe 10c (1.34–37)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.6,
+      "de": "2 Und Sie, Frau Wagner?",
+      "ar": "2 وحضرتك يا مدام فاجنر؟"
+    },
+    {
+      "start": 4.1,
+      "end": 7.0,
+      "de": "Was machen Sie wann?",
+      "ar": "بتعملي إيه وإمتى؟"
+    },
+    {
+      "start": 7.7,
+      "end": 12.1,
+      "de": "Ja, also im April oder Mai fahre ich gern mit dem Fahrrad.",
+      "ar": "أيوه، في إبريل أو مايو بحب أركب العجلة."
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "de": "Da ist es warm und schön.",
+      "ar": "الجو بيبقى دافي وحلو."
+    },
+    {
+      "start": 14.7,
+      "end": 19.0,
+      "de": "Da machen meine Freundin und ich eine Woche Urlaub und fahren jeden Tag.",
+      "ar": "أنا وصاحبتي بناخد أسبوع إجازة وبنركب كل يوم."
+    },
+    {
+      "start": 19.0,
+      "end": 20.7,
+      "de": "Sport ist einfach mein Hobby.",
+      "ar": "الرياضة هوايتي ببساطة."
+    }
+  ]
+}

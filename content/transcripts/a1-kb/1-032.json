@@ -1,0 +1,52 @@
+{
+  "track": "1-032",
+  "book": "a1-kb",
+  "page": 33,
+  "label": "Aufgabe 7a (1.30–32)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.9,
+      "de": "3 Entschuldigung, wo ist das Hotel Linde?",
+      "ar": "3 لو سمحت، فين فندق ليندة؟"
+    },
+    {
+      "start": 5.9,
+      "end": 11.8,
+      "de": "Gehen Sie immer geradeaus, da ist die Marktstraße.",
+      "ar": "امشي على طول دوغري، هتلاقي شارع ماركت."
+    },
+    {
+      "start": 11.8,
+      "end": 17.7,
+      "de": "Gehen Sie rechts, da ist das Hotel Linde.",
+      "ar": "امشي يمين، هناك فندق ليندة."
+    },
+    {
+      "start": 17.7,
+      "end": 19.9,
+      "de": "Ist das weit?",
+      "ar": "هو بعيد؟"
+    },
+    {
+      "start": 19.9,
+      "end": 22.1,
+      "de": "Nein, fünf Minuten.",
+      "ar": "لا، خمس دقايق."
+    },
+    {
+      "start": 22.1,
+      "end": 23.6,
+      "de": "Vielen Dank.",
+      "ar": "شكراً جزيلاً."
+    },
+    {
+      "start": 23.6,
+      "end": 25.1,
+      "de": "Bitte gern.",
+      "ar": "العفو، بكل سرور."
+    }
+  ]
+}

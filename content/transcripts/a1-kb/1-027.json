@@ -1,0 +1,226 @@
+{
+  "track": "1-027",
+  "book": "a1-kb",
+  "page": 30,
+  "label": "Gut gesagt: grüßen (1.27)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.9,
+      "de": "Hey, guten Morgen.",
+      "ar": "أهلاً، صباح الخير."
+    },
+    {
+      "start": 1.9,
+      "end": 3.0,
+      "de": "Guten Morgen, Tom.",
+      "ar": "صباح الخير يا توم."
+    },
+    {
+      "start": 3.0,
+      "end": 5.4,
+      "de": "Fährst du immer mit diesem Bus?",
+      "ar": "إنت دايماً بتركب الأتوبيس ده؟"
+    },
+    {
+      "start": 5.4,
+      "end": 10.1,
+      "de": "Ja, aber du fährst doch eigentlich mit dem Fahrrad ins Büro, oder?",
+      "ar": "أيوه، بس إنت أصلاً بتروح المكتب بالعجلة، مش كده؟"
+    },
+    {
+      "start": 10.1,
+      "end": 14.4,
+      "de": "Ja, das stimmt, aber heute ist das Wetter nicht so gut.",
+      "ar": "أيوه، صح، بس النهارده الجو مش حلو أوي."
+    },
+    {
+      "start": 14.4,
+      "end": 14.8,
+      "de": "Schön.",
+      "ar": "حلو."
+    },
+    {
+      "start": 14.8,
+      "end": 19.8,
+      "de": "Dann können wir ja ein bisschen reden auf dem Weg in die Firma.",
+      "ar": "يبقى نقدر نتكلم شوية في الطريق للشركة."
+    },
+    {
+      "start": 19.8,
+      "end": 22.6,
+      "de": "Wo ist jetzt eigentlich dein neues Büro?",
+      "ar": "المكتب الجديد بتاعك فين دلوقتي؟"
+    },
+    {
+      "start": 22.6,
+      "end": 26.1,
+      "de": "Ich bin jetzt im dritten Stock im Raum 318.",
+      "ar": "أنا دلوقتي في الدور التالت في الأوضة 318."
+    },
+    {
+      "start": 26.1,
+      "end": 28.0,
+      "de": "Ah ja, zusammen mit Marie?",
+      "ar": "آه، مع ماري؟"
+    },
+    {
+      "start": 28.0,
+      "end": 28.8,
+      "de": "Ja, genau.",
+      "ar": "أيوه، بالظبط."
+    },
+    {
+      "start": 28.8,
+      "end": 31.1,
+      "de": "Und wie läuft es bei dir?",
+      "ar": "وإنت عامل إيه؟"
+    },
+    {
+      "start": 31.1,
+      "end": 31.9,
+      "de": "Ganz gut.",
+      "ar": "كويس خالص."
+    },
+    {
+      "start": 31.9,
+      "end": 38.9,
+      "de": "Ich hatte viel Stress in den letzten Tagen, aber heute ist ein ruhiger Tag ohne Stress, glaube ich.",
+      "ar": "كان عندي ضغط كتير في الأيام اللي فاتت، بس النهارده يوم هادي من غير ضغط، أعتقد."
+    },
+    {
+      "start": 38.9,
+      "end": 39.3,
+      "de": "Echt?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 39.3,
+      "end": 41.3,
+      "de": "Da hast du ja Glück.",
+      "ar": "حظك حلو."
+    },
+    {
+      "start": 41.3,
+      "end": 45.6,
+      "de": "Ja, ich habe heute Vormittag nur einen Termin bei der Bank.",
+      "ar": "أيوه، النهارده الصبح معايا ميعاد واحد بس في البنك."
+    },
+    {
+      "start": 45.6,
+      "end": 53.4,
+      "de": "Wir müssen über neue Projekte sprechen und dann kann ich in Ruhe am Computer arbeiten, Mails schreiben und so weiter.",
+      "ar": "لازم نتكلم عن مشاريع جديدة، وبعدين أقدر أشتغل براحتي على الكمبيوتر وأكتب إيميلات وكده."
+    },
+    {
+      "start": 53.4,
+      "end": 55.3,
+      "de": "Na, das klingt ja gut.",
+      "ar": "ده يبان حلو."
+    },
+    {
+      "start": 55.3,
+      "end": 58.8,
+      "de": "Ja, der Termin dauert auch nur ungefähr eine Stunde.",
+      "ar": "أيوه، والميعاد هيخلص في حوالي ساعة بس."
+    },
+    {
+      "start": 58.8,
+      "end": 60.4,
+      "de": "Das ist echt gut.",
+      "ar": "ده حلو فعلاً."
+    },
+    {
+      "start": 60.4,
+      "end": 61.2,
+      "de": "Und du?",
+      "ar": "وإنت؟"
+    },
+    {
+      "start": 61.2,
+      "end": 64.3,
+      "de": "Ach, heute ist auch ein ganz normaler Arbeitstag.",
+      "ar": "النهارده برضه يوم شغل عادي خالص."
+    },
+    {
+      "start": 64.3,
+      "end": 72.5,
+      "de": "Zuerst muss ich zur Post gehen, dann habe ich einen Kundentermin und dann muss ich zusammen mit Kollegen eine Präsentation planen.",
+      "ar": "الأول لازم أروح البوستة، وبعدين معايا ميعاد مع عميل، وبعدين لازم أخطط مع زمايلي لعرض تقديمي."
+    },
+    {
+      "start": 72.5,
+      "end": 75.2,
+      "de": "Ah, für das große Meeting nächste Woche?",
+      "ar": "آه، للاجتماع الكبير الأسبوع الجاي؟"
+    },
+    {
+      "start": 75.2,
+      "end": 75.6,
+      "de": "Genau.",
+      "ar": "بالظبط."
+    },
+    {
+      "start": 75.6,
+      "end": 80.3,
+      "de": "Um 15 Uhr habe ich einen sehr wichtigen Termin mit dem Chef.",
+      "ar": "الساعة 3 معايا ميعاد مهم جداً مع المدير."
+    },
+    {
+      "start": 80.3,
+      "end": 81.5,
+      "de": "Mit Herrn Schmidt?",
+      "ar": "مع السيد شميدت؟"
+    },
+    {
+      "start": 81.5,
+      "end": 83.8,
+      "de": "Ja, und du kennst ihn ja.",
+      "ar": "أيوه، وإنت عارفه."
+    },
+    {
+      "start": 83.8,
+      "end": 86.9,
+      "de": "Und dann muss ich noch einen Bericht schreiben.",
+      "ar": "وبعدين لسه لازم أكتب تقرير."
+    },
+    {
+      "start": 86.9,
+      "end": 88.9,
+      "de": "Das klingt aber nach Stress.",
+      "ar": "ده شكله ضغط."
+    },
+    {
+      "start": 88.9,
+      "end": 93.6,
+      "de": "Da kannst du heute wahrscheinlich nicht um 17 Uhr nach Hause gehen.",
+      "ar": "يعني غالباً النهارده مش هتروح البيت الساعة 5."
+    },
+    {
+      "start": 93.6,
+      "end": 95.5,
+      "de": "Ja, es wird wohl spät.",
+      "ar": "أيوه، هيتأخر على ما يبدو."
+    },
+    {
+      "start": 95.5,
+      "end": 97.9,
+      "de": "Ah, wir sind ja schon da.",
+      "ar": "آه، إحنا وصلنا خلاص."
+    },
+    {
+      "start": 97.9,
+      "end": 100.6,
+      "de": "Gehen wir noch zusammen bis zur Firma?",
+      "ar": "نمشي سوا لحد الشركة؟"
+    },
+    {
+      "start": 100.6,
+      "end": 101.4,
+      "de": "Ja, klar.",
+      "ar": "أيوه، طبعاً."
+    }
+  ]
+}

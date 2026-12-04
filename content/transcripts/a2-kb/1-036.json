@@ -9,26 +9,26 @@
     {
       "start": 0.3,
       "end": 3.7,
-      "de": "1 Heute ist Tims Party. (fröhlich)",
-      "ar": "١ النهارده حفلة تيم. (فرحان)"
+      "de": "1 Heute ist Tims Party.",
+      "ar": "١ النهارده حفلة تيم."
     },
     {
       "start": 3.7,
       "end": 9.0,
-      "de": "2 Heute ist Tims Party. (ärgerlich)",
-      "ar": "٢ النهارده حفلة تيم. (غاضب)"
+      "de": "2 Heute ist Tims Party.",
+      "ar": "٢ النهارده حفلة تيم."
     },
     {
       "start": 9.2,
       "end": 14.8,
-      "de": "3 Heute ist Tims Party. (traurig)",
-      "ar": "٣ النهارده حفلة تيم. (حزين)"
+      "de": "3 Heute ist Tims Party.",
+      "ar": "٣ النهارده حفلة تيم."
     },
     {
       "start": 15.2,
       "end": 21.2,
-      "de": "4 Heute ist Tims Party. (gestresst)",
-      "ar": "٤ النهارده حفلة تيم. (متوتر)"
+      "de": "4 Heute ist Tims Party.",
+      "ar": "٤ النهارده حفلة تيم."
     }
   ]
 }

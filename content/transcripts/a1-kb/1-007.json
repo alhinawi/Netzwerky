@@ -1,0 +1,46 @@
+{
+  "track": "1-007",
+  "book": "a1-kb",
+  "page": 12,
+  "label": "Aufgabe 4a hören",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.2,
+      "de": "Woher kommen Sie, Frau Lang?",
+      "ar": "حضرتك منين يا مدام لانج؟"
+    },
+    {
+      "start": 3.2,
+      "end": 5.0,
+      "de": "Ich komme aus Deutschland.",
+      "ar": "أنا من ألمانيا."
+    },
+    {
+      "start": 5.0,
+      "end": 6.7,
+      "de": "Welche Sprachen sprechen Sie?",
+      "ar": "بتتكلمي لغات إيه؟"
+    },
+    {
+      "start": 6.7,
+      "end": 9.3,
+      "de": "Ich spreche Spanisch, Englisch und Deutsch.",
+      "ar": "بتكلم إسباني وإنجليزي وألماني."
+    },
+    {
+      "start": 9.9,
+      "end": 10.8,
+      "de": "Wo wohnen Sie?",
+      "ar": "ساكنة فين؟"
+    },
+    {
+      "start": 10.8,
+      "end": 12.1,
+      "de": "Ich wohne in Frankfurt.",
+      "ar": "أنا ساكنة في فرانكفورت."
+    }
+  ]
+}

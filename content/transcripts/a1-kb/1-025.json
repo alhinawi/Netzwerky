@@ -1,0 +1,40 @@
+{
+  "track": "1-025",
+  "book": "a1-kb",
+  "page": 28,
+  "label": "Aufgabe 1a (1.21–25)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 5.4,
+      "de": "5 Das Konzert beginnt in fünf Minuten.",
+      "ar": "5 الحفلة هتبدأ بعد خمس دقايق."
+    },
+    {
+      "start": 5.4,
+      "end": 11.4,
+      "de": "Das ist der neueste Star von Hamburg, die Elbphilharmonie.",
+      "ar": "ده أحدث نجم في هامبورج، إلبفيلهارمونى."
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "de": "Ein paar Zahlen.",
+      "ar": "شوية أرقام."
+    },
+    {
+      "start": 13.4,
+      "end": 20.0,
+      "de": "4,5 Millionen Besucher und 600 Konzerte im Jahr 2017.",
+      "ar": "4،5 مليون زائر و600 حفلة في سنة 2017."
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "de": "Wir fahren jetzt hinauf zur Plaza.",
+      "ar": "إحنا دلوقتي طالعين فوق على البلازا."
+    }
+  ]
+}
