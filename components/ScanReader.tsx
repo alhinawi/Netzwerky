@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
+import { detectLang } from '@/lib/lang-default'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ } from '@/lib/scanVersion'
 import { playCorrect, playWrong, playTap, soundState, setSound, setFeedback, setAutoplay } from '@/lib/sound'
@@ -95,13 +96,20 @@ export default function ScanReader({
   const [showWords, setShowWords] = useState(true)
   const [paused, setPaused] = useState(false)
   const [audioLabel, setAudioLabel] = useState<string | null>(null)
-  // interface language of the chrome: default German, remembered per device, applied to every label and aria-label without a reload
+  // interface language of the chrome: the visitor's own choice, else the country the
+  // time zone points at, else the device language, else English. Applied to every
+  // label and aria-label without a reload.
   const [lang, setLangState] = useState<Lang>('de')
   useEffect(() => {
-    try { const v = localStorage.getItem(LANG_KEY); if (isLang(v)) setLangState(v) } catch {}
+    setLangState(detectLang())
   }, [])
   useEffect(() => { document.documentElement.lang = lang }, [lang])
-  const setLang = (l: Lang) => { setLangState(l); try { localStorage.setItem(LANG_KEY, l) } catch {} }
+  const setLang = (l: Lang) => {
+    setLangState(l)
+    try { localStorage.setItem(LANG_KEY, l) } catch {}
+    // the cookie is what a first paint without JavaScript can read
+    try { document.cookie = `${LANG_KEY}=${l}; path=/; max-age=31536000; samesite=lax` } catch {}
+  }
   const t = (k: Key, params?: Record<string, string | number>) => tr(lang, k, params)
   useEffect(() => { try { localStorage.setItem('nw-last', `/read/${page.book}/${page.printed}/`) } catch {} }, [page.book, page.printed])
   const lc = lang === 'ar' ? 'ar' : '' // Arabic text gets the Arabic font; the layout stays left-to-right
@@ -1059,13 +1067,11 @@ export default function ScanReader({
             <img src={`${under.image}${scanQ(page.book, under.printed)}`} alt="" aria-hidden className="turn-under pointer-events-none absolute inset-0 h-full w-full" draggable={false} />
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={backdrop ?? `${webBase}-tiny.webp${ver}`} alt="" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] opacity-90" draggable={false} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
               ref={pageImg}
               src={zoom > 1 ? `${webBase}.webp${ver}` : `${webBase}-900.webp${ver}`}
               alt={t('pageAlt', { lvl: page.book.split('-')[0].toUpperCase(), p: page.printed })}
-              className={`pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-200 ${imgReady ? 'opacity-100' : 'opacity-0'}`}
+              className="pointer-events-none absolute inset-0 h-full w-full"
               onLoad={() => setImgReady(true)}
               width={page.width}
               height={page.height}
@@ -1073,6 +1079,17 @@ export default function ScanReader({
               fetchPriority="high"
               draggable={false}
             />
+          {/* The stand-in sits on top of the scan and fades away when the scan has
+              decoded: the scan paints underneath from its first row, so nothing
+              pops in, and the blurred frame covers the row-by-row decode. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={backdrop ?? `${webBase}-tiny.webp${ver}`}
+            alt=""
+            aria-hidden
+            className={`pointer-events-none absolute inset-0 h-full w-full object-cover blur-[12px] scale-[1.04] transition-opacity duration-200 ${imgReady ? 'opacity-0' : 'opacity-100'}`}
+            draggable={false}
+          />
 
           {/* one check per exercise, in the right margin beside its first field */}
           {exerciseGroups.map((g) => {
@@ -1690,7 +1707,7 @@ export default function ScanReader({
               <span className={`text-[15px] font-semibold text-neutral-800 ${lc}`}>{t('profile')}</span>
               <button onClick={() => setProfileOpen(false)} aria-label={t('close')} className="text-lg text-neutral-500">×</button>
             </div>
-            <ProfileAccount />
+            <ProfileAccount lang={lang} />
             <div className="mb-3 border-t border-neutral-200 pt-2">
               <div className={`mb-1 text-[12px] font-semibold text-neutral-400 ${lc}`}>{t('settings')}</div>
               <div className="flex items-center justify-between py-2">
