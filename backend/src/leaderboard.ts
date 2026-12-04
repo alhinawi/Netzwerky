@@ -86,6 +86,7 @@ export function pickOwner(rows: LeaderboardAccount[], viewerId: number | null): 
 
 // Assemble the public top slice from a bounded row set: the verified owner
 // accounts (2 by construction) plus the indexed top-N-by-score query result.
+// Only learners with points are ranked; zero-point rows are dropped.
 // The sort mirrors the SQL ORDER BY (score DESC, id ASC) exactly so a
 // viewer's displayed rank matches the rank the count query computes. Tie
 // order for equal scores is now id ASC for everyone (previously name order
@@ -95,7 +96,11 @@ export function buildTop(rows: LeaderboardAccount[], viewerId: number | null, li
   const owner = pickOwner(rows, viewerId)
   // Only the pinned owner row shows: a second verified owner account (the
   // owner's other login) must not appear again at its real score.
-  const rest = rows.filter((r) => r !== owner && !isVerifiedOwner(r)).sort((a, b) => b.score - a.score || a.id - b.id)
+  // A learner with no points is not ranked. A fresh sign-up, and equally a
+  // test account someone registered, must never show on the public board at
+  // 0 points: an empty board stays empty. The pinned owner row is unaffected
+  // (it is lifted out above and displays the presentation floor).
+  const rest = rows.filter((r) => r !== owner && !isVerifiedOwner(r) && r.score > 0).sort((a, b) => b.score - a.score || a.id - b.id)
   const board = [...(owner ? [owner] : []), ...rest].slice(0, limit)
   return board.map((r, i) => ({
     id: r.id,

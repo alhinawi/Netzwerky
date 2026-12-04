@@ -415,6 +415,10 @@ app.get('/api/leaderboard', async (c) => {
       const onBoard = payload.top.find((r) => r.id === viewer.id)
       if (onBoard) {
         me = { rank: onBoard.rank, points: onBoard.points }
+      } else if (viewer.score <= 0) {
+        // Not ranked yet: the board only ranks learners with points, so a
+        // signed-in account with nothing done has no rank to show.
+        me = null
       } else {
         // Exact rank from the score index: count learners ahead in the same
         // (score DESC, id ASC) order, excluding owner accounts (the pinned
