@@ -19,6 +19,9 @@ const REPLACED: Replaced[] = [
   // about 1236), a 900 step and a tiny stand-in. The .jpg stays at 1241, since it is only
   // the flip's under-image. Pages 1..13 come from a different source and are not in here.
   { book: 'a1-kb', from: 14, to: 175, ver: 4, full: 1400 },
+  // b1-ab pages 1..40 re-rendered from the 300 dpi Uebungsbuch PDF (Netzwerk_B1_UB_S1-40).
+  // Same shape as the a1-kb roll: 1400 full, 900 step, .jpg kept.
+  { book: 'b1-ab', from: 1, to: 40, ver: 3, full: 1400 },
 ]
 
 function replaced(book: string, printed: number | null | undefined) {
