@@ -1055,7 +1055,7 @@ export default function ScanReader({
                 className={`absolute z-20 grid place-items-center rounded-full border-2 ${done ? (good ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-nw bg-nw text-white') : 'border-nw bg-white/95 text-nw'}`}
                 style={{ left: pct(bx, W), top: pct(by, H), width: pct(D, W), aspectRatio: '1 / 1' }}
               >
-                <span aria-hidden className="absolute" style={{ inset: `-${Math.max(0, reach * 125 - 12.5)}%` }} />
+                <span aria-hidden className="absolute" style={{ inset: `-${reach ? reach * 125 + 12.5 : 0}%` }} />
                 <svg viewBox="0 0 24 24" className="h-[64%] w-[64%]" fill="none" stroke="currentColor" strokeWidth="3.4"><path d="M4.5 12.5l5 5 10-11" strokeLinecap="round" strokeLinejoin="round" /></svg>
               </button>
             )
