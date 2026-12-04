@@ -231,6 +231,8 @@ export default function ScanReader({
   }, [zoom])
 
   const audio = useRef<HTMLAudioElement | null>(null)
+  /** the track path last handed to the player, for the plain-URL retry on error */
+  const lastTrack = useRef<string | null>(null)
   const pron = useRef<HTMLAudioElement | null>(null)
   const pendingText = useRef('')
   const fellBack = useRef(false)
@@ -295,6 +297,7 @@ export default function ScanReader({
     queue.current = [...src]
     const first = queue.current.shift()
     if (!first) return
+    lastTrack.current = first
     if (loopRef.current && trackIdOf(first) !== loopRef.current.track) clearLoop() // another track ends the loop
     setAudioLabel(label ?? null)
     setPaused(false)
@@ -1349,7 +1352,20 @@ export default function ScanReader({
         ref={audio}
         preload="none"
         onEnded={onEnded}
-        onError={() => { trSeek.current = null; clearLoop(); setLoading(null) }}
+        onError={(e) => {
+          // A blob made from a fetched track can still be refused by some phone
+          // browsers (iOS Safari reports MEDIA_ERR_SRC_NOT_SUPPORTED and the player
+          // sits at 0:00). Fall back once to the plain URL before giving up.
+          const el = e.currentTarget
+          const path = lastTrack.current
+          if (path && /^blob:/.test(el.currentSrc || el.src)) {
+            lastTrack.current = null
+            el.src = audioUrl(path, audioBase)
+            void el.play().catch(() => {})
+            return
+          }
+          trSeek.current = null; clearLoop(); setLoading(null)
+        }}
         onLoadedMetadata={(e) => {
           const el = e.currentTarget
           setDuration(Number.isFinite(el.duration) ? el.duration : 0) // the length shows the moment it is known, not at the first tick
