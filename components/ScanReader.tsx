@@ -1107,6 +1107,8 @@ export default function ScanReader({
           <img
               ref={pageImg}
               src={zoom > 1 ? `${webBase}.webp${ver}` : `${webBase}-900.webp${ver}`}
+              srcSet={zoom > 1 ? undefined : `${webBase}-900.webp${ver} 900w, ${webBase}.webp${ver} ${W}w`}
+              sizes={zoom > 1 ? undefined : '(max-width: 760px) 100vw, 760px'}
               alt={t('pageAlt', { lvl: page.book.split('-')[0].toUpperCase(), p: page.printed })}
               className="pointer-events-none absolute inset-0 h-full w-full"
               onLoad={() => setImgReady(true)}
