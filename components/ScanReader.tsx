@@ -495,13 +495,13 @@ export default function ScanReader({
     }
   }
 
+  /** clips that answered 404: a sentence with a gap has no clip of its own, and asking
+   *  for it again on every tap only repeats the failed request */
+  const deadClips = useRef<Set<string>>(new Set())
   /** German pronunciation for a word or a whole sentence: the pre-generated mp3, else the device voice.
    *  `clipKey` is the text the clip is filed under. A sentence popup speaks the stripped text and
    *  looks the clip up under that same text: the clip filed under the printed text reads the label
    *  aloud ("A Meine Hochzeit ..."), so it is never used. */
-  /** clips that answered 404: a sentence with a gap has no clip of its own, and asking
-   *  for it again on every tap only repeats the failed request */
-  const deadClips = useRef<Set<string>>(new Set())
   const speak = (text: string, clipKey: string = text) => {
     if (!text) return
     const el = pron.current
@@ -1501,7 +1501,11 @@ export default function ScanReader({
         onEnded={() => setSpoken(null)}
         onError={(e) => {
           const el = e.currentTarget
-          if (el.src) deadClips.current.add(el.src)
+          // only a real not-found marks a clip dead: a dropped connection must retry next time
+          const url = el.src
+          if (url && el.error?.code === MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED) {
+            fetch(url, { method: 'HEAD' }).then((r) => { if (r.status === 404) deadClips.current.add(url) }).catch(() => {})
+          }
           if (pendingText.current) speakFallback(pendingText.current)
         }}
         className="hidden"
