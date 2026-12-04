@@ -21,6 +21,8 @@ const STATE_TTL_MS = 10 * 60 * 1000
 interface GoogleEnv {
   GOOGLE_CLIENT_ID?: string
   GOOGLE_CLIENT_SECRET?: string
+  GOOGLE_REDIRECT_URI?: string
+  NW_RELAY_SECRET?: string
   ALLOWED_ORIGINS: string
   DB: D1Database
 }
@@ -35,7 +37,8 @@ const jsonError = (error: string, status: number) =>
     headers: { 'Content-Type': 'application/json' },
   })
 
-function callbackUrl(requestUrl: string): string {
+function callbackUrl(requestUrl: string, env?: GoogleEnv): string {
+  if (env?.GOOGLE_REDIRECT_URI) return env.GOOGLE_REDIRECT_URI
   return `${new URL(requestUrl).origin}/api/auth/google/callback`
 }
 
@@ -58,7 +61,7 @@ export async function startGoogleLogin(request: Request, env: GoogleEnv): Promis
 
   const params = new URLSearchParams({
     client_id: env.GOOGLE_CLIENT_ID!,
-    redirect_uri: callbackUrl(request.url),
+    redirect_uri: callbackUrl(request.url, env),
     response_type: 'code',
     scope: 'openid email profile',
     state,
@@ -87,6 +90,50 @@ interface UserRow {
 
 const redirectBack = (origin: string, params: Record<string, string>) =>
   Response.redirect(`${origin}/#auth-callback?${new URLSearchParams(params).toString()}`, 302)
+
+async function upsertGoogleUser(db: D1Database, info: GoogleUserInfo): Promise<number> {
+  const mail = info.email!.trim().toLowerCase()
+  const displayName = (info.name || mail.split('@')[0]).trim().slice(0, 60) || 'Learner'
+
+  // 1) Known Google identity -> its account.
+  let user = await db.prepare('SELECT id, name, email, created_at, avatar FROM nw_users WHERE google_sub = ?')
+    .bind(info.sub)
+    .first<UserRow>()
+  if (user && info.picture) {
+    await db.prepare('UPDATE nw_users SET google_avatar = ? WHERE id = ?').bind(info.picture, user.id).run()
+  }
+
+  // 2) Same email already registered with a password -> link Google to that account.
+  if (!user) {
+    const byEmail = await db.prepare('SELECT id, name, email, created_at, avatar FROM nw_users WHERE email = ?')
+      .bind(mail)
+      .first<UserRow>()
+    if (byEmail) {
+      await db.prepare('UPDATE nw_users SET google_sub = ?, google_avatar = COALESCE(?, google_avatar) WHERE id = ?').bind(info.sub, info.picture ?? null, byEmail.id).run()
+      user = byEmail
+    }
+  }
+
+  // 3) Brand new learner -> create the account (no password; Google-only).
+  if (!user) {
+    const res = await db.prepare('INSERT INTO nw_users (name, email, password_hash, google_sub, avatar, google_avatar) VALUES (?, ?, ?, ?, ?, ?)')
+      .bind(displayName, mail, '', info.sub, info.picture ?? null, info.picture ?? null)
+      .run()
+    user = (await db.prepare('SELECT id, name, email, created_at, avatar FROM nw_users WHERE id = ?')
+      .bind(Number(res.meta.last_row_id))
+      .first<UserRow>())!
+  }
+
+  // Pull the Google profile picture when the account has no avatar yet.
+  if (info.picture && !(user as { avatar?: string | null }).avatar) {
+    await db.prepare('UPDATE nw_users SET avatar = ? WHERE id = ?').bind(info.picture, user.id).run()
+  }
+
+  // Google has already checked this inbox, so the account counts as verified.
+  await db.prepare('UPDATE nw_users SET email_verified = 1 WHERE id = ?').bind(user.id).run()
+
+  return user.id
+}
 
 export async function finishGoogleLogin(request: Request, env: GoogleEnv, openSession: (db: D1Database, userId: number) => Promise<string>): Promise<Response> {
   if (!googleConfigured(env)) return jsonError('google_not_configured', 404)
@@ -128,46 +175,23 @@ export async function finishGoogleLogin(request: Request, env: GoogleEnv, openSe
   if (!info.sub || !info.email || info.email_verified === false) {
     return redirectBack(row.origin, { error: 'google_email_unverified' })
   }
-  const mail = info.email.trim().toLowerCase()
-  const displayName = (info.name || mail.split('@')[0]).trim().slice(0, 60) || 'Learner'
-
-  // 1) Known Google identity -> its account.
-  let user = await env.DB.prepare('SELECT id, name, email, created_at, avatar FROM nw_users WHERE google_sub = ?')
-    .bind(info.sub)
-    .first<UserRow>()
-  if (user && info.picture) {
-    await env.DB.prepare('UPDATE nw_users SET google_avatar = ? WHERE id = ?').bind(info.picture, user.id).run()
-  }
-
-  // 2) Same email already registered with a password -> link Google to that account.
-  if (!user) {
-    const byEmail = await env.DB.prepare('SELECT id, name, email, created_at, avatar FROM nw_users WHERE email = ?')
-      .bind(mail)
-      .first<UserRow>()
-    if (byEmail) {
-      await env.DB.prepare('UPDATE nw_users SET google_sub = ?, google_avatar = COALESCE(?, google_avatar) WHERE id = ?').bind(info.sub, info.picture ?? null, byEmail.id).run()
-      user = byEmail
-    }
-  }
-
-  // 3) Brand new learner -> create the account (no password; Google-only).
-  if (!user) {
-    const res = await env.DB.prepare('INSERT INTO nw_users (name, email, password_hash, google_sub, avatar, google_avatar) VALUES (?, ?, ?, ?, ?, ?)')
-      .bind(displayName, mail, '', info.sub, info.picture ?? null, info.picture ?? null)
-      .run()
-    user = (await env.DB.prepare('SELECT id, name, email, created_at, avatar FROM nw_users WHERE id = ?')
-      .bind(Number(res.meta.last_row_id))
-      .first<UserRow>())!
-  }
-
-  // Pull the Google profile picture when the account has no avatar yet.
-  if (info.picture && !(user as { avatar?: string | null }).avatar) {
-    await env.DB.prepare('UPDATE nw_users SET avatar = ? WHERE id = ?').bind(info.picture, user.id).run()
-  }
-
-  // Google has already checked this inbox, so the account counts as verified.
-  await env.DB.prepare('UPDATE nw_users SET email_verified = 1 WHERE id = ?').bind(user.id).run()
-
-  const token = await openSession(env.DB, user.id)
+  const userId = await upsertGoogleUser(env.DB, info)
+  const token = await openSession(env.DB, userId)
   return redirectBack(row.origin, { token, provider: 'google' })
+}
+
+// Relay entry: the Menschen worker (which owns the Google redirect URI) posts
+// the verified identity here. Shared secret + a state we issued are both required.
+export async function relayGoogleLogin(request: Request, env: GoogleEnv, openSession: (db: D1Database, userId: number) => Promise<string>): Promise<Response> {
+  const secret = env.NW_RELAY_SECRET
+  const given = request.headers.get('X-Relay-Secret') ?? ''
+  if (!secret || given.length !== secret.length || given !== secret) return jsonError('forbidden', 403)
+  let b: { state?: string; sub?: string; email?: string; name?: string | null; picture?: string | null }
+  try { b = await request.json() } catch { return jsonError('bad_body', 400) }
+  if (!b.state || !b.sub || !b.email) return jsonError('bad_body', 400)
+  const row = await env.DB.prepare('SELECT origin, expires_at FROM nw_oauth_states WHERE state = ?').bind(b.state).first<{ origin: string; expires_at: string }>()
+  await env.DB.prepare('DELETE FROM nw_oauth_states WHERE state = ?').bind(b.state).run()
+  if (!row || new Date(row.expires_at).getTime() < Date.now()) return jsonError('invalid_state', 400)
+  const userId = await upsertGoogleUser(env.DB, { sub: b.sub, email: b.email, name: b.name ?? undefined, picture: b.picture ?? undefined })
+  return new Response(JSON.stringify({ token: await openSession(env.DB, userId), origin: row.origin }), { headers: { 'Content-Type': 'application/json' } })
 }
