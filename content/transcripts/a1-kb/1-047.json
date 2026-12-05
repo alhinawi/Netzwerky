@@ -1,0 +1,46 @@
+{
+  "track": "1-047",
+  "book": "a1-kb",
+  "page": 46,
+  "label": "5b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 5.4,
+      "de": "Tomate Köchin",
+      "ar": "طماطم، طباخة"
+    },
+    {
+      "start": 9.2,
+      "end": 14.3,
+      "de": "Markt Kartoffel",
+      "ar": "سوق، بطاطس"
+    },
+    {
+      "start": 18.3,
+      "end": 23.8,
+      "de": "Einladung Gäste",
+      "ar": "دعوة، ضيوف"
+    },
+    {
+      "start": 27.7,
+      "end": 32.4,
+      "de": "hören Hobby",
+      "ar": "يسمع، هواية"
+    },
+    {
+      "start": 36.1,
+      "end": 40.5,
+      "de": "Glück Züge",
+      "ar": "حظ، قطارات"
+    },
+    {
+      "start": 44.3,
+      "end": 54.4,
+      "de": "kommen Wörterbuch Universität",
+      "ar": "ييجي، قاموس، جامعة"
+    }
+  ]
+}

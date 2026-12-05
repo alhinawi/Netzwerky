@@ -1,0 +1,46 @@
+{
+  "track": "1-038",
+  "book": "a1-kb",
+  "page": 43,
+  "label": "6c",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.2,
+      "de": "eins Hallo",
+      "ar": "1 أهلاً"
+    },
+    {
+      "start": 4.0,
+      "end": 7.5,
+      "de": "Ich heiße Beatrice und komme aus …",
+      "ar": "اسمي بياتريس وأنا من …"
+    },
+    {
+      "start": 8.1,
+      "end": 12.7,
+      "de": "Wir sagen hier Grüezi und nicht „Guten Tag“.",
+      "ar": "إحنا هنا بنقول «جروتزي» مش «Guten Tag»."
+    },
+    {
+      "start": 12.7,
+      "end": 15.0,
+      "de": "Mir gefällt es gut hier.",
+      "ar": "عاجبني المكان هنا."
+    },
+    {
+      "start": 15.6,
+      "end": 17.9,
+      "de": "Ich mag den großen See und die Schiffe.",
+      "ar": "بحب البحيرة الكبيرة والمراكب."
+    },
+    {
+      "start": 18.7,
+      "end": 20.6,
+      "de": "Das ist wirklich sehr schön.",
+      "ar": "ده جميل بجد."
+    }
+  ]
+}

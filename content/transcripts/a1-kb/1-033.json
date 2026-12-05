@@ -1,0 +1,46 @@
+{
+  "track": "1-033",
+  "book": "a1-kb",
+  "page": 34,
+  "label": "Aufgabe 9c (1.33)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.0,
+      "de": "das Theater das Festival",
+      "ar": "المسرح، المهرجان"
+    },
+    {
+      "start": 7.4,
+      "end": 9.5,
+      "de": "Das Orchester.",
+      "ar": "الأوركسترا."
+    },
+    {
+      "start": 9.5,
+      "end": 11.7,
+      "de": "Der Chor.",
+      "ar": "الكورال."
+    },
+    {
+      "start": 13.8,
+      "end": 16.3,
+      "de": "Das Konzert.",
+      "ar": "الحفلة الموسيقية."
+    },
+    {
+      "start": 16.3,
+      "end": 18.7,
+      "de": "Der Film.",
+      "ar": "الفيلم."
+    },
+    {
+      "start": 18.7,
+      "end": 21.2,
+      "de": "Das Publikum.",
+      "ar": "الجمهور."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "track": "1-091",
+  "book": "a1-kb",
+  "page": 66,
+  "label": "5a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.3,
+      "de": "Herr Rauter hat im April Geburtstag.",
+      "ar": "السيد راوتر عيد ميلاده في أبريل."
+    },
+    {
+      "start": 9.7,
+      "end": 12.9,
+      "de": "Herr Reuter feiert im Juni seinen Geburtstag.",
+      "ar": "السيد رويتر بيحتفل بعيد ميلاده في يونيو."
+    },
+    {
+      "start": 18.1,
+      "end": 20.8,
+      "de": "Herr Reiter hat im März Geburtstag.",
+      "ar": "السيد رايتر عيد ميلاده في مارس."
+    },
+    {
+      "start": 26.9,
+      "end": 30.0,
+      "de": "Frau Beimer feiert ihren Geburtstag im Mai.",
+      "ar": "السيدة بايمر بتحتفل بعيد ميلادها في مايو."
+    },
+    {
+      "start": 36.2,
+      "end": 39.0,
+      "de": "Frau Beumer hat im August Geburtstag.",
+      "ar": "السيدة بويمر عيد ميلادها في أغسطس."
+    },
+    {
+      "start": 44.5,
+      "end": 48.2,
+      "de": "Frau Baumer feiert ihren Geburtstag auch im August.",
+      "ar": "السيدة باومر بتحتفل بعيد ميلادها في أغسطس كمان."
+    }
+  ]
+}

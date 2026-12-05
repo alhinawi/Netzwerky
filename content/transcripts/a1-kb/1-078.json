@@ -1,0 +1,40 @@
+{
+  "track": "1-078",
+  "book": "a1-kb",
+  "page": 57,
+  "label": "9",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.1,
+      "de": "hören Tochter",
+      "ar": "يسمع، بنت"
+    },
+    {
+      "start": 6.2,
+      "end": 9.6,
+      "de": "Vater krank",
+      "ar": "أب، تعبان"
+    },
+    {
+      "start": 11.7,
+      "end": 14.9,
+      "de": "Treffen Uhr",
+      "ar": "يقابل، ساعة"
+    },
+    {
+      "start": 17.1,
+      "end": 20.5,
+      "de": "Schwester Büro",
+      "ar": "أخت، مكتب"
+    },
+    {
+      "start": 22.6,
+      "end": 26.5,
+      "de": "Trompete Computer",
+      "ar": "ترومبيت، كمبيوتر"
+    }
+  ]
+}

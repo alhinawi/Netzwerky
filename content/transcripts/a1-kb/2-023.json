@@ -1,0 +1,70 @@
+{
+  "track": "2-023",
+  "book": "a1-kb",
+  "page": 101,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "de": "Ja, ich bin Journalistin.",
+      "ar": "أيوه، أنا صحفية."
+    },
+    {
+      "start": 2.6,
+      "end": 18.5,
+      "de": "Wenn ich zu Hause bin, bin ich da eigentlich die meiste Zeit im … Ich arbeite da am Computer, schreibe E-Mails, recherchiere Informationen im Internet und schreibe die Texte für die Zeitung.",
+      "ar": "لما بكون في البيت، أغلب الوقت بكون في … أشتغل هناك على الكمبيوتر وأكتب إيميلات وأدوّر على معلومات في الإنترنت وأكتب نصوص الجرنال."
+    },
+    {
+      "start": 19.1,
+      "end": 25.0,
+      "de": "zwei Also die ganze Familie sitzt da jeden Abend zusammen.",
+      "ar": "2 العيلة كلها بتقعد هناك مع بعض كل ليلة."
+    },
+    {
+      "start": 25.0,
+      "end": 32.8,
+      "de": "Wir kochen, essen etwas Gutes, sitzen alle an einem großen Tisch und erzählen.",
+      "ar": "بنطبخ وناكل حاجة حلوة وبنقعد كلنا على ترابيزة كبيرة ونحكي."
+    },
+    {
+      "start": 33.4,
+      "end": 38.0,
+      "de": "Die … ist eigentlich das Zentrum unserer Wohnung.",
+      "ar": "الـ… هي في الحقيقة مركز شقتنا."
+    },
+    {
+      "start": 40.9,
+      "end": 50.3,
+      "de": "Nach einem langen Tag an der Uni entspanne ich total gern in meinem … Es ist sehr klein, aber schön.",
+      "ar": "بعد يوم طويل في الجامعة بحب أرتاح أوي في … بتاعي. هو صغير جداً بس حلو."
+    },
+    {
+      "start": 51.3,
+      "end": 53.3,
+      "de": "Ich habe ein sehr bequemes Sofa.",
+      "ar": "عندي كنبة مريحة جداً."
+    },
+    {
+      "start": 53.3,
+      "end": 56.1,
+      "de": "Da kann man gut lesen oder Filme sehen.",
+      "ar": "تقدر تقرا عليها كويس أو تتفرج على أفلام."
+    },
+    {
+      "start": 59.0,
+      "end": 69.4,
+      "de": "Im Sommer bin ich besonders oft und gern auf dem … Also natürlich nur, wenn das Wetter schön ist.",
+      "ar": "في الصيف بكون كتير وبحب أكون على الـ… طبعاً بس لو الجو حلو."
+    },
+    {
+      "start": 69.4,
+      "end": 78.0,
+      "de": "Man kann in der Sonne sitzen, lesen, Kaffee trinken und am Wochenende grillen wir oft.",
+      "ar": "تقدر تقعد في الشمس وتقرا وتشرب قهوة، وفي الويك إند بنشوي كتير."
+    }
+  ]
+}

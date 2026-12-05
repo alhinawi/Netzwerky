@@ -1,0 +1,136 @@
+{
+  "track": "2-018",
+  "book": "a1-kb",
+  "page": 94,
+  "label": "8b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 3.7,
+      "de": "Frau Pohn bitte.",
+      "ar": "السيدة بون، اتفضلي."
+    },
+    {
+      "start": 3.7,
+      "end": 6.7,
+      "de": "Guten Tag, Klimke.",
+      "ar": "مساء الخير، كليمكه."
+    },
+    {
+      "start": 6.7,
+      "end": 11.6,
+      "de": "Guten Tag, Frau Doktor Klimke.",
+      "ar": "مساء الخير يا دكتورة كليمكه."
+    },
+    {
+      "start": 12.2,
+      "end": 14.7,
+      "de": "Pohn. Was ist los, Frau Pohn?",
+      "ar": "بون. فيه إيه يا سيدة بون؟"
+    },
+    {
+      "start": 15.2,
+      "end": 17.2,
+      "de": "Ich hatte einen Unfall mit dem Fahrrad.",
+      "ar": "اتعرضت لحادثة بالعجلة."
+    },
+    {
+      "start": 17.2,
+      "end": 18.3,
+      "de": "Mein Knie tut weh.",
+      "ar": "ركبتي بتوجعني."
+    },
+    {
+      "start": 19.2,
+      "end": 22.0,
+      "de": "Legen Sie sich dahin, bitte.",
+      "ar": "استلقي هنا من فضلك."
+    },
+    {
+      "start": 22.0,
+      "end": 23.6,
+      "de": "Tut das weh?",
+      "ar": "ده بيوجع؟"
+    },
+    {
+      "start": 23.6,
+      "end": 25.2,
+      "de": "Ja, ein bisschen.",
+      "ar": "أيوه، شوية."
+    },
+    {
+      "start": 25.2,
+      "end": 25.8,
+      "de": "Aua.",
+      "ar": "آخ."
+    },
+    {
+      "start": 26.7,
+      "end": 29.8,
+      "de": "Ich muss die Wunde sauber machen, dann mache ich einen Verband.",
+      "ar": "لازم أنضّف الجرح، وبعدين هعمل رباط."
+    },
+    {
+      "start": 30.5,
+      "end": 32.9,
+      "de": "Wann muss ich den Verband wechseln?",
+      "ar": "إمتى لازم أغيّر الرباط؟"
+    },
+    {
+      "start": 32.9,
+      "end": 34.5,
+      "de": "Immer morgens und abends.",
+      "ar": "كل صبح ومساء."
+    },
+    {
+      "start": 35.0,
+      "end": 36.7,
+      "de": "Bewegen Sie das Bein nur wenig.",
+      "ar": "حرّكي رجلك قليل بس."
+    },
+    {
+      "start": 36.7,
+      "end": 39.3,
+      "de": "Ich gebe Ihnen auch ein Rezept für eine Salbe.",
+      "ar": "وهديكي كمان روشتة لمرهم."
+    },
+    {
+      "start": 40.0,
+      "end": 42.2,
+      "de": "Dann gehe ich gleich zur Apotheke und hole die Salbe.",
+      "ar": "يبقى هروح الصيدلية على طول وأجيب المرهم."
+    },
+    {
+      "start": 43.1,
+      "end": 45.4,
+      "de": "Muss ich noch einmal zur Kontrolle kommen?",
+      "ar": "لازم أرجع تاني للمتابعة؟"
+    },
+    {
+      "start": 45.4,
+      "end": 48.1,
+      "de": "Nein, aber bei Problemen kommen Sie bitte gleich.",
+      "ar": "لا، بس لو فيه مشاكل تعالي على طول."
+    },
+    {
+      "start": 48.6,
+      "end": 50.8,
+      "de": "Auf Wiedersehen und gute Besserung.",
+      "ar": "مع السلامة وألف سلامة."
+    },
+    {
+      "start": 50.8,
+      "end": 51.7,
+      "de": "Vielen Dank.",
+      "ar": "شكراً جزيلاً."
+    },
+    {
+      "start": 52.3,
+      "end": 54.6,
+      "de": "Auf Wiedersehen.",
+      "ar": "مع السلامة."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "track": "2-062",
+  "book": "a1-kb",
+  "page": 142,
+  "label": "11d",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.9,
+      "de": "Gut gesagt.",
+      "ar": "جملة حلوة."
+    },
+    {
+      "start": 1.9,
+      "end": 2.6,
+      "de": "Wetter.",
+      "ar": "الجو."
+    },
+    {
+      "start": 4.4,
+      "end": 8.0,
+      "de": "Mann ist das heiß.",
+      "ar": "يا ساتر، الجو حر أوي."
+    },
+    {
+      "start": 8.0,
+      "end": 10.7,
+      "de": "So eine Hitze.",
+      "ar": "حر إيه ده."
+    },
+    {
+      "start": 14.0,
+      "end": 17.6,
+      "de": "So ein Mistwetter.",
+      "ar": "جو وحش."
+    },
+    {
+      "start": 17.6,
+      "end": 20.0,
+      "de": "Es schüttet.",
+      "ar": "الدنيا بتمطر جامد."
+    }
+  ]
+}
