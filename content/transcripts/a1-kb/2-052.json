@@ -1,0 +1,28 @@
+{
+  "track": "2-052",
+  "book": "a1-kb",
+  "page": 129,
+  "label": "6b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.71,
+      "end": 5.96,
+      "de": "1 kaufen – Ich habe ein T-Shirt gekauft.",
+      "ar": "يشتري – أنا اشتريت تي شيرت."
+    },
+    {
+      "start": 12.93,
+      "end": 18.05,
+      "de": "2 verkaufen – Er hat den Hut verkauft.",
+      "ar": "يبيع – هو باع الطاقية."
+    },
+    {
+      "start": 24.25,
+      "end": 29.78,
+      "de": "3 einkaufen – Hast du heute schon eingekauft?",
+      "ar": "يتسوّق – إنت اتسوّقت النهاردة؟"
+    }
+  ]
+}

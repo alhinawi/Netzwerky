@@ -1,0 +1,28 @@
+{
+  "track": "1-055",
+  "book": "a1-kb",
+  "page": 48,
+  "label": "7a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.78,
+      "end": 4.16,
+      "de": "Möchtest du Salat?",
+      "ar": "متحبش سلطة؟"
+    },
+    {
+      "start": 4.16,
+      "end": 5.74,
+      "de": "Nein, danke.",
+      "ar": "لأ، شكراً."
+    },
+    {
+      "start": 5.74,
+      "end": 8.65,
+      "de": "Ich esse keine Gurken.",
+      "ar": "أنا مش باكل خيار."
+    }
+  ]
+}

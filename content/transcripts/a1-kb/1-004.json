@@ -1,0 +1,28 @@
+{
+  "track": "1-004",
+  "book": "a1-kb",
+  "page": 11,
+  "label": "Aufgabe 3a hören",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.66,
+      "end": 2.15,
+      "de": "Guten Morgen.",
+      "ar": "صباح الخير."
+    },
+    {
+      "start": 2.15,
+      "end": 5.01,
+      "de": "Mein Name ist Nina Weber.",
+      "ar": "اسمي نينا فيبر."
+    },
+    {
+      "start": 5.01,
+      "end": 10.74,
+      "de": "Guten Morgen, Frau Weber! Ich heiße Oliver Hansen.",
+      "ar": "صباح الخير يا مدام فيبر! أنا اسمي أوليفر هانزن."
+    }
+  ]
+}

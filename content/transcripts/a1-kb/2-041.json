@@ -1,0 +1,34 @@
+{
+  "track": "2-041",
+  "book": "a1-kb",
+  "page": 121,
+  "label": "10a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.18,
+      "de": "1 heiß",
+      "ar": "سخن"
+    },
+    {
+      "start": 6.19,
+      "end": 8.34,
+      "de": "2 er",
+      "ar": "هو"
+    },
+    {
+      "start": 11.47,
+      "end": 13.85,
+      "de": "3 aus",
+      "ar": "برة / من"
+    },
+    {
+      "start": 16.91,
+      "end": 19.04,
+      "de": "4 Hund",
+      "ar": "كلب"
+    }
+  ]
+}
