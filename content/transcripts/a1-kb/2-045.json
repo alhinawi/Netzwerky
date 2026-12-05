@@ -1,0 +1,226 @@
+{
+  "track": "2-045",
+  "book": "a1-kb",
+  "page": 123,
+  "label": "13d",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.7,
+      "de": "Person eins.",
+      "ar": "الشخص الأول."
+    },
+    {
+      "start": 1.7,
+      "end": 4.9,
+      "de": "Bitte alle Statisten auf die Bühne.",
+      "ar": "كل الكومبارس على المسرح من فضلكم."
+    },
+    {
+      "start": 4.9,
+      "end": 8.1,
+      "de": "Die Proben beginnen in 10 Minuten.",
+      "ar": "البروفات هتبدأ بعد 10 دقايق."
+    },
+    {
+      "start": 8.1,
+      "end": 11.9,
+      "de": "Achtung bitte, alle Statisten auf die Bühne.",
+      "ar": "انتباه من فضلكم، كل الكومبارس على المسرح."
+    },
+    {
+      "start": 11.9,
+      "end": 17.2,
+      "de": "Ich arbeite jeden Sommer als Statist bei den Bregenzer Festspielen.",
+      "ar": "أنا بشتغل كل صيف كومبارس في مهرجانات بريجنز."
+    },
+    {
+      "start": 18.1,
+      "end": 19.8,
+      "de": "Also, ich bin kein Schauspieler.",
+      "ar": "يعني أنا مش ممثل."
+    },
+    {
+      "start": 19.8,
+      "end": 22.6,
+      "de": "Ich muss keinen Text lernen und nichts sagen.",
+      "ar": "مش لازم أحفظ نص ومش بتكلم."
+    },
+    {
+      "start": 23.4,
+      "end": 25.3,
+      "de": "Aber ich bin jeden Abend auf der Bühne.",
+      "ar": "بس أنا على المسرح كل ليلة."
+    },
+    {
+      "start": 26.2,
+      "end": 27.8,
+      "de": "Ich mag Opern sehr.",
+      "ar": "أنا بحب الأوبرا أوي."
+    },
+    {
+      "start": 27.8,
+      "end": 30.3,
+      "de": "Das ist wirklich toll und interessant.",
+      "ar": "ده حلو ومثير للاهتمام فعلاً."
+    },
+    {
+      "start": 30.8,
+      "end": 32.6,
+      "de": "Aber man verdient nicht viel Geld.",
+      "ar": "بس الواحد مش بيكسب فلوس كتير."
+    },
+    {
+      "start": 32.6,
+      "end": 34.1,
+      "de": "Es ist mehr ein Hobby.",
+      "ar": "ده هواية أكتر."
+    },
+    {
+      "start": 36.4,
+      "end": 37.6,
+      "de": "Person zwei.",
+      "ar": "الشخص التاني."
+    },
+    {
+      "start": 37.6,
+      "end": 38.7,
+      "de": "Guten Tag.",
+      "ar": "مساء الخير."
+    },
+    {
+      "start": 38.7,
+      "end": 43.5,
+      "de": "Ich hätte gern einen Stollen und fünf Lebkuchen.",
+      "ar": "عايزة كعكة شتولن وخمس قطع ليبكوخن."
+    },
+    {
+      "start": 43.5,
+      "end": 45.2,
+      "de": "Gerne, die Dame.",
+      "ar": "بكل سرور يا مدام."
+    },
+    {
+      "start": 45.2,
+      "end": 48.2,
+      "de": "Das macht dann 18,50 €.",
+      "ar": "ده يبقى 18,50 يورو."
+    },
+    {
+      "start": 48.2,
+      "end": 50.5,
+      "de": "Brauchen Sie eine Tüte?",
+      "ar": "عايزة كيس؟"
+    },
+    {
+      "start": 50.5,
+      "end": 55.2,
+      "de": "Ich arbeite hier in Dresden auf dem Striezelmarkt.",
+      "ar": "أنا بشتغل هنا في دريسدن في سوق شتريتسل."
+    },
+    {
+      "start": 55.2,
+      "end": 58.8,
+      "de": "So heißt bei uns der Weihnachtsmarkt.",
+      "ar": "ده اسم سوق الكريسماس عندنا."
+    },
+    {
+      "start": 59.4,
+      "end": 66.2,
+      "de": "Meine Frau und ich, wir haben hier einen Stand und wir verkaufen den berühmten Dresdner Stollen.",
+      "ar": "أنا ومراتي عندنا كشك هنا وبنبيع كعكة شتولن الدريسدنية المشهورة."
+    },
+    {
+      "start": 66.2,
+      "end": 71.8,
+      "de": "Stollen wollen die Leute immer kaufen und das ist natürlich gut für uns.",
+      "ar": "الناس دايماً عايزة تشتري شتولن وده طبعاً كويس لينا."
+    },
+    {
+      "start": 71.8,
+      "end": 77.4,
+      "de": "Und die vier Wochen Arbeit auf dem Striezelmarkt machen jedes Jahr wieder Spaß.",
+      "ar": "وأربع أسابيع الشغل في سوق شتريتسل بتبقى ممتعة كل سنة من جديد."
+    },
+    {
+      "start": 79.7,
+      "end": 80.8,
+      "de": "Person drei.",
+      "ar": "الشخص التالت."
+    },
+    {
+      "start": 80.8,
+      "end": 82.5,
+      "de": "So, Vorsicht bitte.",
+      "ar": "يلا، حاسبوا من فضلكم."
+    },
+    {
+      "start": 82.5,
+      "end": 83.6,
+      "de": "Vorsicht, heiß.",
+      "ar": "حاسبوا، سخن."
+    },
+    {
+      "start": 83.6,
+      "end": 84.2,
+      "de": "Entschuldigung.",
+      "ar": "معلش."
+    },
+    {
+      "start": 84.2,
+      "end": 85.3,
+      "de": "Achtung bitte.",
+      "ar": "انتباه من فضلكم."
+    },
+    {
+      "start": 85.3,
+      "end": 88.1,
+      "de": "So! Also, zwei halbe Hendel.",
+      "ar": "يلا، فرختين مشويتين نصّ نصّ."
+    },
+    {
+      "start": 88.1,
+      "end": 90.3,
+      "de": "Für wen sind die?",
+      "ar": "دول لمين؟"
+    },
+    {
+      "start": 90.3,
+      "end": 97.6,
+      "de": "Ich arbeite jedes Jahr als Kellnerin auf der Wiesn, also auf dem Oktoberfest.",
+      "ar": "أنا بشتغل كل سنة جرسونة في فيزن، يعني في أوكتوبر فست."
+    },
+    {
+      "start": 98.1,
+      "end": 102.5,
+      "de": "Man braucht viel Kraft, wir tragen 20 Kilo, denn die Gläser sind schwer.",
+      "ar": "الواحد محتاج قوة كتير، بنشيل 20 كيلو لأن الأكواب تقيلة."
+    },
+    {
+      "start": 103.2,
+      "end": 106.6,
+      "de": "Nach der Arbeit bin ich wirklich sehr müde und alles tut weh.",
+      "ar": "بعد الشغل بكون تعبانة أوي وكل حاجة بتوجعني."
+    },
+    {
+      "start": 107.4,
+      "end": 109.9,
+      "de": "Aber ich verdiene in den zweieinhalb Wochen viel.",
+      "ar": "بس بكسب كتير في الأسبوعين ونص."
+    },
+    {
+      "start": 110.5,
+      "end": 112.2,
+      "de": "Und es ist doch lustig.",
+      "ar": "وكمان ممتع."
+    },
+    {
+      "start": 112.2,
+      "end": 114.8,
+      "de": "Die Leute sind alle gut gelaunt und feiern.",
+      "ar": "الناس كلها مبسوطة وبتحتفل."
+    }
+  ]
+}

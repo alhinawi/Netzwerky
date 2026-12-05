@@ -1,0 +1,52 @@
+{
+  "track": "1-046",
+  "book": "a1-kb",
+  "page": 46,
+  "label": "5a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.2,
+      "de": "Apfel Äpfel",
+      "ar": "تفاحة، تفاح"
+    },
+    {
+      "start": 5.5,
+      "end": 8.0,
+      "de": "Saft Säfte",
+      "ar": "عصير، عصائر"
+    },
+    {
+      "start": 10.5,
+      "end": 13.1,
+      "de": "Brot Brötchen",
+      "ar": "خبز، عيش صغير"
+    },
+    {
+      "start": 15.6,
+      "end": 18.3,
+      "de": "Markt Märkte",
+      "ar": "سوق، أسواق"
+    },
+    {
+      "start": 21.6,
+      "end": 24.2,
+      "de": "Wir kaufen Müsli zum Frühstück.",
+      "ar": "إحنا بنشتري مويسلي للفطار."
+    },
+    {
+      "start": 27.3,
+      "end": 29.9,
+      "de": "Ich kaufe Brötchen in der Bäckerei.",
+      "ar": "أنا بشتري عيش صغير من المخبز."
+    },
+    {
+      "start": 33.1,
+      "end": 37.8,
+      "de": "Wir brauchen Öl, Käse, Gemüse und Getränke.",
+      "ar": "إحنا محتاجين زيت وجبنة وخضار ومشروبات."
+    }
+  ]
+}

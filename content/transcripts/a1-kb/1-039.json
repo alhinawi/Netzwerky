@@ -1,0 +1,40 @@
+{
+  "track": "1-039",
+  "book": "a1-kb",
+  "page": 43,
+  "label": "6c",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.6,
+      "de": "2 Servus, wie wir hier sagen.",
+      "ar": "2 سيرڤوس، زي ما بنقول هنا."
+    },
+    {
+      "start": 4.6,
+      "end": 8.6,
+      "de": "Ich heiße Laurin und wohne in …",
+      "ar": "اسمي لورين وساكن في …"
+    },
+    {
+      "start": 9.2,
+      "end": 11.6,
+      "de": "Am liebsten mag ich den alten Turm.",
+      "ar": "أكتر حاجة بحبها البرج القديم."
+    },
+    {
+      "start": 11.6,
+      "end": 15.4,
+      "de": "Der Turm ist hoch und man kann die ganze Stadt sehen.",
+      "ar": "البرج عالي وتقدر تشوف المدينة كلها."
+    },
+    {
+      "start": 16.4,
+      "end": 19.0,
+      "de": "Und ich weiß immer, wie spät es ist.",
+      "ar": "وأنا دايماً عارف الساعة كام."
+    }
+  ]
+}

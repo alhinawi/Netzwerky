@@ -1,0 +1,118 @@
+{
+  "track": "2-020",
+  "book": "a1-kb",
+  "page": 95,
+  "label": "10b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.7,
+      "de": "Gespräch 1. Herr Doktor,",
+      "ar": "محادثة 1. يا دكتور"
+    },
+    {
+      "start": 5.5,
+      "end": 7.2,
+      "de": "Ich habe Bauchschmerzen.",
+      "ar": "عندي وجع في بطني."
+    },
+    {
+      "start": 7.8,
+      "end": 9.5,
+      "de": "Mir ist so schlecht.",
+      "ar": "وحاسس بغثيان أوي."
+    },
+    {
+      "start": 10.4,
+      "end": 12.7,
+      "de": "Wo genau tut es denn weh?",
+      "ar": "فين بالظبط الوجع؟"
+    },
+    {
+      "start": 13.3,
+      "end": 14.8,
+      "de": "Ja, hier.",
+      "ar": "أيوه، هنا."
+    },
+    {
+      "start": 14.8,
+      "end": 16.4,
+      "de": "Da auch.",
+      "ar": "وهنا كمان."
+    },
+    {
+      "start": 16.4,
+      "end": 17.1,
+      "de": "Überall.",
+      "ar": "في كل حتة."
+    },
+    {
+      "start": 18.3,
+      "end": 20.5,
+      "de": "Wie lange haben Sie die Schmerzen schon?",
+      "ar": "من إمتى عندك الوجع؟"
+    },
+    {
+      "start": 21.1,
+      "end": 22.1,
+      "de": "Seit gestern.",
+      "ar": "من إمبارح."
+    },
+    {
+      "start": 22.1,
+      "end": 25.7,
+      "de": "Was haben Sie denn gestern Abend gegessen?",
+      "ar": "أكلت إيه إمبارح بالليل؟"
+    },
+    {
+      "start": 26.4,
+      "end": 29.7,
+      "de": "Abendbrot, ganz normal, wie immer.",
+      "ar": "عشا عادي خالص، زي كل يوم."
+    },
+    {
+      "start": 30.4,
+      "end": 35.0,
+      "de": "Essen Sie heute nichts, aber Sie dürfen viel trinken.",
+      "ar": "متاكلش حاجة النهارده، بس تقدر تشرب كتير."
+    },
+    {
+      "start": 35.0,
+      "end": 37.1,
+      "de": "Tee, Kamillentee ist gut.",
+      "ar": "شاي، شاي البابونج كويس."
+    },
+    {
+      "start": 37.5,
+      "end": 40.5,
+      "de": "Sie müssen drei Tage zu Hause bleiben.",
+      "ar": "لازم تقعد في البيت تلات أيام."
+    },
+    {
+      "start": 40.5,
+      "end": 42.1,
+      "de": "Aber ich muss arbeiten.",
+      "ar": "بس أنا لازم أشتغل."
+    },
+    {
+      "start": 42.1,
+      "end": 44.2,
+      "de": "Nein, Sie dürfen nicht arbeiten.",
+      "ar": "لا، مينفعش تشتغل."
+    },
+    {
+      "start": 44.2,
+      "end": 45.9,
+      "de": "Bleiben Sie zu Hause.",
+      "ar": "اقعد في البيت."
+    },
+    {
+      "start": 45.9,
+      "end": 47.9,
+      "de": "Aber es ist so wichtig.",
+      "ar": "بس ده مهم أوي."
+    }
+  ]
+}

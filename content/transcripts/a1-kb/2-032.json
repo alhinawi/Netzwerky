@@ -1,0 +1,64 @@
+{
+  "track": "2-032",
+  "book": "a1-kb",
+  "page": 107,
+  "label": "10b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.1,
+      "de": "Cool: Wohnen im Loft.",
+      "ar": "2 جميل: السكن في لوفت"
+    },
+    {
+      "start": 5.1,
+      "end": 7.4,
+      "de": "Ich liebe meine Wohnung.",
+      "ar": "أنا بحب شقتي."
+    },
+    {
+      "start": 8.2,
+      "end": 9.8,
+      "de": "Ich wohne in einem Loft.",
+      "ar": "أنا ساكن في لوفت."
+    },
+    {
+      "start": 9.8,
+      "end": 12.8,
+      "de": "Der Raum ist wirklich groß und die Fenster auch.",
+      "ar": "المكان كبير بجد والشبابيك كمان."
+    },
+    {
+      "start": 13.5,
+      "end": 15.0,
+      "de": "Ich finde das wirklich cool.",
+      "ar": "ده حلو بجد."
+    },
+    {
+      "start": 15.0,
+      "end": 17.9,
+      "de": "Ich habe so viel Platz hier und alles ist hell.",
+      "ar": "عندي مساحة كبيرة هنا وكل حاجة منوّرة."
+    },
+    {
+      "start": 18.9,
+      "end": 20.5,
+      "de": "Eigentlich ist alles super.",
+      "ar": "في الحقيقة كل حاجة ممتازة."
+    },
+    {
+      "start": 20.5,
+      "end": 24.2,
+      "de": "Naja, okay, im Winter ist die Wohnung oft kalt.",
+      "ar": "طيب، تمام، في الشتا الشقة بتبقى برد كتير."
+    },
+    {
+      "start": 24.2,
+      "end": 25.8,
+      "de": "Das ist eben so.",
+      "ar": "هو كده بقى."
+    }
+  ]
+}

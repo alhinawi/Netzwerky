@@ -1,0 +1,70 @@
+{
+  "track": "1-087",
+  "book": "a1-kb",
+  "page": 65,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.7,
+      "de": "2 Wer ist dran?",
+      "ar": "2 دور مين؟"
+    },
+    {
+      "start": 4.7,
+      "end": 5.4,
+      "de": "Du?",
+      "ar": "إنت!"
+    },
+    {
+      "start": 5.4,
+      "end": 8.0,
+      "de": "Ich brauche eine Vier.",
+      "ar": "أنا محتاج أربعة."
+    },
+    {
+      "start": 11.4,
+      "end": 14.6,
+      "de": "Eins. Nur eine Eins, keine Vier.",
+      "ar": "واحد. واحد بس، مش أربعة."
+    },
+    {
+      "start": 15.4,
+      "end": 19.1,
+      "de": "Ich habe nie Glück.",
+      "ar": "عمري ما بكون محظوظ."
+    },
+    {
+      "start": 19.6,
+      "end": 23.2,
+      "de": "Fünf! Eins, zwei, drei, vier, fünf.",
+      "ar": "خمسة! واحد، اتنين، تلاتة، أربعة، خمسة."
+    },
+    {
+      "start": 23.2,
+      "end": 24.5,
+      "de": "Und tschühüs.",
+      "ar": "ومع السلامة."
+    },
+    {
+      "start": 24.5,
+      "end": 26.3,
+      "de": "Ach, immer ich.",
+      "ar": "دايماً أنا!"
+    },
+    {
+      "start": 26.3,
+      "end": 28.7,
+      "de": "Das ist so gemein.",
+      "ar": "ده ظلم."
+    },
+    {
+      "start": 28.7,
+      "end": 32.9,
+      "de": "Kurz vor dem Ziel muss ich raus.",
+      "ar": "قبل خط النهاية بشوية لازم أطلع بره."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "track": "2-053",
+  "book": "a1-kb",
+  "page": 130,
+  "label": "8a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.7,
+      "de": "Guten Tag.",
+      "ar": "مساء الخير."
+    },
+    {
+      "start": 1.7,
+      "end": 2.8,
+      "de": "Guten Tag.",
+      "ar": "مساء الخير."
+    },
+    {
+      "start": 2.8,
+      "end": 5.2,
+      "de": "Kann ich Ihnen helfen?",
+      "ar": "أقدر أساعد حضرتك؟"
+    },
+    {
+      "start": 5.2,
+      "end": 6.3,
+      "de": "Ja, bitte.",
+      "ar": "أيوه، من فضلك."
+    },
+    {
+      "start": 6.3,
+      "end": 8.7,
+      "de": "Ich suche einen Pullover.",
+      "ar": "بدوّر على بلوفر."
+    },
+    {
+      "start": 8.7,
+      "end": 11.0,
+      "de": "Welche Größe brauchen Sie?",
+      "ar": "مقاسك كام؟"
+    },
+    {
+      "start": 11.0,
+      "end": 15.7,
+      "de": "Ich habe meistens XL, manchmal auch nur L.",
+      "ar": "أغلب الوقت XL، وأحياناً L بس."
+    },
+    {
+      "start": 15.7,
+      "end": 18.1,
+      "de": "Kommen Sie mit, bitte.",
+      "ar": "اتفضل معايا."
+    },
+    {
+      "start": 18.1,
+      "end": 21.6,
+      "de": "Wie finden Sie den Pullover hier?",
+      "ar": "إيه رأيك في البلوفر ده هنا؟"
+    },
+    {
+      "start": 21.6,
+      "end": 23.9,
+      "de": "Hm, ich weiß nicht.",
+      "ar": "مممم، مش عارف."
+    },
+    {
+      "start": 23.9,
+      "end": 27.4,
+      "de": "Grün steht mir nicht so gut.",
+      "ar": "الأخضر مش حلو عليا أوي."
+    },
+    {
+      "start": 27.4,
+      "end": 31.0,
+      "de": "Haben Sie den auch in Blau?",
+      "ar": "عندكم منه أزرق؟"
+    },
+    {
+      "start": 31.0,
+      "end": 32.7,
+      "de": "Einen Moment, bitte.",
+      "ar": "لحظة من فضلك."
+    },
+    {
+      "start": 32.7,
+      "end": 36.2,
+      "de": "So, hier ist er in Blau.",
+      "ar": "اتفضل، ده أزرق."
+    },
+    {
+      "start": 36.2,
+      "end": 38.6,
+      "de": "Wie gefällt Ihnen der?",
+      "ar": "إيه رأيك فيه؟"
+    },
+    {
+      "start": 38.6,
+      "end": 41.5,
+      "de": "Oh ja, der ist gut.",
+      "ar": "أيوه، ده حلو."
+    },
+    {
+      "start": 41.5,
+      "end": 43.8,
+      "de": "Wie viel kostet er?",
+      "ar": "بكام؟"
+    },
+    {
+      "start": 43.8,
+      "end": 47.9,
+      "de": "Er ist sehr günstig, nur 49,90 €.",
+      "ar": "رخيص جداً، 49,90 يورو بس."
+    },
+    {
+      "start": 47.9,
+      "end": 51.5,
+      "de": "Probieren Sie ihn doch mal an.",
+      "ar": "جرّبه بقى."
+    },
+    {
+      "start": 52.7,
+      "end": 53.2,
+      "de": "Und?",
+      "ar": "وإيه؟"
+    },
+    {
+      "start": 53.2,
+      "end": 55.6,
+      "de": "Passt Ihnen der Pullover?",
+      "ar": "البلوفر مناسب؟"
+    },
+    {
+      "start": 55.6,
+      "end": 57.4,
+      "de": "Nicht so richtig.",
+      "ar": "مش أوي."
+    },
+    {
+      "start": 57.4,
+      "end": 59.7,
+      "de": "Er ist zu weit.",
+      "ar": "واسع أوي."
+    },
+    {
+      "start": 59.7,
+      "end": 62.7,
+      "de": "Ich habe ihn wieder ausgezogen.",
+      "ar": "قلعته تاني."
+    },
+    {
+      "start": 62.7,
+      "end": 66.2,
+      "de": "Haben Sie den auch in L?",
+      "ar": "عندكم منه مقاس L؟"
+    },
+    {
+      "start": 66.2,
+      "end": 68.5,
+      "de": "Ja, ich hole ihn.",
+      "ar": "أيوه، هجيبه."
+    },
+    {
+      "start": 68.5,
+      "end": 69.7,
+      "de": "Hier, bitte.",
+      "ar": "اتفضل."
+    },
+    {
+      "start": 69.7,
+      "end": 70.3,
+      "de": "Und?",
+      "ar": "وإيه؟"
+    },
+    {
+      "start": 70.3,
+      "end": 73.2,
+      "de": "Ist das die richtige Größe?",
+      "ar": "ده المقاس الصح؟"
+    }
+  ]
+}
