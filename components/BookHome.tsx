@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { bookById } from '@/data/books'
 import { pageNumbers, pagesOf } from '@/content/scan'
+import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
+import { InstallApp } from '@/components/Pwa'
 
 export default function BookHome({ bookId }: { bookId: string }) {
   const book = bookById(bookId)
@@ -46,6 +48,10 @@ export default function BookHome({ bookId }: { bookId: string }) {
           <li>رقم الصفحة اللي في النص بيوصّلك لأي صفحة، وقايمة الفصول اللي فوق بتنقلك لأي Kapitel على طول.</li>
         </ul>
       </div>
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        <InstallApp />
+        <OfflineBookSummary book={bookId} />
+      </div>
       <ul className="paper mt-6 divide-y divide-neutral-200 overflow-hidden rounded-lg bg-white">
         {(liveChapters.length > 0 ? liveChapters : book.chapters.map((c) => ({ ...c, first: undefined as number | undefined }))).map((c) => {
           const first = 'first' in c ? (c.first as number | undefined) : undefined
@@ -64,11 +70,16 @@ export default function BookHome({ bookId }: { bookId: string }) {
             </>
           )
           return (
-            <li key={String(c.n)}>
+            <li key={String(c.n)} className="flex items-center">
               {live ? (
-                <Link href={`/read/${book.id}/${first}/`} className="flex w-full items-start gap-4 px-4 py-3 text-left hover:bg-nw-soft/50">{body}</Link>
+                <Link href={`/read/${book.id}/${first}/`} className="flex min-w-0 flex-1 items-start gap-4 px-4 py-3 text-left hover:bg-nw-soft/50">{body}</Link>
               ) : (
-                <div className="flex w-full items-start gap-4 px-4 py-3 text-left opacity-60">{body}</div>
+                <div className="flex min-w-0 flex-1 items-start gap-4 px-4 py-3 text-left opacity-60">{body}</div>
+              )}
+              {live && (
+                <span className="pr-3">
+                  <OfflineLessonButton book={book.id} n={String(c.n)} />
+                </span>
               )}
             </li>
           )

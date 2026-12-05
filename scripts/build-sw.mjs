@@ -1,0 +1,73 @@
+#!/usr/bin/env node
+// Fills public/sw.js with a build id and the list of files the service worker
+// keeps for offline use, and writes the result to out/sw.js.
+//
+// The precache is the app shell only: the library, the six book pages, the guide,
+// the icons, the covers, the glossary and every /_next/static chunk (the reader's
+// JS, transcripts included). Book scans and audio are never precached: those come
+// per lesson from the download button, or as the reader uses them.
+//
+// The build id is a hash of the shell list, so every deploy that changes any of
+// those files ships a byte-different sw.js and the open app shows "update".
+import { readdirSync, readFileSync, writeFileSync, statSync, existsSync } from 'node:fs'
+import { join, dirname, relative, sep } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { createHash } from 'node:crypto'
+
+const root = dirname(dirname(fileURLToPath(import.meta.url)))
+const outDir = join(root, 'out')
+
+const walk = (dir, base = dir) => {
+  const found = []
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const full = join(dir, entry.name)
+    if (entry.isDirectory()) found.push(...walk(full, base))
+    else found.push('/' + relative(base, full).split(sep).join('/'))
+  }
+  return found
+}
+
+const exists = (rel) => existsSync(join(outDir, rel))
+
+const shell = new Set()
+const add = (url) => {
+  if (exists(url.replace(/^\//, '').replace(/\/$/, '/index.html'))) shell.add(url)
+}
+
+// entry points: every exported page except the reader (800+ pages, downloaded per lesson)
+for (const entry of readdirSync(outDir, { withFileTypes: true })) {
+  if (!entry.isDirectory()) continue
+  if (['read', 'pages', 'audio', 'offline', '_next'].includes(entry.name)) continue
+  if (entry.name.startsWith('_')) continue
+  if (exists(join(entry.name, 'index.html'))) shell.add('/' + entry.name + '/')
+}
+if (exists('index.html')) shell.add('/')
+if (exists('404.html')) shell.add('/404.html')
+for (const f of ['manifest.webmanifest', 'glossary.json', 'icon-192.png', 'icon-512.png', 'favicon.ico', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og.png', 'offline.html']) {
+  if (exists(f)) shell.add('/' + f)
+}
+for (const dir of ['covers', '_next/static']) {
+  if (!exists(dir)) continue
+  for (const f of walk(join(outDir, dir))) shell.add('/' + dir + f)
+}
+
+const list = [...shell].sort()
+const hash = createHash('sha1')
+let bytes = 0
+for (const url of list) {
+  const file = join(outDir, url.replace(/^\//, '').replace(/\/$/, '/index.html'))
+  const size = statSync(file).size
+  bytes += size
+  hash.update(url + ':' + size + '\n')
+}
+const build = hash.digest('hex').slice(0, 12)
+
+const template = readFileSync(join(root, 'public', 'sw.js'), 'utf8')
+if (!template.includes('__NW_BUILD__') || !template.includes('__NW_PRECACHE__')) {
+  console.error('build-sw: public/sw.js lost its placeholders, refusing to write a worker without a build id')
+  process.exit(1)
+}
+const worker = template.replace('__NW_BUILD__', build).replace('__NW_PRECACHE__', JSON.stringify(list))
+writeFileSync(join(outDir, 'sw.js'), worker)
+
+console.log(`build-sw: ${build} · ${list.length} shell files · ${(bytes / 1048576).toFixed(1)} MB precached`)
