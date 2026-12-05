@@ -1,0 +1,23 @@
+{
+  "a1-kb": {
+    "1-015": "no-print",
+    "1-024": "no-print",
+    "1-060": "sound-scene",
+    "1-061": "sound-scene",
+    "1-062": "sound-scene",
+    "1-064": "sound-scene",
+    "1-072": "no-print",
+    "1-093": "no-print",
+    "1-094": "no-print",
+    "1-098": "no-print",
+    "2-007": "no-print",
+    "2-017": "no-print",
+    "2-021": "no-print",
+    "2-025": "no-print",
+    "2-037": "no-print",
+    "2-038": "no-print",
+    "2-048": "no-print",
+    "2-056": "no-print",
+    "2-059": "no-print"
+  }
+}
