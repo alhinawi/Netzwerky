@@ -8,6 +8,7 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { tr, type Lang } from '@/lib/i18n'
+import { bookById } from '@/data/books'
 import { useStoredLang } from '@/lib/use-lang'
 import {
   announceChange,
@@ -155,21 +156,26 @@ export default function OfflineLessonButton({ book, n, lang }: { book: string; n
   )
 }
 
-/** What this book already holds on the device, with the one tap that frees it. */
+/** What this book already holds on the device, and the chooser that frees it:
+ *  one lesson at a time, or everything this book downloaded. Both ask for a second
+ *  tap, so nothing leaves the phone by accident. */
 export function OfflineBookSummary({ book, lang, className = '' }: { book: string; lang?: Lang; className?: string }) {
   const stored = useStoredLang()
   const active = lang ?? stored
-  const [state, setState] = useState<{ count: number; bytes: number } | null>(null)
-  const [armed, setArmed] = useState(false)
+  const [list, setList] = useState<{ n: string; bytes: number; title: string }[] | null>(null)
+  const [open, setOpen] = useState(false)
+  const [armed, setArmed] = useState<string | null>(null)
 
   const read = useCallback(async () => {
     if (!swSupported()) {
-      setState(null)
+      setList(null)
       return
     }
     const all = await bookDownloads(book)
-    const list = Object.values(all)
-    setState(list.length ? { count: list.length, bytes: list.reduce((sum, m) => sum + (m.bytes || 0), 0) } : null)
+    const items = Object.values(all)
+      .sort((a, b) => Number(a.n) - Number(b.n))
+      .map((m) => ({ n: m.n, bytes: m.bytes || 0, title: bookById(book)?.chapters.find((c) => String(c.n) === m.n)?.title || '' }))
+    setList(items.length ? items : null)
   }, [book])
 
   useEffect(() => {
@@ -186,35 +192,89 @@ export function OfflineBookSummary({ book, lang, className = '' }: { book: strin
 
   useEffect(() => {
     if (!armed) return
-    const timer = setTimeout(() => setArmed(false), 4000)
+    const timer = setTimeout(() => setArmed(null), 4000)
     return () => clearTimeout(timer)
   }, [armed])
 
-  if (!state) return null
+  if (!list) return null
+  const bytes = list.reduce((sum, m) => sum + m.bytes, 0)
 
-  const clear = async () => {
-    if (!armed) {
-      setArmed(true)
+  const remove = async (key: string) => {
+    if (armed !== key) {
+      setArmed(key)
       return
     }
-    setArmed(false)
-    const all = await bookDownloads(book)
-    await Promise.all(Object.keys(all).map((n) => removeLesson(book, n)))
+    setArmed(null)
+    if (key === 'all') {
+      const all = await bookDownloads(book)
+      await Promise.all(Object.keys(all).map((n) => removeLesson(book, n)))
+    } else {
+      await removeLesson(book, key)
+    }
     announceChange()
+    await read()
+    setOpen(false)
   }
 
   return (
-    <div className={`flex items-center justify-between gap-2 rounded-lg bg-nw/5 px-2 py-1.5 text-[11px] text-neutral-600 ${className}`}>
-      <span className="min-w-0 truncate">
-        {state.count === 1 ? tr(active, 'offlineHeldOne') : tr(active, 'offlineHeld', { n: state.count })} · {mb(state.bytes)} {tr(active, 'offlineMb')}
-      </span>
-      <button
-        type="button"
-        onClick={clear}
-        className={`shrink-0 rounded-md border px-1.5 py-0.5 text-[11px] ${armed ? 'border-red-300 bg-red-50 text-red-600' : 'border-neutral-300 bg-white text-neutral-600'}`}
-      >
-        {armed ? tr(active, 'offlineDeleteAsk') : tr(active, 'offlineFree')}
-      </button>
-    </div>
+    <>
+      <div className={`flex items-center justify-between gap-2 rounded-lg bg-nw/5 px-2 py-1.5 text-[11px] text-neutral-600 ${className}`}>
+        <span className="min-w-0 truncate">
+          {tr(active, 'offlineHeld', { n: list.length })} · {mb(bytes)} {tr(active, 'offlineMb')}
+        </span>
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
+          className="shrink-0 rounded-md border border-neutral-300 bg-white px-1.5 py-0.5 text-[11px] text-neutral-600"
+        >
+          {tr(active, 'offlineFree')}
+        </button>
+      </div>
+
+      {open && (
+        <div className="fixed inset-0 z-[95] flex items-end justify-center bg-black/40" onClick={() => setOpen(false)}>
+          <div
+            dir={active === 'ar' ? 'rtl' : undefined}
+            className="w-full max-w-[520px] rounded-t-2xl border border-neutral-200 bg-white p-3 pb-[calc(env(safe-area-inset-bottom)+12px)] shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="mb-2 flex items-center justify-between">
+              <span className="text-[14px] font-semibold text-neutral-800">{tr(active, 'freeTitle')}</span>
+              <button type="button" onClick={() => setOpen(false)} aria-label={tr(active, 'close')} className="rounded-md px-2 py-1 text-[13px] text-neutral-400">
+                ✕
+              </button>
+            </div>
+            <div className="max-h-[52vh] space-y-1 overflow-y-auto">
+              {list.map((m) => (
+                <button
+                  key={m.n}
+                  type="button"
+                  onClick={() => remove(m.n)}
+                  className={`flex w-full items-center justify-between gap-2 rounded-lg border px-2.5 py-2 text-start text-[12.5px] ${
+                    armed === m.n ? 'border-red-300 bg-red-50 text-red-600' : 'border-neutral-200 bg-white text-neutral-700'
+                  }`}
+                >
+                  <span className="min-w-0 truncate">
+                    {tr(active, 'freeOne')} · {tr(active, 'lessonN', { n: m.n })}
+                    {m.title ? ` · ${m.title}` : ''}
+                  </span>
+                  <span className="shrink-0 text-[11px] text-neutral-500">{armed === m.n ? tr(active, 'offlineDeleteAsk') : `${mb(m.bytes)} ${tr(active, 'offlineMb')}`}</span>
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={() => remove('all')}
+                className={`flex w-full items-center justify-between gap-2 rounded-lg border px-2.5 py-2 text-start text-[12.5px] ${
+                  armed === 'all' ? 'border-red-300 bg-red-50 text-red-600' : 'border-neutral-200 bg-white text-neutral-700'
+                }`}
+              >
+                <span className="min-w-0 truncate">{tr(active, 'freeAll')}</span>
+                <span className="shrink-0 text-[11px] text-neutral-500">{armed === 'all' ? tr(active, 'offlineDeleteAsk') : `${mb(bytes)} ${tr(active, 'offlineMb')}`}</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </>
   )
 }
