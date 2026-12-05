@@ -1324,16 +1324,13 @@ export default function ScanReader({
                   onClick={(e) => { e.stopPropagation(); save(f.id, on ? '' : 'x') }}
                   aria-label={f.label || f.id}
                   aria-pressed={on}
-                  className={`absolute z-10 grid place-items-center rounded-sm border-2 ${
-                    status === undefined
-                      ? 'border-neutral-400 bg-white/70'
-                      : status
-                        ? 'border-emerald-600 bg-emerald-100 text-emerald-700'
-                        : 'border-rose-600 bg-rose-100 text-rose-700'
+                  className={`absolute z-10 grid place-items-center bg-transparent ${
+                    status === false ? 'text-rose-600' : 'text-emerald-600'
                   }`}
                   style={boxStyle(f)}
                 >
                   {on && <svg viewBox="0 0 24 24" className="h-full w-full" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" /></svg>}
+                  {status === false && !on && <svg viewBox="0 0 24 24" className="h-full w-full" fill="none" stroke="currentColor" strokeWidth="3"><path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /></svg>}
                 </button>
               )
             }
@@ -1369,12 +1366,16 @@ export default function ScanReader({
                 autoComplete="off"
                 spellCheck={false}
                 dir="ltr"
-                className={`absolute z-10 rounded-sm bg-white/85 px-1 text-left text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 focus:min-w-[7.5rem] focus:bg-white ${
-                  status === undefined
-                    ? 'border-b-2 border-dashed border-nw/60 focus:border-nw focus:bg-white'
-                    : status
-                      ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
-                      : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800'
+                className={`absolute z-10 rounded-sm px-1 text-[clamp(9px,1.35vw,17px)] outline-none transition focus:z-20 ${
+                  f.w <= 44 && f.h <= 44
+                    ? 'bg-transparent text-center focus:bg-white/95 ' +
+                      (status === undefined ? 'text-nw' : status ? 'text-emerald-700' : 'text-rose-700')
+                    : 'bg-white/85 text-left focus:min-w-[7.5rem] focus:bg-white ' +
+                      (status === undefined
+                        ? 'border-b-2 border-dashed border-nw/60 focus:border-nw'
+                        : status
+                          ? 'border-b-2 border-emerald-600 bg-emerald-50 text-emerald-800'
+                          : 'border-b-2 border-rose-600 bg-rose-50 text-rose-800')
                 }`}
                 style={fieldStyle(f) as React.CSSProperties}
               />
