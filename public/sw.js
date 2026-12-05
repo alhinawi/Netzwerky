@@ -28,6 +28,11 @@ const META = '/__nw-meta'
 // cache keys are absolute URLs: a bare path throws in the Request constructor
 const key = (path) => new URL(path, self.location.origin).href
 const LESSON = 'nw-lesson-'
+/** Files whose URL carries their content hash: a build that does not change one keeps
+ *  its name, so the previous build's copy is the same bytes and is reused without a
+ *  request. Everything else (pages, manifest, glossary, icons) is re-fetched, and with
+ *  the browser's own cache in front of it an unchanged file answers 304, not its body. */
+const IMMUTABLE = /^\/_next\/static\//
 const OFFLINE = '/offline'
 const RUNTIME_MAX = 80 * 1024 * 1024
 const MAX_ENTRY = 8 * 1024 * 1024
@@ -39,11 +44,23 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(SHELL)
+      // the newest older shell is this build's predecessor: what did not change is
+      // copied from it instead of being downloaded again on every deploy
+      const older = (await caches.keys()).filter((n) => n.startsWith('nw-shell-') && n !== SHELL).sort().reverse()
+      const prev = older.length ? await caches.open(older[0]) : null
       // one at a time: a single 404 must not throw away the whole shell
       for (const url of PRECACHE) {
         try {
-          const res = await fetch(new Request(url, { cache: 'reload' }))
-          if (!res || !res.ok) continue
+          const before = prev ? await prev.match(key(url)) : null
+          if (before && IMMUTABLE.test(url)) {
+            await cache.put(key(url), before)
+            continue
+          }
+          const res = await fetch(url)
+          if (!res || !res.ok) {
+            if (before) await cache.put(key(url), before)
+            continue
+          }
           if (res.redirected) {
             // a stored redirect can never answer a navigation: Chrome refuses it and the
             // reader lands on its own error page. So the flag goes before the body is kept,
