@@ -7,46 +7,28 @@
   "timing": "approximate",
   "segments": [
     {
-      "start": 0.6,
-      "end": 3.7,
-      "de": "1 Im Hochhaus zu Hause.",
-      "ar": "1 ساكن في برج."
+      "start": 0.7,
+      "end": 6.1,
+      "de": "Auf Gleis drei bitte zurückbleiben. Der Zug fährt ab.",
+      "ar": "على رصيف تلاتة، لو سمحتوا ابعدوا عن الحافة. القطر هيمشي."
     },
     {
-      "start": 5.5,
-      "end": 9.3,
-      "de": "Ich wollte nie in einem Hochhaus wohnen, aber jetzt finde ich es echt toll.",
-      "ar": "عمري ما كنت عايز أسكن في برج، بس دلوقتي شايفه حلو فعلاً."
-    },
-    {
-      "start": 9.8,
+      "start": 6.1,
       "end": 11.5,
-      "de": "Man kann über die ganze Stadt sehen.",
-      "ar": "تقدر تشوف المدينة كلها من فوق."
+      "de": "720 Züge fahren pro Tag von Hamburg in andere Städte:",
+      "ar": "720 قطر بيمشي كل يوم من هامبورج لمدن تانية:"
     },
     {
-      "start": 12.0,
-      "end": 13.9,
-      "de": "Die Zimmer sind hell, das ist super.",
-      "ar": "الأوض منوّرة، وده حلو أوي."
+      "start": 11.5,
+      "end": 23.1,
+      "de": "in acht Stunden nach Warschau, in sechs Stunden nach München, in fünf Stunden nach Kopenhagen, in zwei Stunden nach Berlin.",
+      "ar": "في 8 ساعات لوارسو، في 6 ساعات لميونخ، في 5 ساعات لكوبنهاجن، في ساعتين لبرلين."
     },
     {
-      "start": 15.0,
-      "end": 18.3,
-      "de": "Was nicht so gut ist, hier wohnen so viele Menschen.",
-      "ar": "اللي مش حلو إن ناس كتير أوي بتسكن هنا."
-    },
-    {
-      "start": 18.9,
-      "end": 20.4,
-      "de": "Meine Nachbarn kenne ich leider nicht.",
-      "ar": "للأسف مش بعرف جيراني."
-    },
-    {
-      "start": 20.4,
-      "end": 21.8,
-      "de": "Das finde ich nicht so schön.",
-      "ar": "ده مش عاجبني أوي."
+      "start": 23.1,
+      "end": 27.9,
+      "de": "450.000 Personen benutzen den Bahnhof täglich.",
+      "ar": "450 ألف شخص بيستخدموا المحطة كل يوم."
     }
   ]
 }
