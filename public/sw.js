@@ -124,9 +124,16 @@ self.addEventListener('fetch', (event) => {
 async function navigate(request) {
   const hit = await caches.match(request)
   if (hit) return hit
+  // no connection: do not wait for a fetch that cannot answer, go straight to the
+  // offline page (a browser that gives up first shows its own error instead)
+  if (self.navigator.onLine === false) return offlinePage()
   try {
-    const response = await fetch(request)
-    if (response && response.ok) remember(request, response.clone())
+    const response = await Promise.race([
+      fetch(request),
+      new Promise((resolve) => setTimeout(() => resolve(null), 4000)),
+    ])
+    if (!response) return offlinePage()
+    if (response.ok) remember(request, response.clone())
     return response
   } catch (e) {
     return offlinePage()
