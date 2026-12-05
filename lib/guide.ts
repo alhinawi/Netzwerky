@@ -14,6 +14,8 @@ export const GUIDE: Record<Lang, GuideText> = {
     back: 'Zurück zum Buch',
     items: [
       { h: 'Seiten umblättern', p: 'Wische auf der Seite nach links oder rechts, oder nutze die Pfeile unten. Die Seitenzahl in der Mitte unten (zum Beispiel 12 mit einem kleinen Pfeil) öffnet die Seitenauswahl, mit der du zu jeder Seite springst.' },
+      { h: 'Als App auf dem Handy installieren', p: 'In Chrome: Tippe oben rechts auf die drei Punkte und wähle „App installieren“ (oder „Zum Startbildschirm hinzufügen“). In Safari auf dem iPhone: Tippe unten auf Teilen und dann auf „Zum Startbildschirm“. Danach liegt das Netzwerky-Symbol auf dem Startbildschirm und öffnet ohne Adressleiste, wie eine App.' },
+      { h: 'Eine Lektion offline herunterladen', p: 'Öffne die Bibliothek (drei Striche oben links): neben jeder Lektion steht „Für offline herunterladen“. Ein Tipp genügt, danach steht dort „Offline gespeichert“. Die Lektion öffnet dann mit ihren Seiten, Aufnahmen und Bedeutungen ohne Internet, du kannst also im Kurs die Aufnahmen hören und die Aufgaben lösen. Gespeichert bleibt sie auf dem Gerät, bis du sie an derselben Stelle mit „Speicher freigeben“ löschst.' },
       { h: 'Wörter antippen', p: 'Tippe im Wortmodus auf ein Wort der Seite: Du siehst die Bedeutung und hörst die Aussprache.' },
       { h: 'Sätze antippen', p: 'Mit der Taste Wort / Satz wechselst du in den Satzmodus. Dann gehört ein Tipp zum ganzen Satz.' },
       { h: 'Aufnahmen abspielen', p: 'Tippe auf eine Audio-Markierung, um die Aufnahme zum Buch zu hören. Unten startest du den Player mit Abspielen und Pause.' },
@@ -32,6 +34,8 @@ export const GUIDE: Record<Lang, GuideText> = {
     back: 'Back to the book',
     items: [
       { h: 'Turn the pages', p: 'Swipe left or right on the page, or use the arrows at the bottom. The page number in the middle at the bottom (for example 12 with a small arrow) opens the page picker, which jumps to any page.' },
+      { h: 'Install it as an app on your phone', p: 'In Chrome: tap the three dots at the top right and choose "Install app" (or "Add to Home screen"). In Safari on the iPhone: tap Share at the bottom, then "Add to Home Screen". The Netzwerky icon then sits on your home screen and opens without the address bar, like an app.' },
+      { h: 'Download a lesson for offline use', p: 'Open the library (three lines at the top left): next to every lesson it says "Download for offline". One tap is enough, and it then says "Saved offline". The lesson opens with its pages, recordings and meanings without internet, so you can listen and do the exercises at the course. It stays on the device until you delete it in the same place with "Free up space".' },
       { h: 'Tap words', p: 'In word mode, tap a word on the page to see its meaning and hear it.' },
       { h: 'Tap sentences', p: 'The Word / Sentence button switches to sentence mode. Then a tap belongs to the whole sentence.' },
       { h: 'Play the recordings', p: 'Tap an audio marker to hear the recording that goes with the book. Use Play and Pause in the player at the bottom.' },
@@ -50,6 +54,8 @@ export const GUIDE: Record<Lang, GuideText> = {
     back: 'ارجع للكتاب',
     items: [
       { h: 'قلّب الصفحات', p: 'اسحب الصفحة يمين أو شمال، أو استخدم الأسهم اللي تحت. ورقم الصفحة اللي في النص تحت (زي 12 وجنبه سهم صغير) بيفتح اختيار الصفحة وتروح لأي صفحة على طول.' },
+      { h: 'ثبّت الموقع تطبيق على تليفونك', p: 'في كروم: دوس على التلات نقط اللي فوق على اليمين واختار «تثبيت التطبيق» (أو «إضافة إلى الشاشة الرئيسية»). وفي سفاري على الآيفون: دوس على زرار المشاركة اللي تحت، وبعدين «إضافة إلى الشاشة الرئيسية». بعدها هتلاقي أيقونة نتزويركي على شاشة تليفونك، وتفتح منها على طول من غير شريط المتصفح.' },
+      { h: 'نزّل الدرس وافتحه من غير نت', p: 'افتح المكتبة (التلات شرط اللي فوق على الشمال)، وهتلاقي جنب كل درس زرار «نزّل الدرس للأوفلاين». دوس عليه مرة واحدة، ولما يخلص هيكتب جنبه «محمّل أوفلاين». بعد كده الدرس بيفتح بصوره وصوته ومعاني كلماته وانت مش على النت، تقدر تسمع الصوت وتحل التمارين في السنتر. اللي نزّلته بيفضل على الجهاز لحد ما تمسحه من نفس المكان بـ«فضّي المساحة».' },
       { h: 'اضغط على الكلمة', p: 'في وضع كلمة، اضغط على أي كلمة في الصفحة وهتشوف معناها وتسمع نطقها.' },
       { h: 'اضغط على الجملة', p: 'زرار كلمة / جملة بيحوّلك لوضع الجملة، فالضغطة بتبقى على الجملة كلها.' },
       { h: 'شغّل التسجيلات', p: 'اضغط على علامة الصوت في الصفحة عشان تسمع تسجيل الكتاب. وفي الشريط اللي تحت فيه تشغيل وإيقاف.' },
