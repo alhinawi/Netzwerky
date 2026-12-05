@@ -129,10 +129,26 @@ async function navigate(request) {
     if (response && response.ok) remember(request, response.clone())
     return response
   } catch (e) {
-    const offline = await caches.match(OFFLINE)
-    if (offline) return offline
-    return new Response('Offline', { status: 503, headers: { 'content-type': 'text/plain; charset=utf-8' } })
+    return offlinePage()
   }
+}
+
+/** A page that is not on the device must never end as the browser's own error page. */
+async function offlinePage() {
+  try {
+    const cached = await caches.match(key(OFFLINE))
+    if (cached) return cached
+  } catch (e) {
+    /* fall through to the built-in page */
+  }
+  return new Response(
+    '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+      '<title>Netzwerky · offline</title><body style="font-family:system-ui;padding:24px;line-height:1.7">' +
+      '<h1 style="font-size:18px">مفيش نت، والصفحة دي مش متحمّلة</h1>' +
+      '<p>افتح المكتبة واختار درس محمّل (جنبه علامة ✓) عشان يفتح من غير نت.</p>' +
+      '<p><a href="/library/" style="color:#D7344F;font-weight:700">المكتبة · Bibliothek</a></p></body></html>',
+    { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } },
+  )
 }
 
 async function rsc(request, url) {
