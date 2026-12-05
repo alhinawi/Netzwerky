@@ -137,6 +137,11 @@ pronoun that goes with it.** The sentence already prints its subject
 has learned a mistake. Ask "what does this form mean", never "which person is
 it", on every choice exercise from here on.
 
+**This shape needs a nesting-capable reader.** The option boxes sit inside the line
+box, so a tap must resolve by coordinates with the innermost box winning: the
+option gives the form, the rest of the line gives the sentence. Do not ship the
+shape on a page until the hit-test supports parent and child boxes.
+
 ## Word-search (letter soup) exercises
 
 Some exercises hide verbs inside a grid of letters (`finden Sie elf Verben im
