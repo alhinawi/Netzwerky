@@ -1,0 +1,82 @@
+{
+  "track": "2-012",
+  "book": "a1-kb",
+  "page": 91,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.1,
+      "de": "Sie haben drei neue Nachrichten.",
+      "ar": "عندك 3 رسايل جديدة."
+    },
+    {
+      "start": 3.9,
+      "end": 6.9,
+      "de": "Nachricht eins.",
+      "ar": "الرسالة الأولى."
+    },
+    {
+      "start": 7.7,
+      "end": 9.2,
+      "de": "Hi, Thomas hier.",
+      "ar": "أهلاً، أنا توماس."
+    },
+    {
+      "start": 9.2,
+      "end": 13.3,
+      "de": "Du, ich finde dein Experiment okay, also gesund.",
+      "ar": "بص، أنا شايف تجربتك كويسة، يعني صحية."
+    },
+    {
+      "start": 14.5,
+      "end": 16.1,
+      "de": "Aber ist es nicht langweilig?",
+      "ar": "بس مش مملة؟"
+    },
+    {
+      "start": 17.1,
+      "end": 19.2,
+      "de": "Du gehst jeden Abend früh ins Bett.",
+      "ar": "إنت بتنام بدري كل ليلة."
+    },
+    {
+      "start": 19.7,
+      "end": 21.2,
+      "de": "Wir vermissen dich schon.",
+      "ar": "إحنا واحشنا بقى."
+    },
+    {
+      "start": 21.2,
+      "end": 24.6,
+      "de": "Gesund leben ist ja okay, aber die Freunde vergessen?",
+      "ar": "إنك تعيش صحي كويس، بس تنسى صحابك؟"
+    },
+    {
+      "start": 25.4,
+      "end": 26.8,
+      "de": "Das finde ich nicht okay.",
+      "ar": "ده مش عاجبني."
+    },
+    {
+      "start": 26.8,
+      "end": 27.4,
+      "de": "Also komm.",
+      "ar": "فتعالى بقى."
+    },
+    {
+      "start": 28.0,
+      "end": 30.5,
+      "de": "Am Freitag gehen wir wieder ins Nightlife.",
+      "ar": "يوم الجمعة هنخرج تاني السهر."
+    },
+    {
+      "start": 30.5,
+      "end": 31.9,
+      "de": "Wir warten auf dich.",
+      "ar": "إحنا مستنيينك."
+    }
+  ]
+}

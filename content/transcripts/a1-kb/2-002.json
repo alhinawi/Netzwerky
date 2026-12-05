@@ -1,0 +1,100 @@
+{
+  "track": "2-002",
+  "book": "a1-kb",
+  "page": 80,
+  "label": "1c",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 1.8,
+      "de": "Gespräch zwei.",
+      "ar": "محادثة اتنين."
+    },
+    {
+      "start": 1.8,
+      "end": 2.9,
+      "de": "Morgen, Adnan.",
+      "ar": "صباح الخير يا عدنان."
+    },
+    {
+      "start": 2.9,
+      "end": 4.0,
+      "de": "Hallo, Laura.",
+      "ar": "أهلاً يا لورا."
+    },
+    {
+      "start": 4.0,
+      "end": 5.6,
+      "de": "Wie geht's?",
+      "ar": "عامل إيه؟"
+    },
+    {
+      "start": 5.6,
+      "end": 6.7,
+      "de": "Danke, gut.",
+      "ar": "الحمد لله، تمام."
+    },
+    {
+      "start": 6.7,
+      "end": 7.8,
+      "de": "Und dir?",
+      "ar": "وإنتِ؟"
+    },
+    {
+      "start": 7.8,
+      "end": 9.5,
+      "de": "Auch alles gut.",
+      "ar": "أنا كمان تمام."
+    },
+    {
+      "start": 9.5,
+      "end": 11.7,
+      "de": "Sehen wir uns später?",
+      "ar": "هنتقابل بعدين؟"
+    },
+    {
+      "start": 11.7,
+      "end": 16.7,
+      "de": "Klar, wir haben einen Termin bei der Firma Pohl.",
+      "ar": "أكيد، عندنا ميعاد مع شركة بول."
+    },
+    {
+      "start": 16.7,
+      "end": 17.8,
+      "de": "Ja, stimmt.",
+      "ar": "أيوه، صح."
+    },
+    {
+      "start": 17.8,
+      "end": 19.4,
+      "de": "Um 3 Uhr.",
+      "ar": "الساعة 3."
+    },
+    {
+      "start": 19.4,
+      "end": 21.1,
+      "de": "Dann bis später.",
+      "ar": "يبقى نتقابل بعدين."
+    },
+    {
+      "start": 21.1,
+      "end": 22.2,
+      "de": "Bis dann.",
+      "ar": "مع السلامة."
+    },
+    {
+      "start": 22.2,
+      "end": 24.4,
+      "de": "Ich hole dich ab.",
+      "ar": "هعدّي أخدك."
+    },
+    {
+      "start": 24.4,
+      "end": 25.0,
+      "de": "Super.",
+      "ar": "تمام."
+    }
+  ]
+}

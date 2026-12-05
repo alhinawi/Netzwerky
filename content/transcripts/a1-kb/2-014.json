@@ -1,0 +1,82 @@
+{
+  "track": "2-014",
+  "book": "a1-kb",
+  "page": 91,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.6,
+      "de": "Nachricht drei",
+      "ar": "الرسالة التالتة."
+    },
+    {
+      "start": 4.3,
+      "end": 6.5,
+      "de": "Ja, hallo, ich bin's, Mama.",
+      "ar": "ألو، أنا ماما."
+    },
+    {
+      "start": 6.5,
+      "end": 8.0,
+      "de": "Wie geht es dir?",
+      "ar": "عاملة إيه؟"
+    },
+    {
+      "start": 8.7,
+      "end": 12.2,
+      "de": "Du isst ja jetzt so wenig und machst so viel Sport.",
+      "ar": "إنتِ بقيتي بتاكلي قليل أوي وبتمارسي رياضة كتير."
+    },
+    {
+      "start": 12.7,
+      "end": 13.6,
+      "de": "Ich weiß nicht.",
+      "ar": "مش عارفة."
+    },
+    {
+      "start": 13.6,
+      "end": 15.4,
+      "de": "Ist das wirklich gut für dich?",
+      "ar": "هو ده فعلاً كويس ليكي؟"
+    },
+    {
+      "start": 16.4,
+      "end": 17.7,
+      "de": "Das ist gefährlich.",
+      "ar": "ده خطر."
+    },
+    {
+      "start": 17.7,
+      "end": 19.5,
+      "de": "Geht es dir gut?",
+      "ar": "إنتِ كويسة؟"
+    },
+    {
+      "start": 20.5,
+      "end": 23.0,
+      "de": "Hast du am Wochenende Zeit?",
+      "ar": "عندك وقت في الويك إند؟"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "de": "Komm doch zu uns.",
+      "ar": "تعالي عندنا."
+    },
+    {
+      "start": 25.0,
+      "end": 28.0,
+      "de": "Ich koche dir was, dein Lieblingsessen.",
+      "ar": "هطبخلك حاجة، أكلتك المفضلة."
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "de": "Melde dich.",
+      "ar": "كلميني."
+    }
+  ]
+}

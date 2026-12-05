@@ -1,0 +1,190 @@
+{
+  "track": "2-011",
+  "book": "a1-kb",
+  "page": 87,
+  "label": "9b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.4,
+      "de": "1 Ist das wieder heiß heute, oder?",
+      "ar": "1 الجو حر النهارده تاني، مش كده؟"
+    },
+    {
+      "start": 4.4,
+      "end": 5.9,
+      "de": "Ja, das stimmt.",
+      "ar": "أيوه، صح."
+    },
+    {
+      "start": 5.9,
+      "end": 8.4,
+      "de": "Zum Arbeiten etwas zu heiß.",
+      "ar": "حر شوية على الشغل."
+    },
+    {
+      "start": 8.4,
+      "end": 14.1,
+      "de": "Da möchte man lieber an den See oder ins Schwimmbad gehen.",
+      "ar": "الواحد كان يفضّل يروح البحيرة أو حمام السباحة."
+    },
+    {
+      "start": 14.1,
+      "end": 17.6,
+      "de": "Na ja, ein toller Sommer dieses Jahr.",
+      "ar": "بس صيف حلو السنة دي."
+    },
+    {
+      "start": 17.6,
+      "end": 20.2,
+      "de": "Also, einen schönen Tag noch.",
+      "ar": "طيب، يوم سعيد."
+    },
+    {
+      "start": 20.2,
+      "end": 21.7,
+      "de": "Danke, Ihnen auch.",
+      "ar": "شكراً، ولحضرتك كمان."
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "de": "Alles klar?",
+      "ar": "كله تمام؟"
+    },
+    {
+      "start": 24.6,
+      "end": 26.7,
+      "de": "Ja, ja, alles gut.",
+      "ar": "أيوه أيوه، كله تمام."
+    },
+    {
+      "start": 26.7,
+      "end": 31.2,
+      "de": "Sag mal, hast du gestern auch das Fußballspiel gesehen?",
+      "ar": "قولّي، شفت ماتش الكورة إمبارح؟"
+    },
+    {
+      "start": 31.2,
+      "end": 34.2,
+      "de": "Ja, das war echt spannend, oder?",
+      "ar": "أيوه، كان مشوّق أوي، مش كده؟"
+    },
+    {
+      "start": 34.2,
+      "end": 36.8,
+      "de": "Zum Glück haben wir gewonnen.",
+      "ar": "الحمد لله كسبنا."
+    },
+    {
+      "start": 36.8,
+      "end": 39.8,
+      "de": "Das 3:2 war ja wichtig.",
+      "ar": "الـ3:2 كانت مهمة."
+    },
+    {
+      "start": 39.8,
+      "end": 43.3,
+      "de": "Nächste Woche spielen wir dann gegen Stuttgart.",
+      "ar": "الأسبوع الجاي هنلعب ضد شتوتجارت."
+    },
+    {
+      "start": 43.3,
+      "end": 44.8,
+      "de": "Am Samstag, oder?",
+      "ar": "يوم السبت، مش كده؟"
+    },
+    {
+      "start": 44.8,
+      "end": 46.9,
+      "de": "Du, ich muss los.",
+      "ar": "لازم أمشي."
+    },
+    {
+      "start": 46.9,
+      "end": 47.9,
+      "de": "Bis später.",
+      "ar": "نتقابل بعدين."
+    },
+    {
+      "start": 47.9,
+      "end": 49.4,
+      "de": "Ja, bis dann.",
+      "ar": "أيوه، مع السلامة."
+    },
+    {
+      "start": 51.8,
+      "end": 53.5,
+      "de": "3 Guten Morgen.",
+      "ar": "3 صباح الخير."
+    },
+    {
+      "start": 53.5,
+      "end": 54.6,
+      "de": "Guten Morgen.",
+      "ar": "صباح الخير."
+    },
+    {
+      "start": 54.6,
+      "end": 57.3,
+      "de": "Na, wie war das Wochenende?",
+      "ar": "إيه، الويك إند كان عامل إزاي؟"
+    },
+    {
+      "start": 57.3,
+      "end": 58.4,
+      "de": "Sehr schön.",
+      "ar": "حلو جداً."
+    },
+    {
+      "start": 58.4,
+      "end": 66.0,
+      "de": "Wir hatten Familienbesuch und das ist ja immer schön, aber auch ein bisschen anstrengend.",
+      "ar": "جاتلنا زيارة عائلية وده دايماً حلو، بس متعب شوية."
+    },
+    {
+      "start": 66.0,
+      "end": 67.6,
+      "de": "Und bei Ihnen?",
+      "ar": "وحضرتك؟"
+    },
+    {
+      "start": 67.6,
+      "end": 69.3,
+      "de": "Auch gut, danke.",
+      "ar": "كويس كمان، شكراً."
+    },
+    {
+      "start": 69.3,
+      "end": 73.6,
+      "de": "Wir waren in Berlin und haben Freunde besucht.",
+      "ar": "كنا في برلين وزرنا صحاب."
+    },
+    {
+      "start": 73.6,
+      "end": 76.4,
+      "de": "Ah, das klingt auch gut.",
+      "ar": "آه، ده كمان حلو."
+    },
+    {
+      "start": 76.4,
+      "end": 79.1,
+      "de": "Ja, es war wirklich nett.",
+      "ar": "أيوه، كان لطيف فعلاً."
+    },
+    {
+      "start": 79.1,
+      "end": 80.7,
+      "de": "Also, bis später.",
+      "ar": "طيب، نتقابل بعدين."
+    },
+    {
+      "start": 80.7,
+      "end": 81.3,
+      "de": "Tschüss.",
+      "ar": "مع السلامة."
+    }
+  ]
+}

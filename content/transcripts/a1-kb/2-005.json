@@ -1,0 +1,76 @@
+{
+  "track": "2-005",
+  "book": "a1-kb",
+  "page": 80,
+  "label": "1b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.6,
+      "de": "Gespräch fünf.",
+      "ar": "محادثة خمسة."
+    },
+    {
+      "start": 1.6,
+      "end": 2.6,
+      "de": "Hi Rita.",
+      "ar": "أهلاً يا ريتا."
+    },
+    {
+      "start": 2.6,
+      "end": 3.5,
+      "de": "Morgen, Adnan.",
+      "ar": "صباح الخير يا عدنان."
+    },
+    {
+      "start": 3.5,
+      "end": 5.4,
+      "de": "Hallo Elias, komm rein.",
+      "ar": "أهلاً يا إلياس، ادخل."
+    },
+    {
+      "start": 5.4,
+      "end": 9.2,
+      "de": "Du Rita, ich hole Elias heute etwas später.",
+      "ar": "يا ريتا، هاخد إلياس النهارده متأخر شوية."
+    },
+    {
+      "start": 9.2,
+      "end": 13.4,
+      "de": "Kein Problem, wir haben ja bis 6 Uhr geöffnet.",
+      "ar": "مفيش مشكلة، إحنا فاتحين لحد الساعة 6."
+    },
+    {
+      "start": 13.4,
+      "end": 13.9,
+      "de": "Super.",
+      "ar": "ممتاز."
+    },
+    {
+      "start": 13.9,
+      "end": 18.1,
+      "de": "Ich denke, ich bin so um 5 Uhr da.",
+      "ar": "أظن هكون هنا حوالي الساعة 5."
+    },
+    {
+      "start": 18.1,
+      "end": 20.5,
+      "de": "Alles klar, dann bis später.",
+      "ar": "تمام، يبقى نتقابل بعدين."
+    },
+    {
+      "start": 20.5,
+      "end": 21.4,
+      "de": "Tschüss Rita.",
+      "ar": "مع السلامة يا ريتا."
+    },
+    {
+      "start": 21.4,
+      "end": 22.9,
+      "de": "Viel Spaß, Elias.",
+      "ar": "اتبسط يا إلياس."
+    }
+  ]
+}

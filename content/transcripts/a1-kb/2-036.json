@@ -1,0 +1,46 @@
+{
+  "track": "2-036",
+  "book": "a1-kb",
+  "page": 113,
+  "label": "4a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 3.7,
+      "de": "Stell den Computer ins Schlafzimmer, bitte.",
+      "ar": "حط الكمبيوتر في أوضة النوم من فضلك."
+    },
+    {
+      "start": 6.1,
+      "end": 8.0,
+      "de": "Bring den Herd in die Küche bitte.",
+      "ar": "وديّ البوتاجاز للمطبخ من فضلك."
+    },
+    {
+      "start": 10.6,
+      "end": 13.2,
+      "de": "Bring die Lampe bitte ins Arbeitszimmer.",
+      "ar": "وديّ اللمبة لأوضة المكتب من فضلك."
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "de": "Bitte stellt das Regal in den Flur.",
+      "ar": "حطوا الرف في الممر من فضلكم."
+    },
+    {
+      "start": 20.5,
+      "end": 22.9,
+      "de": "Stellt den Sessel ins Wohnzimmer.",
+      "ar": "حطوا الكرسي في الصالة."
+    },
+    {
+      "start": 25.4,
+      "end": 27.8,
+      "de": "Bitte bring den Teppich ins Schlafzimmer.",
+      "ar": "وديّ السجادة لأوضة النوم من فضلك."
+    }
+  ]
+}
