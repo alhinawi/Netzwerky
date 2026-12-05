@@ -108,6 +108,28 @@ Open both halves, read the box edges off the grid, and write them down. Check th
 result in a screenshot with the debug outline on (`#boxes` in the URL), not just
 by eye on the numbers.
 
+## Two-option exercises
+
+Some exercises print two tick-box options inside the sentence: `Ich ☐habe ☐bin dich
+lange nicht gesehen`, `Was ☐hast ☐bist du ...`, `Du, Emil ☐hat ☐ist nach Hamburg
+gezogen`. The student ticks one. Box them like this, every time:
+
+1. **The sentence line gets one box over the whole printed line**, and its `text`
+   keeps the blank where the book puts the choice:
+   `Hey, wie geht's? (1) Ich ____ dich ja lange nicht gesehen!`
+   Its `ar` is a full Egyptian Arabic sentence with the blank kept, never a slash:
+   `إزيك؟ (١) أنا ____ مشوفتكش من زمان!`
+2. **Each printed option gets its own small box on the option word itself**, so the
+   student can tap `habe` and `bin` separately and read or hear each one:
+   `habe` → `عندي` , `bin` → `أنا` , `hast` → `عندك` , `bist` → `إنت` ,
+   `hat` → `عنده` , `ist` → `هو` , `haben` → `عندنا` , `sind` → `إحنا` ,
+   `habt` → `عندكم` , `seid` → `إنتو`.
+
+Why: a box that reads `habe / bin` in one string is neither the book's shape nor a
+sentence anyone would translate, and the student cannot tell what the two choices
+are. The line box answers "what does this sentence say", the option boxes answer
+"what does each choice mean". No option word may be left outside a box.
+
 ## Audio
 
 The book prints a track label next to a speaker icon (e.g. `1.17`). The file is
