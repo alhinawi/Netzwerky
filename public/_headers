@@ -1,3 +1,9 @@
+/sw.js
+  Cache-Control: no-cache
+/offline/*
+  Cache-Control: public, max-age=0, must-revalidate
+/manifest.webmanifest
+  Content-Type: application/manifest+json
 /pages/*
   Cache-Control: public, max-age=31536000, immutable
 /audio/*

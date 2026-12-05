@@ -17,6 +17,7 @@ import { ttsUrl } from '@/lib/tts'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { trackIdOf, transcriptFor } from '@/content/transcripts'
+import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
 
 type LibBook = {
@@ -1853,6 +1854,7 @@ export default function ScanReader({
               <div className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-neutral-500">
                 {kindLabel(library.find((b) => b.id === page.book)?.kind)} · {level}
               </div>
+              <OfflineBookSummary book={page.book} lang={lang} className="mb-2" />
               <div className="space-y-1">
                 {chapters.map((c) => {
                   const list = pageChapters.filter((x) => x.chapter === c.n).map((x) => x.printed)
@@ -1860,21 +1862,23 @@ export default function ScanReader({
                   const meta = library.find((b) => b.id === page.book)?.chapters.find((x) => x.n === c.n)
                   const current = (page.part ?? page.chapter) === c.n
                   return (
-                    <button
-                      key={c.n}
-                      onClick={() => { setNavOpen(false); if (c.first !== page.printed) go(c.first) }}
-                      className={`flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left ${current ? 'bg-nw/10' : ''}`}
-                    >
-                      <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full border text-[12px] font-bold ${current ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}>
-                        {c.n === 0 ? '–' : Number.isInteger(c.n) ? c.n : '★'}
-                      </span>
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate text-[13px] text-neutral-800">
-                          {c.n === 0 ? (meta?.title ?? '') : Number.isInteger(c.n) ? t('lesson', { n: c.n }) : t('platform')} {c.n !== 0 && meta?.title ? `· ${meta.title}` : ''}
+                    <div key={c.n} className={`flex items-center gap-1 rounded-lg pr-1.5 ${current ? 'bg-nw/10' : ''}`}>
+                      <button
+                        onClick={() => { setNavOpen(false); if (c.first !== page.printed) go(c.first) }}
+                        className="flex min-w-0 flex-1 items-center gap-3 px-2 py-2 text-left"
+                      >
+                        <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full border text-[12px] font-bold ${current ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}>
+                          {c.n === 0 ? '–' : Number.isInteger(c.n) ? c.n : '★'}
                         </span>
-                      </span>
-                      <span className="shrink-0 text-[11px] text-neutral-500">{list[0]}–{list[list.length - 1]}</span>
-                    </button>
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate text-[13px] text-neutral-800">
+                            {c.n === 0 ? (meta?.title ?? '') : Number.isInteger(c.n) ? t('lesson', { n: c.n }) : t('platform')} {c.n !== 0 && meta?.title ? `· ${meta.title}` : ''}
+                          </span>
+                        </span>
+                        <span className="shrink-0 text-[11px] text-neutral-500">{list[0]}–{list[list.length - 1]}</span>
+                      </button>
+                      <OfflineLessonButton book={page.book} n={String(c.n)} lang={lang} />
+                    </div>
                   )
                 })}
               </div>

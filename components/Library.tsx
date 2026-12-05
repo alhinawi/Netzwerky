@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { books } from '@/data/books'
 import { pagesOf } from '@/content/scan'
+import { InstallApp } from '@/components/Pwa'
 
 const spine: Record<string, string> = { A1: 'bg-[#d63f59]', A2: 'bg-[#7fb352]', B1: 'bg-[#2e6e97]' }
 
@@ -11,6 +12,9 @@ export default function Library() {
         <Link href="/" className="text-sm text-neutral-500 hover:text-nw">← Start</Link>
         <h1 className="text-lg font-semibold">المكتبة · Bibliothek</h1>
         <span className="w-12" />
+      </div>
+      <div className="mb-4">
+        <InstallApp />
       </div>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {books.map((b) => (

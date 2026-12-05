@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
+import PwaManager from '@/components/Pwa'
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -38,7 +39,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="de">
-      <body>{children}</body>
+      <body>
+        <PwaManager />
+        {children}
+      </body>
     </html>
   )
 }
