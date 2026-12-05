@@ -816,7 +816,7 @@ export default function ScanReader({
   const audioSpots = page.audio.filter((a) => !a.disabled)
 
   // transcript for the track that was last played; before anything is played, the page's first track
-  // with data. Once a track has played the panel never falls back to another track, so a held track
+  // only (never a later track's script). Once a track has played the panel never falls back to another track, so a held track
   // (no transcript yet) shows none instead of a different track's script. A track that is not on
   // this page is ignored too, so the panel can never show another page's script.
   const pageTracks = audioSpots.flatMap((a) => a.src)
@@ -824,7 +824,7 @@ export default function ScanReader({
     ? transcriptFor(page.book, trTrack)
     : trTrack
       ? null
-      : (pageTracks.map((src) => transcriptFor(page.book, src)).find(Boolean) ?? null)
+      : (pageTracks.length ? transcriptFor(page.book, pageTracks[0]) : null)
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
   const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
