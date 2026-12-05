@@ -45,7 +45,7 @@ export const p48: ScanPage = {
     { id: 'w35', x: 238, y: 1282, w: 131, h: 29, text: "das Souvenir", ar: "هدية تذكارية، تذكار" },
     { id: 'w36', x: 239, y: 1315, w: 105, h: 27, text: "unterwegs", ar: "في الطريق" },
     { id: 'w37', x: 238, y: 1344, w: 130, h: 29, text: "die Variation", ar: "التنوع، الختالف" },
-    { id: 'w38', x: 238, y: 1376, w: 146, h: 28, text: "die Architektur", ar: "" },
+    { id: 'w38', x: 238, y: 1376, w: 146, h: 28, text: "die Architektur", ar: "هندسة معمارية، فن معماري" },
     { id: 'w39', x: 238, y: 1407, w: 130, h: 30, text: "der Designer", ar: "المصمم" },
     { id: 'w40', x: 238, y: 1438, w: 146, h: 29, text: "die Designerin", ar: "المصممة" },
     { id: 'w41', x: 237, y: 1469, w: 75, h: 29, text: "einfach", ar: "بسهولة هذا بسيط جدا، ببساطة" },
