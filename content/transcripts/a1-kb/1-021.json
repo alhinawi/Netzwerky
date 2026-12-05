@@ -7,28 +7,160 @@
   "timing": "approximate",
   "segments": [
     {
-      "start": 0.7,
+      "start": 0.0,
+      "end": 1.6,
+      "de": "Guten Tag.",
+      "ar": "مساء الخير."
+    },
+    {
+      "start": 1.6,
+      "end": 4.8,
+      "de": "Zum Hotel Michel, bitte.",
+      "ar": "على فندق ميشيل لو سمحت."
+    },
+    {
+      "start": 4.8,
       "end": 5.6,
-      "de": "Wir fahren jetzt durch den Hafen von Hamburg.",
-      "ar": "إحنا دلوقتي بنعدّي في ميناء هامبورج."
+      "de": "Moin.",
+      "ar": "أهلاً."
     },
     {
       "start": 5.6,
+      "end": 8.0,
+      "de": "Hotel Michel, okay.",
+      "ar": "فندق ميشيل، تمام."
+    },
+    {
+      "start": 8.0,
       "end": 10.4,
-      "de": "12.000 Schiffe kommen pro Jahr nach Hamburg.",
-      "ar": "12 ألف سفينة تيجي هامبورج كل سنة."
+      "de": "Kennen Sie Hamburg?",
+      "ar": "حضرتك تعرف هامبورج؟"
     },
     {
       "start": 10.4,
-      "end": 15.6,
-      "de": "Die Schiffe fahren in 900 Städte, in 175 Länder.",
-      "ar": "السفن بتروح 900 مدينة في 175 دولة."
+      "end": 11.2,
+      "de": "Nein.",
+      "ar": "لا."
     },
     {
-      "start": 15.6,
-      "end": 20.4,
-      "de": "Der Hafen ist über 72 Quadratkilometer groß.",
-      "ar": "الميناء أكبر من 72 كيلومتر مربع."
+      "start": 11.2,
+      "end": 15.2,
+      "de": "Na, das ist der Bahnhof.",
+      "ar": "ده بقى محطة القطر."
+    },
+    {
+      "start": 15.2,
+      "end": 16.8,
+      "de": "Ah, ja.",
+      "ar": "آه، أيوه."
+    },
+    {
+      "start": 16.8,
+      "end": 22.4,
+      "de": "Und das hier rechts ist die Kunsthalle.",
+      "ar": "واللي على اليمين ده قاعة الفنون."
+    },
+    {
+      "start": 22.4,
+      "end": 25.6,
+      "de": "Das ist ein Museum.",
+      "ar": "ده متحف."
+    },
+    {
+      "start": 25.6,
+      "end": 26.4,
+      "de": "Interessant.",
+      "ar": "مثير للاهتمام."
+    },
+    {
+      "start": 26.4,
+      "end": 30.4,
+      "de": "Und wie heißt der See?",
+      "ar": "واسم البحيرة إيه؟"
+    },
+    {
+      "start": 30.4,
+      "end": 31.2,
+      "de": "See?",
+      "ar": "بحيرة؟"
+    },
+    {
+      "start": 31.2,
+      "end": 37.6,
+      "de": "Das ist kein See, das ist ein Fluss.",
+      "ar": "دي مش بحيرة، دي نهر."
+    },
+    {
+      "start": 37.6,
+      "end": 40.8,
+      "de": "Der Fluss heißt Alster.",
+      "ar": "النهر اسمه ألستر."
+    },
+    {
+      "start": 40.8,
+      "end": 42.4,
+      "de": "Ach so.",
+      "ar": "آه كده."
+    },
+    {
+      "start": 42.4,
+      "end": 45.6,
+      "de": "Und was ist das?",
+      "ar": "وإيه ده؟"
+    },
+    {
+      "start": 45.6,
+      "end": 48.8,
+      "de": "Ist das eine Kirche?",
+      "ar": "ده كنيسة؟"
+    },
+    {
+      "start": 48.8,
+      "end": 52.8,
+      "de": "Nein, das ist das Rathaus.",
+      "ar": "لا، ده مبنى البلدية."
+    },
+    {
+      "start": 52.8,
+      "end": 54.5,
+      "de": "Ah, ja.",
+      "ar": "آه، أيوه."
+    },
+    {
+      "start": 54.5,
+      "end": 57.7,
+      "de": "Hier ist eine Kirche.",
+      "ar": "وهنا فيه كنيسة."
+    },
+    {
+      "start": 57.7,
+      "end": 60.9,
+      "de": "Das ist die Michaeliskirche.",
+      "ar": "دي كنيسة ميخائيل."
+    },
+    {
+      "start": 60.9,
+      "end": 64.1,
+      "de": "Wir sagen der Michel.",
+      "ar": "إحنا بنقول لها ميشيل."
+    },
+    {
+      "start": 64.1,
+      "end": 66.5,
+      "de": "Ah, sehr schön.",
+      "ar": "آه، حلوة أوي."
+    },
+    {
+      "start": 66.5,
+      "end": 72.1,
+      "de": "Und da ist auch schon das Hotel.",
+      "ar": "وهوه الفندق أهو."
+    },
+    {
+      "start": 72.1,
+      "end": 76.9,
+      "de": "Das macht dann 13,70 bitte.",
+      "ar": "يبقى الحساب 13،70 لو سمحت."
     }
   ]
 }
