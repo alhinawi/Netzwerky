@@ -30,8 +30,15 @@ for (const d of readdirSync('content/scan', { withFileTypes: true })) {
   for (const f of readdirSync(join('content/scan', d.name))) {
     if (!f.endsWith('.ts')) continue
     const src = readFileSync(join('content/scan', d.name, f), 'utf8')
-    for (const m of src.matchAll(/text: '((?:[^'\\]|\\.)*)'/g)) {
-      const t = norm(m[1].replace(/\\'/g, "'").replace(/\\\\/g, '\\'))
+    // A text field is written with single quotes, double quotes or a backtick, and the
+    // writer switches to double quotes exactly when the German has an apostrophe
+    // ("Wie war's?"), so matching one style silently dropped 143 fields and every word
+    // that only appears inside them. All three are read, and the escapes are undone.
+    for (const m of src.matchAll(/text:\s*(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|`((?:[^`\\$]|\\.)*)`)/g)) {
+      const raw = m[1] ?? m[2] ?? m[3] ?? ''
+      const t = norm(
+        raw.replace(/\\n/g, ' ').replace(/\\'/g, "'").replace(/\\"/g, '"').replace(/\\\\/g, '\\'),
+      )
       if (t) texts.add(t)
     }
   }
