@@ -126,6 +126,12 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(asset(request, url, event))
 })
 
+/** How long a page that is not on the device may take before the offline page
+ *  answers instead. Nine seconds, not four: on a slow mobile connection a real page
+ *  often needs six, and being told the site is down is worse than waiting. The
+ *  instant offline path is only for a browser that already knows it is offline. */
+const NAV_TIMEOUT_MS = 9000
+
 async function navigate(request) {
   const hit = await caches.match(request)
   if (hit) return hit
@@ -135,7 +141,7 @@ async function navigate(request) {
   try {
     const response = await Promise.race([
       fetch(request),
-      new Promise((resolve) => setTimeout(() => resolve(null), 4000)),
+      new Promise((resolve) => setTimeout(() => resolve(null), NAV_TIMEOUT_MS)),
     ])
     if (!response) return offlinePage()
     if (response.ok) remember(request, response.clone())
