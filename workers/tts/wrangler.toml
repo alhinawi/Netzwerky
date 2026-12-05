@@ -1,0 +1,20 @@
+# netzwerky-tts: the Worker the reader asks for a word it has no recording of.
+#
+# Deploy from this directory:  npx wrangler deploy
+#
+# The GATE binding is not optional. Without it a cache miss returns 503 and the
+# reader silently falls back to the device voice, so it lives here as well as on the
+# deployed script: a deploy from a config without it would take the limiter away.
+# The ELEVENLABS_API_KEY_1..9 secrets are set outside this file and survive a deploy.
+
+name = "netzwerky-tts"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[durable_objects.bindings]]
+name = "GATE"
+class_name = "Gate"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Gate"]

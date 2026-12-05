@@ -276,7 +276,14 @@ async function tts(env, url, request) {
   return json({ error: 'all keys failed', tried }, 502)
 }
 
-async function status(env) {
+/**
+ * Health for monitoring. The public answer is deliberately coarse: how many keys can
+ * serve, whether the budget is healthy, and nothing per key. Key names, per-key
+ * usage and reset dates advertise the setup and the free-tier budget to anyone who
+ * finds the URL, so they are only returned when STATUS_TOKEN is set as a Worker
+ * secret and the request carries it in x-status-token.
+ */
+async function status(env, full = false) {
   const keys = keyList(env)
   const out = []
   for (const k of keys) {
@@ -304,14 +311,20 @@ async function status(env) {
     out.push(entry)
   }
   const usable = out.filter((e) => e.ok && (e.remaining || 0) >= MIN_REMAINING && !e.cooling)
-  return json({
-    worker: 'netzwerky-tts',
-    voice: VOICE_ID,
-    model: MODEL_ID,
-    keys: out,
-    usable_keys: usable.length,
-    remaining_total: out.reduce((a, e) => a + (e.ok ? e.remaining || 0 : 0), 0),
-  })
+  const remaining = out.reduce((a, e) => a + (e.ok ? e.remaining || 0 : 0), 0)
+  if (full) {
+    return json({
+      worker: 'netzwerky-tts',
+      voice: VOICE_ID,
+      model: MODEL_ID,
+      keys: out,
+      usable_keys: usable.length,
+      remaining_total: remaining,
+    })
+  }
+  // low: less than a day's paid budget left; out: nothing left to generate with
+  const budget = usable.length === 0 ? 'out' : remaining < GLOBAL_DAY_CHARS ? 'low' : 'ok'
+  return json({ worker: 'netzwerky-tts', ok: usable.length > 0, usable_keys: usable.length, keys: out.length, budget })
 }
 
 export default {
@@ -321,11 +334,15 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors })
     try {
       if (url.pathname === '/status') {
-        // public, and it asks ElevenLabs once per key: serve one copy for a minute
-        const sk = new Request(STATUS_KEY)
+        // The detail asks ElevenLabs once per key, so the coarse answer is cached for a
+        // minute. The per-key detail is never cached anywhere: it is only for a caller
+        // holding STATUS_TOKEN, and a cached copy could be handed to the next visitor.
+        const full = Boolean(env.STATUS_TOKEN) && request.headers.get('x-status-token') === env.STATUS_TOKEN
+        if (full) return await status(env, true)
+        const sk = new Request(`${STATUS_KEY}/${Math.floor(Date.now() / 60000)}`)
         const hit = await caches.default.match(sk)
         if (hit) return hit
-        const res = await status(env)
+        const res = await status(env, false)
         const copy = new Response(res.body, res)
         copy.headers.set('Cache-Control', 'public, max-age=60')
         await caches.default.put(sk, copy.clone())
