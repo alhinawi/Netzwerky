@@ -16,7 +16,7 @@ import { pronounceUrl } from '@/lib/pronounce'
 import { ttsUrl } from '@/lib/tts'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
-import { trackIdOf, transcriptFor } from '@/content/transcripts'
+import { noteFor, trackIdOf, transcriptFor } from '@/content/transcripts'
 import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
 
@@ -852,11 +852,11 @@ export default function ScanReader({
   // (no transcript yet) shows none instead of a different track's script. A track that is not on
   // this page is ignored too, so the panel can never show another page's script.
   const pageTracks = audioSpots.flatMap((a) => a.src)
-  const transcript = trTrack && pageTracks.includes(trTrack)
-    ? transcriptFor(page.book, trTrack)
-    : trTrack
-      ? null
-      : (pageTracks.length ? transcriptFor(page.book, pageTracks[0]) : null)
+  const trSrc = trTrack && pageTracks.includes(trTrack) ? trTrack : trTrack ? null : (pageTracks[0] ?? null)
+  const transcript = trSrc ? transcriptFor(page.book, trSrc) : null
+  // a track with no transcript still opens the panel with one line saying why, so a student
+  // never reads a blank box as a broken app
+  const trNote = transcript || !trSrc ? null : noteFor(page.book, trSrc)
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
   const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
@@ -1630,7 +1630,7 @@ export default function ScanReader({
       />
 
       <div ref={barRef} className="fixed inset-x-0 bottom-0 z-30 border-t border-neutral-200 bg-white">
-        {transcript && trOpen && (
+        {(transcript || trNote) && trOpen && (
           <div className="max-h-[42vh] overflow-y-auto border-b border-neutral-200 bg-[#faf9f7]">
             <div className="mx-auto max-w-[1180px] px-3 py-2">
               <div className="mb-1.5 flex items-center justify-between gap-2">
@@ -1638,6 +1638,7 @@ export default function ScanReader({
                   <span className={`text-[12px] font-semibold text-neutral-700 ${lc}`}>
                     {t('transcript')}
                   </span>
+                  {transcript && (
                   <button
                     type="button"
                     onClick={toggleTrAr}
@@ -1648,12 +1649,14 @@ export default function ScanReader({
                     {/* 44px hit box; on = filled, off = outlined with a struck-through label */}
                     <span className={`rounded-md px-2 py-0.5 text-[12px] leading-5 ${lc} ${trAr ? 'bg-nw text-white' : 'border border-neutral-300 text-neutral-400 line-through'}`}>{t('translation')}</span>
                   </button>
+                  )}
                 </span>
-                <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>
+                {transcript && <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>}
                 <button onClick={toggleTr} aria-label={t('transcriptClose')} className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-neutral-400 hover:bg-neutral-200">
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2"><path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /></svg>
                 </button>
               </div>
+              {transcript ? (
               <ol className="space-y-2">
                 {transcript.segments.map((g, i) => (
                   <li key={`${g.start}-${i}`} ref={i === trActive ? trActiveRef : undefined} className={`flex items-stretch rounded ${i === trActive ? 'bg-nw-soft' : ''} ${looping(g) ? 'ring-2 ring-nw' : ''}`}>
@@ -1689,6 +1692,11 @@ export default function ScanReader({
                   </li>
                 ))}
               </ol>
+              ) : (
+                <p className={`px-1.5 py-1.5 text-[13px] leading-snug text-neutral-600 ${lc}`}>
+                  {t(trNote === 'sound-scene' ? 'noteSoundScene' : 'noteNoPrint')}
+                </p>
+              )}
             </div>
           </div>
         )}
@@ -1706,7 +1714,7 @@ export default function ScanReader({
           <div className="flex items-center justify-between text-[12px] text-neutral-600">
             <span className="flex min-w-0 items-center gap-1.5">
               <span className="truncate">{audioLabel ?? audioSpots[0]?.label ?? 'CD1 · Track —'}</span>
-              {transcript && (
+              {(transcript || trNote) && (
                 <button
                   onClick={toggleTr}
                   aria-pressed={trOpen}
