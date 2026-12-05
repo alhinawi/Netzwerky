@@ -113,6 +113,10 @@ const de = {
   installApp: 'App installieren',
   installIos: 'Teilen → Zum Home-Bildschirm',
   installHint: 'Läuft auch ohne Internet',
+  openBook: 'Buch öffnen',
+  comingSoon: 'Demnächst',
+  start: 'Start',
+  chaptersN: '{n} Kapitel',
 }
 type Dict = Record<keyof typeof de, string>
 
@@ -225,6 +229,10 @@ const en: Dict = {
   installApp: 'Install app',
   installIos: 'Share → Add to Home Screen',
   installHint: 'Works without internet',
+  openBook: 'Open the book',
+  comingSoon: 'Coming soon',
+  start: 'Start',
+  chaptersN: '{n} chapters',
 }
 
 const ar: Dict = {
@@ -336,6 +344,10 @@ const ar: Dict = {
   installApp: 'ثبّت التطبيق',
   installIos: 'من زر المشاركة → إضافة للشاشة الرئيسية',
   installHint: 'بيشتغل من غير نت',
+  openBook: 'افتح الكتاب',
+  comingSoon: 'قريبًا',
+  start: 'البداية',
+  chaptersN: '{n} فصل',
 }
 
 export type Key = keyof typeof de

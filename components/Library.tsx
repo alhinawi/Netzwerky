@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { books } from '@/data/books'
 import { pagesOf } from '@/content/scan'
 import { InstallApp } from '@/components/Pwa'
+import T from '@/components/T'
 
 const spine: Record<string, string> = { A1: 'bg-[#d63f59]', A2: 'bg-[#7fb352]', B1: 'bg-[#2e6e97]' }
 
@@ -9,8 +10,8 @@ export default function Library() {
   return (
     <div className="mx-auto max-w-5xl px-5 py-8">
       <div className="mb-6 flex items-center justify-between">
-        <Link href="/" className="text-sm text-neutral-500 hover:text-nw">← Start</Link>
-        <h1 className="text-lg font-semibold">المكتبة · Bibliothek</h1>
+        <Link href="/" className="text-sm text-neutral-500 hover:text-nw">← <T k="start" /></Link>
+        <h1 className="text-lg font-semibold"><T k="library" /></h1>
         <span className="w-12" />
       </div>
       <div className="mb-4">
@@ -32,7 +33,7 @@ export default function Library() {
             )}
             <div className="p-4">
               <h2 className="text-[15px] font-semibold leading-snug">{b.title}</h2>
-              <p className="mt-1 text-[12.5px] text-neutral-500">{b.ready ? `${new Set(pagesOf(b.id).map((p) => p.chapter)).size || b.chapters.length} Kapitel` : 'kommt bald'}</p>
+              <p className="mt-1 text-[12.5px] text-neutral-500">{b.ready ? <T k="chaptersN" p={{ n: new Set(pagesOf(b.id).map((p) => p.chapter)).size || b.chapters.length }} /> : <T k="comingSoon" />}</p>
               {b.note && <p className="mt-2 text-[12px] text-neutral-400">{b.note}</p>}
             </div>
           </Link>
