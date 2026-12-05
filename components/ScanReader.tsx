@@ -733,15 +733,24 @@ export default function ScanReader({
     // the clip filed under the printed box text reads the label aloud ("A Meine Hochzeit ..."),
     // so the box clip is looked up under the clean text only
     const clipText = stripLabel(boxText)
-    const urls = [pronounceUrl(text)]
-    const spare = clipFallback(urls[0])
-    if (spare) urls.push(spare)
+    // the box is what the book printed, and a clip was made from that; the tapped
+    // token is a guess out of it ("Bleistift" from "Bleistift, der, -e") that often has
+    // no clip at all. So the box text is asked for first, and a dead slug is skipped
+    // on the next tap instead of being asked for again.
+    const urls: string[] = []
+    const push = (url: string) => {
+      if (!deadClips.current.has(url)) urls.push(url)
+    }
     if (clipText !== text) {
       const boxed = pronounceUrl(clipText)
-      urls.push(boxed)
+      push(boxed)
       const boxedSpare = clipFallback(boxed)
-      if (boxedSpare) urls.push(boxedSpare)
+      if (boxedSpare) push(boxedSpare)
     }
+    const tokenClip = pronounceUrl(text)
+    push(tokenClip)
+    const tokenSpare = clipFallback(tokenClip)
+    if (tokenSpare) push(tokenSpare)
     const tts = ttsUrl(text)
     if (tts) urls.push(tts)
     const say = () => {
