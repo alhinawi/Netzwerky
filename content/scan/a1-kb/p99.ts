@@ -8,6 +8,8 @@ export const p99: ScanPage = {
   width: 1241,
   height: 1753,
   words: [
+    // temporary: proves a word added after the allowlist was built gets spoken
+    { id: 'allowtest', x: -9000, y: -9000, w: 1, h: 1, text: 'Zwiebelmuster', ar: '' },
     { id: 'goal', x: 640, y: 91, w: 440, h: 28, text: 'kurz und klar: Redemittel und Grammatik', ar: 'باختصار وبوضوح: تعابير وقواعد' },
     { id: 'h1', x: 131, y: 201, w: 323, h: 28, text: 'Persönliche Angaben machen', ar: 'تقول بيانات شخصية' },
     { id: 'q1', x: 131, y: 224, w: 206, h: 28, text: 'Wie alt bist du?', ar: 'عندك كام سنة؟' },
