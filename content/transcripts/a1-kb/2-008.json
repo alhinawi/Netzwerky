@@ -1,0 +1,82 @@
+{
+  "track": "2-008",
+  "book": "a1-kb",
+  "page": 83,
+  "label": "4c",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.66,
+      "end": 3.19,
+      "de": "Fest",
+      "ar": "حفلة / عيد"
+    },
+    {
+      "start": 6.36,
+      "end": 8.92,
+      "de": "Dienstag",
+      "ar": "التلات"
+    },
+    {
+      "start": 11.98,
+      "end": 14.47,
+      "de": "stehen",
+      "ar": "يقف"
+    },
+    {
+      "start": 17.85,
+      "end": 20.24,
+      "de": "Start",
+      "ar": "بداية / انطلاق"
+    },
+    {
+      "start": 23.44,
+      "end": 26.33,
+      "de": "meistens",
+      "ar": "غالباً"
+    },
+    {
+      "start": 29.31,
+      "end": 31.88,
+      "de": "Stress",
+      "ar": "توتر / ضغط"
+    },
+    {
+      "start": 35.08,
+      "end": 37.5,
+      "de": "Obst",
+      "ar": "فاكهة"
+    },
+    {
+      "start": 40.71,
+      "end": 43.32,
+      "de": "vorstellen",
+      "ar": "يقدّم / يتخيل"
+    },
+    {
+      "start": 46.29,
+      "end": 48.82,
+      "de": "Frühstück",
+      "ar": "فطار"
+    },
+    {
+      "start": 51.86,
+      "end": 54.31,
+      "de": "stimmen",
+      "ar": "يظبط / صح"
+    },
+    {
+      "start": 57.4,
+      "end": 60.0,
+      "de": "lustig",
+      "ar": "مضحك"
+    },
+    {
+      "start": 62.97,
+      "end": 65.53,
+      "de": "Durst",
+      "ar": "عطش"
+    }
+  ]
+}

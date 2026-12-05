@@ -1,0 +1,136 @@
+{
+  "track": "1-008",
+  "book": "a1-kb",
+  "page": 13,
+  "label": "Aufgabe 6a hören",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.71,
+      "end": 1.13,
+      "de": "null",
+      "ar": "0"
+    },
+    {
+      "start": 2.34,
+      "end": 2.86,
+      "de": "eins",
+      "ar": "1"
+    },
+    {
+      "start": 3.83,
+      "end": 4.31,
+      "de": "zwei",
+      "ar": "2"
+    },
+    {
+      "start": 5.4,
+      "end": 5.82,
+      "de": "drei",
+      "ar": "3"
+    },
+    {
+      "start": 6.83,
+      "end": 7.34,
+      "de": "vier",
+      "ar": "4"
+    },
+    {
+      "start": 8.35,
+      "end": 8.92,
+      "de": "fünf",
+      "ar": "5"
+    },
+    {
+      "start": 9.79,
+      "end": 10.35,
+      "de": "sechs",
+      "ar": "6"
+    },
+    {
+      "start": 11.35,
+      "end": 11.83,
+      "de": "sieben",
+      "ar": "7"
+    },
+    {
+      "start": 13.03,
+      "end": 13.44,
+      "de": "acht",
+      "ar": "8"
+    },
+    {
+      "start": 14.58,
+      "end": 15.1,
+      "de": "neun",
+      "ar": "9"
+    },
+    {
+      "start": 16.09,
+      "end": 16.59,
+      "de": "zehn",
+      "ar": "10"
+    },
+    {
+      "start": 17.87,
+      "end": 18.32,
+      "de": "elf",
+      "ar": "11"
+    },
+    {
+      "start": 19.46,
+      "end": 20.12,
+      "de": "zwölf",
+      "ar": "12"
+    },
+    {
+      "start": 21.19,
+      "end": 21.8,
+      "de": "dreizehn",
+      "ar": "13"
+    },
+    {
+      "start": 22.82,
+      "end": 23.38,
+      "de": "vierzehn",
+      "ar": "14"
+    },
+    {
+      "start": 24.42,
+      "end": 25.15,
+      "de": "fünfzehn",
+      "ar": "15"
+    },
+    {
+      "start": 26.11,
+      "end": 26.78,
+      "de": "sechzehn",
+      "ar": "16"
+    },
+    {
+      "start": 27.79,
+      "end": 28.43,
+      "de": "siebzehn",
+      "ar": "17"
+    },
+    {
+      "start": 29.36,
+      "end": 30.03,
+      "de": "achtzehn",
+      "ar": "18"
+    },
+    {
+      "start": 31.06,
+      "end": 31.73,
+      "de": "neunzehn",
+      "ar": "19"
+    },
+    {
+      "start": 32.6,
+      "end": 33.25,
+      "de": "zwanzig",
+      "ar": "20"
+    }
+  ]
+}

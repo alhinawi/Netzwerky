@@ -1,0 +1,46 @@
+{
+  "track": "2-044",
+  "book": "a1-kb",
+  "page": 122,
+  "label": "12",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.66,
+      "end": 5.11,
+      "de": "Gut gesagt.",
+      "ar": "كلام كويس."
+    },
+    {
+      "start": 5.11,
+      "end": 9.55,
+      "de": "Am Telefon.",
+      "ar": "في التليفون."
+    },
+    {
+      "start": 9.55,
+      "end": 11.98,
+      "de": "Hallo?",
+      "ar": "ألو؟"
+    },
+    {
+      "start": 11.98,
+      "end": 15.21,
+      "de": "Tschüss.",
+      "ar": "سلام."
+    },
+    {
+      "start": 15.21,
+      "end": 18.04,
+      "de": "Müller?",
+      "ar": "مولر؟"
+    },
+    {
+      "start": 18.04,
+      "end": 24.51,
+      "de": "Auf Wiederhören.",
+      "ar": "مع السلامة."
+    }
+  ]
+}

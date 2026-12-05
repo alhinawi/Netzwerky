@@ -1,0 +1,28 @@
+{
+  "track": "2-051",
+  "book": "a1-kb",
+  "page": 129,
+  "label": "6a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.71,
+      "end": 5.48,
+      "de": "1 bekommen – mitkommen",
+      "ar": "يستلم – يجي معاه"
+    },
+    {
+      "start": 7.82,
+      "end": 12.27,
+      "de": "2 einkaufen – verkaufen",
+      "ar": "يتسوّق – يبيع"
+    },
+    {
+      "start": 14.19,
+      "end": 19.31,
+      "de": "3 aufstehen – verstehen",
+      "ar": "يقوم – يفهم"
+    }
+  ]
+}
