@@ -2,15 +2,20 @@
 // repo: every text in a page file, the label-stripped sentence the reader actually
 // speaks, and every single word of those (a tapped word is sent on its own).
 //
-//   node scripts/tts-allow.mjs            -> prints the constants for the Worker
-//   node scripts/tts-allow.mjs --json     -> { bits, k, count, b64 }
+//   node scripts/tts-allow.mjs --write out/tts-allow.json  -> the filter the site serves
+//   node scripts/tts-allow.mjs --json     -> { bits, k, count, b64, built }
+//   node scripts/tts-allow.mjs            -> the constants, for the Worker's embedded copy
 //
 // The Worker refuses anything not in this filter, so a stranger who finds the URL can
-// only ever ask for text the book already publishes. Re-run it and paste the three
-// constants into the Worker whenever pages are added, otherwise the new words fall
-// back to the device voice instead of ElevenLabs.
-import { readFileSync, readdirSync } from 'node:fs'
-import { join } from 'node:path'
+// only ever ask for text the book already publishes.
+//
+// `npm run build` runs the --write step, so /tts-allow.json is rebuilt from the page
+// files on every deploy and is never older than the pages. The Worker reads that file,
+// which is why a new page's words are speakable without touching the Worker. The
+// printed constants only seed the Worker's embedded fallback, used when the site is
+// unreachable; refresh them with a Worker deploy whenever you like.
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
 // the same strip the reader applies before it speaks a sentence, imported rather than
 // copied, so the allowlist and the client can never drift apart
 import { stripLabel, stripLabelForSpeech } from '../lib/scanLabel.ts'
@@ -79,8 +84,19 @@ function positions(s) {
 for (const s of items) for (const p of positions(s)) bytes[p >> 3] |= 1 << (p & 7)
 
 const b64 = Buffer.from(bytes).toString('base64')
-const result = { bits, k: K, count: items.length, b64 }
-if (process.argv.includes('--json')) {
+const result = { v: 1, bits, k: K, count: items.length, b64, built: new Date().toISOString() }
+
+const w = process.argv.indexOf('--write')
+if (w !== -1) {
+  const out = process.argv[w + 1]
+  if (!out) {
+    console.error('--write needs a path, e.g. --write out/tts-allow.json')
+    process.exit(1)
+  }
+  mkdirSync(dirname(out), { recursive: true })
+  writeFileSync(out, JSON.stringify(result))
+  console.log(`tts-allow: ${items.length} strings, ${bits} bits -> ${out}`)
+} else if (process.argv.includes('--json')) {
   process.stdout.write(JSON.stringify(result))
 } else {
   console.log(`// ${items.length} published strings, ${bits} bits, ${b64.length} base64 chars`)

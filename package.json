@@ -6,7 +6,7 @@
     "predev": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "dev": "next dev",
     "prebuild": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
-    "build": "next build && node scripts/build-offline.mjs && node scripts/build-sw.mjs && node scripts/strip-audio.mjs",
+    "build": "next build && node scripts/build-offline.mjs && node scripts/build-sw.mjs && node scripts/strip-audio.mjs && node scripts/tts-allow.mjs --write out/tts-allow.json",
     "pretypecheck": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "typecheck": "tsc --noEmit",
     "start": "next start"
