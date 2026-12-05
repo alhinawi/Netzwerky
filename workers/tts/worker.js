@@ -85,6 +85,7 @@ const BLOOM_COUNT = 52740
 const ALLOW_URL = 'https://netzwerky.pages.dev/tts-allow.json'
 const ALLOW_TTL_MS = 5 * 60 * 1000
 const ALLOW_RETRY_MS = 30 * 1000
+const ALLOW_RECHECK_MS = 60 * 1000
 
 function decodeB64(b64) {
   const bin = atob(b64)
@@ -126,11 +127,23 @@ async function currentAllow() {
     }
     allow = { bits: j.bits, k: j.k, bytes, count: j.count || 0, built: j.built || null, source: 'site', at: now }
   } catch (e) {
+    // keep the filter that was already in use, and do not retry on every request
     allowNextTry = now + ALLOW_RETRY_MS
-    if (!allow.at) allow = { ...EMBEDDED, at: now }
+    allow = { ...allow, at: now }
     console.log('tts allowlist fetch failed:', String(e).slice(0, 120))
   }
   return allow
+}
+
+/** when a word was refused, read the filter again: a page may have been published since */
+let allowForcedAt = 0
+async function recheckAllow() {
+  const now = Date.now()
+  if (now - allowForcedAt < ALLOW_RECHECK_MS) return null
+  allowForcedAt = now
+  allowNextTry = 0
+  allow = { ...allow, at: 0 }
+  return currentAllow()
 }
 
 function fnv1a(s) {
@@ -309,7 +322,14 @@ async function tts(env, url, request, ctx) {
 
   // the book's own text only: a stranger with the URL cannot spend the keys on
   // their own words, and a refused request never reaches the limiter or a key
-  const filter = await currentAllow()
+  let filter = await currentAllow()
+  if (!published(text, filter)) {
+    // Before refusing: a page published in the last few minutes is in the site's
+    // filter but maybe not in the copy this isolate read. One re-read, at most once a
+    // minute, turns "new page, no audio until the cache expires" into a second request.
+    const fresh = await recheckAllow()
+    if (fresh && published(text, fresh)) filter = fresh
+  }
   if (!published(text, filter)) {
     // A refusal is the one failure nobody sees: the reader falls back to the device
     // voice without a word. Log it, and count it so /status shows that a word
