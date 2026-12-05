@@ -9,7 +9,8 @@
     "build": "next build && node scripts/build-offline.mjs && node scripts/build-sw.mjs && node scripts/strip-audio.mjs && node scripts/tts-allow.mjs --write out/tts-allow.json",
     "pretypecheck": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "typecheck": "tsc --noEmit",
-    "start": "next start"
+    "start": "next start",
+    "check:tts-allow": "node scripts/check-tts-allow.mjs"
   },
   "dependencies": {
     "hono": "^4.9.7",
