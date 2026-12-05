@@ -7,112 +7,106 @@
   "timing": "approximate",
   "segments": [
     {
-      "start": 4.7,
-      "end": 6.7,
-      "de": "Hello?",
-      "ar": "ألو؟"
+      "start": 0.7,
+      "end": 6.0,
+      "de": "Guten Tag. Zum Hotel „Michel“ bitte.",
+      "ar": "نهارك سعيد. لفندق ميشيل لو سمحت."
     },
     {
-      "start": 7.4,
-      "end": 9.2,
-      "de": "Hey Khan, hier ist Tobi.",
-      "ar": "أهلاً يا خان، أنا توبي."
+      "start": 6.0,
+      "end": 10.1,
+      "de": "Moin. Hotel „Michel“, okay.",
+      "ar": "موين. فندق ميشيل، تمام."
     },
     {
-      "start": 9.2,
-      "end": 11.6,
-      "de": "Sag mal, was machst du am Sonntag?",
-      "ar": "قولي، هتعمل إيه يوم الأحد؟"
+      "start": 10.1,
+      "end": 13.2,
+      "de": "Kennen Sie Hamburg?",
+      "ar": "حضرتك تعرف هامبورج؟"
     },
     {
-      "start": 12.3,
-      "end": 13.6,
-      "de": "Treffen wir uns?",
-      "ar": "نتقابل؟"
+      "start": 13.2,
+      "end": 14.6,
+      "de": "Nein.",
+      "ar": "لأ."
     },
     {
-      "start": 13.6,
-      "end": 14.8,
-      "de": "Hast du Zeit?",
-      "ar": "عندك وقت؟"
+      "start": 14.6,
+      "end": 18.4,
+      "de": "Na, das ist der Bahnhof.",
+      "ar": "دي المحطة."
     },
     {
-      "start": 15.7,
-      "end": 21.8,
-      "de": "Also, warte mal, am Sonntag, da will ich erstmal lange schlafen.",
-      "ar": "استنى بقى، يوم الأحد أنا عايز أنام كتير الأول."
+      "start": 18.4,
+      "end": 19.9,
+      "de": "Ah ja.",
+      "ar": "آه أيوه."
     },
     {
-      "start": 22.4,
-      "end": 25.3,
-      "de": "Okay, dann vielleicht so um 12 Uhr?",
-      "ar": "طيب، يمكن الساعة 12 تقريباً؟"
+      "start": 19.9,
+      "end": 25.5,
+      "de": "Und das hier rechts ist die Kunsthalle.",
+      "ar": "واللي على اليمين ده قاعة الفنون."
     },
     {
-      "start": 26.1,
-      "end": 33.6,
-      "de": "Nee, am Sonntagmittag esse ich immer mit meiner Familie und dann spiele ich mit ein paar Freunden im Park Fußball.",
-      "ar": "لا، ضهر الأحد دايماً باكل مع أهلي، وبعدين بلعب كورة مع شوية أصحاب في الحديقة."
+      "start": 25.5,
+      "end": 28.6,
+      "de": "Das ist ein Museum.",
+      "ar": "ده متحف."
     },
     {
-      "start": 34.3,
-      "end": 35.5,
-      "de": "Und am Nachmittag?",
-      "ar": "وبعد الضهر؟"
+      "start": 28.6,
+      "end": 33.8,
+      "de": "Interessant. Und wie heißt der See?",
+      "ar": "شيّق. والبحيرة دي اسمها إيه؟"
     },
     {
-      "start": 35.5,
-      "end": 39.9,
-      "de": "Um 3 Uhr treffe ich Felix und Sarah im Café Centro.",
-      "ar": "الساعة 3 هقابل فيليكس وزارة في كافيه سنترو."
+      "start": 33.8,
+      "end": 39.7,
+      "de": "See? Das ist kein See, das ist ein Fluss.",
+      "ar": "بحيرة؟ ده مش بحيرة، ده نهر."
     },
     {
-      "start": 40.7,
-      "end": 42.8,
-      "de": "Gut, dann vielleicht um vier?",
-      "ar": "حلو، يبقى يمكن الساعة أربعة؟"
+      "start": 39.7,
+      "end": 43.3,
+      "de": "Der Fluss heißt Alster.",
+      "ar": "النهر اسمه آلستر."
     },
     {
-      "start": 43.5,
-      "end": 48.7,
-      "de": "Also, da gehe ich mit Marie spazieren und danach gehen wir noch ins Kino, hoffentlich.",
-      "ar": "بصراحة، ساعتها هتمشى مع ماري، وبعدين هنروح السينما إن شاء الله."
+      "start": 43.3,
+      "end": 49.7,
+      "de": "Ach so. Und was ist das? Ist das eine Kirche?",
+      "ar": "آه كده. وده إيه؟ ده كنيسة؟"
     },
     {
-      "start": 49.2,
-      "end": 50.0,
-      "de": "Aha.",
-      "ar": "آها."
+      "start": 49.7,
+      "end": 53.7,
+      "de": "Nein, das ist das Rathaus.",
+      "ar": "لأ، ده البلدية."
     },
     {
-      "start": 50.0,
-      "end": 51.7,
-      "de": "Ja, schade.",
-      "ar": "أيوه، للأسف."
+      "start": 53.7,
+      "end": 55.2,
+      "de": "Ah ja.",
+      "ar": "آه أيوه."
     },
     {
-      "start": 52.5,
-      "end": 54.6,
-      "de": "Dann vielleicht nächstes Wochenende.",
-      "ar": "يبقى يمكن الأسبوع الجاي."
+      "start": 55.2,
+      "end": 65.2,
+      "de": "Hier ist eine Kirche. Das ist die Michaeliskirche. Wir sagen „der Michel“.",
+      "ar": "هنا فيه كنيسة. دي كنيسة ميخائيل. إحنا بنقولها الميشيل."
     },
     {
-      "start": 54.6,
-      "end": 56.7,
-      "de": "Ja, tut mir leid.",
-      "ar": "أيوه، آسف."
+      "start": 65.2,
+      "end": 67.8,
+      "de": "Ah, sehr schön.",
+      "ar": "آه، جميلة جداً."
     },
     {
-      "start": 56.7,
-      "end": 58.3,
-      "de": "Wir telefonieren, ja?",
-      "ar": "نتكلم في التليفون، ماشي؟"
-    },
-    {
-      "start": 58.8,
-      "end": 61.1,
-      "de": "Okay, also bis dann.",
-      "ar": "تمام، يبقى لحد وقتها."
+      "start": 67.8,
+      "end": 76.8,
+      "de": "Und da ist auch schon das Hotel. Das macht dann 13 Euro 70, bitte.",
+      "ar": "وهو ده الفندق. يبقى 13 يورو و70، لو سمحت."
     }
   ]
 }

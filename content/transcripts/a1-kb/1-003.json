@@ -7,22 +7,22 @@
   "timing": "approximate",
   "segments": [
     {
-      "start": 0.7,
-      "end": 6.4,
-      "de": "6 Der Kuchen ist echt lecker, Oma.",
-      "ar": "6 الكيك طعمها حلو فعلاً يا تيتة."
+      "start": 0.6,
+      "end": 1.6,
+      "de": "Tschüs!",
+      "ar": "سلام!"
     },
     {
-      "start": 6.4,
-      "end": 7.2,
-      "de": "Danke.",
-      "ar": "شكراً."
+      "start": 1.6,
+      "end": 6.7,
+      "de": "Tschüs Julia! Bis bald!",
+      "ar": "سلام يا يوليا! أشوفك قريب!"
     },
     {
-      "start": 7.2,
-      "end": 13.6,
-      "de": "Jetzt erzähl mal, wie geht es dir, Kaan?",
-      "ar": "يلا احكيلي بقى، عامل إيه يا كان؟"
+      "start": 6.7,
+      "end": 8.2,
+      "de": "Ciao!",
+      "ar": "تشاو!"
     }
   ]
 }
