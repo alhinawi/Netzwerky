@@ -42,6 +42,14 @@ for (const entry of readdirSync(outDir, { withFileTypes: true })) {
   if (exists(join(entry.name, 'index.html'))) shell.add('/' + entry.name + '/')
 }
 if (exists('index.html')) shell.add('/')
+// A bare book link (/read/a1-kb/) is its own page, not a redirect: a stored redirect
+// cannot answer a navigation offline, so each one is precached (a few KB) and sends the
+// reader on to the first page from the cache. The reader pages themselves stay out.
+if (exists('read')) {
+  for (const entry of readdirSync(join(outDir, 'read'), { withFileTypes: true })) {
+    if (entry.isDirectory() && exists(join('read', entry.name, 'index.html'))) shell.add('/read/' + entry.name + '/')
+  }
+}
 // A page is precached under the URL the worker asks for, not the file name. Pages answers
 // /offline.html and /404.html with a 308 to /offline and /404, and a stored redirect cannot
 // answer a navigation (Chrome refuses it and shows its own error page), so those two go in
