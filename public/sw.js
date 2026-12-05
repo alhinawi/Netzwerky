@@ -11,6 +11,11 @@
  *
  * Nothing here talks to the network for a downloaded lesson: a page that is not on
  * the device falls back to /offline.html instead of the browser's error page.
+ *
+ * A cache entry may only hold the kind of file its URL names. A 200 HTML body stored
+ * under an .mp3 key makes the player throw Format error and, because this worker is
+ * cache-first, it would keep throwing it; so a body of the wrong kind is never stored
+ * and a stored one is deleted the moment it is asked for.
  */
 
 const BUILD = '__NW_BUILD__'
@@ -118,14 +123,8 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(rsc(request, url))
     return
   }
-  event.respondWith(asset(request, url))
+  event.respondWith(asset(request, url, event))
 })
-
-/** How long a page that is not on the device may take before the offline page
- *  answers instead. Nine seconds, not four: on a slow mobile connection a real page
- *  often needs six, and being told the site is down is worse than waiting. The
- *  instant offline path is only for a browser that already knows it is offline. */
-const NAV_TIMEOUT_MS = 9000
 
 async function navigate(request) {
   const hit = await caches.match(request)
@@ -136,7 +135,7 @@ async function navigate(request) {
   try {
     const response = await Promise.race([
       fetch(request),
-      new Promise((resolve) => setTimeout(() => resolve(null), NAV_TIMEOUT_MS)),
+      new Promise((resolve) => setTimeout(() => resolve(null), 4000)),
     ])
     if (!response) return offlinePage()
     if (response.ok) remember(request, response.clone())
@@ -177,12 +176,121 @@ async function rsc(request, url) {
   }
 }
 
-async function asset(request, url) {
-  const hit = await caches.match(request)
-  if (hit) return hit
+/** Which kind of file a URL names: a cached body must be that kind or it is poison. */
+function kindOf(url) {
+  if (AUDIO.test(url.pathname)) return 'audio'
+  if (IMAGE.test(url.pathname)) return 'image'
+  return 'other'
+}
+
+/** 'good' when the body is the kind its URL names, 'poison' when it is another kind,
+ *  'unknown' when the response hides its headers (an opaque one) and nothing can be
+ *  judged. Only 'good' is ever stored; only 'poison' is ever thrown away. */
+function kindCheck(kind, response) {
+  if (kind === 'other') return 'good'
+  if (!response || response.type === 'opaque') return 'unknown'
+  const type = (response.headers.get('content-type') || '').toLowerCase()
+  if (!type) return 'unknown'
+  return type.startsWith(kind === 'audio' ? 'audio/' : 'image/') ? 'good' : 'poison'
+}
+
+/** Delete a stored body from every cache it lives in, a downloaded lesson's included:
+ *  a lesson keeps a track of its own, and a poisoned copy there fails the same way. */
+async function purge(request) {
+  for (const name of await caches.keys()) {
+    try {
+      const cache = await caches.open(name)
+      if (await cache.match(request)) await cache.delete(request)
+    } catch (e) {
+      /* a cache that cannot be read holds nothing to purge */
+    }
+  }
+}
+
+/** Two bodies are the same recording when every byte matches: a re-encode can keep the
+ *  same length and change the bytes, so length alone cannot answer this. */
+async function sameBody(a, b) {
+  try {
+    const [x, y] = await Promise.all([a.arrayBuffer(), b.arrayBuffer()])
+    if (x.byteLength !== y.byteLength) return false
+    const left = new Uint8Array(x)
+    const right = new Uint8Array(y)
+    for (let i = 0; i < left.length; i += 1) if (left[i] !== right[i]) return false
+    return true
+  } catch (e) {
+    return false
+  }
+}
+
+/** Put the server's body where the old one was stored, in every cache it lives in, a
+ *  downloaded lesson's included, so the copy kept for offline use is the recording the
+ *  host serves now and not a second stale one. Nothing is written when the bytes match. */
+async function replaceStored(request, response) {
+  const stored = await caches.match(request)
+  if (stored && (await sameBody(stored.clone(), response.clone()))) return
+  let inRuntime = false
+  for (const name of await caches.keys()) {
+    const cache = await caches.open(name)
+    if (!(await cache.match(request))) continue
+    if (name === RUNTIME) {
+      inRuntime = true
+      await cache.delete(request)
+    } else {
+      await cache.put(request, response.clone())
+    }
+  }
+  if (inRuntime || !(await caches.match(request))) await remember(request, response.clone(), new URL(request.url))
+}
+
+/** Ask the host for the track and keep the answer if it really is audio. The audio host
+ *  answers with cache-control must-revalidate and an ETag, so the browser revalidates its
+ *  own copy first and an unchanged recording costs a conditional request, not a download. */
+async function fetchTrack(request) {
   try {
     const response = await fetch(request)
-    if (response && (response.ok || response.type === 'opaque')) remember(request, response.clone(), url)
+    if (!response) return null
+    const verdict = kindCheck('audio', response)
+    if (response.status === 200 && verdict === 'good') {
+      await replaceStored(request, response.clone())
+      return response
+    }
+    // a media element asks without CORS, so its answer is opaque and its headers cannot
+    // be read: it is the host's own body and it is what plays, but it is never stored
+    if (response.type === 'opaque' && response.status === 0) return response
+  } catch (e) {
+    /* offline, or the host answered with something that is not a recording */
+  }
+  return null
+}
+
+/** A good stored track starts playing at once, so a tap is never waiting on the network;
+ *  the host is asked in the background and the stored copy is replaced everywhere when the
+ *  recording has changed. A track that is not stored, or whose stored body is the wrong
+ *  kind, goes to the network first: there the cache has nothing worth the wait. */
+async function audioAsset(request, url, event) {
+  const hit = await caches.match(request)
+  if (hit) {
+    if (kindCheck('audio', hit) === 'poison') {
+      await purge(request)
+      return (await fetchTrack(request)) || fallback(url)
+    }
+    if (event && typeof event.waitUntil === 'function') event.waitUntil(fetchTrack(request).catch(() => {}))
+    return hit
+  }
+  return (await fetchTrack(request)) || fallback(url)
+}
+
+async function asset(request, url, event) {
+  const kind = kindOf(url)
+  if (kind === 'audio') return audioAsset(request, url, event)
+  const hit = await caches.match(request)
+  if (hit) {
+    if (kindCheck(kind, hit) !== 'poison') return hit
+    await purge(request)
+  }
+  try {
+    const response = await fetch(request)
+    if (response && response.status === 200 && kindCheck(kind, response) === 'good') remember(request, response.clone(), url)
     return response
   } catch (e) {
     return fallback(url)
