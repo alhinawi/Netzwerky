@@ -42,8 +42,13 @@ for (const entry of readdirSync(outDir, { withFileTypes: true })) {
   if (exists(join(entry.name, 'index.html'))) shell.add('/' + entry.name + '/')
 }
 if (exists('index.html')) shell.add('/')
-if (exists('404.html')) shell.add('/404.html')
-for (const f of ['manifest.webmanifest', 'glossary.json', 'icon-192.png', 'icon-512.png', 'favicon.ico', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og.png', 'offline.html']) {
+// A page is precached under the URL the worker asks for, not the file name. Pages answers
+// /offline.html and /404.html with a 308 to /offline and /404, and a stored redirect cannot
+// answer a navigation (Chrome refuses it and shows its own error page), so those two go in
+// as the address the redirect points at, which answers 200 on its own.
+const ROUTES = { '/offline': 'offline.html', '/404': '404.html' }
+for (const [url, file] of Object.entries(ROUTES)) if (exists(file)) shell.add(url)
+for (const f of ['manifest.webmanifest', 'glossary.json', 'icon-192.png', 'icon-512.png', 'favicon.ico', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og.png']) {
   if (exists(f)) shell.add('/' + f)
 }
 for (const dir of ['covers', '_next/static']) {
@@ -54,8 +59,11 @@ for (const dir of ['covers', '_next/static']) {
 const list = [...shell].sort()
 const hash = createHash('sha1')
 let bytes = 0
+// the file a precached URL comes from: a route whose address differs from its file name
+// (see ROUTES) is read from that file, everything else from the path itself
+const fileFor = (url) => join(outDir, ROUTES[url] ?? url.replace(/^\//, '').replace(/\/$/, '/index.html'))
 for (const url of list) {
-  const file = join(outDir, url.replace(/^\//, '').replace(/\/$/, '/index.html'))
+  const file = fileFor(url)
   const size = statSync(file).size
   bytes += size
   hash.update(url + ':' + size + '\n')

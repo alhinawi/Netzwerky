@@ -10,7 +10,7 @@
  * chapter plus its tracks, and opportunistic caching stops at RUNTIME_MAX.
  *
  * Nothing here talks to the network for a downloaded lesson: a page that is not on
- * the device falls back to /offline.html instead of the browser's error page.
+ * the device falls back to /offline instead of the browser's error page.
  *
  * A cache entry may only hold the kind of file its URL names. A 200 HTML body stored
  * under an .mp3 key makes the player throw Format error and, because this worker is
@@ -28,7 +28,7 @@ const META = '/__nw-meta'
 // cache keys are absolute URLs: a bare path throws in the Request constructor
 const key = (path) => new URL(path, self.location.origin).href
 const LESSON = 'nw-lesson-'
-const OFFLINE = '/offline.html'
+const OFFLINE = '/offline'
 const RUNTIME_MAX = 80 * 1024 * 1024
 const MAX_ENTRY = 8 * 1024 * 1024
 const IMAGE = /\.(png|jpe?g|webp|gif|svg|avif|ico)$/i
@@ -42,7 +42,19 @@ self.addEventListener('install', (event) => {
       // one at a time: a single 404 must not throw away the whole shell
       for (const url of PRECACHE) {
         try {
-          await cache.add(new Request(url, { cache: 'reload' }))
+          const res = await fetch(new Request(url, { cache: 'reload' }))
+          if (!res || !res.ok) continue
+          if (res.redirected) {
+            // a stored redirect can never answer a navigation: Chrome refuses it and the
+            // reader lands on its own error page. So the flag goes before the body is kept,
+            // and the entry is a plain 200 under the address that was asked for.
+            const headers = new Headers(res.headers)
+            headers.delete('content-encoding')
+            headers.delete('content-length')
+            await cache.put(key(url), new Response(await res.blob(), { status: res.status, statusText: res.statusText, headers }))
+          } else {
+            await cache.put(key(url), res)
+          }
         } catch (e) {
           /* a shell file that failed to cache is fetched again on first use */
         }
