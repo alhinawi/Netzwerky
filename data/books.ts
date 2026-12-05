@@ -2,7 +2,7 @@ export type Chapter = { n: number | string; title: string; pages: string; gramma
 export type Book = {
   id: string
   level: 'A1' | 'A2' | 'B1'
-  kind: 'Kursbuch' | 'Übungsbuch'
+  kind: 'Kursbuch' | 'Übungsbuch' | 'Glossar'
   title: string
   chapters: Chapter[]
   ready: boolean
@@ -118,6 +118,21 @@ const empty = (level: string): Chapter[] => [
   { n: 1, title: 'Kapitel 1', pages: '—', grammar: 'in Vorbereitung', ar: 'قيد التجهيز' },
 ]
 
+/** The Glossar prints one chapter per Kursbuch chapter, so its titles, grammar and
+ *  Arabic come from the Kursbuch's own chapter list; only the page ranges differ,
+ *  and those are the Glossar PDF's own pages. */
+const glossarChapters = (src: Chapter[], starts: Record<number, number>, last: number): Chapter[] => {
+  const ns = Object.keys(starts).map(Number).sort((a, b) => a - b)
+  return ns.map((n, i) => {
+    const hit = src.find((c) => c.n === n)
+    const end = i + 1 < ns.length ? starts[ns[i + 1]] - 1 : last
+    return { n, title: hit?.title ?? `Kapitel ${n}`, pages: `${starts[n]}–${end}`, grammar: hit?.grammar ?? '', ar: hit?.ar ?? '' }
+  })
+}
+
+const glossarA1 = glossarChapters(a1kb, { 1: 1, 2: 6, 3: 13, 4: 17, 5: 22, 6: 26, 7: 30, 8: 34, 9: 38, 10: 42, 11: 45, 12: 49 }, 53)
+const glossarA2 = glossarChapters(a2kb, { 1: 1, 2: 3, 3: 5, 4: 8, 5: 11, 6: 13, 7: 16, 8: 19, 9: 23, 10: 26, 11: 29, 12: 30 }, 33)
+
 export const books: Book[] = [
   { id: 'a1-kb', level: 'A1', kind: 'Kursbuch', title: 'Netzwerk neu A1 · Kursbuch', chapters: a1kb, ready: true, note: 'Interaktive Seiten folgen Kapitel für Kapitel — mit Wort-Taps, Lösungen und Audio.', cover: '/pages/a1-kb/001.jpg', firstPage: 8 },
   { id: 'a1-ab', level: 'A1', kind: 'Übungsbuch', title: 'Netzwerk neu A1 · Übungsbuch', chapters: a1ab, ready: true, note: 'Reader – Kapitel 1–6 und Plattform 1 sind lesbar, der Rest des Buchs folgt Kapitel für Kapitel.', cover: '/covers/a1-ab.webp', firstPage: 7 },
@@ -125,6 +140,8 @@ export const books: Book[] = [
   { id: 'a2-ab', level: 'A2', kind: 'Übungsbuch', title: 'Netzwerk neu A2 · Übungsbuch', chapters: a2ab, ready: true, note: 'Reader – nur Seiten: Kapitel 1–12 und Prüfungstraining 1–4 sind lesbar, Lösungen, Wort-Taps und Audio fehlen noch.', cover: '/covers/a2-ab.webp', firstPage: 6 },
   { id: 'b1-kb', level: 'B1', kind: 'Kursbuch', title: 'Netzwerk neu B1 · Kursbuch', chapters: b1kb, ready: true, note: 'Reader – nur Seiten: Kapitel 1–12 und Plattform 1–4 sind lesbar, Wort-Taps, Lösungen und Audio folgen Kapitel für Kapitel.', cover: '/pages/b1-kb/001.jpg', firstPage: 8 },
   { id: 'b1-ab', level: 'B1', kind: 'Übungsbuch', title: 'Netzwerk neu B1 · Übungsbuch', chapters: b1ab, ready: true, note: 'Reader – Kapitel 1–4 und der Anfang von Kapitel 5 sind lesbar, die restlichen Kapitel folgen Kapitel für Kapitel.', cover: '/covers/b1-ab.webp', firstPage: 6 },
+  { id: 'glossar-a1', level: 'A1', kind: 'Glossar', title: 'Netzwerk neu A1 · Glossar Deutsch–Arabisch', chapters: glossarA1, ready: true, note: 'Glossar Deutsch–Arabisch von Klett Sprachen, Kapitel für Kapitel. Nur Seiten: keine Wort-Taps, kein Audio.', cover: '/pages/glossar-a1/001.jpg', firstPage: 1 },
+  { id: 'glossar-a2', level: 'A2', kind: 'Glossar', title: 'Netzwerk neu A2 · Glossar Deutsch–Arabisch', chapters: glossarA2, ready: true, note: 'Glossar Deutsch–Arabisch von Klett Sprachen, Kapitel für Kapitel. Nur Seiten: keine Wort-Taps, kein Audio.', cover: '/pages/glossar-a2/001.jpg', firstPage: 1 },
 ]
 
 export const bookById = (id: string) => books.find((b) => b.id === id)
