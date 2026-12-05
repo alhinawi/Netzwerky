@@ -223,11 +223,11 @@ export function InstallBanner() {
   return (
     <div
       dir={lang === 'ar' ? 'rtl' : undefined}
-      className="fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+12px)] z-40 flex items-center gap-2 rounded-xl border border-neutral-200 bg-white/95 px-3 py-2 text-[13px] leading-snug text-neutral-700 shadow-lg backdrop-blur"
+      className="installBar"
     >
-      <span className="min-w-0 flex-1">{mode === 'ios' ? tr(lang, 'installIos') : tr(lang, 'installLine')}</span>
+      <span className="installText">{mode === 'ios' ? tr(lang, 'installIos') : tr(lang, 'installLine')}</span>
       {mode === 'android' && (
-        <button type="button" onClick={install} className="shrink-0 rounded-lg bg-nw px-2.5 py-1 text-[12px] font-semibold text-white">
+        <button type="button" onClick={install} className="installGo">
           {tr(lang, 'installApp')}
         </button>
       )}
@@ -236,7 +236,7 @@ export function InstallBanner() {
         onClick={close}
         aria-label={tr(lang, 'close')}
         title={tr(lang, 'close')}
-        className="shrink-0 rounded-lg px-1.5 py-1 text-[13px] text-neutral-400"
+        className="installClose"
       >
         ✕
       </button>
