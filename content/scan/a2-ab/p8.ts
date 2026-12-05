@@ -8,8 +8,8 @@ export const p8: ScanPage = {
   width: 1240,
   height: 1755,
   words: [
-    { id: 'b1', x: 156, y: 166, w: 324, h: 26, text: 'über Vergangenes berichten', ar: 'يحكي عن اللي فات' },
-    { id: 'b2', x: 151, y: 206, w: 450, h: 34, text: 'b Schreiben Sie wie im Beispiel.', ar: 'ب. اكتبوا زي المثال.' },
+    { id: 'b1', x: 197, y: 83, w: 264, h: 26, text: 'über Vergangenes berichten', ar: 'يحكي عن اللي فات' },
+    { id: 'b2', x: 153, y: 161, w: 328, h: 31, text: 'b Schreiben Sie wie im Beispiel.', ar: 'ب. اكتبوا زي المثال.' },
     { id: 'b3', x: 406, y: 204, w: 205, h: 30, text: '1. die Mutter von Mia', ar: '١. أم ميا' },
     { id: 'b4', x: 407, y: 252, w: 201, h: 24, text: '2. der Beruf von Felix', ar: '٢. شغل فيليكس' },
     { id: 'b5', x: 407, y: 294, w: 214, h: 24, text: '3. die Kinder von Noah', ar: '٣. عيال نوح' },
