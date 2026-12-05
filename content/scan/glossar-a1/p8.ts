@@ -41,7 +41,7 @@ export const p8: ScanPage = {
     { id: 'w31', x: 238, y: 1270, w: 122, h: 29, text: "das Theater", ar: "" },
     { id: 'w32', x: 238, y: 1301, w: 168, h: 30, text: "die Verabredung", ar: "" },
     { id: 'w33', x: 238, y: 1395, w: 111, h: 29, text: "der Artikel", ar: "" },
-    { id: 'w34', x: 238, y: 1426, w: 86, h: 30, text: "der Arzt", ar: "الدكتور" },
+    { id: 'w34', x: 238, y: 1426, w: 86, h: 29, text: "der Arzt", ar: "الدكتور" },
     { id: 'w35', x: 238, y: 1455, w: 102, h: 32, text: "die Ärztin", ar: "الطبيبة" },
     { id: 'w36', x: 238, y: 1488, w: 95, h: 29, text: "das Auto", ar: "العربية" },
     { id: 'w37', x: 238, y: 1520, w: 99, h: 29, text: "der Beruf", ar: "" },

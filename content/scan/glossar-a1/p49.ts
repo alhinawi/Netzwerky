@@ -12,7 +12,7 @@ export const p49: ScanPage = {
     { id: 'w2', x: 238, y: 192, w: 80, h: 30, text: "originell", ar: "مبتكر / أصلي" },
     { id: 'w3', x: 239, y: 224, w: 92, h: 30, text: "praktisch", ar: "عملي" },
     { id: 'w4', x: 238, y: 255, w: 148, h: 29, text: "der Stichpunkt", ar: "" },
-    { id: 'w5', x: 237, y: 287, w: 100, h: 29, text: "topaktuell", ar: "تريند جدًا" },
+    { id: 'w5', x: 237, y: 287, w: 100, h: 27, text: "topaktuell", ar: "تريند جدًا" },
     { id: 'w6', x: 238, y: 314, w: 186, h: 33, text: "die Öffnungszeiten", ar: "مواعيد العمل" },
     { id: 'w7', x: 238, y: 410, w: 236, h: 29, text: "der Demonstrativartikel", ar: "أداة الإشارة" },
     { id: 'w8', x: 238, y: 442, w: 220, h: 29, text: "der Interrogativartikel", ar: "أداة الاستفهام" },

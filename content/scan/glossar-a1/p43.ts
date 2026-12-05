@@ -24,7 +24,7 @@ export const p43: ScanPage = {
     { id: 'w14', x: 238, y: 679, w: 125, h: 30, text: "die Aufgabe", ar: "" },
     { id: 'w15', x: 239, y: 710, w: 83, h: 30, text: "mischen", ar: "يقلب / يخلط" },
     { id: 'w16', x: 238, y: 803, w: 214, h: 30, text: "die Agentur für Arbeit", ar: "" },
-    { id: 'w17', x: 238, y: 833, w: 98, h: 35, text: "arbeitslos", ar: "عاطل / مالوش شغل" },
+    { id: 'w17', x: 238, y: 833, w: 98, h: 34, text: "arbeitslos", ar: "عاطل / مالوش شغل" },
     { id: 'w18', x: 238, y: 867, w: 155, h: 29, text: "die Bewerbung", ar: "التقدم بطلب للحصول على وظيفة" },
     { id: 'w19', x: 238, y: 897, w: 57, h: 30, text: "durch", ar: "" },
     { id: 'w20', x: 238, y: 959, w: 119, h: 29, text: "die Ehefrau", ar: "الزوجة" },

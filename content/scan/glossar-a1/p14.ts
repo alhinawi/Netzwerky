@@ -13,7 +13,7 @@ export const p14: ScanPage = {
     { id: 'w3', x: 239, y: 224, w: 45, h: 29, text: "lang", ar: "طويل" },
     { id: 'w4', x: 238, y: 255, w: 77, h: 30, text: "der Ort", ar: "" },
     { id: 'w5', x: 237, y: 287, w: 50, h: 29, text: "über", ar: "فوق" },
-    { id: 'w6', x: 238, y: 397, w: 62, h: 36, text: "grüezi", ar: "تحية سويسرية (أهلا)" },
+    { id: 'w6', x: 238, y: 397, w: 62, h: 33, text: "grüezi", ar: "تحية سويسرية (أهلا)" },
     { id: 'w7', x: 238, y: 430, w: 96, h: 29, text: "grüß Gott", ar: "تحية جنوب ألمانيا (أهلا)" },
     { id: 'w8', x: 238, y: 462, w: 100, h: 29, text: "das Hotel", ar: "" },
     { id: 'w9', x: 239, y: 493, w: 50, h: 28, text: "moin", ar: "تحية شمال ألمانيا (أهلا)" },

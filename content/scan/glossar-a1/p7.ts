@@ -16,7 +16,7 @@ export const p7: ScanPage = {
     { id: 'w6', x: 238, y: 384, w: 25, h: 24, text: "so", ar: "" },
     { id: 'w7', x: 238, y: 446, w: 25, h: 25, text: "so", ar: "" },
     { id: 'w8', x: 238, y: 567, w: 96, h: 29, text: "das Buch", ar: "الكتاب" },
-    { id: 'w9', x: 239, y: 597, w: 74, h: 29, text: "Fußball", ar: "اج الع إأاث ا خم م ع م ل" },
+    { id: 'w9', x: 239, y: 597, w: 74, h: 29, text: "Fußball", ar: "" },
     { id: 'w10', x: 239, y: 648, w: 62, h: 29, text: "lieben", ar: "يحب" },
     { id: 'w11', x: 238, y: 680, w: 138, h: 28, text: "die Sensation", ar: "خبر مثير، حدث رائع، حادثة مثيرة" },
     { id: 'w12', x: 238, y: 715, w: 58, h: 25, text: "super", ar: "عظيم (سوبر)" },

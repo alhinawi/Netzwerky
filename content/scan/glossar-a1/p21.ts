@@ -9,7 +9,7 @@ export const p21: ScanPage = {
   height: 1754,
   words: [
     { id: 'w1', x: 239, y: 166, w: 33, h: 25, text: "um", ar: "حوالين / عند (الساعة)" },
-    { id: 'w2', x: 237, y: 222, w: 107, h: 36, text: "vormittags", ar: "قبل الضهر" },
+    { id: 'w2', x: 237, y: 222, w: 107, h: 33, text: "vormittags", ar: "قبل الضهر" },
     { id: 'w3', x: 237, y: 255, w: 54, h: 30, text: "wach", ar: "صاحي" },
     { id: 'w4', x: 237, y: 287, w: 63, h: 29, text: "wenig", ar: "قليل" },
     { id: 'w5', x: 238, y: 317, w: 86, h: 29, text: "erzählen", ar: "يحكي" },

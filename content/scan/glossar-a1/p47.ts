@@ -36,7 +36,7 @@ export const p47: ScanPage = {
     { id: 'w26', x: 238, y: 940, w: 142, h: 29, text: "die Zeitschrift", ar: "المجلة" },
     { id: 'w27', x: 238, y: 971, w: 125, h: 30, text: "das Produkt", ar: "المنتج" },
     { id: 'w28', x: 238, y: 1002, w: 123, h: 29, text: "der Bleistift", ar: "القلم الرصاص" },
-    { id: 'w29', x: 239, y: 1031, w: 67, h: 39, text: "kaputt", ar: "بايظ / مكسور" },
+    { id: 'w29', x: 239, y: 1031, w: 67, h: 33, text: "kaputt", ar: "بايظ / مكسور" },
     { id: 'w30', x: 238, y: 1064, w: 110, h: 30, text: "das Papier", ar: "الورقة" },
     { id: 'w31', x: 238, y: 1095, w: 90, h: 30, text: "die Tafel", ar: "السبورة انظر إلى اللوحة فى، اللوحة" },
     { id: 'w32', x: 238, y: 1158, w: 122, h: 29, text: "der Wortteil", ar: "جزء من الكلمة" },

@@ -12,7 +12,7 @@ export const p38: ScanPage = {
     { id: 'w2', x: 238, y: 192, w: 185, h: 30, text: "die Physiotherapie", ar: "العلاج الطبيعي" },
     { id: 'w3', x: 238, y: 224, w: 122, h: 30, text: "der Sportler", ar: "اللاعب الرياضى" },
     { id: 'w4', x: 238, y: 254, w: 138, h: 30, text: "die Sportlerin", ar: "اللاعبة الرياضية" },
-    { id: 'w5', x: 238, y: 287, w: 131, h: 29, text: "die Strategie", ar: "إستراتيجية" },
+    { id: 'w5', x: 238, y: 287, w: 131, h: 28, text: "die Strategie", ar: "إستراتيجية" },
     { id: 'w6', x: 238, y: 315, w: 106, h: 32, text: "die Übung", ar: "التمرين، التدريب" },
     { id: 'w7', x: 239, y: 348, w: 123, h: 29, text: "untersuchen", ar: "يكشف (يفحص)" },
     { id: 'w8', x: 238, y: 379, w: 135, h: 30, text: "dazugehören", ar: "يتبع / ينتمي لـ" },

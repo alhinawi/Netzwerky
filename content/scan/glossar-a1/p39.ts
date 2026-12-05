@@ -40,7 +40,7 @@ export const p39: ScanPage = {
     { id: 'w30', x: 238, y: 1220, w: 76, h: 29, text: "elegant", ar: "أنيق / شيك" },
     { id: 'w31', x: 239, y: 1252, w: 48, h: 29, text: "ideal", ar: "مثالي" },
     { id: 'w32', x: 237, y: 1283, w: 47, h: 29, text: "jung", ar: "صغير" },
-    { id: 'w33', x: 238, y: 1314, w: 89, h: 29, text: "die Nähe", ar: "الجوار، القرب" },
+    { id: 'w33', x: 238, y: 1314, w: 89, h: 28, text: "die Nähe", ar: "الجوار، القرب" },
     { id: 'w34', x: 239, y: 1342, w: 90, h: 33, text: "renoviert", ar: "مرمم / متجدد" },
     { id: 'w35', x: 238, y: 1376, w: 100, h: 30, text: "der Stock", ar: "الطابق / الدور" },
     { id: 'w36', x: 237, y: 1409, w: 36, h: 28, text: "top", ar: "ممتاز (توب)" },

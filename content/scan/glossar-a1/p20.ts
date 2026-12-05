@@ -17,7 +17,7 @@ export const p20: ScanPage = {
     { id: 'w7', x: 239, y: 410, w: 60, h: 30, text: "lecker", ar: "لذيذ" },
     { id: 'w8', x: 238, y: 444, w: 40, h: 27, text: "Satt", ar: "شبعان" },
     { id: 'w9', x: 238, y: 472, w: 126, h: 29, text: "die Mahlzeit", ar: "" },
-    { id: 'w10', x: 229, y: 565, w: 63, h: 36, text: "prost", ar: "في صحتك (بروست)" },
+    { id: 'w10', x: 229, y: 565, w: 63, h: 32, text: "prost", ar: "في صحتك (بروست)" },
     { id: 'w11', x: 238, y: 597, w: 97, h: 29, text: "zum Wohl", ar: "بالهنا والشفا" },
     { id: 'w12', x: 238, y: 628, w: 86, h: 29, text: "die Frau", ar: "السيدة" },
     { id: 'w13', x: 238, y: 660, w: 103, h: 29, text: "der Mann", ar: "الرجل الزوج أنا وزوجى نتناول طعام" },

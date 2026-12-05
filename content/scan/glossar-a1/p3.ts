@@ -45,7 +45,7 @@ export const p3: ScanPage = {
     { id: 'w35', x: 238, y: 1438, w: 140, h: 29, text: "das Interview", ar: "المقابلة ؛ الحديث الصحفى" },
     { id: 'w36', x: 238, y: 1470, w: 87, h: 28, text: "variieren", ar: "ينوّع" },
     { id: 'w37', x: 238, y: 1500, w: 122, h: 29, text: "die W-Frage", ar: "" },
-    { id: 'w38', x: 229, y: 1529, w: 32, h: 36, text: "er", ar: "" },
+    { id: 'w38', x: 229, y: 1529, w: 32, h: 35, text: "er", ar: "" },
     { id: 'w39', x: 238, y: 1564, w: 92, h: 28, text: "ergänzen", ar: "يكمّل" },
   ],
   audio: [],

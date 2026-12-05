@@ -33,7 +33,7 @@ export const p51: ScanPage = {
     { id: 'w23', x: 238, y: 1097, w: 164, h: 29, text: "der Reisebericht", ar: "تقريرعن الرحلة" },
     { id: 'w24', x: 238, y: 1128, w: 70, h: 29, text: "sauber", ar: "نضيف" },
     { id: 'w25', x: 238, y: 1159, w: 138, h: 30, text: "der Schaffner", ar: "الكمسرى مفتش التذاكر" },
-    { id: 'w26', x: 238, y: 1190, w: 153, h: 29, text: "die Schaffnerin", ar: "" },
+    { id: 'w26', x: 238, y: 1190, w: 153, h: 26, text: "die Schaffnerin", ar: "" },
     { id: 'w27', x: 237, y: 1216, w: 105, h: 37, text: "tatsächlich", ar: "فعلًا" },
     { id: 'w28', x: 239, y: 1253, w: 125, h: 30, text: "übernachten", ar: "يبات" },
     { id: 'w29', x: 237, y: 1289, w: 102, h: 25, text: "verpassen", ar: "يفوّت" },
