@@ -1,0 +1,28 @@
+{
+  "track": "2-042",
+  "book": "a1-kb",
+  "page": 121,
+  "label": "10b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.7,
+      "de": "Hallo Hannah, hast du heute Abend Zeit?",
+      "ar": "أهلاً يا هانا، عندك وقت النهارده بالليل؟"
+    },
+    {
+      "start": 10.3,
+      "end": 13.0,
+      "de": "Hans hat heute zu Hause gearbeitet.",
+      "ar": "هانز اشتغل النهارده في البيت."
+    },
+    {
+      "start": 19.1,
+      "end": 22.4,
+      "de": "Herr Huber arbeitet im Hotel Hilbar in Hamburg.",
+      "ar": "السيد هوبر بيشتغل في فندق هيلبار في هامبورج."
+    }
+  ]
+}

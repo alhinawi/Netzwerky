@@ -1,0 +1,202 @@
+{
+  "track": "2-055",
+  "book": "a1-kb",
+  "page": 131,
+  "label": "10a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "de": "Also, was brauchen wir noch?",
+      "ar": "طيب، لسه محتاجين إيه؟"
+    },
+    {
+      "start": 2.5,
+      "end": 4.9,
+      "de": "Die Schuhe haben wir schon mal.",
+      "ar": "الجزم خلاص جبناها."
+    },
+    {
+      "start": 4.9,
+      "end": 6.1,
+      "de": "Das ist gut.",
+      "ar": "ده كويس."
+    },
+    {
+      "start": 6.1,
+      "end": 8.4,
+      "de": "Ich brauche unbedingt noch ein Parfüm.",
+      "ar": "أنا لازم أجيب برفان."
+    },
+    {
+      "start": 8.4,
+      "end": 8.8,
+      "de": "Okay.",
+      "ar": "تمام."
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "de": "Das gibt es im Erdgeschoss.",
+      "ar": "ده موجود في الدور الأرضي."
+    },
+    {
+      "start": 10.8,
+      "end": 12.4,
+      "de": "Da ist die Parfümerie.",
+      "ar": "هناك محل العطور."
+    },
+    {
+      "start": 12.4,
+      "end": 14.8,
+      "de": "Und ich brauche noch ein Duschgel.",
+      "ar": "ومحتاج كمان جل استحمام."
+    },
+    {
+      "start": 14.8,
+      "end": 17.2,
+      "de": "Das kann ich auch dort kaufen.",
+      "ar": "ده أقدر أشتريه من هناك كمان."
+    },
+    {
+      "start": 17.2,
+      "end": 20.0,
+      "de": "Und dann brauchst du noch einen Schal.",
+      "ar": "وبعدين محتاج كمان إيشارب."
+    },
+    {
+      "start": 20.0,
+      "end": 20.8,
+      "de": "Einen Schal?",
+      "ar": "إيشارب؟"
+    },
+    {
+      "start": 20.8,
+      "end": 22.4,
+      "de": "Ich habe doch einen.",
+      "ar": "أنا عندي واحد."
+    },
+    {
+      "start": 22.4,
+      "end": 24.7,
+      "de": "Aber der passt nicht zum Anzug.",
+      "ar": "بس مش مناسب للبدلة."
+    },
+    {
+      "start": 24.7,
+      "end": 25.5,
+      "de": "Ja, ja.",
+      "ar": "آه آه."
+    },
+    {
+      "start": 25.5,
+      "end": 30.7,
+      "de": "Dann gehen wir nachher in den zweiten Stock, da finden wir bestimmt etwas.",
+      "ar": "يبقى نروح بعد كده للدور التاني، أكيد هنلاقي حاجة هناك."
+    },
+    {
+      "start": 30.7,
+      "end": 33.5,
+      "de": "Und wir brauchen noch einen USB-Stick.",
+      "ar": "ومحتاجين كمان فلاشة."
+    },
+    {
+      "start": 33.5,
+      "end": 36.3,
+      "de": "Ach stimmt, das habe ich schon vergessen.",
+      "ar": "آه صح، أنا نسيتها خلاص."
+    },
+    {
+      "start": 36.3,
+      "end": 40.2,
+      "de": "Und dann gehen wir gleich danach in den fünften Stock.",
+      "ar": "وبعدين نروح على طول الدور الخامس."
+    },
+    {
+      "start": 40.2,
+      "end": 41.8,
+      "de": "Was brauchst du da?",
+      "ar": "وإنت محتاج إيه هناك؟"
+    },
+    {
+      "start": 41.8,
+      "end": 43.0,
+      "de": "Eine Tasse Kaffee.",
+      "ar": "فنجان قهوة."
+    },
+    {
+      "start": 43.0,
+      "end": 44.6,
+      "de": "Hast du auch Lust?",
+      "ar": "تحب تيجي؟"
+    },
+    {
+      "start": 44.6,
+      "end": 46.6,
+      "de": "Brauchen wir sonst noch was?",
+      "ar": "محتاجين حاجة تانية؟"
+    },
+    {
+      "start": 46.6,
+      "end": 48.6,
+      "de": "Ja, ein Geschenk für Luzie.",
+      "ar": "أيوه، هدية للوزي."
+    },
+    {
+      "start": 48.6,
+      "end": 50.2,
+      "de": "Vielleicht eine schöne Tasse?",
+      "ar": "يمكن فنجان حلو؟"
+    },
+    {
+      "start": 50.2,
+      "end": 52.6,
+      "de": "Sie trinkt doch so gern Tee.",
+      "ar": "هي بتحب الشاي أوي."
+    },
+    {
+      "start": 52.6,
+      "end": 53.4,
+      "de": "Eine Tasse?",
+      "ar": "فنجان؟"
+    },
+    {
+      "start": 53.4,
+      "end": 55.8,
+      "de": "Nein, das finde ich nicht gut.",
+      "ar": "لا، ده مش عاجبني."
+    },
+    {
+      "start": 55.8,
+      "end": 57.7,
+      "de": "Aber Tee, das ist gut.",
+      "ar": "بس الشاي، ده حلو."
+    },
+    {
+      "start": 57.7,
+      "end": 58.9,
+      "de": "Weißt du was?",
+      "ar": "تعرف إيه؟"
+    },
+    {
+      "start": 58.9,
+      "end": 62.9,
+      "de": "Wir fangen am besten mit dem Kaffee ganz oben an.",
+      "ar": "الأحسن نبدأ بالقهوة فوق خالص."
+    },
+    {
+      "start": 62.9,
+      "end": 63.7,
+      "de": "Gute Idee.",
+      "ar": "فكرة حلوة."
+    },
+    {
+      "start": 63.7,
+      "end": 66.9,
+      "de": "Dann fahren wir gleich in den fünften Stock.",
+      "ar": "يبقى نطلع على طول الدور الخامس."
+    }
+  ]
+}

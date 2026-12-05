@@ -1,0 +1,202 @@
+{
+  "track": "2-057",
+  "book": "a1-kb",
+  "page": 137,
+  "label": "2a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.9,
+      "de": "Ach ja, das ist ja auch nett.",
+      "ar": "آه، ده كمان لطيف."
+    },
+    {
+      "start": 3.9,
+      "end": 6.8,
+      "de": "Das muss ich auch mal wieder anziehen.",
+      "ar": "لازم ألبسه تاني."
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "de": "Ja, das nehme ich mit.",
+      "ar": "أيوه، هاخده معايا."
+    },
+    {
+      "start": 8.8,
+      "end": 13.0,
+      "de": "Und der Pulli, wenn es mal nicht so warm ist.",
+      "ar": "والبلوفر لو الجو مش دافي."
+    },
+    {
+      "start": 13.5,
+      "end": 16.5,
+      "de": "So, jetzt bin ich fertig.",
+      "ar": "طيب، خلصت دلوقتي."
+    },
+    {
+      "start": 16.5,
+      "end": 20.1,
+      "de": "Nur noch alles in den Koffer.",
+      "ar": "لسه بس كل حاجة في الشنطة."
+    },
+    {
+      "start": 20.1,
+      "end": 23.0,
+      "de": "Mist, passt nicht alles rein.",
+      "ar": "يا خسارة، مش كله داخل."
+    },
+    {
+      "start": 23.0,
+      "end": 24.8,
+      "de": "Also noch mal.",
+      "ar": "يلا تاني."
+    },
+    {
+      "start": 25.4,
+      "end": 28.0,
+      "de": "Schatz, bist du schon fertig mit Packen?",
+      "ar": "يا حبيبي، خلصت تحضير الشنطة؟"
+    },
+    {
+      "start": 28.7,
+      "end": 30.0,
+      "de": "Nein, noch nicht ganz.",
+      "ar": "لأ، لسه مش خالص."
+    },
+    {
+      "start": 30.0,
+      "end": 31.9,
+      "de": "Ich brauche aber nicht mehr lang.",
+      "ar": "بس مش هتأخر كتير."
+    },
+    {
+      "start": 32.5,
+      "end": 34.2,
+      "de": "Sag mal, nimmst du Badesachen mit?",
+      "ar": "قولّي، هتاخد مايوه؟"
+    },
+    {
+      "start": 34.2,
+      "end": 35.9,
+      "de": "Vielleicht gehen wir ja mal schwimmen.",
+      "ar": "يمكن نروح نعوم."
+    },
+    {
+      "start": 36.5,
+      "end": 39.0,
+      "de": "Ach komm, wir gehen hier auch nie schwimmen.",
+      "ar": "ما تقولش، إحنا هنا كمان عمرنا ما بنعوم."
+    },
+    {
+      "start": 39.6,
+      "end": 41.2,
+      "de": "Das kannst du doch hier lassen.",
+      "ar": "ممكن تسيبه هنا."
+    },
+    {
+      "start": 41.2,
+      "end": 42.8,
+      "de": "Wir wollen doch die Stadt ansehen.",
+      "ar": "إحنا عايزين نشوف المدينة."
+    },
+    {
+      "start": 43.4,
+      "end": 45.8,
+      "de": "Mensch, der Koffer geht nicht zu.",
+      "ar": "يا جدع، الشنطة مش بتقفل."
+    },
+    {
+      "start": 45.8,
+      "end": 49.8,
+      "de": "Na, da muss ich halt ein paar Sachen hier lassen.",
+      "ar": "طيب، لازم أسيب شوية حاجات هنا."
+    },
+    {
+      "start": 50.6,
+      "end": 52.9,
+      "de": "Sag mal, brauchen wir eine Winterjacke?",
+      "ar": "قولّي، محتاجين جاكيت شتوي؟"
+    },
+    {
+      "start": 53.4,
+      "end": 55.7,
+      "de": "Nein, so kalt ist es noch nicht.",
+      "ar": "لا، الجو لسه مش برد كده."
+    },
+    {
+      "start": 55.7,
+      "end": 59.9,
+      "de": "Und wenn es kalt ist, gehen wir ja auch mal in ein Café.",
+      "ar": "ولو برد، هندخل كافيه في الأحيان."
+    },
+    {
+      "start": 60.8,
+      "end": 62.4,
+      "de": "Ja, super, gute Idee.",
+      "ar": "أيوه، حلو، فكرة حلوة."
+    },
+    {
+      "start": 62.4,
+      "end": 67.0,
+      "de": "Dann lasse ich die Winterjacke hier, aber die Regenjacke nehme ich mit.",
+      "ar": "يبقى أسيب الجاكيت الشتوي هنا، بس هاخد جاكيت المطر."
+    },
+    {
+      "start": 67.8,
+      "end": 68.2,
+      "de": "Klar.",
+      "ar": "طبعاً."
+    },
+    {
+      "start": 68.2,
+      "end": 70.0,
+      "de": "Ich habe auch einen Regenschirm.",
+      "ar": "أنا كمان معايا شمسية."
+    },
+    {
+      "start": 70.0,
+      "end": 71.8,
+      "de": "Hast du den Reiseführer dabei?",
+      "ar": "معاك دليل السفر؟"
+    },
+    {
+      "start": 72.8,
+      "end": 73.7,
+      "de": "Ja, natürlich.",
+      "ar": "أيوه، طبعاً."
+    },
+    {
+      "start": 73.7,
+      "end": 82.0,
+      "de": "Also, ich habe jetzt einfach zwei Hosen, einen Rock, drei T-Shirts, zwei Blusen und einen Pulli eingepackt.",
+      "ar": "أنا دلوقتي حطيت بس بنطلونين وجيبة و3 تيشيرتات وبلوزتين وبلوفر."
+    },
+    {
+      "start": 82.5,
+      "end": 83.8,
+      "de": "Meinst du, das reicht?",
+      "ar": "تفتكر ده كفاية؟"
+    },
+    {
+      "start": 83.8,
+      "end": 87.7,
+      "de": "Klar, und wenn uns was fehlt, können wir es uns ja kaufen.",
+      "ar": "أكيد، ولو فاضل حاجة نقدر نشتريها."
+    },
+    {
+      "start": 87.7,
+      "end": 90.0,
+      "de": "Wir fahren ja nicht in die Wüste.",
+      "ar": "إحنا مش رايحين الصحرا."
+    },
+    {
+      "start": 90.0,
+      "end": 90.3,
+      "de": "Stimmt.",
+      "ar": "صح."
+    }
+  ]
+}

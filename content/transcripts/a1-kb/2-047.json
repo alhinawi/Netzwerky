@@ -1,0 +1,94 @@
+{
+  "track": "2-047",
+  "book": "a1-kb",
+  "page": 126,
+  "label": "1b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.7,
+      "de": "Hallo Hannah, hallo Felix, alles klar?",
+      "ar": "أهلاً يا هانا، أهلاً يا فيليكس، عاملين إيه؟"
+    },
+    {
+      "start": 3.7,
+      "end": 4.8,
+      "de": "Hallo Lena.",
+      "ar": "أهلاً يا لينا."
+    },
+    {
+      "start": 4.8,
+      "end": 6.3,
+      "de": "Ja, alles klar.",
+      "ar": "تمام."
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "de": "Die Party ist toll.",
+      "ar": "الحفلة حلوة أوي."
+    },
+    {
+      "start": 8.3,
+      "end": 10.9,
+      "de": "Ja, danke für die Einladung.",
+      "ar": "أيوه، شكراً على الدعوة."
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "de": "Oh, dein T-Shirt.",
+      "ar": "أوه، التيشيرت بتاعك."
+    },
+    {
+      "start": 12.9,
+      "end": 13.4,
+      "de": "Neu?",
+      "ar": "جديد؟"
+    },
+    {
+      "start": 13.4,
+      "end": 17.0,
+      "de": "Das sieht schon etwas alt aus, oder?",
+      "ar": "شكله قديم شوية، مش كده؟"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "de": "Ja, stimmt.",
+      "ar": "أيوه، صح."
+    },
+    {
+      "start": 18.0,
+      "end": 22.6,
+      "de": "Ich war extra noch einkaufen, ein neues T-Shirt.",
+      "ar": "أنا خرجت مخصوص أشتري تيشيرت جديد."
+    },
+    {
+      "start": 22.6,
+      "end": 26.2,
+      "de": "Es ist da hinten in der Tüte.",
+      "ar": "هو هناك ورا في الكيس."
+    },
+    {
+      "start": 26.2,
+      "end": 29.2,
+      "de": "Aber das T-Shirt muss warten.",
+      "ar": "بس التيشيرت لازم يستنى."
+    },
+    {
+      "start": 29.2,
+      "end": 31.8,
+      "de": "Felix und ich wollen tanzen.",
+      "ar": "أنا وفيليكس عايزين نرقص."
+    },
+    {
+      "start": 31.8,
+      "end": 34.8,
+      "de": "Ach so, na dann viel Spaß.",
+      "ar": "آه، طيب، اتبسطوا."
+    }
+  ]
+}
