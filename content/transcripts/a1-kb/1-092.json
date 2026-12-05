@@ -1,0 +1,40 @@
+{
+  "track": "1-092",
+  "book": "a1-kb",
+  "page": 66,
+  "label": "5b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.9,
+      "de": "Meine Freundin Leela hat im Mai Geburtstag.",
+      "ar": "صاحبتي ليلا عيد ميلادها في مايو."
+    },
+    {
+      "start": 9.5,
+      "end": 13.0,
+      "de": "Mein Freund Klaus hat auch im Mai Geburtstag.",
+      "ar": "صاحبي كلاوس كمان عيد ميلاده في مايو."
+    },
+    {
+      "start": 18.9,
+      "end": 22.5,
+      "de": "Klaus und Leela feiern zusammen am 9. Mai.",
+      "ar": "كلاوس وليلا بيحتفلوا مع بعض يوم 9 مايو."
+    },
+    {
+      "start": 28.5,
+      "end": 31.2,
+      "de": "Heute feiert mein Freund Paul Geburtstag.",
+      "ar": "النهارده صاحبي باول بيحتفل بعيد ميلاده."
+    },
+    {
+      "start": 36.6,
+      "end": 39.3,
+      "de": "Wann hat deine Freundin Laura Geburtstag?",
+      "ar": "إمتى عيد ميلاد صاحبتك لورا؟"
+    }
+  ]
+}

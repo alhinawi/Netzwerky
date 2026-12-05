@@ -1,0 +1,52 @@
+{
+  "track": "1-071",
+  "book": "a1-kb",
+  "page": 56,
+  "label": "4a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.1,
+      "de": "Wo bleibt Moritz nur?",
+      "ar": "فين موريتس ده؟"
+    },
+    {
+      "start": 3.1,
+      "end": 6.0,
+      "de": "Es ist schon zwanzig vor acht.",
+      "ar": "الساعة بقت ثمانية إلا تلت."
+    },
+    {
+      "start": 6.0,
+      "end": 10.1,
+      "de": "Ich weiß auch nicht, wo er ist.",
+      "ar": "أنا كمان مش عارف هو فين."
+    },
+    {
+      "start": 10.1,
+      "end": 13.1,
+      "de": "Wann beginnt denn der Film?",
+      "ar": "الفيلم بيبدأ إمتى؟"
+    },
+    {
+      "start": 13.1,
+      "end": 14.8,
+      "de": "In fünf Minuten.",
+      "ar": "بعد خمس دقايق."
+    },
+    {
+      "start": 14.8,
+      "end": 18.9,
+      "de": "Ach, sieh mal, da kommt er ja.",
+      "ar": "بص، ده جه أهو."
+    },
+    {
+      "start": 18.9,
+      "end": 20.7,
+      "de": "Entschuldigt bitte, aber …",
+      "ar": "آسفين، بس …"
+    }
+  ]
+}

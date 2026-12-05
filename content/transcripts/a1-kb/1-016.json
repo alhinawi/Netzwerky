@@ -1,0 +1,46 @@
+{
+  "track": "1-016",
+  "book": "a1-kb",
+  "page": 18,
+  "label": "Aufgabe 1 hören (1.14–1.16)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.6,
+      "de": "C.",
+      "ar": "سي."
+    },
+    {
+      "start": 1.6,
+      "end": 3.2,
+      "de": "Hey, Eva.",
+      "ar": "أهلاً يا إيفا."
+    },
+    {
+      "start": 3.8,
+      "end": 4.8,
+      "de": "Hallo Maja.",
+      "ar": "أهلاً يا مايا."
+    },
+    {
+      "start": 4.8,
+      "end": 8.1,
+      "de": "Du Eva, was machst du eigentlich gern?",
+      "ar": "يا إيفا، إنتِ بتحبي تعملي إيه بالظبط؟"
+    },
+    {
+      "start": 9.1,
+      "end": 16.8,
+      "de": "Ja, also, ich fotografiere sehr gern, zum Beispiel Freunde, Kollegen, Leute …",
+      "ar": "أنا بحب أصوّر أوي، مثلاً صحابي وزمايلي وناس كتير. …"
+    },
+    {
+      "start": 17.4,
+      "end": 19.3,
+      "de": "Und am Wochenende tanze ich gern.",
+      "ar": "وفي الويك إند بحب أرقص."
+    }
+  ]
+}
