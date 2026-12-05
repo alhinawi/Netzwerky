@@ -27,24 +27,51 @@ const K = 7 // hash functions; 10 bits per item gives about 0.8% false positives
 
 const norm = (s) => s.replace(/\s+/g, ' ').trim()
 
+const FIELD = /(?<![\w$])text:\s*(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|`((?:[^`\\$]|\\.)*)`)/g
+
+/** Undo the escapes a TS string literal carries, in one pass, so \t, \r and \uXXXX become
+ *  the characters they stand for instead of entering the filter with the escape in it -
+ *  which would refuse the real word. */
+const unescapeTs = (s) =>
+  s.replace(/\\(u\{[0-9a-fA-F]+\}|u[0-9a-fA-F]{4}|x[0-9a-fA-F]{2}|[\s\S])/g, (all, e) => {
+    if (e[0] === 'u' && e[1] === '{') return String.fromCodePoint(parseInt(e.slice(2, -1), 16))
+    if (e[0] === 'u' && e.length === 5) return String.fromCharCode(parseInt(e.slice(1), 16))
+    if (e[0] === 'x' && e.length === 3) return String.fromCharCode(parseInt(e.slice(1), 16))
+    if (e === 'n' || e === 'r' || e === 't') return ' '
+    if (e === '\\') return '\\'
+    return e
+  })
+
 const texts = new Set()
+/** fields the builder could not read: a red build beats a silent drop */
+const unread = []
 for (const d of readdirSync('content/scan', { withFileTypes: true })) {
   if (!d.isDirectory()) continue
   for (const f of readdirSync(join('content/scan', d.name))) {
     if (!f.endsWith('.ts')) continue
-    const src = readFileSync(join('content/scan', d.name, f), 'utf8')
-    // A text field is written with single quotes, double quotes or a backtick, and the
-    // writer switches to double quotes exactly when the German has an apostrophe
-    // ("Wie war's?"), so matching one style silently dropped 143 fields and every word
-    // that only appears inside them. All three are read, and the escapes are undone.
-    for (const m of src.matchAll(/text:\s*(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|`((?:[^`\\$]|\\.)*)`)/g)) {
-      const raw = m[1] ?? m[2] ?? m[3] ?? ''
-      const t = norm(
-        raw.replace(/\\n/g, ' ').replace(/\\'/g, "'").replace(/\\"/g, '"').replace(/\\\\/g, '\\'),
-      )
+    const file = join('content/scan', d.name, f)
+    const src = readFileSync(file, 'utf8')
+    // A text field written another way - `text: a + b`, or a template with ${...} - would be
+    // dropped without a word, and the reader would fall back to the device voice with nobody
+    // the wiser. Count the fields and the ones that were read, and stop the build if they
+    // disagree, so a new syntax is a red build instead of the next silent drop.
+    const fields = (src.match(/(?<![\w$])text:/g) || []).length
+    let read = 0
+    for (const m of src.matchAll(FIELD)) {
+      read++
+      const after = src.slice(m.index + m[0].length).trimStart()
+      if (after.startsWith('+') || after.startsWith('[')) unread.push(`${file}: a text field built from more than one piece`)
+      const t = norm(unescapeTs(m[1] ?? m[2] ?? m[3] ?? ''))
       if (t) texts.add(t)
     }
+    if (read !== fields) unread.push(`${file}: ${fields - read} text field(s) not read`)
   }
+}
+if (unread.length) {
+  console.error('tts-allow: text fields this builder cannot read:')
+  for (const u of unread) console.error('  ' + u)
+  console.error('tts-allow: refusing to build a filter that silently drops text')
+  process.exit(1)
 }
 
 // what the client can actually ask for: the printed text, the label-stripped sentence it

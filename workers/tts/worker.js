@@ -573,7 +573,7 @@ export class Gate {
     if (path === '/refuse') {
       s.refused = (s.refused || 0) + 1
       if (s.refused <= 500) {
-        s.recent = [{ t: now, text: String(text || '').slice(0, 40) }].concat(s.recent || []).slice(0, 5)
+        s.recent = [{ t: now, text: String(text || '').slice(0, 80) }].concat(s.recent || []).slice(0, 50)
         await this.state.storage.put('s', s)
       }
       return Response.json({ ok: true })
