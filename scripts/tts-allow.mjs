@@ -19,6 +19,9 @@ import { dirname, join } from 'node:path'
 // the same strip the reader applies before it speaks a sentence, imported rather than
 // copied, so the allowlist and the client can never drift apart
 import { stripLabel, stripLabelForSpeech } from '../lib/scanLabel.ts'
+// and the cut the client makes before it asks: a text longer than this arrives truncated,
+// so the truncated form is what has to be in the filter
+import { MAX_SPOKEN_CHARS } from '../lib/tts.ts'
 
 const K = 7 // hash functions; 10 bits per item gives about 0.8% false positives
 
@@ -51,6 +54,9 @@ const add = (s) => {
   const t = norm(s)
   if (!t) return
   all.add(t)
+  // the client cuts at MAX_SPOKEN_CHARS, so that cut is what reaches the Worker: without
+  // it every text longer than the cut is refused and falls back to the device voice
+  if (t.length > MAX_SPOKEN_CHARS) all.add(t.slice(0, MAX_SPOKEN_CHARS))
   for (const w of t.split(' ')) if (w) all.add(w)
 }
 for (const t of texts) {
