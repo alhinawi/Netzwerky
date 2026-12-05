@@ -1821,7 +1821,7 @@ export default function ScanReader({
           <div className="absolute inset-0 bg-black/30" onClick={() => setNavOpen(false)} />
           <div className="absolute left-0 top-0 flex h-full w-[86%] max-w-[320px] flex-col bg-white shadow-2xl">
             <div className="flex items-center justify-between border-b border-neutral-200 px-4 py-3">
-              <span className="text-[19px] font-black tracking-tight text-neutral-900">Netzwerk<span className="text-nw">.</span></span>
+              <span dir="ltr" className="text-[19px] font-black tracking-tight text-neutral-900">Netzwerk<span className="text-nw">.</span></span>
               <button onClick={() => setNavOpen(false)} aria-label={t('close')} className="grid h-9 w-9 place-items-center rounded-full border border-neutral-300 text-lg text-neutral-600">×</button>
             </div>
             <div className="flex-1 overflow-y-auto px-4 py-3">

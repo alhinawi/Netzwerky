@@ -27,7 +27,10 @@
         padding: 22px 20px;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
       }
-      .brand { font-size: 20px; font-weight: 900; letter-spacing: -0.02em; }
+      /* the brand is Latin: dir=ltr on the element keeps its period on the right of the
+         word inside this RTL document, and text-align keeps it at the right edge where
+         the RTL card puts it */
+      .brand { font-size: 20px; font-weight: 900; letter-spacing: -0.02em; text-align: right; }
       .brand span { color: #D7344F; }
       h1 { font-size: 18px; margin: 14px 0 8px; }
       p { margin: 0 0 14px; font-size: 14px; line-height: 1.7; color: #4a4a4a; }
@@ -49,7 +52,7 @@
   </head>
   <body>
     <main class="card">
-      <div class="brand">Netzwerk<span>.</span></div>
+      <div class="brand" dir="ltr">Netzwerk<span>.</span></div>
       <h1>مفيش نت، والصفحة دي مش متحمّلة</h1>
       <p>
         الصفحة اللي بتطلبها مش موجودة على الجهاز. الدروس اللي حمّلتها بتفتح عادي من غير نت: افتح المكتبة،

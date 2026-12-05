@@ -3,7 +3,7 @@ import Link from 'next/link'
 export default function NotFound() {
   return (
     <main className="mx-auto flex min-h-[70vh] max-w-[560px] flex-col items-center justify-center gap-4 px-5 text-center">
-      <div className="text-[15px] font-extrabold tracking-tight text-neutral-900">
+      <div dir="ltr" className="text-[15px] font-extrabold tracking-tight text-neutral-900">
         Netzwerk<span className="text-nw">.</span>
       </div>
       <div className="text-[15px] font-semibold text-neutral-800">Diese Seite gibt es noch nicht</div>
