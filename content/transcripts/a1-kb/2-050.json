@@ -1,0 +1,100 @@
+{
+  "track": "2-050",
+  "book": "a1-kb",
+  "page": 128,
+  "label": "3d",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "de": "Sieh mal, der Mantel ist doch toll, oder?",
+      "ar": "بص، المعطف ده حلو، مش كده؟"
+    },
+    {
+      "start": 4.4,
+      "end": 5.5,
+      "de": "Welcher Mantel?",
+      "ar": "أنهي معطف؟"
+    },
+    {
+      "start": 6.0,
+      "end": 7.8,
+      "de": "Na, dieser hier?",
+      "ar": "ده هنا."
+    },
+    {
+      "start": 7.8,
+      "end": 8.9,
+      "de": "Findest du?",
+      "ar": "شايف كده؟"
+    },
+    {
+      "start": 10.1,
+      "end": 13.0,
+      "de": "Also, ich finde diese Jacke hier viel besser.",
+      "ar": "أنا شايف الجاكيت ده هنا أحسن بكتير."
+    },
+    {
+      "start": 13.7,
+      "end": 15.9,
+      "de": "Welche Jacke meinst du?",
+      "ar": "أنهي جاكيت قصدك؟"
+    },
+    {
+      "start": 15.9,
+      "end": 16.5,
+      "de": "Diese?",
+      "ar": "ده؟"
+    },
+    {
+      "start": 17.2,
+      "end": 19.0,
+      "de": "Nein, die ist nicht schön.",
+      "ar": "لا، ده مش حلو."
+    },
+    {
+      "start": 19.5,
+      "end": 22.9,
+      "de": "Ach, Andreas, du findest echt gar nichts schön.",
+      "ar": "يا أندرياس، إنت مش شايف أي حاجة حلوة بجد."
+    },
+    {
+      "start": 22.9,
+      "end": 24.2,
+      "de": "Quatsch, schau mal.",
+      "ar": "كلام فارغ، بص."
+    },
+    {
+      "start": 24.2,
+      "end": 26.8,
+      "de": "Wie findest du diesen Hut hier?",
+      "ar": "إيه رأيك في القبعة دي هنا؟"
+    },
+    {
+      "start": 27.4,
+      "end": 28.4,
+      "de": "Der ist super.",
+      "ar": "دي ممتازة."
+    },
+    {
+      "start": 28.4,
+      "end": 31.6,
+      "de": "Und dann brauche ich noch ein T-Shirt in Schwarz.",
+      "ar": "وبعدين محتاج كمان تيشيرت أسود."
+    },
+    {
+      "start": 32.4,
+      "end": 37.9,
+      "de": "So, Hut und T-Shirt in den Warenkorb und zur Kasse gehen.",
+      "ar": "طيب، القبعة والتيشيرت في السلة ونروح للكاشير."
+    },
+    {
+      "start": 37.9,
+      "end": 38.4,
+      "de": "Fertig.",
+      "ar": "خلصنا."
+    }
+  ]
+}

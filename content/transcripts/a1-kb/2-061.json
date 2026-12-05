@@ -1,0 +1,34 @@
+{
+  "track": "2-061",
+  "book": "a1-kb",
+  "page": 141,
+  "label": "10b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.4,
+      "de": "Der Fotograf fährt nach Frankfurt.",
+      "ar": "المصور رايح فرانكفورت."
+    },
+    {
+      "start": 6.5,
+      "end": 8.4,
+      "de": "Wir wollen im Winter wandern.",
+      "ar": "إحنا عايزين نتمشى في الجبال في الشتا."
+    },
+    {
+      "start": 11.7,
+      "end": 16.1,
+      "de": "Volker vergisst immer das Verb verkaufen auf Spanisch.",
+      "ar": "فولكر دايماً بينسى فعل \"يبيع\" بالإسباني."
+    },
+    {
+      "start": 19.3,
+      "end": 22.7,
+      "de": "Wollen wir vier vielleicht im Februar nach Wien fahren?",
+      "ar": "تحبوا إحنا الأربعة نروح فيينا في فبراير؟"
+    }
+  ]
+}

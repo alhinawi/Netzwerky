@@ -1,0 +1,388 @@
+{
+  "track": "2-058",
+  "book": "a1-kb",
+  "page": 138,
+  "label": "3b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 2.0,
+      "de": "Guten Abend.",
+      "ar": "مساء الخير."
+    },
+    {
+      "start": 2.0,
+      "end": 6.1,
+      "de": "Wir haben ein Zimmer auf den Namen Burger reserviert.",
+      "ar": "إحنا حاجزين أوضة باسم بورجر."
+    },
+    {
+      "start": 6.1,
+      "end": 7.0,
+      "de": "Guten Abend.",
+      "ar": "مساء الخير."
+    },
+    {
+      "start": 7.0,
+      "end": 8.4,
+      "de": "Einen Moment bitte.",
+      "ar": "لحظة من فضلك."
+    },
+    {
+      "start": 8.4,
+      "end": 10.7,
+      "de": "Ja, hier habe ich sie.",
+      "ar": "أيوه، لقيته."
+    },
+    {
+      "start": 10.7,
+      "end": 14.3,
+      "de": "Können Sie mir das hier bitte noch ausfüllen?",
+      "ar": "ممكن تملّوا ده من فضلكم؟"
+    },
+    {
+      "start": 14.3,
+      "end": 15.2,
+      "de": "Ja, natürlich.",
+      "ar": "أيوه، طبعاً."
+    },
+    {
+      "start": 15.2,
+      "end": 15.7,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 15.7,
+      "end": 19.3,
+      "de": "Und hier ist die Karte für Ihr Zimmer.",
+      "ar": "وده كارت أوضتكم."
+    },
+    {
+      "start": 19.3,
+      "end": 22.1,
+      "de": "Das Zimmer ist im dritten Stock.",
+      "ar": "الأوضة في الدور التالت."
+    },
+    {
+      "start": 22.1,
+      "end": 24.8,
+      "de": "Der Lift ist gleich hier rechts.",
+      "ar": "الأسانسير هنا على اليمين على طول."
+    },
+    {
+      "start": 24.8,
+      "end": 25.2,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 25.2,
+      "end": 33.0,
+      "de": "Sagen Sie, wir sind zum ersten Mal hier in Basel und wir kennen uns gar nicht aus.",
+      "ar": "لو سمحت، إحنا أول مرة هنا في بازل ومش عارفين حاجة."
+    },
+    {
+      "start": 33.0,
+      "end": 35.7,
+      "de": "Was gibt es denn für Sehenswürdigkeiten?",
+      "ar": "فيه إيه من أماكن سياحية؟"
+    },
+    {
+      "start": 35.7,
+      "end": 38.9,
+      "de": "Können Sie uns ein paar Tipps geben?",
+      "ar": "ممكن تدّينا شوية نصايح؟"
+    },
+    {
+      "start": 38.9,
+      "end": 39.8,
+      "de": "Aber gerne.",
+      "ar": "بكل سرور."
+    },
+    {
+      "start": 39.8,
+      "end": 43.9,
+      "de": "Da gibt es ganz viel, was Sie machen können.",
+      "ar": "فيه حاجات كتير تقدروا تعملوها."
+    },
+    {
+      "start": 43.9,
+      "end": 49.8,
+      "de": "Sie können zum Beispiel in der Altstadt spazieren gehen oder eine Stadtführung machen.",
+      "ar": "مثلاً تقدروا تتمشوا في البلد القديمة أو تعملوا جولة مع مرشد."
+    },
+    {
+      "start": 49.8,
+      "end": 51.7,
+      "de": "Ach, ich weiß nicht.",
+      "ar": "لا، مش عارف."
+    },
+    {
+      "start": 51.7,
+      "end": 54.8,
+      "de": "Da muss man immer so viel gehen.",
+      "ar": "الواحد بيمشي كتير أوي كده."
+    },
+    {
+      "start": 54.8,
+      "end": 58.9,
+      "de": "Oder Sie machen eine Stadttour mit einem Oldtimer-Tram.",
+      "ar": "أو تعملوا جولة في المدينة بترام قديم."
+    },
+    {
+      "start": 58.9,
+      "end": 60.8,
+      "de": "Das macht wirklich Spaß.",
+      "ar": "ده فعلاً ممتع."
+    },
+    {
+      "start": 60.8,
+      "end": 68.0,
+      "de": "Die Tour startet um 10:30 Uhr oder um 11:45 Uhr und dauert eine Stunde.",
+      "ar": "الجولة بتبدأ الساعة 10:30 أو 11:45 وبتاخد ساعة."
+    },
+    {
+      "start": 68.0,
+      "end": 72.6,
+      "de": "Sie sehen die Altstadt, den Marktplatz und noch viel mehr.",
+      "ar": "هتشوفوا البلد القديمة وميدان السوق وحاجات كتير تانية."
+    },
+    {
+      "start": 72.6,
+      "end": 74.4,
+      "de": "Abfahrt ist am Zentralbahnplatz.",
+      "ar": "الانطلاق من ميدان المحطة المركزية."
+    },
+    {
+      "start": 74.4,
+      "end": 77.6,
+      "de": "Ich habe hier einen Prospekt für Sie.",
+      "ar": "معايا هنا بروشور ليكم."
+    },
+    {
+      "start": 77.6,
+      "end": 78.1,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 78.1,
+      "end": 80.8,
+      "de": "Ach, das sieht ja nett aus.",
+      "ar": "آه، ده شكله لطيف."
+    },
+    {
+      "start": 80.8,
+      "end": 83.1,
+      "de": "Soll ich Sie gleich anmelden?",
+      "ar": "أسجّلكم على طول؟"
+    },
+    {
+      "start": 83.1,
+      "end": 85.4,
+      "de": "Ach ja, was denkst du?",
+      "ar": "آه، إيه رأيك؟"
+    },
+    {
+      "start": 85.4,
+      "end": 87.6,
+      "de": "Ja, das sieht gut aus.",
+      "ar": "أيوه، ده شكله حلو."
+    },
+    {
+      "start": 87.6,
+      "end": 90.4,
+      "de": "Um 10:30 Uhr ist gut.",
+      "ar": "الساعة 10:30 كويسة."
+    },
+    {
+      "start": 90.4,
+      "end": 93.5,
+      "de": "Gerne, dann melde ich Sie gleich an.",
+      "ar": "بكل سرور، يبقى أسجّلكم على طول."
+    },
+    {
+      "start": 93.5,
+      "end": 95.8,
+      "de": "Und was machen wir danach?",
+      "ar": "وهنعمل إيه بعد كده؟"
+    },
+    {
+      "start": 95.8,
+      "end": 98.6,
+      "de": "Interessieren Sie sich auch für Museen?",
+      "ar": "هل مهتمين بالمتاحف كمان؟"
+    },
+    {
+      "start": 98.6,
+      "end": 99.0,
+      "de": "Ja.",
+      "ar": "أيوه."
+    },
+    {
+      "start": 99.0,
+      "end": 102.2,
+      "de": "Also, das Kunstmuseum Basel ist sehr bekannt.",
+      "ar": "يعني، متحف الفن في بازل مشهور جداً."
+    },
+    {
+      "start": 102.2,
+      "end": 105.8,
+      "de": "Es ist die älteste öffentliche Kunstsammlung der Welt.",
+      "ar": "ده أقدم مجموعة فنية عامة في العالم."
+    },
+    {
+      "start": 105.8,
+      "end": 109.0,
+      "de": "Seit 1661 kann man hier Bilder ansehen.",
+      "ar": "من سنة 1661 تقدروا تشوفوا فيه لوحات."
+    },
+    {
+      "start": 109.0,
+      "end": 111.3,
+      "de": "Gibt es auch etwas Moderneres?",
+      "ar": "فيه حاجة أحدث كمان؟"
+    },
+    {
+      "start": 111.3,
+      "end": 115.9,
+      "de": "Ja, da kann ich Ihnen das Vitra Design Museum empfehlen.",
+      "ar": "أيوه، أقدر أنصحكم بمتحف فيترا للتصميم."
+    },
+    {
+      "start": 115.9,
+      "end": 120.4,
+      "de": "Es ist ein sehr bekanntes Museum für Design und Architektur.",
+      "ar": "ده متحف مشهور جداً للتصميم والعمارة."
+    },
+    {
+      "start": 120.4,
+      "end": 125.4,
+      "de": "Es ist nicht direkt in Basel, sondern in Weil am Rhein.",
+      "ar": "مش في بازل مباشرة، لكن في فايل أم راين."
+    },
+    {
+      "start": 125.4,
+      "end": 128.6,
+      "de": "Sie können mit dem Bus dorthin fahren.",
+      "ar": "تقدروا تروحوه بالأتوبيس."
+    },
+    {
+      "start": 128.6,
+      "end": 130.9,
+      "de": "Das hört sich toll an.",
+      "ar": "ده شكله حلو."
+    },
+    {
+      "start": 130.9,
+      "end": 139.5,
+      "de": "Also, wir frühstücken zuerst gemütlich hier im Hotel, dann machen wir die Stadttour und danach fahren wir zum Museum.",
+      "ar": "يبقى نفطر الأول براحتنا هنا في الفندق، وبعدين نعمل جولة المدينة، وبعدها نروح المتحف."
+    },
+    {
+      "start": 139.5,
+      "end": 140.0,
+      "de": "Einverstanden?",
+      "ar": "موافقة؟"
+    },
+    {
+      "start": 140.0,
+      "end": 140.9,
+      "de": "Ja, super.",
+      "ar": "أيوه، ممتاز."
+    },
+    {
+      "start": 140.9,
+      "end": 143.2,
+      "de": "Und was machen wir später?",
+      "ar": "وهنعمل إيه بعد كده؟"
+    },
+    {
+      "start": 143.2,
+      "end": 146.8,
+      "de": "Wo können wir am Abend denn etwas essen?",
+      "ar": "وين نقدر ناكل بالليل؟"
+    },
+    {
+      "start": 146.8,
+      "end": 150.5,
+      "de": "Vielleicht möchten Sie typisches Essen aus Basel probieren.",
+      "ar": "يمكن تحبوا تجربوا أكل بازل التقليدي."
+    },
+    {
+      "start": 150.5,
+      "end": 153.6,
+      "de": "Da kann ich das Restaurant Löwenzorn empfehlen.",
+      "ar": "أنصحكم بمطعم لوينتسورن."
+    },
+    {
+      "start": 153.6,
+      "end": 157.3,
+      "de": "Da kann man gut essen in historischen Räumen.",
+      "ar": "ناكل فيه كويس في أماكن تاريخية."
+    },
+    {
+      "start": 157.3,
+      "end": 159.1,
+      "de": "Ja, das klingt gut.",
+      "ar": "أيوه، ده شكله حلو."
+    },
+    {
+      "start": 159.1,
+      "end": 162.3,
+      "de": "Da haben wir ja ein volles Programm.",
+      "ar": "يبقى عندنا برنامج مليان."
+    },
+    {
+      "start": 162.3,
+      "end": 167.3,
+      "de": "Zuerst Frühstück, dann die Stadtführung, danach ins Museum und später essen.",
+      "ar": "الأول فطار، وبعدين جولة المدينة، وبعدها المتحف وبعد كده أكل."
+    },
+    {
+      "start": 167.3,
+      "end": 170.5,
+      "de": "Und was machen wir nach dem Essen?",
+      "ar": "وبعد الأكل هنعمل إيه؟"
+    },
+    {
+      "start": 170.5,
+      "end": 170.9,
+      "de": "Theater?",
+      "ar": "مسرح؟"
+    },
+    {
+      "start": 170.9,
+      "end": 177.3,
+      "de": "Nein, zum Schluss gehen wir noch in einen Club und übermorgen schauen wir mal.",
+      "ar": "لأ، في الآخر نروح نادي، وبعد بكره نشوف."
+    },
+    {
+      "start": 177.3,
+      "end": 177.8,
+      "de": "Okay.",
+      "ar": "تمام."
+    },
+    {
+      "start": 177.8,
+      "end": 180.1,
+      "de": "Vielen Dank und gute Nacht.",
+      "ar": "شكراً جزيلاً وتصبحوا على خير."
+    },
+    {
+      "start": 180.1,
+      "end": 180.5,
+      "de": "Gerne.",
+      "ar": "بكل سرور."
+    },
+    {
+      "start": 180.5,
+      "end": 181.4,
+      "de": "Gute Nacht.",
+      "ar": "تصبحوا على خير."
+    }
+  ]
+}

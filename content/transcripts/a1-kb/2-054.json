@@ -1,0 +1,76 @@
+{
+  "track": "2-054",
+  "book": "a1-kb",
+  "page": 130,
+  "label": "9a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.7,
+      "de": "Oh, diese Jacke gefällt mir sehr gut.",
+      "ar": "أوه، الجاكيت ده عاجبني أوي."
+    },
+    {
+      "start": 5.5,
+      "end": 7.3,
+      "de": "Ich glaube, sie passt hier nicht.",
+      "ar": "أظن إنه مش مناسب هنا."
+    },
+    {
+      "start": 7.8,
+      "end": 9.0,
+      "de": "Sie ist zu groß.",
+      "ar": "هو كبير أوي."
+    },
+    {
+      "start": 9.0,
+      "end": 10.5,
+      "de": "Ich probiere sie mal an.",
+      "ar": "هجربه."
+    },
+    {
+      "start": 13.8,
+      "end": 17.1,
+      "de": "Können Sie uns helfen, bitte?",
+      "ar": "ممكن تساعدونا من فضلكم؟"
+    },
+    {
+      "start": 17.9,
+      "end": 21.8,
+      "de": "Die Hose gefällt meinem Sohn, aber sie passt ihm nicht.",
+      "ar": "البنطلون عاجب ابني، بس مش مقاسه."
+    },
+    {
+      "start": 22.5,
+      "end": 26.0,
+      "de": "Einen Moment bitte.",
+      "ar": "لحظة من فضلك."
+    },
+    {
+      "start": 26.0,
+      "end": 30.8,
+      "de": "3 Dieses Kleid steht dir richtig gut.",
+      "ar": "3 الفستان ده حلو عليكي فعلاً."
+    },
+    {
+      "start": 31.4,
+      "end": 33.2,
+      "de": "Ja, es gefällt mir sehr.",
+      "ar": "أيوه، عاجبني أوي."
+    },
+    {
+      "start": 34.4,
+      "end": 36.6,
+      "de": "Aber es ist zu teuer.",
+      "ar": "بس غالي أوي."
+    },
+    {
+      "start": 36.6,
+      "end": 37.4,
+      "de": "Ja, schade.",
+      "ar": "أيوه، للأسف."
+    }
+  ]
+}
