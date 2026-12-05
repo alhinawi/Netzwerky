@@ -466,6 +466,7 @@ async function status(env, full = false, ctx) {
   const filter = await currentAllow()
   const allowInfo = { source: filter.source, items: filter.count, built: filter.built }
   const refused = await refusedToday(env)
+  const gate = await gateStats(env)
   if (full) {
     return json({
       worker: 'netzwerky-tts',
@@ -477,16 +478,23 @@ async function status(env, full = false, ctx) {
       allow: allowInfo,
       refused_today: refused.n,
       refused_recent: refused.recent,
+      gate,
     })
   }
-  // low: less than a day's paid budget left; out: nothing left to generate with
-  const budget = usable.length === 0 ? 'out' : remaining < GLOBAL_DAY_CHARS ? 'low' : 'ok'
+  // 'ok' used to be computed from the key balances, so it read ok while the Gate was
+  // refusing every miss. The Gate's own counters answer the question a reader cares about.
+  const day = gate && gate.day
+  const spentOut = Boolean(day) && (day.misses >= day.max_misses || day.chars >= day.max_chars)
+  const nearCap = Boolean(day) && !spentOut && (day.chars >= day.max_chars * 0.8 || day.misses >= day.max_misses * 0.8)
+  // no Gate answer means the state is unknown, not fine: 'ok' was the old lie
+  const budget = !gate ? 'unknown' : spentOut ? 'out' : nearCap ? 'low' : 'ok'
   return json({
     worker: 'netzwerky-tts',
     ok: usable.length > 0,
     usable_keys: usable.length,
     keys: out.length,
     budget,
+    gate,
     allow: allowInfo,
     refused_today: refused.n,
   })
@@ -500,6 +508,18 @@ async function refusedToday(env) {
     return await (await g.fetch('https://gate/refused')).json()
   } catch {
     return { n: 0, recent: [] }
+  }
+}
+
+/** What the Gate has actually spent and is refusing on. Reporting only: the Gate enforces
+ *  the daily cap and nothing else, so a monthly number here can never cut audio off. */
+async function gateStats(env) {
+  const g = gateFor(env)
+  if (!g) return null
+  try {
+    return await (await g.fetch('https://gate/stats')).json()
+  } catch {
+    return null
   }
 }
 
@@ -548,12 +568,22 @@ export class Gate {
   constructor(state) {
     this.state = state
     this.s = null
+    this.m = undefined
   }
   async load(now) {
     if (!this.s) this.s = (await this.state.storage.get('s')) || null
     const day = new Date(now).toISOString().slice(0, 10)
     if (!this.s || this.s.day !== day) this.s = { day, n: 0, chars: 0, ips: {} }
     return this.s
+  }
+  /** The month is counted for reporting only: nothing refuses on it, because a monthly
+   *  cut-off would stop a reader's audio mid-month with no warning. It lives under its
+   *  own storage key, so the daily reset at midnight UTC cannot clear it. */
+  async month(now) {
+    if (this.m === undefined) this.m = (await this.state.storage.get('m')) || null
+    const tag = new Date(now).toISOString().slice(0, 7)
+    if (!this.m || this.m.month !== tag) this.m = { month: tag, n: 0, chars: 0 }
+    return this.m
   }
   async fetch(request) {
     const now = Date.now()
@@ -562,6 +592,22 @@ export class Gate {
     const { ip, chars, text } = body
     const path = new URL(request.url).pathname
     const rec = s.ips[ip]
+    const untilMidnight = Math.max(
+      60,
+      Math.ceil((Date.parse(s.day + 'T00:00:00Z') + 86400000 - now) / 1000),
+    )
+
+    // What the Gate has actually spent, for /status. Reporting only: the daily cap below
+    // is the only thing that refuses, and there is no monthly refusal path.
+    if (path === '/stats') {
+      const m = await this.month(now)
+      return Response.json({
+        day: { date: s.day, misses: s.n, chars: s.chars, max_misses: GLOBAL_DAY_MAX, max_chars: GLOBAL_DAY_CHARS },
+        month: { month: m.month, misses: m.n, chars: m.chars },
+        refused: s.refused || 0,
+        reset_in: untilMidnight,
+      })
+    }
 
     // A refusal is not a spend and is never limited: it is only recorded, so that a
     // word a page prints but the filter lacks shows up in /status instead of silently
@@ -580,21 +626,19 @@ export class Gate {
     }
 
     if (path === '/refund') {
+      const m = await this.month(now)
       s.n = Math.max(0, s.n - 1)
       s.chars = Math.max(0, s.chars - chars)
+      m.n = Math.max(0, m.n - 1)
+      m.chars = Math.max(0, m.chars - chars)
       if (rec) {
         rec.n = Math.max(0, rec.n - 1)
         rec.chars = Math.max(0, rec.chars - chars)
         rec.t.pop()
       }
-      await this.state.storage.put('s', s)
+      await this.state.storage.put({ s, m })
       return Response.json({ ok: true })
     }
-
-    const untilMidnight = Math.max(
-      60,
-      Math.ceil((Date.parse(s.day + 'T00:00:00Z') + 86400000 - now) / 1000),
-    )
     if (s.n >= GLOBAL_DAY_MAX || s.chars + chars > GLOBAL_DAY_CHARS) {
       return Response.json({ ok: false, reason: 'daily budget', retry: untilMidnight })
     }
@@ -611,13 +655,17 @@ export class Gate {
         return Response.json({ ok: false, reason: 'daily per-visitor limit', retry: untilMidnight })
       }
     }
+    const m = await this.month(now)
     const r = rec || (s.ips[ip] = { n: 0, chars: 0, t: [] })
     r.n += 1
     r.chars += chars
     r.t.push(now)
     s.n += 1
     s.chars += chars
-    await this.state.storage.put('s', s)
+    m.n += 1
+    m.chars += chars
+    // one write for both counters: the hot path keeps a single storage round trip
+    await this.state.storage.put({ s, m })
     return Response.json({ ok: true })
   }
 }
