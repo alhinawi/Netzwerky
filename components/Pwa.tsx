@@ -91,6 +91,11 @@ export default function PwaManager() {
 
 type PromptEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> }
 
+/** a closed install offer is closed for good */
+const INSTALL_CLOSED = 'nw-install-closed'
+/** long enough for the cover to paint, short enough to be seen */
+const SHOW_AFTER = 2500
+
 /** The install affordance: Chrome's own prompt where it exists, the Share-sheet
  *  hint on iOS. Hidden once the app runs from the home screen. */
 export function InstallApp({ className = '' }: { className?: string }) {
@@ -149,5 +154,93 @@ export function InstallApp({ className = '' }: { className?: string }) {
         <span className="block text-[11px] text-neutral-500">{tr(lang, 'installHint')}</span>
       </span>
     </button>
+  )
+}
+
+/** The one-time install offer, shown on the home page after the cover has painted.
+ *  Chrome hands us beforeinstallprompt, so the bar can run Chrome's own prompt; iOS
+ *  has no such event, so Safari gets the line that says where the button is rather
+ *  than a button that would do nothing. It never appears inside an installed app,
+ *  and once it is closed it never comes back. It is mounted on the home page and not
+ *  in the reader, so it can never sit on a book page or on the reader's toolbar. */
+export function InstallBanner() {
+  const [mode, setMode] = useState<'hidden' | 'android' | 'ios'>('hidden')
+  const held = useRef<PromptEvent | null>(null)
+  const lang = useStoredLang()
+
+  useEffect(() => {
+    try {
+      if (localStorage.getItem(INSTALL_CLOSED)) return
+    } catch (e) {
+      /* no storage: the offer still shows, it just cannot be remembered */
+    }
+    const standalone =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      (navigator as Navigator & { standalone?: boolean }).standalone === true
+    if (standalone) return
+    const ua = navigator.userAgent
+    const ios = /iPad|iPhone|iPod/.test(ua) && !/CriOS|FxiOS|EdgiOS/.test(ua)
+    let timer: ReturnType<typeof setTimeout> | null = null
+    const onPrompt = (event: Event) => {
+      event.preventDefault()
+      held.current = event as PromptEvent
+      if (!timer) timer = setTimeout(() => setMode('android'), SHOW_AFTER)
+    }
+    const onInstalled = () => setMode('hidden')
+    window.addEventListener('beforeinstallprompt', onPrompt)
+    window.addEventListener('appinstalled', onInstalled)
+    if (ios) timer = setTimeout(() => setMode('ios'), SHOW_AFTER)
+    return () => {
+      window.removeEventListener('beforeinstallprompt', onPrompt)
+      window.removeEventListener('appinstalled', onInstalled)
+      if (timer) clearTimeout(timer)
+    }
+  }, [])
+
+  if (mode === 'hidden') return null
+
+  const close = () => {
+    setMode('hidden')
+    try {
+      localStorage.setItem(INSTALL_CLOSED, '1')
+    } catch (e) {
+      /* nothing to remember it with */
+    }
+  }
+
+  const install = async () => {
+    const event = held.current
+    setMode('hidden')
+    if (!event) return
+    try {
+      await event.prompt()
+      const choice = await event.userChoice
+      if (choice.outcome === 'accepted') localStorage.setItem(INSTALL_CLOSED, '1')
+    } catch (e) {
+      /* a prompt the browser refused is nothing the student has to see */
+    }
+  }
+
+  return (
+    <div
+      dir={lang === 'ar' ? 'rtl' : undefined}
+      className="fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+12px)] z-40 flex items-center gap-2 rounded-xl border border-neutral-200 bg-white/95 px-3 py-2 text-[13px] leading-snug text-neutral-700 shadow-lg backdrop-blur"
+    >
+      <span className="min-w-0 flex-1">{mode === 'ios' ? tr(lang, 'installIos') : tr(lang, 'installLine')}</span>
+      {mode === 'android' && (
+        <button type="button" onClick={install} className="shrink-0 rounded-lg bg-nw px-2.5 py-1 text-[12px] font-semibold text-white">
+          {tr(lang, 'installApp')}
+        </button>
+      )}
+      <button
+        type="button"
+        onClick={close}
+        aria-label={tr(lang, 'close')}
+        title={tr(lang, 'close')}
+        className="shrink-0 rounded-lg px-1.5 py-1 text-[13px] text-neutral-400"
+      >
+        ✕
+      </button>
+    </div>
   )
 }
