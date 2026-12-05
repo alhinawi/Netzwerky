@@ -117,6 +117,8 @@ const de = {
   comingSoon: 'Demnächst',
   start: 'Start',
   chaptersN: '{n} Kapitel',
+  ready: 'Bereit',
+  currentBook: 'Aktuelles Buch',
 }
 type Dict = Record<keyof typeof de, string>
 
@@ -233,6 +235,8 @@ const en: Dict = {
   comingSoon: 'Coming soon',
   start: 'Start',
   chaptersN: '{n} chapters',
+  ready: 'Ready',
+  currentBook: 'Current book',
 }
 
 const ar: Dict = {
@@ -348,6 +352,8 @@ const ar: Dict = {
   comingSoon: 'قريبًا',
   start: 'البداية',
   chaptersN: '{n} فصل',
+  ready: 'جاهز',
+  currentBook: 'الكتاب الحالي',
 }
 
 export type Key = keyof typeof de

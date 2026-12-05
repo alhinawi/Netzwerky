@@ -113,7 +113,7 @@ export default function PremiumCover() {
                   <span className="coverLibMeta">
                     <span className="knd" lang="de">{b.kind}</span>
                     <span className="lvl" lang="de">{b.level}</span>
-                    <span className="stt" lang="ar">{b.ready ? (b.id === book.id ? 'الكتاب الحالي' : 'جاهز') : 'قريبًا'}</span>
+                    <span className="stt" lang={lang}>{b.ready ? (b.id === book.id ? tr(lang, 'currentBook') : tr(lang, 'ready')) : tr(lang, 'comingSoon')}</span>
                   </span>
                 </button>
               ))}
