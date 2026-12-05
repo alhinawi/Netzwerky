@@ -4,6 +4,8 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { books, bookById } from '@/data/books'
 import CoverSocials from './CoverSocials'
+import { tr } from '@/lib/i18n'
+import { useGeoLang } from '@/lib/use-geo-lang'
 import './premium-cover.css'
 
 const STORE_KEY = 'nw-book'
@@ -17,6 +19,7 @@ const LEVEL: Record<string, { lvl: string; deep: string }> = {
 
 export default function PremiumCover() {
   const router = useRouter()
+  const lang = useGeoLang()
   const [bookId, setBookId] = useState('a1-kb')
   const [libOpen, setLibOpen] = useState(false)
   const [loaded, setLoaded] = useState(false)
@@ -50,7 +53,7 @@ export default function PremiumCover() {
         style={{ ['--lvl' as string]: LEVEL[book.level].lvl, ['--lvl-deep' as string]: LEVEL[book.level].deep } as React.CSSProperties}
       >
         <div className="premiumCoverMasthead">
-          <button type="button" className="coverLibrary" onClick={() => setLibOpen(true)}>☰ المكتبة</button>
+          <button type="button" className="coverLibrary" onClick={() => setLibOpen(true)}>☰ {tr(lang, 'library')}</button>
           <span className="premiumCoverLevel">{book.level}</span>
         </div>
         <figure className="premiumCoverArt">
@@ -78,9 +81,9 @@ export default function PremiumCover() {
           <div className="coverSocials" aria-label="Contact and social links"><CoverSocials /></div>
         </div>
         {book.ready ? (
-          <button type="button" className="coverOpen" onClick={open}>افتح الكتاب ←</button>
+          <button type="button" className="coverOpen" onClick={open}>{tr(lang, 'openBook')} ←</button>
         ) : (
-          <button type="button" className="coverOpen" disabled>قريبًا</button>
+          <button type="button" className="coverOpen" disabled>{tr(lang, 'comingSoon')}</button>
         )}
         <div className="coverCopy">
           نسخة تفاعلية من الكتاب الأصلي © Klett Sprachen Verlag<br />
@@ -92,8 +95,8 @@ export default function PremiumCover() {
         <div className="coverLibOverlay" onClick={() => setLibOpen(false)}>
           <div className="coverLibSheet" onClick={(e) => e.stopPropagation()}>
             <div className="coverLibHead">
-              <span className="coverLibTitle">المكتبة · Bibliothek</span>
-              <button type="button" className="coverLibClose" onClick={() => setLibOpen(false)}>اقفل ✕</button>
+              <span className="coverLibTitle">{tr(lang, 'library')}</span>
+              <button type="button" className="coverLibClose" onClick={() => setLibOpen(false)}>{tr(lang, 'close')} ✕</button>
             </div>
             <div className="coverLibGrid">
               {books.map((b) => (
