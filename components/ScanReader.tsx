@@ -13,6 +13,7 @@ import ProfileAccount from '@/components/ProfileAccount'
 import { getToken, consumeGoogleAuthCallback } from '@/lib/auth/api'
 import { startProgressSync } from '@/lib/auth/progress-sync'
 import { pronounceUrl } from '@/lib/pronounce'
+import { ttsUrl } from '@/lib/tts'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { trackIdOf, transcriptFor } from '@/content/transcripts'
@@ -275,7 +276,10 @@ export default function ScanReader({
   /** the track path last handed to the player, for the plain-URL retry on error */
   const lastTrack = useRef<string | null>(null)
   const pron = useRef<HTMLAudioElement | null>(null)
-  const pendingText = useRef('')
+  /** the pronunciation chain in flight: the book's clip, then the ElevenLabs Worker, then the
+   *  device voice. A step that fails advances it once: the play() rejection and the element's
+   *  error event report the same failure, so the step is compared by its URL. */
+  const chain = useRef<{ urls: string[]; i: number; text: string; tok: number; last?: () => void } | null>(null)
   const fellBack = useRef(false)
   const unlocked = useRef(false)
   const speakTok = useRef(0) // bumped by every new clip request; a stale word-clip retry stops when it changes
@@ -506,27 +510,62 @@ export default function ScanReader({
     }
   }
 
+  /** advance the pronunciation chain past the step that just failed */
+  const advancePron = (failedUrl?: string) => {
+    const el = pron.current
+    const c = chain.current
+    if (!el || !c) return
+    if (c.tok !== speakTok.current) { chain.current = null; return } // superseded by a newer tap
+    if (failedUrl && c.urls[c.i] !== failedUrl) return // this failure was already handled
+    const next = c.i + 1
+    if (next >= c.urls.length) {
+      chain.current = null
+      if (c.last) c.last()
+      else speakFallback(c.text)
+      return
+    }
+    c.i = next
+    const url = c.urls[next]
+    el.src = url
+    el.currentTime = 0
+    void el.play().catch(() => advancePron(url))
+  }
+
+  /** start the chain on the shared pronunciation element; `last` replaces the device voice */
+  const startPron = (urls: string[], text: string, last?: () => void) => {
+    const el = pron.current
+    if (!el || !urls.length) {
+      if (last) last()
+      else speakFallback(text)
+      return
+    }
+    chain.current = { urls, i: 0, text, tok: speakTok.current, last }
+    el.src = urls[0]
+    el.currentTime = 0
+    void el.play().catch(() => advancePron(urls[0]))
+  }
+
   /** clips that answered 404: a sentence with a gap has no clip of its own, and asking
    *  for it again on every tap only repeats the failed request */
   const deadClips = useRef<Set<string>>(new Set())
-  /** German pronunciation for a word or a whole sentence: the pre-generated mp3, else the device voice.
+  /** German pronunciation for a word or a whole sentence: the pre-generated mp3, else the
+   *  ElevenLabs Worker, else the device voice.
    *  `clipKey` is the text the clip is filed under. A sentence popup speaks the stripped text and
    *  looks the clip up under that same text: the clip filed under the printed text reads the label
    *  aloud ("A Meine Hochzeit ..."), so it is never used. */
   const speak = (text: string, clipKey: string = text) => {
     if (!text) return
-    const el = pron.current
-    if (!el) return
+    if (!pron.current) return
     setSpoken(text)
     try { window.speechSynthesis.cancel() } catch {}
-    speakTok.current++ // cancels any word clip still trying its urls
-    pendingText.current = text
+    speakTok.current++ // cancels any clip still trying its urls
     fellBack.current = false
-    const url = pronounceUrl(clipKey)
-    if (deadClips.current.has(url)) { speakFallback(text); return }
-    el.src = url
-    el.currentTime = 0
-    void el.play().catch(() => speakFallback(text))
+    const urls: string[] = []
+    const clip = pronounceUrl(clipKey)
+    if (!deadClips.current.has(clip)) urls.push(clip)
+    const tts = ttsUrl(text) // ElevenLabs, between the recording and the device voice
+    if (tts) urls.push(tts)
+    startPron(urls, text)
   }
 
   const graded = useMemo(() => {
@@ -677,14 +716,16 @@ export default function ScanReader({
     return null
   }
 
-  /** pronounce a tapped word: the book's own word audio first, then German TTS */
+  /** pronounce a tapped word: the book's own word audio first, then the ElevenLabs Worker, then the device voice */
   const speakWord = (text: string, boxText: string) => {
     if (!sound || !ap) return
     // the clip filed under the printed box text reads the label aloud ("A Meine Hochzeit ..."),
-    // so the box clip is looked up under the clean text only; a miss falls to the device voice
+    // so the box clip is looked up under the clean text only
     const clipText = stripLabel(boxText)
     const urls = [pronounceUrl(text)]
     if (clipText !== text) urls.push(pronounceUrl(clipText))
+    const tts = ttsUrl(text)
+    if (tts) urls.push(tts)
     const say = () => {
       try {
         const u = new SpeechSynthesisUtterance(text.replace(/[^A-Za-zÄÖÜäöüßß -]/g, ''))
@@ -694,19 +735,9 @@ export default function ScanReader({
       } catch {}
     }
     // play on the shared pronunciation element, so any later speak() or word tap cancels this clip
-    const el = pron.current
-    if (!el) return say()
-    const tok = ++speakTok.current
-    pendingText.current = '' // a failing word clip falls through to the next url / device voice here, not via the element's onError
+    speakTok.current++
     try { window.speechSynthesis.cancel() } catch {}
-    const tryAt = (i: number) => {
-      if (tok !== speakTok.current) return // superseded by a newer tap
-      if (i >= urls.length) return say()
-      el.src = urls[i]
-      el.currentTime = 0
-      el.play().catch(() => tryAt(i + 1))
-    }
-    tryAt(0)
+    startPron(urls, text, say)
   }
 
   /** which word of a line box a tap landed on, proportional to character count */
@@ -1592,7 +1623,7 @@ export default function ScanReader({
           if (url && el.error?.code === MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED) {
             fetch(url, { method: 'HEAD' }).then((r) => { if (r.status === 404) deadClips.current.add(url) }).catch(() => {})
           }
-          if (pendingText.current) speakFallback(pendingText.current)
+          if (chain.current) advancePron(el.src)
         }}
         className="hidden"
       />
