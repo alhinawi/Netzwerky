@@ -6,7 +6,8 @@ export const TTS_BASE = (
   process.env.NEXT_PUBLIC_TTS_BASE ?? 'https://netzwerky-tts.hnz.workers.dev'
 ).replace(/\/+$/, '')
 
-/** The Worker caps a request at 500 characters; a longer popup text is cut, not refused. */
+/** The Worker refuses a request over 500 characters (413), so a long popup text is cut here
+ *  first: a cut sentence still gets audio, and the reader never sees a refusal it caused itself. */
 const MAX = 400
 
 export function ttsUrl(text: string): string | null {
