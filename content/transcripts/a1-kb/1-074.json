@@ -1,0 +1,40 @@
+{
+  "track": "1-074",
+  "book": "a1-kb",
+  "page": 56,
+  "label": "5b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 6.2,
+      "de": "3 Ja, und dann haben wir auch noch einen Abendkurs für Anfänger.",
+      "ar": "3 أيوه، وكمان عندنا كورس مسائي للمبتدئين."
+    },
+    {
+      "start": 6.7,
+      "end": 8.5,
+      "de": "Und wann ist der?",
+      "ar": "وإمتى ده؟"
+    },
+    {
+      "start": 8.5,
+      "end": 12.0,
+      "de": "Immer Dienstag und Donnerstag um 18 Uhr 30.",
+      "ar": "كل يوم تلات وخميس الساعة 6 و30 دقيقة."
+    },
+    {
+      "start": 12.8,
+      "end": 14.4,
+      "de": "Wie lange dauert der Kurs denn?",
+      "ar": "الكورس بياخد قد إيه؟"
+    },
+    {
+      "start": 14.4,
+      "end": 16.2,
+      "de": "Ich habe an dem Tag leider nur …",
+      "ar": "للأسف في اليوم ده أنا بس …"
+    }
+  ]
+}

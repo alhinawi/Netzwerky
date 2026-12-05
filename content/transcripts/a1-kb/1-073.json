@@ -1,0 +1,46 @@
+{
+  "track": "1-073",
+  "book": "a1-kb",
+  "page": 56,
+  "label": "5b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 7.5,
+      "de": "2 Sie haben eine neue Nachricht.",
+      "ar": "2 عندك رسالة جديدة."
+    },
+    {
+      "start": 8.1,
+      "end": 9.1,
+      "de": "Ja, guten Morgen.",
+      "ar": "أيوه، صباح الخير."
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "de": "Hier ist die Praxis Doktor Huber.",
+      "ar": "هنا عيادة الدكتور هوبر."
+    },
+    {
+      "start": 11.7,
+      "end": 16.1,
+      "de": "Sie haben morgen um 16 Uhr 45 einen Termin bei uns.",
+      "ar": "عندك ميعاد عندنا بكره الساعة 4 و45 دقيقة."
+    },
+    {
+      "start": 16.6,
+      "end": 18.3,
+      "de": "Leider müssen wir Ihren Termin verschieben.",
+      "ar": "للأسف لازم نأجّل ميعادك."
+    },
+    {
+      "start": 19.1,
+      "end": 20.7,
+      "de": "Rufen Sie doch bitte bis morgen Vormittag …",
+      "ar": "اتصل بينا من فضلك لحد بكره الصبح …"
+    }
+  ]
+}

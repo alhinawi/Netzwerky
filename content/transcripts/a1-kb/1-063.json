@@ -1,0 +1,40 @@
+{
+  "track": "1-063",
+  "book": "a1-kb",
+  "page": 54,
+  "label": "1b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 7.4,
+      "de": "Oh nein, Entschuldigung.",
+      "ar": "يا نهار، آسف."
+    },
+    {
+      "start": 7.4,
+      "end": 14.3,
+      "de": "Ach, macht nichts.",
+      "ar": "ولا يهمك."
+    },
+    {
+      "start": 14.3,
+      "end": 21.2,
+      "de": "Kann ja passieren.",
+      "ar": "ممكن يحصل."
+    },
+    {
+      "start": 21.2,
+      "end": 23.5,
+      "de": "Ups.",
+      "ar": "أوبس."
+    },
+    {
+      "start": 23.5,
+      "end": 25.8,
+      "de": "Ups.",
+      "ar": "أوبس."
+    }
+  ]
+}

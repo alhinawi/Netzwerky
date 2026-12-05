@@ -1,0 +1,58 @@
+{
+  "track": "1-018",
+  "book": "a1-kb",
+  "page": 21,
+  "label": "Aufgabe c (1.18)",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.4,
+      "de": "Gehen wir ins Kino?",
+      "ar": "نروح السينما؟"
+    },
+    {
+      "start": 5.8,
+      "end": 8.8,
+      "de": "Ja, gern.",
+      "ar": "أيوه، بكل سرور."
+    },
+    {
+      "start": 8.8,
+      "end": 14.5,
+      "de": "2 Gehen wir am Sonntag?",
+      "ar": "2 نروح يوم الأحد؟"
+    },
+    {
+      "start": 14.5,
+      "end": 17.3,
+      "de": "Nein, das geht leider nicht.",
+      "ar": "لأ، للأسف مش هينفع."
+    },
+    {
+      "start": 19.7,
+      "end": 22.8,
+      "de": "3 Wann gehen wir?",
+      "ar": "3 إمتى نروح؟"
+    },
+    {
+      "start": 24.1,
+      "end": 28.2,
+      "de": "Am Montag.",
+      "ar": "يوم الإثنين."
+    },
+    {
+      "start": 29.7,
+      "end": 32.6,
+      "de": "4 Was machen wir am Montag?",
+      "ar": "4 هنعمل إيه يوم الإثنين؟"
+    },
+    {
+      "start": 32.6,
+      "end": 34.9,
+      "de": "Wir gehen ins Kino.",
+      "ar": "هنروح السينما."
+    }
+  ]
+}
