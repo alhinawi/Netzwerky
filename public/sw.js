@@ -25,9 +25,15 @@ const SHELL = 'nw-shell-' + BUILD
 const RUNTIME = 'nw-runtime-' + BUILD
 const INDEX = '/__nw-runtime-index'
 const META = '/__nw-meta'
+const SHELLMETA = '/__nw-shell-meta'
 // cache keys are absolute URLs: a bare path throws in the Request constructor
 const key = (path) => new URL(path, self.location.origin).href
 const LESSON = 'nw-lesson-'
+/** Files whose URL carries their content hash: a build that does not change one keeps
+ *  its name, so the previous build's copy is the same bytes and is reused without a
+ *  request. Everything else (pages, manifest, glossary, icons) is re-fetched, and with
+ *  the browser's own cache in front of it an unchanged file answers 304, not its body. */
+const IMMUTABLE = /^\/_next\/static\//
 const OFFLINE = '/offline'
 const RUNTIME_MAX = 80 * 1024 * 1024
 const MAX_ENTRY = 8 * 1024 * 1024
@@ -35,15 +41,58 @@ const IMAGE = /\.(png|jpe?g|webp|gif|svg|avif|ico)$/i
 const AUDIO = /\.(mp3|m4a|ogg|wav)$/i
 const PIXEL = Uint8Array.from(atob('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'), (c) => c.charCodeAt(0))
 
+/** When a shell was installed. A shell written by this version carries the time in its
+ *  own meta entry; a shell from an older version falls back to the Date header of the
+ *  page it stored, which every shell has. Sorting cache names instead would sort by
+ *  build hash, which says nothing about age, and the predecessor has to be the build
+ *  before this one in time: it is what the failed-fetch fallback copies a page from. */
+async function shellStamp(name) {
+  const cache = await caches.open(name)
+  const meta = await cache.match(key(SHELLMETA))
+  if (meta) {
+    try {
+      const data = await meta.json()
+      if (data && data.at) return data.at
+    } catch (e) {
+      /* an unreadable meta entry falls back to the stored page's date */
+    }
+  }
+  const page = await cache.match(key('/'))
+  const date = page && page.headers.get('date')
+  const at = date ? Date.parse(date) : NaN
+  return Number.isFinite(at) ? at : 0
+}
+
+/** The shell this build follows: the newest older shell by install time, ties broken by
+ *  name so two shells stamped in the same millisecond still resolve the same way. */
+async function predecessor() {
+  const names = (await caches.keys()).filter((n) => n.startsWith('nw-shell-') && n !== SHELL)
+  const stamped = []
+  for (const name of names) stamped.push({ name, at: await shellStamp(name) })
+  stamped.sort((a, b) => b.at - a.at || (a.name < b.name ? 1 : -1))
+  return stamped.length ? caches.open(stamped[0].name) : null
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(SHELL)
+      // the shell before this one in time is this build's predecessor: what did not
+      // change is copied from it instead of being downloaded again on every deploy
+      const prev = await predecessor()
       // one at a time: a single 404 must not throw away the whole shell
       for (const url of PRECACHE) {
         try {
-          const res = await fetch(new Request(url, { cache: 'reload' }))
-          if (!res || !res.ok) continue
+          const before = prev ? await prev.match(key(url)) : null
+          if (before && IMMUTABLE.test(url)) {
+            await cache.put(key(url), before)
+            continue
+          }
+          const res = await fetch(url)
+          if (!res || !res.ok) {
+            if (before) await cache.put(key(url), before)
+            continue
+          }
           if (res.redirected) {
             // a stored redirect can never answer a navigation: Chrome refuses it and the
             // reader lands on its own error page. So the flag goes before the body is kept,
@@ -59,6 +108,13 @@ self.addEventListener('install', (event) => {
           /* a shell file that failed to cache is fetched again on first use */
         }
       }
+      // this shell's own install time, so the next build can tell which shell came before it
+      await cache.put(
+        key(SHELLMETA),
+        new Response(JSON.stringify({ build: BUILD, at: Date.now() }), {
+          headers: { 'content-type': 'application/json' },
+        }),
+      )
     })(),
   )
 })
