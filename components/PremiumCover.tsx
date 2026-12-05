@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { books, bookById } from '@/data/books'
 import CoverSocials from './CoverSocials'
+import { InstallBanner } from './Pwa'
 import { tr } from '@/lib/i18n'
 import { useGeoLang } from '@/lib/use-geo-lang'
 import './premium-cover.css'
@@ -90,6 +91,7 @@ export default function PremiumCover() {
           كل الحقوق لأصحابها الأصليين.
         </div>
       </section>
+      <InstallBanner />
 
       {libOpen && (
         <div className="coverLibOverlay" onClick={() => setLibOpen(false)}>
