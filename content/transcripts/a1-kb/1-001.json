@@ -7,34 +7,28 @@
   "timing": "approximate",
   "segments": [
     {
-      "start": 0.7,
-      "end": 4.2,
-      "de": "1 Der Winter ist da.",
-      "ar": "1 الشتا جه."
+      "start": 0.8,
+      "end": 1.7,
+      "de": "Hallo Nina!",
+      "ar": "أهلاً يا نينا!"
     },
     {
-      "start": 4.2,
-      "end": 8.5,
-      "de": "Der Spaß im Schnee geht los.",
-      "ar": "المتعة في التلج بتبدأ."
+      "start": 1.7,
+      "end": 6.3,
+      "de": "Hallo Niklas! Wie geht’s?",
+      "ar": "أهلاً يا نيكلاس! إزيك؟"
     },
     {
-      "start": 8.5,
-      "end": 13.4,
-      "de": "Die Skiwelt Hochberg startet am 25. November.",
-      "ar": "سكي فيلت هوخبرج بتفتح يوم 25 نوفمبر."
+      "start": 6.3,
+      "end": 9.9,
+      "de": "Danke, sehr gut! Und dir?",
+      "ar": "شكراً، كويس جداً! وإنت؟"
     },
     {
-      "start": 13.4,
-      "end": 19.1,
-      "de": "Es gibt gratis Ski und Snowboards zum Testen.",
-      "ar": "فيه تزلج وسنوبورد ببلاش للتجربة."
-    },
-    {
-      "start": 19.1,
-      "end": 22.6,
-      "de": "DJ Mudase ist auch dabei.",
-      "ar": "ودي جيه موداسه كمان هيبقى موجود."
+      "start": 9.9,
+      "end": 12.5,
+      "de": "Ganz gut, danke.",
+      "ar": "كويس خالص، شكراً."
     }
   ]
 }
