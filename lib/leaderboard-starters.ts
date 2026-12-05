@@ -51,7 +51,10 @@ export function leaderboardRows(
   const rows: Candidate[] = top.map((r, i) => ({
     ...r,
     avatar: r.avatar ?? null,
-    own: !!own && r.name === own.name,
+    // the API strips account ids from the public board, so the learner's own row is the one whose
+    // rank and points match their own `me` (rank is unique per payload); two learners who share a
+    // display name no longer both read as "You"
+    own: !!own && !!me && r.rank === me.rank && r.points === me.points,
     pinned: !!r.pinned,
     source: i,
   }))
