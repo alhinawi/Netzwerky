@@ -1,0 +1,76 @@
+{
+  "track": "2-033",
+  "book": "a1-kb",
+  "page": 107,
+  "label": "10b",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 3.0,
+      "de": "3 Hallo, Herr Nachbar.",
+      "ar": "3 أهلاً يا جاري."
+    },
+    {
+      "start": 4.6,
+      "end": 6.5,
+      "de": "Wir haben jetzt endlich unser Haus.",
+      "ar": "أخيراً بقى عندنا بيتنا."
+    },
+    {
+      "start": 7.4,
+      "end": 10.9,
+      "de": "Gut, es ist ein Reihenhaus, aber es ist ein Haus mit Garten.",
+      "ar": "طبعاً هو بيت متصل بجيرانه، بس هو بيت بجنينة."
+    },
+    {
+      "start": 11.6,
+      "end": 16.0,
+      "de": "Der Garten ist klein, aber die Kinder können dort spielen und wir können grillen.",
+      "ar": "الجنينة صغيرة، بس الأولاد يقدروا يلعبوا فيها ونقدر نشوي."
+    },
+    {
+      "start": 16.0,
+      "end": 16.9,
+      "de": "Das ist super.",
+      "ar": "ده ممتاز."
+    },
+    {
+      "start": 17.8,
+      "end": 19.6,
+      "de": "Was ist nicht so gut?",
+      "ar": "وإيه اللي مش حلو؟"
+    },
+    {
+      "start": 19.6,
+      "end": 22.2,
+      "de": "Naja, die Häuser sehen alle gleich aus.",
+      "ar": "يعني، البيوت كلها شبه بعض."
+    },
+    {
+      "start": 22.2,
+      "end": 24.0,
+      "de": "Das ist ein bisschen langweilig.",
+      "ar": "ده ممل شوية."
+    },
+    {
+      "start": 24.6,
+      "end": 26.8,
+      "de": "Und noch etwas ist nicht gut.",
+      "ar": "وفيه حاجة تانية مش حلوة."
+    },
+    {
+      "start": 26.8,
+      "end": 29.4,
+      "de": "Im Garten ist man nie wirklich allein.",
+      "ar": "في الجنينة الواحد عمره ما بيبقى لوحده بجد."
+    },
+    {
+      "start": 29.4,
+      "end": 31.2,
+      "de": "Manchmal mag ich das nicht.",
+      "ar": "أحياناً ده مش بيعجبني."
+    }
+  ]
+}

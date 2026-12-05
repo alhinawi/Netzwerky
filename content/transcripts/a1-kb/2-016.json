@@ -1,0 +1,46 @@
+{
+  "track": "2-016",
+  "book": "a1-kb",
+  "page": 93,
+  "label": "7a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 9.4,
+      "de": "1 Kommen Sie zum neuen Fitnessstudio Bause in der Hauptstraße 27 in Buchheim.",
+      "ar": "1 تعالوا لنادي بوزه الرياضي الجديد في شارع هاوبت 27 في بوخهايم."
+    },
+    {
+      "start": 9.4,
+      "end": 13.4,
+      "de": "Trainieren Sie bei uns mit Erfolg.",
+      "ar": "تمرّنوا عندنا ونجحوا."
+    },
+    {
+      "start": 14.6,
+      "end": 26.5,
+      "de": "2 Wir haben ein neues Sommerprogramm für Sie im Sportclub Tegel am Marktplatz in Dorfen.",
+      "ar": "2 عندنا برنامج صيفي جديد ليكم في نادي تيجل الرياضي في ميدان السوق في دورفن."
+    },
+    {
+      "start": 26.5,
+      "end": 30.5,
+      "de": "Kommen Sie zum Sportclub Tegel.",
+      "ar": "تعالوا لنادي تيجل الرياضي."
+    },
+    {
+      "start": 33.0,
+      "end": 44.0,
+      "de": "3 Nach dem Winter wieder fit werden, das geht ganz einfach im Fitnessstudio Karo.",
+      "ar": "3 بعد الشتا ترجع لياقتك بسهولة في نادي كارو."
+    },
+    {
+      "start": 44.0,
+      "end": 49.6,
+      "de": "Sie finden uns in Kössnitz im Sportzentrum.",
+      "ar": "هتلاقينا في كوسنيتز في المركز الرياضي."
+    }
+  ]
+}

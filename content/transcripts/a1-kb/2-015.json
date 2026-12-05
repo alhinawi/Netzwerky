@@ -1,0 +1,94 @@
+{
+  "track": "2-015",
+  "book": "a1-kb",
+  "page": 93,
+  "label": "5a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "de": "Also, Svenja, wir machen jetzt einen Fitnesstest.",
+      "ar": "طيب يا سفينيا، هنعمل دلوقتي اختبار لياقة."
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "de": "Okay, hoffentlich bin ich fit genug.",
+      "ar": "تمام، إن شاء الله أكون لائقة كفاية."
+    },
+    {
+      "start": 6.5,
+      "end": 9.5,
+      "de": "Ich muss erst das Gerät einstellen.",
+      "ar": "لازم الأول أظبط الجهاز."
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "de": "Wie alt bist du?",
+      "ar": "عندك كام سنة؟"
+    },
+    {
+      "start": 11.5,
+      "end": 14.5,
+      "de": "Ich bin jetzt 27. Alles klar.",
+      "ar": "عندي دلوقتي 27. تمام."
+    },
+    {
+      "start": 14.5,
+      "end": 17.0,
+      "de": "Und wie groß bist du?",
+      "ar": "وطولك كام؟"
+    },
+    {
+      "start": 17.0,
+      "end": 18.5,
+      "de": "1,75 m.",
+      "ar": "1,75 متر."
+    },
+    {
+      "start": 18.5,
+      "end": 22.6,
+      "de": "Und dann brauche ich bitte noch dein Gewicht.",
+      "ar": "وبعدين محتاج وزنك من فضلك."
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "de": "Wie viel wiegst du?",
+      "ar": "وزنك كام؟"
+    },
+    {
+      "start": 24.6,
+      "end": 28.1,
+      "de": "Oh, das möchte ich eigentlich nicht sagen.",
+      "ar": "آه، أنا في الحقيقة مش عايزة أقول."
+    },
+    {
+      "start": 28.1,
+      "end": 32.1,
+      "de": "Entschuldige, aber das brauche ich für den Test.",
+      "ar": "آسف، بس محتاجه للاختبار."
+    },
+    {
+      "start": 32.1,
+      "end": 34.6,
+      "de": "Also gut, ungefähr 73 kg.",
+      "ar": "طيب خلاص، حوالي 73 كيلو."
+    },
+    {
+      "start": 34.6,
+      "end": 35.1,
+      "de": "Gut.",
+      "ar": "حلو."
+    },
+    {
+      "start": 35.1,
+      "end": 38.1,
+      "de": "Dann machen wir jetzt den Fitnesstest.",
+      "ar": "يبقى نبدأ اختبار اللياقة دلوقتي."
+    }
+  ]
+}

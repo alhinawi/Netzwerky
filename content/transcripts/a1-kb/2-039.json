@@ -1,0 +1,226 @@
+{
+  "track": "2-039",
+  "book": "a1-kb",
+  "page": 119,
+  "label": "4a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "de": "Hallo Daniel, du bist ja immer noch in der Uni.",
+      "ar": "أهلاً يا دانيال، إنت لسه في الجامعة."
+    },
+    {
+      "start": 4.6,
+      "end": 7.9,
+      "de": "Ja, das war heute ein langer Tag.",
+      "ar": "أيوه، كان يوم طويل النهارده."
+    },
+    {
+      "start": 7.9,
+      "end": 9.7,
+      "de": "Für dich wohl auch.",
+      "ar": "وإنت كمان على الأغلب."
+    },
+    {
+      "start": 9.7,
+      "end": 13.0,
+      "de": "Ja, ich muss gerade so viel machen.",
+      "ar": "أيوه، عندي حاجات كتير دلوقتي."
+    },
+    {
+      "start": 13.0,
+      "end": 19.9,
+      "de": "Ich habe zuerst für ein Seminar recherchiert und dann habe ich bis jetzt Statistik gelernt.",
+      "ar": "الأول بحثت لحلقة دراسية، وبعدين درست إحصاء لحد دلوقتي."
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "de": "Du auch?",
+      "ar": "وإنت كمان؟"
+    },
+    {
+      "start": 20.9,
+      "end": 22.7,
+      "de": "Nein, Statistik ist vorbei.",
+      "ar": "لا، الإحصاء خلص."
+    },
+    {
+      "start": 22.7,
+      "end": 26.9,
+      "de": "Ich habe die Prüfung vor ein paar Tagen gemacht.",
+      "ar": "امتحنت من كام يوم."
+    },
+    {
+      "start": 26.9,
+      "end": 28.7,
+      "de": "Und, war sie schwer?",
+      "ar": "وكان صعب؟"
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "de": "Es geht.",
+      "ar": "عادي."
+    },
+    {
+      "start": 29.7,
+      "end": 32.0,
+      "de": "So schwer war sie nicht.",
+      "ar": "مكنش صعب أوي."
+    },
+    {
+      "start": 32.0,
+      "end": 36.2,
+      "de": "Heute habe ich den ganzen Tag eine Präsentation gemacht.",
+      "ar": "النهارده عملت عرض تقديمي طول اليوم."
+    },
+    {
+      "start": 36.2,
+      "end": 38.5,
+      "de": "Und was machst du jetzt?",
+      "ar": "وإنت هتعمل إيه دلوقتي؟"
+    },
+    {
+      "start": 38.5,
+      "end": 40.8,
+      "de": "Willst du heute noch trainieren?",
+      "ar": "هتتمرن النهارده كمان؟"
+    },
+    {
+      "start": 40.8,
+      "end": 45.0,
+      "de": "Nein, heute habe ich nur ein bisschen Fußball gespielt.",
+      "ar": "لا، النهارده لعبت كورة شوية بس."
+    },
+    {
+      "start": 45.0,
+      "end": 47.7,
+      "de": "Gestern habe ich im Studio trainiert.",
+      "ar": "إمبارح اتمرنت في الجيم."
+    },
+    {
+      "start": 47.7,
+      "end": 50.1,
+      "de": "Hast du heute auch gearbeitet?",
+      "ar": "اشتغلت النهارده كمان؟"
+    },
+    {
+      "start": 50.1,
+      "end": 53.8,
+      "de": "Ja, heute früh, drei Stunden in der Bäckerei.",
+      "ar": "أيوه، الصبح بدري، 3 ساعات في المخبز."
+    },
+    {
+      "start": 53.8,
+      "end": 56.5,
+      "de": "Oh, du arbeitest in einer Bäckerei?",
+      "ar": "أوه، إنت بتشتغل في مخبز؟"
+    },
+    {
+      "start": 56.5,
+      "end": 57.9,
+      "de": "Macht das Spaß?",
+      "ar": "ممتع؟"
+    },
+    {
+      "start": 57.9,
+      "end": 58.9,
+      "de": "Es geht.",
+      "ar": "عادي."
+    },
+    {
+      "start": 58.9,
+      "end": 63.0,
+      "de": "Ich fange am Morgen schon um 6 Uhr an.",
+      "ar": "بابدأ من الصبح الساعة 6."
+    },
+    {
+      "start": 63.0,
+      "end": 65.4,
+      "de": "Aber ich muss Geld verdienen.",
+      "ar": "بس لازم أكسب فلوس."
+    },
+    {
+      "start": 65.4,
+      "end": 66.7,
+      "de": "Ein Moment bitte.",
+      "ar": "لحظة من فضلك."
+    },
+    {
+      "start": 66.7,
+      "end": 67.2,
+      "de": "Hallo?",
+      "ar": "ألو؟"
+    },
+    {
+      "start": 67.2,
+      "end": 67.7,
+      "de": "Morgen?",
+      "ar": "بكره؟"
+    },
+    {
+      "start": 67.7,
+      "end": 69.1,
+      "de": "Ja, das geht.",
+      "ar": "أيوه، ينفع."
+    },
+    {
+      "start": 69.1,
+      "end": 71.4,
+      "de": "Bis morgen um 6 Uhr.",
+      "ar": "لحد بكره الساعة 6."
+    },
+    {
+      "start": 71.4,
+      "end": 71.8,
+      "de": "Ciao.",
+      "ar": "مع السلامة."
+    },
+    {
+      "start": 71.8,
+      "end": 73.7,
+      "de": "Das war die Chefin.",
+      "ar": "دي كانت المديرة."
+    },
+    {
+      "start": 73.7,
+      "end": 76.5,
+      "de": "Morgen früh muss ich auch arbeiten.",
+      "ar": "بكره الصبح لازم أشتغل أنا كمان."
+    },
+    {
+      "start": 76.5,
+      "end": 79.3,
+      "de": "Arbeitest du auch neben dem Studium?",
+      "ar": "إنت كمان بتشتغل جنب الدراسة؟"
+    },
+    {
+      "start": 79.3,
+      "end": 81.1,
+      "de": "Nur in den Ferien.",
+      "ar": "في الأجازات بس."
+    },
+    {
+      "start": 81.1,
+      "end": 85.3,
+      "de": "Ich habe vor dem Studium vier Jahre lang gearbeitet.",
+      "ar": "قبل الجامعة اشتغلت 4 سنين."
+    },
+    {
+      "start": 85.3,
+      "end": 88.5,
+      "de": "Ich habe also noch ein bisschen Geld.",
+      "ar": "فعندي لسه شوية فلوس."
+    },
+    {
+      "start": 88.5,
+      "end": 89.5,
+      "de": "Ach so.",
+      "ar": "آه، فهمت."
+    }
+  ]
+}

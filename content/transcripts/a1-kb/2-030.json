@@ -1,0 +1,34 @@
+{
+  "track": "2-030",
+  "book": "a1-kb",
+  "page": 105,
+  "label": "8c",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.3,
+      "de": "Der Student wohnt in einem Apartment im Zentrum.",
+      "ar": "الطالب ساكن في شقة صغيرة في وسط البلد."
+    },
+    {
+      "start": 11.8,
+      "end": 14.0,
+      "de": "Der Herd steht neben dem Regal.",
+      "ar": "البوتاجاز جنب الرف."
+    },
+    {
+      "start": 21.1,
+      "end": 22.8,
+      "de": "Der Sessel ist gemütlich.",
+      "ar": "الكرسي مريح."
+    },
+    {
+      "start": 23.5,
+      "end": 25.1,
+      "de": "Er steht vor dem Fenster.",
+      "ar": "هو قدّام الشباك."
+    }
+  ]
+}

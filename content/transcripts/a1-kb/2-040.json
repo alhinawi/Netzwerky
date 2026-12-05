@@ -1,0 +1,148 @@
+{
+  "track": "2-040",
+  "book": "a1-kb",
+  "page": 119,
+  "label": "5a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 4.1,
+      "de": "Ich habe vor dem Studium vier Jahre lang gearbeitet.",
+      "ar": "قبل الجامعة اشتغلت 4 سنين."
+    },
+    {
+      "start": 4.1,
+      "end": 6.9,
+      "de": "Ich habe also noch ein bisschen Geld.",
+      "ar": "فعندي لسه شوية فلوس."
+    },
+    {
+      "start": 6.9,
+      "end": 7.7,
+      "de": "Ach so.",
+      "ar": "آه، فهمت."
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "de": "Wo hast du denn gearbeitet?",
+      "ar": "وكنت بتشتغل فين؟"
+    },
+    {
+      "start": 9.7,
+      "end": 13.7,
+      "de": "Nach der Schule habe ich Arbeit bei einer Bank gefunden.",
+      "ar": "بعد المدرسة لقيت شغل في بنك."
+    },
+    {
+      "start": 13.7,
+      "end": 14.1,
+      "de": "Wirklich?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "de": "Und wie war die Arbeit?",
+      "ar": "وإزاي كان الشغل؟"
+    },
+    {
+      "start": 16.1,
+      "end": 16.9,
+      "de": "Ganz gut.",
+      "ar": "كويس جداً."
+    },
+    {
+      "start": 16.9,
+      "end": 19.4,
+      "de": "Vor allem das Geld war gut.",
+      "ar": "خصوصاً الفلوس كانت حلوة."
+    },
+    {
+      "start": 19.4,
+      "end": 21.8,
+      "de": "Aber es hat auch Probleme gegeben.",
+      "ar": "بس كمان كانت فيه مشاكل."
+    },
+    {
+      "start": 21.8,
+      "end": 23.4,
+      "de": "Es war nicht einfach.",
+      "ar": "مكنش سهل."
+    },
+    {
+      "start": 23.4,
+      "end": 28.6,
+      "de": "Ich habe auch zu viel gearbeitet und ich habe meine Freunde kaum gesehen.",
+      "ar": "كمان اشتغلت كتير أوي وكنت بالكاد بشوف صحابي."
+    },
+    {
+      "start": 28.6,
+      "end": 31.4,
+      "de": "Ich hatte nie Zeit und viel Stress.",
+      "ar": "مكنش عندي وقت أبداً وكان فيه ضغط كتير."
+    },
+    {
+      "start": 31.4,
+      "end": 32.2,
+      "de": "Oh je.",
+      "ar": "يا خبر."
+    },
+    {
+      "start": 32.2,
+      "end": 35.0,
+      "de": "Ich habe dann vier Wochen Urlaub genommen.",
+      "ar": "بعد كده خدت 4 أسابيع أجازة."
+    },
+    {
+      "start": 35.0,
+      "end": 36.2,
+      "de": "Das war gut.",
+      "ar": "وكانت حلوة."
+    },
+    {
+      "start": 36.2,
+      "end": 39.9,
+      "de": "Und im Urlaub habe ich meine Freundin Maya getroffen.",
+      "ar": "وفي الأجازة قابلت صاحبتي مايا."
+    },
+    {
+      "start": 39.9,
+      "end": 43.1,
+      "de": "Es war klar, ich muss etwas anderes machen.",
+      "ar": "كان واضح إني لازم أعمل حاجة تانية."
+    },
+    {
+      "start": 43.1,
+      "end": 44.7,
+      "de": "Und jetzt studiere ich.",
+      "ar": "ودلوقتي بدرس."
+    },
+    {
+      "start": 44.7,
+      "end": 46.3,
+      "de": "Und ist das besser?",
+      "ar": "وده أحسن؟"
+    },
+    {
+      "start": 46.3,
+      "end": 47.9,
+      "de": "Ja klar, jetzt schon.",
+      "ar": "أيوه طبعاً، دلوقتي أيوه."
+    },
+    {
+      "start": 47.9,
+      "end": 49.9,
+      "de": "Aber dann nach dem Studium?",
+      "ar": "بس بعد الجامعة؟"
+    },
+    {
+      "start": 49.9,
+      "end": 53.9,
+      "de": "Da weiß ich noch nicht, was ich genau machen will.",
+      "ar": "لسه معرفش بالظبط عايز أعمل إيه."
+    }
+  ]
+}

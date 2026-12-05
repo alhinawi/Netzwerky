@@ -1,0 +1,196 @@
+{
+  "track": "2-006",
+  "book": "a1-kb",
+  "page": 83,
+  "label": "3a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.9,
+      "de": "Laura, möchtest du auch einen Kaffee trinken?",
+      "ar": "لورا، تحبي تشربي قهوة معايا؟"
+    },
+    {
+      "start": 3.9,
+      "end": 7.0,
+      "de": "Gern, dann kann ich auch gleich etwas fragen.",
+      "ar": "بكل سرور، وأسأل على حاجة بالمرة."
+    },
+    {
+      "start": 7.0,
+      "end": 9.3,
+      "de": "Was hast du denn für Fragen?",
+      "ar": "عندك أسئلة إيه؟"
+    },
+    {
+      "start": 9.3,
+      "end": 12.8,
+      "de": "Also, ich möchte nächste Woche am Mittwoch frei haben.",
+      "ar": "أصل أنا عايزة أخد أجازة يوم الأربعاء الجاي."
+    },
+    {
+      "start": 12.8,
+      "end": 14.7,
+      "de": "Was muss ich da machen?",
+      "ar": "أعمل إيه عشان كده؟"
+    },
+    {
+      "start": 14.7,
+      "end": 17.0,
+      "de": "Du musst mit der Chefin sprechen.",
+      "ar": "لازم تتكلمي مع المديرة."
+    },
+    {
+      "start": 17.0,
+      "end": 19.3,
+      "de": "Warum möchtest du denn Urlaub nehmen?",
+      "ar": "ليه عايزة تاخدي أجازة؟"
+    },
+    {
+      "start": 19.3,
+      "end": 24.8,
+      "de": "Ach, ich fahre mit einer Freundin und einem Freund zu einem Konzert nach Stuttgart.",
+      "ar": "أنا رايحة مع صاحبتي وصاحبي حفلة موسيقية في شتوتجارت."
+    },
+    {
+      "start": 25.4,
+      "end": 28.5,
+      "de": "Wir fahren mit dem Auto und wollen dort übernachten.",
+      "ar": "هنسافر بالعربية وعايزين نبات هناك."
+    },
+    {
+      "start": 28.5,
+      "end": 29.2,
+      "de": "Ah, schön.",
+      "ar": "آه، حلو."
+    },
+    {
+      "start": 29.2,
+      "end": 32.7,
+      "de": "Kann ich am Dienstag auch schon um 15 Uhr gehen?",
+      "ar": "ينفع أمشي يوم الثلاثاء الساعة 3 العصر؟"
+    },
+    {
+      "start": 32.7,
+      "end": 34.8,
+      "de": "Hm, das ist nicht so gut.",
+      "ar": "ممم، مش كويس أوي."
+    },
+    {
+      "start": 34.8,
+      "end": 37.3,
+      "de": "Die Arbeitszeit ist eigentlich bis 16 Uhr.",
+      "ar": "وقت الشغل لحد الساعة 4 في الأساس."
+    },
+    {
+      "start": 37.3,
+      "end": 40.4,
+      "de": "Aber sprich mit deinen Kollegen und mit der Chefin.",
+      "ar": "بس اتكلمي مع زمايلك ومع المديرة."
+    },
+    {
+      "start": 40.4,
+      "end": 42.6,
+      "de": "Vielleicht ist es okay für sie.",
+      "ar": "يمكن يوافقوا."
+    },
+    {
+      "start": 43.1,
+      "end": 43.5,
+      "de": "Hoffentlich.",
+      "ar": "إن شاء الله."
+    },
+    {
+      "start": 43.5,
+      "end": 49.6,
+      "de": "Und unsere Besprechung heute Nachmittag, fahren wir mit der U-Bahn oder mit dem Bus?",
+      "ar": "واجتماعنا النهارده بعد الضهر، هنروح بالمترو ولا بالأتوبيس؟"
+    },
+    {
+      "start": 49.6,
+      "end": 50.8,
+      "de": "Hm, gute Frage.",
+      "ar": "ممم، سؤال حلو."
+    },
+    {
+      "start": 51.6,
+      "end": 55.2,
+      "de": "Die Firma von dem Kunden ist nicht im Zentrum.",
+      "ar": "شركة العميل مش في وسط البلد."
+    },
+    {
+      "start": 55.2,
+      "end": 59.9,
+      "de": "Vielleicht fahren wir mit der U-Bahn und dann mit dem Taxi.",
+      "ar": "يمكن نروح بالمترو وبعدين بالتاكسي."
+    },
+    {
+      "start": 59.9,
+      "end": 62.3,
+      "de": "Und mit wem sprechen wir da?",
+      "ar": "وهنتكلم مع مين هناك؟"
+    },
+    {
+      "start": 62.3,
+      "end": 65.8,
+      "de": "Mit dem Chef, Herrn Palko, und mit einer Assistentin.",
+      "ar": "مع المدير، السيد بالكو، ومع مساعدة."
+    },
+    {
+      "start": 65.8,
+      "end": 67.8,
+      "de": "Herr Palko ist sehr nett.",
+      "ar": "السيد بالكو لطيف جداً."
+    },
+    {
+      "start": 67.8,
+      "end": 69.4,
+      "de": "Ich bin schon neugierig.",
+      "ar": "أنا متحمسة أوي."
+    },
+    {
+      "start": 69.4,
+      "end": 71.3,
+      "de": "Und dann noch eine Frage.",
+      "ar": "وفيه سؤال كمان."
+    },
+    {
+      "start": 71.3,
+      "end": 72.9,
+      "de": "Morgen habe ich Geburtstag.",
+      "ar": "بكره عيد ميلادي."
+    },
+    {
+      "start": 72.9,
+      "end": 73.3,
+      "de": "Echt?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 73.3,
+      "end": 74.1,
+      "de": "Wie schön.",
+      "ar": "حلو أوي."
+    },
+    {
+      "start": 74.1,
+      "end": 77.6,
+      "de": "Ja, und ich möchte gerne mit allen Mitarbeitern feiern.",
+      "ar": "أيوه، وعايزة أحتفل مع كل الموظفين."
+    },
+    {
+      "start": 77.6,
+      "end": 79.6,
+      "de": "Ich bringe einen Schokoladenkuchen mit.",
+      "ar": "هجيب كيكة شوكولاتة."
+    },
+    {
+      "start": 79.6,
+      "end": 82.8,
+      "de": "Super, dann können wir am Vormittag zusammen feiern.",
+      "ar": "ممتاز، يبقى نقدر نحتفل مع بعض الصبح."
+    }
+  ]
+}

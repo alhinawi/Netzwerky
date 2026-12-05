@@ -1,0 +1,364 @@
+{
+  "track": "2-027",
+  "book": "a1-kb",
+  "page": 105,
+  "label": "7a",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 6.6,
+      "de": "Hallo Philipp, hallo Vanessa. Schön, dass ihr da seid.",
+      "ar": "أهلاً يا فيليب، أهلاً يا فانيسا. فرحانة إنكم جيتوا."
+    },
+    {
+      "start": 6.6,
+      "end": 10.4,
+      "de": "Hallo Carla, danke für die Einladung.",
+      "ar": "أهلاً يا كارلا، شكراً على الدعوة."
+    },
+    {
+      "start": 10.4,
+      "end": 15.0,
+      "de": "Hier, das ist ein Geschenk für euch.",
+      "ar": "اتفضلوا، دي هدية ليكم."
+    },
+    {
+      "start": 15.0,
+      "end": 18.2,
+      "de": "Danke, das ist aber nett.",
+      "ar": "شكراً، ده لطيف منك."
+    },
+    {
+      "start": 18.2,
+      "end": 19.5,
+      "de": "Kommt rein.",
+      "ar": "ادخلوا."
+    },
+    {
+      "start": 19.5,
+      "end": 20.2,
+      "de": "Super.",
+      "ar": "حلو."
+    },
+    {
+      "start": 20.2,
+      "end": 24.7,
+      "de": "Hier ist ja schon richtig was los.",
+      "ar": "المكان زحمة هنا فعلاً."
+    },
+    {
+      "start": 26.1,
+      "end": 29.2,
+      "de": "Soll ich euch mal die Wohnung zeigen?",
+      "ar": "تحبوا أوريكم الشقة؟"
+    },
+    {
+      "start": 29.2,
+      "end": 30.6,
+      "de": "Oh ja, gern.",
+      "ar": "أيوه، بكل سرور."
+    },
+    {
+      "start": 30.6,
+      "end": 33.8,
+      "de": "Komm, Philipp, Carla zeigt uns die Wohnung.",
+      "ar": "تعالى يا فيليب، كارلا هتوريّنا الشقة."
+    },
+    {
+      "start": 33.8,
+      "end": 34.2,
+      "de": "Echt?",
+      "ar": "بجد؟"
+    },
+    {
+      "start": 34.2,
+      "end": 35.1,
+      "de": "Ah, gut.",
+      "ar": "آه، تمام."
+    },
+    {
+      "start": 35.1,
+      "end": 39.6,
+      "de": "Oh, das Wohnzimmer ist ja super und die Küche auch.",
+      "ar": "أوه، الصالة حلوة جداً والمطبخ كمان."
+    },
+    {
+      "start": 39.6,
+      "end": 42.4,
+      "de": "Toll, das ist alles so hell.",
+      "ar": "جميل، كل حاجة منوّرة أوي."
+    },
+    {
+      "start": 42.4,
+      "end": 44.6,
+      "de": "Die Wohnung ist wirklich schön.",
+      "ar": "الشقة حلوة فعلاً."
+    },
+    {
+      "start": 44.6,
+      "end": 47.8,
+      "de": "Ja, uns gefällt es hier auch gut.",
+      "ar": "أيوه، إحنا كمان عاجبانا هنا."
+    },
+    {
+      "start": 47.8,
+      "end": 53.7,
+      "de": "Na ja, die Lampe hier in der Küche finde ich nicht so schön.",
+      "ar": "بس اللمبة هنا في المطبخ مش عاجباني أوي."
+    },
+    {
+      "start": 53.7,
+      "end": 56.4,
+      "de": "Da suchen wir noch was anderes.",
+      "ar": "لسه بندوّر على حاجة تانية."
+    },
+    {
+      "start": 56.4,
+      "end": 59.1,
+      "de": "Also, ich finde die Lampe lustig.",
+      "ar": "أنا شايفة اللمبة دي ظريفة."
+    },
+    {
+      "start": 59.1,
+      "end": 61.8,
+      "de": "Ach, die Lampe ist doch toll.",
+      "ar": "يا بابا، اللمبة دي حلوة."
+    },
+    {
+      "start": 61.8,
+      "end": 63.6,
+      "de": "Sie ist nicht langweilig.",
+      "ar": "مش مملة."
+    },
+    {
+      "start": 63.6,
+      "end": 66.8,
+      "de": "Stimmt, sie ist nicht langweilig, aber hässlich.",
+      "ar": "صح، مش مملة، بس وحشة."
+    },
+    {
+      "start": 66.8,
+      "end": 69.5,
+      "de": "Na ja, wir suchen noch eine.",
+      "ar": "طيب، لسه بندوّر على واحدة."
+    },
+    {
+      "start": 69.5,
+      "end": 71.8,
+      "de": "Viele Lampen sind zu teuer.",
+      "ar": "لمبات كتير غالية أوي."
+    },
+    {
+      "start": 71.8,
+      "end": 74.0,
+      "de": "Und hier ist unser Schlafzimmer.",
+      "ar": "وهنا أوضة نومنا."
+    },
+    {
+      "start": 74.0,
+      "end": 76.8,
+      "de": "Es ist sehr groß und hell.",
+      "ar": "كبيرة ومنوّرة أوي."
+    },
+    {
+      "start": 76.8,
+      "end": 77.7,
+      "de": "Das stimmt.",
+      "ar": "صح."
+    },
+    {
+      "start": 77.7,
+      "end": 81.7,
+      "de": "Und das Bild über dem Fernseher sieht schön aus.",
+      "ar": "والصورة فوق التليفزيون شكلها حلو."
+    },
+    {
+      "start": 81.7,
+      "end": 82.6,
+      "de": "Findest du?",
+      "ar": "شايفة كده؟"
+    },
+    {
+      "start": 82.6,
+      "end": 84.9,
+      "de": "Das Bild ist von Alex.",
+      "ar": "الصورة دي بتاعة أليكس."
+    },
+    {
+      "start": 84.9,
+      "end": 89.4,
+      "de": "Ich mag es nicht besonders, aber Alex findet es toll.",
+      "ar": "أنا مش بحبها أوي، بس أليكس شايفها حلوة."
+    },
+    {
+      "start": 89.4,
+      "end": 93.5,
+      "de": "So und hier geht es dann auf die Terrasse.",
+      "ar": "وهنا بقى نطلع على التراس."
+    },
+    {
+      "start": 93.5,
+      "end": 95.8,
+      "de": "Die ist klein, aber fein.",
+      "ar": "صغير بس حلو."
+    },
+    {
+      "start": 95.8,
+      "end": 98.0,
+      "de": "Ui, das ist ja schön.",
+      "ar": "أوه، ده جميل."
+    },
+    {
+      "start": 98.0,
+      "end": 100.3,
+      "de": "Habt ihr hier auch Sonne?",
+      "ar": "عندكم شمس هنا كمان؟"
+    },
+    {
+      "start": 100.3,
+      "end": 101.2,
+      "de": "Ach, nett.",
+      "ar": "آه، لطيف."
+    },
+    {
+      "start": 101.2,
+      "end": 102.6,
+      "de": "Schön, die Terrasse.",
+      "ar": "التراس حلو."
+    },
+    {
+      "start": 102.6,
+      "end": 104.4,
+      "de": "Ja, das ist Südwesten.",
+      "ar": "أيوه، ده جنوب غرب."
+    },
+    {
+      "start": 104.4,
+      "end": 108.4,
+      "de": "Da haben wir ab 2 Uhr Sonne bis abends.",
+      "ar": "بنخد شمس من الساعة 2 لحد الليل."
+    },
+    {
+      "start": 108.4,
+      "end": 110.7,
+      "de": "Die Terrasse ist wirklich super.",
+      "ar": "التراس فعلاً ممتاز."
+    },
+    {
+      "start": 110.7,
+      "end": 114.3,
+      "de": "Wir brauchen noch neue Möbel für die Terrasse.",
+      "ar": "لسه محتاجين أثاث جديد للتراس."
+    },
+    {
+      "start": 114.3,
+      "end": 117.5,
+      "de": "Der Tisch hier ist nicht mehr schön.",
+      "ar": "الترابيزة هنا مبقتش حلوة."
+    },
+    {
+      "start": 117.5,
+      "end": 121.1,
+      "de": "Der ist schon so alt und auch kaputt.",
+      "ar": "دي قديمة أوي ومكسورة كمان."
+    },
+    {
+      "start": 121.1,
+      "end": 124.3,
+      "de": "Aber die Sachen kaufen wir erst später.",
+      "ar": "بس الحاجات دي هنشتريها بعدين."
+    },
+    {
+      "start": 124.3,
+      "end": 125.2,
+      "de": "Ja, klar.",
+      "ar": "أيوه، طبعاً."
+    },
+    {
+      "start": 125.2,
+      "end": 127.9,
+      "de": "Ach, die Terrasse ist ganz toll.",
+      "ar": "آه، التراس حلو أوي."
+    },
+    {
+      "start": 127.9,
+      "end": 129.7,
+      "de": "Findest du nicht, Philipp?",
+      "ar": "مش شايف كده يا فيليب؟"
+    },
+    {
+      "start": 129.7,
+      "end": 132.9,
+      "de": "Doch, doch, die Terrasse ist echt schön.",
+      "ar": "أيوه أيوه، التراس حلو فعلاً."
+    },
+    {
+      "start": 132.9,
+      "end": 136.0,
+      "de": "Ja, dann gehen wir mal wieder rein.",
+      "ar": "أيوه، يلا نرجع جوه."
+    },
+    {
+      "start": 137.6,
+      "end": 140.4,
+      "de": "So, das war noch das Badezimmer.",
+      "ar": "ودي كانت الحمّام."
+    },
+    {
+      "start": 140.4,
+      "end": 142.7,
+      "de": "Jetzt kennt ihr die Wohnung.",
+      "ar": "دلوقتي عرفتوا الشقة."
+    },
+    {
+      "start": 142.7,
+      "end": 144.1,
+      "de": "Super, sehr schön.",
+      "ar": "ممتاز، حلو أوي."
+    },
+    {
+      "start": 144.1,
+      "end": 146.8,
+      "de": "Ich finde die Wohnung echt gemütlich.",
+      "ar": "أنا شايفة الشقة مريحة فعلاً."
+    },
+    {
+      "start": 146.8,
+      "end": 149.1,
+      "de": "Ja, schön ist es hier.",
+      "ar": "أيوه، حلو هنا."
+    },
+    {
+      "start": 149.1,
+      "end": 149.6,
+      "de": "Danke.",
+      "ar": "شكراً."
+    },
+    {
+      "start": 149.6,
+      "end": 151.9,
+      "de": "So, hier ist das Buffet.",
+      "ar": "وده البوفيه."
+    },
+    {
+      "start": 151.9,
+      "end": 156.0,
+      "de": "Bitte nehmt euch was zu essen und zu trinken.",
+      "ar": "اتفضلوا خدوا حاجة تاكلوها وتشربوها."
+    },
+    {
+      "start": 156.0,
+      "end": 157.0,
+      "de": "Vielen Dank.",
+      "ar": "شكراً جزيلاً."
+    },
+    {
+      "start": 157.0,
+      "end": 159.7,
+      "de": "Ah, das sieht ja lecker aus.",
+      "ar": "آه، ده شكله لذيذ."
+    }
+  ]
+}

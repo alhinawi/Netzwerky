@@ -1,0 +1,46 @@
+{
+  "track": "2-010",
+  "book": "a1-kb",
+  "page": 85,
+  "label": "GG",
+  "status": "reviewed",
+  "timing": "approximate",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.8,
+      "de": "Gut gesagt.",
+      "ar": "جملة حلوة."
+    },
+    {
+      "start": 1.8,
+      "end": 3.5,
+      "de": "Probleme mit Medien.",
+      "ar": "مشاكل مع الميديا."
+    },
+    {
+      "start": 5.3,
+      "end": 7.8,
+      "de": "Ich habe kein Netz.",
+      "ar": "مفيش عندي شبكة."
+    },
+    {
+      "start": 7.8,
+      "end": 11.1,
+      "de": "Das WLAN ist so langsam.",
+      "ar": "الواي فاي بطيء أوي."
+    },
+    {
+      "start": 13.4,
+      "end": 15.5,
+      "de": "Ich bin seit Tagen offline.",
+      "ar": "أنا أوفلاين من كام يوم."
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "de": "Mist, mein Akku ist leer.",
+      "ar": "يا خسارة، البطارية فاضية."
+    }
+  ]
+}
