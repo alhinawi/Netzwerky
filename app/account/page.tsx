@@ -7,6 +7,7 @@
 import { useEffect, useState } from 'react'
 import * as api from '@/lib/auth/api'
 import { startProgressSync } from '@/lib/auth/progress-sync'
+import { leaderboardRows } from '@/lib/leaderboard-starters'
 
 type Mode = 'login' | 'register'
 
@@ -19,7 +20,8 @@ export default function AccountPage() {
   const [password, setPassword] = useState('')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
-  const [board, setBoard] = useState<{ top: api.LeaderboardRow[]; me: { rank: number; points: number } | null }>({ top: [], me: null })
+  // null until the API answers: never paint a zero or an empty board as real
+  const [board, setBoard] = useState<{ top: api.LeaderboardRow[]; me: { rank: number; points: number } | null } | null>(null)
 
   useEffect(() => {
     let live = true
@@ -129,11 +131,19 @@ export default function AccountPage() {
 
           <div className="mt-5 grid grid-cols-2 gap-3 text-center">
             <div className="rounded-xl bg-neutral-50 p-3">
-              <p className="text-2xl font-semibold tabular-nums">{board.me?.points ?? 0}</p>
+              {board === null ? (
+                <span className="mx-auto my-1.5 block h-6 w-10 animate-pulse rounded bg-neutral-200" />
+              ) : (
+                <p className="text-2xl font-semibold tabular-nums">{board.me?.points ?? 0}</p>
+              )}
               <p className="text-xs text-neutral-500">نقطة</p>
             </div>
             <div className="rounded-xl bg-neutral-50 p-3">
-              <p className="text-2xl font-semibold tabular-nums">{board.me ? board.me.rank : '—'}</p>
+              {board === null ? (
+                <span className="mx-auto my-1.5 block h-6 w-10 animate-pulse rounded bg-neutral-200" />
+              ) : (
+                <p className="text-2xl font-semibold tabular-nums">{board.me ? board.me.rank : '—'}</p>
+              )}
               <p className="text-xs text-neutral-500">ترتيبك</p>
             </div>
           </div>
@@ -216,12 +226,22 @@ export default function AccountPage() {
 
       <section className="mt-8">
         <h2 className="mb-3 text-sm font-semibold text-neutral-700">أول ١٠ · Top 10</h2>
-        {board.top.length === 0 ? (
+        {board === null ? (
+          <div aria-busy="true" className="overflow-hidden rounded-2xl border border-neutral-200 bg-white">
+            {Array.from({ length: 5 }).map((_, i) => (
+              <div key={i} className="flex items-center gap-3 px-4 py-3">
+                <span className="h-4 w-4 animate-pulse rounded bg-neutral-100" />
+                <span className="h-8 w-8 animate-pulse rounded-full bg-neutral-100" />
+                <span className="h-3.5 flex-1 animate-pulse rounded bg-neutral-100" />
+              </div>
+            ))}
+          </div>
+        ) : board.top.length === 0 ? (
           <p className="text-sm text-neutral-500">لسه محدش على اللوحة.</p>
         ) : (
           <ol className="divide-y divide-neutral-200 overflow-hidden rounded-2xl border border-neutral-200 bg-white">
-            {board.top.map((r) => (
-              <li key={`${r.rank}-${r.name}`} className="flex items-center gap-3 px-4 py-2.5">
+            {leaderboardRows(board.top, board.me, user).map((r) => (
+              <li key={`${r.rank}-${r.name}`} className={`flex items-center gap-3 px-4 py-2.5 ${r.own ? 'bg-neutral-50' : ''}`}>
                 <span className="w-6 text-sm tabular-nums text-neutral-400">{r.rank}</span>
                 {r.avatar ? (
                   // eslint-disable-next-line @next/next/no-img-element

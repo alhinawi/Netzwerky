@@ -18,7 +18,9 @@ const TOKEN_KEY = 'netzwerky-token';
 // Capture an auth-related URL hash the moment this module evaluates: the book
 // router rewrites location.hash to page anchors (#cover, #18, ...) on boot,
 // which would eat #auth-callback / #email-verified before React mounts.
-const EARLY_HASH = typeof window !== 'undefined' ? window.location.hash : '';
+// It is consumed once (see consumeGoogleAuthCallback): a later page turn must
+// not replay the sign-in hash, which would re-open the profile panel.
+let EARLY_HASH = typeof window !== 'undefined' ? window.location.hash : '';
 
 export interface ApiUser {
   id: number;
@@ -211,6 +213,7 @@ export function getAdminStudent(id: number): Promise<AdminStudentDetail> {
 export function consumeEmailVerifiedCallback(): string | null {
   const m = /^#email-verified\?(.*)$/.exec(EARLY_HASH);
   if (!m) return null;
+  EARLY_HASH = ''; // consumed once, never replayed on a page change
   const status = new URLSearchParams(m[1]).get('status');
   window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
   return status;
@@ -224,6 +227,9 @@ export function consumeEmailVerifiedCallback(): string | null {
 export function consumeGoogleAuthCallback(): string | null {
   const m = /^#auth-callback\?(.*)$/.exec(EARLY_HASH);
   if (!m) return null;
+  // Consumed: the reader's page changes run this again, and a replayed hash
+  // would open the profile panel on every page turn.
+  EARLY_HASH = '';
   const params = new URLSearchParams(m[1]);
   const token = params.get('token');
   const error = params.get('error');
