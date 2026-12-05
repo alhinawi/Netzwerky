@@ -121,14 +121,45 @@ gezogen`. The student ticks one. Box them like this, every time:
    `إزيك؟ (١) أنا ____ مشوفتكش من زمان!`
 2. **Each printed option gets its own small box on the option word itself**, so the
    student can tap `habe` and `bin` separately and read or hear each one:
-   `habe` → `عندي` , `bin` → `أنا` , `hast` → `عندك` , `bist` → `إنت` ,
-   `hat` → `عنده` , `ist` → `هو` , `haben` → `عندنا` , `sind` → `إحنا` ,
-   `habt` → `عندكم` , `seid` → `إنتو`.
+   `habe` → `أملك / عندي` , `bin` → `أكون` , `hast` → `عندك` , `bist` → `تكون` ,
+   `hat` → `عنده` , `ist` → `يكون` , `haben` → `عندنا` , `sind` → `نكون` ,
+   `habt` → `عندكم` , `seid` → `تكونوا`.
 
 Why: a box that reads `habe / bin` in one string is neither the book's shape nor a
 sentence anyone would translate, and the student cannot tell what the two choices
 are. The line box answers "what does this sentence say", the option boxes answer
 "what does each choice mean". No option word may be left outside a box.
+
+**The gloss on a printed option is the meaning of that verb form, never the
+pronoun that goes with it.** The sentence already prints its subject
+(`Ich ____ dich ja lange nicht gesehen`), so the option fills the verb slot.
+`bin` is أكون, not أنا: أنا is the pronoun, and a student who learns `bin` = أنا
+has learned a mistake. Ask "what does this form mean", never "which person is
+it", on every choice exercise from here on.
+
+## Word-search (letter soup) exercises
+
+Some exercises hide verbs inside a grid of letters (`finden Sie elf Verben im
+Buchstabensalat`). **Leave the soup unboxed.** Two reasons: the exercise asks the
+student to hunt the letters visually, so a popup over the grid covers the very
+letters they are searching; and the hidden verbs are printed normally elsewhere on
+the page, which is where they can be read.
+
+One exception: if a verb is hidden in a soup and appears **nowhere else on the page
+in normal print**, box it once where the book prints it normally (for example in
+the answer table), never on the curve. Never place a box that returns a word the
+student cannot see there.
+
+List every soup exercise on the page in the batch report so the exception stays
+visible.
+
+## Page furniture never gets a box
+
+A track label (`1.1-2` under the speaker icon), the small icon under it, a folio,
+a page number, a chip letter, or an exercise number standing on its own are page
+furniture, not words. A tap on one returns a nonsense popup, so leave them
+unboxed. An exercise number that begins a sentence box (`5 a Aussprache ch.`) stays
+inside that sentence box.
 
 ## Audio
 
