@@ -51,7 +51,7 @@ export const p44: ScanPage = {
     { id: 'f2a4', group: 'g2a', x: 680, y: 1150, w: 128, h: 20, label: 'der Supermarkt – Gespräch', kind: 'text' },
   ],
   matchings: [],
-  groups: [{ id: 'g2a', label: '2a', ar: 'التمرين ٢a' }],
+  groups: [{ id: 'g2a', label: '2a', ar: 'التمرين 2a' }],
   sentences: [
     { id: 's-t1a', text: 'Lebensmittel. Welche Wörter kennen Sie auf Deutsch? Verbinden Sie.', ar: 'أكل وشرب. أنهي كلمات تعرفها بالألماني؟ وصّلهم.', words: ['t1a'] },
     { id: 's-t1b', text: 'Welche Wörter sind in Ihrer Muttersprache ähnlich? Sammeln Sie im Kurs.', ar: 'أنهي كلمات شبه بعض في لغتك الأم؟ اجمعوا في الكورس.', words: ['t1b'] },

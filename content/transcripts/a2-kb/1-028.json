@@ -1,100 +1,100 @@
 {
-  "track": "1-028",
-  "book": "a2-kb",
-  "page": 43,
-  "label": "Aufgabe 8b (1.28)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 5.4,
-      "end": 9.6,
-      "de": "Hallo und herzlich willkommen zu unserer Sendung „Kino aktuell“.",
-      "ar": "أهلا وسهلا بيكم في برنامجنا «سينما دلوقتي»."
-    },
-    {
-      "start": 10.1,
-      "end": 14.1,
-      "de": "Ich beginne heute mit ein paar Informationen zum Filmland Deutschland.",
-      "ar": "هابدأ النهارده بكام معلومة عن ألمانيا كبلد أفلام."
-    },
-    {
-      "start": 15.1,
-      "end": 19.5,
-      "de": "Jedes Jahr kommen sicher fünf bis zehn populäre deutsche Filme in die Kinos.",
-      "ar": "كل سنة بينزل في السينما أكيد من ٥ لـ١٠ أفلام ألمانية مشهورة."
-    },
-    {
-      "start": 19.5,
-      "end": 30.0,
-      "de": "Aber insgesamt gibt es viel mehr deutsche Filme, nämlich 250 pro Jahr. 28 Millionen Kinobesucher in Deutschland sehen deutsche Filme.",
-      "ar": "بس إجمالا فيه أفلام ألمانية أكتر بكتير، يعني ٢٥٠ في السنة. ٢٨ مليون زائر سينما في ألمانيا بيشوفوا أفلام ألمانية."
-    },
-    {
-      "start": 30.2,
-      "end": 34.5,
-      "de": "Sehen Sie auch gern deutsche oder internationale Filme?",
-      "ar": "بتحبوا تشوفوا أفلام ألمانية أو عالمية؟"
-    },
-    {
-      "start": 35.4,
-      "end": 40.7,
-      "de": "Dann ist das Programm auf einem Filmfestival, zum Beispiel der Berlinale, für Sie interessant.",
-      "ar": "يبقى برنامج مهرجان أفلام، زي البرلينالة مثلا، هيهمكم."
-    },
-    {
-      "start": 41.6,
-      "end": 44.5,
-      "de": "Der beste Film gewinnt dort den Goldenen Bären.",
-      "ar": "أحسن فيلم هناك بياخد الدب الذهبي."
-    },
-    {
-      "start": 45.2,
-      "end": 49.1,
-      "de": "Oder Sie recherchieren: Welcher Film hat die Lola gewonnen?",
-      "ar": "أو تدوروا: أنهي فيلم كسب جايزة «لولا»؟"
-    },
-    {
-      "start": 49.7,
-      "end": 52.4,
-      "de": "Die Lola ist ein anderer deutscher Filmpreis.",
-      "ar": "لولا جايزة أفلام ألمانية تانية."
-    },
-    {
-      "start": 53.2,
-      "end": 57.1,
-      "de": "Viele Filme kommen aus den Filmstudios Babelsberg bei Berlin.",
-      "ar": "أفلام كتير بتيجي من استوديوهات بابلسبرج جنب برلين."
-    },
-    {
-      "start": 57.1,
-      "end": 62.7,
-      "de": "Die gibt es schon seit 1912, also schon über ein Jahrhundert lang.",
-      "ar": "موجودة من سنة ١٩١٢، يعني من أكتر من قرن."
-    },
-    {
-      "start": 63.4,
-      "end": 70.8,
-      "de": "In München gibt es die Bavaria-Filmstudios und eine bekannte Universität, die Hochschule für Fernsehen und Film.",
-      "ar": "في ميونخ فيه استوديوهات بافاريا وجامعة معروفة، معهد التلفزيون والسينما."
-    },
-    {
-      "start": 71.6,
-      "end": 73.8,
-      "de": "Kennen Sie zum Beispiel Wim Wenders?",
-      "ar": "تعرفوا فيم فيندرز مثلا؟"
-    },
-    {
-      "start": 74.3,
-      "end": 80.1,
-      "de": "Der Regisseur hat hier studiert, ebenso wie viele andere bekannte Schauspieler und Regisseure.",
-      "ar": "المخرج ده درس هنا، زي ممثلين ومخرجين معروفين كتير تانيين."
-    },
-    {
-      "start": 80.8,
-      "end": 84.5,
-      "de": "Aber jetzt zu den Filmstarts: Doris Dörrie hat wieder das …",
-      "ar": "بس دلوقتي لعروض الأفلام الجديدة: دوريس دوري عملت تاني …"
-    }
-  ]
+ "track": "1-028",
+ "book": "a2-kb",
+ "page": 43,
+ "label": "Aufgabe 8b (1.28)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 5.4,
+   "end": 9.6,
+   "de": "Hallo und herzlich willkommen zu unserer Sendung „Kino aktuell“.",
+   "ar": "أهلا وسهلا بيكم في برنامجنا «سينما دلوقتي»."
+  },
+  {
+   "start": 10.1,
+   "end": 14.1,
+   "de": "Ich beginne heute mit ein paar Informationen zum Filmland Deutschland.",
+   "ar": "هابدأ النهارده بكام معلومة عن ألمانيا كبلد أفلام."
+  },
+  {
+   "start": 15.1,
+   "end": 19.5,
+   "de": "Jedes Jahr kommen sicher fünf bis zehn populäre deutsche Filme in die Kinos.",
+   "ar": "كل سنة بينزل في السينما أكيد من 5 لـ10 أفلام ألمانية مشهورة."
+  },
+  {
+   "start": 19.5,
+   "end": 30.0,
+   "de": "Aber insgesamt gibt es viel mehr deutsche Filme, nämlich 250 pro Jahr. 28 Millionen Kinobesucher in Deutschland sehen deutsche Filme.",
+   "ar": "بس إجمالا فيه أفلام ألمانية أكتر بكتير، يعني 250 في السنة. 28 مليون زائر سينما في ألمانيا بيشوفوا أفلام ألمانية."
+  },
+  {
+   "start": 30.2,
+   "end": 34.5,
+   "de": "Sehen Sie auch gern deutsche oder internationale Filme?",
+   "ar": "بتحبوا تشوفوا أفلام ألمانية أو عالمية؟"
+  },
+  {
+   "start": 35.4,
+   "end": 40.7,
+   "de": "Dann ist das Programm auf einem Filmfestival, zum Beispiel der Berlinale, für Sie interessant.",
+   "ar": "يبقى برنامج مهرجان أفلام، زي البرلينالة مثلا، هيهمكم."
+  },
+  {
+   "start": 41.6,
+   "end": 44.5,
+   "de": "Der beste Film gewinnt dort den Goldenen Bären.",
+   "ar": "أحسن فيلم هناك بياخد الدب الذهبي."
+  },
+  {
+   "start": 45.2,
+   "end": 49.1,
+   "de": "Oder Sie recherchieren: Welcher Film hat die Lola gewonnen?",
+   "ar": "أو تدوروا: أنهي فيلم كسب جايزة «لولا»؟"
+  },
+  {
+   "start": 49.7,
+   "end": 52.4,
+   "de": "Die Lola ist ein anderer deutscher Filmpreis.",
+   "ar": "لولا جايزة أفلام ألمانية تانية."
+  },
+  {
+   "start": 53.2,
+   "end": 57.1,
+   "de": "Viele Filme kommen aus den Filmstudios Babelsberg bei Berlin.",
+   "ar": "أفلام كتير بتيجي من استوديوهات بابلسبرج جنب برلين."
+  },
+  {
+   "start": 57.1,
+   "end": 62.7,
+   "de": "Die gibt es schon seit 1912, also schon über ein Jahrhundert lang.",
+   "ar": "موجودة من سنة 1912، يعني من أكتر من قرن."
+  },
+  {
+   "start": 63.4,
+   "end": 70.8,
+   "de": "In München gibt es die Bavaria-Filmstudios und eine bekannte Universität, die Hochschule für Fernsehen und Film.",
+   "ar": "في ميونخ فيه استوديوهات بافاريا وجامعة معروفة، معهد التلفزيون والسينما."
+  },
+  {
+   "start": 71.6,
+   "end": 73.8,
+   "de": "Kennen Sie zum Beispiel Wim Wenders?",
+   "ar": "تعرفوا فيم فيندرز مثلا؟"
+  },
+  {
+   "start": 74.3,
+   "end": 80.1,
+   "de": "Der Regisseur hat hier studiert, ebenso wie viele andere bekannte Schauspieler und Regisseure.",
+   "ar": "المخرج ده درس هنا، زي ممثلين ومخرجين معروفين كتير تانيين."
+  },
+  {
+   "start": 80.8,
+   "end": 84.5,
+   "de": "Aber jetzt zu den Filmstarts: Doris Dörrie hat wieder das …",
+   "ar": "بس دلوقتي لعروض الأفلام الجديدة: دوريس دوري عملت تاني …"
+  }
+ ]
 }

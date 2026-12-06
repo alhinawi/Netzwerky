@@ -20,7 +20,7 @@ export const p75: ScanPage = {
     { id: 'w9', x: 326, y: 398, w: 175, h: 24, text: 'glücklich, wenn ich', ar: 'سعيد جدًا لو' },
     { id: 'w10', x: 320, y: 427, w: 194, h: 19, text: 'dort arbeiten könnte.', ar: 'اشتغلت هناك.' },
     { id: 'w11', x: 576, y: 297, w: 188, h: 21, text: 'Bilden Sie einen Satz', ar: 'كوّن جملة' },
-    { id: 'w12', x: 576, y: 325, w: 94, h: 20, text: 'im Futur I.', ar: 'بصيغة المستقبل ١.' },
+    { id: 'w12', x: 576, y: 325, w: 94, h: 20, text: 'im Futur I.', ar: 'بصيغة المستقبل 1.' },
     { id: 'w13', x: 608, y: 368, w: 144, h: 21, text: 'Ich werde beim', ar: 'هفضل' },
     { id: 'w14', x: 584, y: 395, w: 193, h: 25, text: 'Gespräch ganz ruhig', ar: 'هادي جدًا أثناء المحادثة' },
     { id: 'w15', x: 643, y: 423, w: 76, h: 20, text: 'bleiben.', ar: 'كده.' },

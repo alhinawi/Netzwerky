@@ -34,7 +34,7 @@ export const p103: ScanPage = {
     { id: 'i5a', x: 193, y: 889, w: 523, h: 30, text: 'Lesen Sie die Einladung. Welche Informationen fehlen?', ar: 'اقرأوا الدعوة. إيه المعلومات الناقصة؟' },
     { id: 'e1', x: 237, y: 944, w: 179, h: 28, text: 'Hallo Freunde,', ar: 'أهلاً يا أصحابي،' },
     { id: 'e2', x: 237, y: 970, w: 908, h: 28, text: 'das Wochenende kommt, die Sonne scheint und unsere Wohnung ist fertig! Wir feiern am', ar: 'الويك إند جاي، والشمس طالعة وشقتنا خلصت! هنحتفل يوم' },
-    { id: 'e3', x: 237, y: 995, w: 770, h: 28, text: 'Samstag in der Hansastraße 11a! Hoffentlich habt ihr Zeit. Wir freuen uns schon! 😘', ar: 'السبت في شارع هانزا ١١a! يا ريت تكونوا فاضيين. مستنيينكم بفارغ الصبر! 😘' },
+    { id: 'e3', x: 237, y: 995, w: 770, h: 28, text: 'Samstag in der Hansastraße 11a! Hoffentlich habt ihr Zeit. Wir freuen uns schon! 😘', ar: 'السبت في شارع هانزا 11a! يا ريت تكونوا فاضيين. مستنيينكم بفارغ الصبر! 😘' },
     { id: 'e4', x: 237, y: 1020, w: 165, h: 28, text: 'Carla und Alex', ar: 'كارلا وأليكس' },
     { id: 'i5b', x: 193, y: 1084, w: 605, h: 28, text: 'Hören Sie das Gespräch. Notieren Sie die fehlenden Informationen.', ar: 'اسمعوا الحوار. اكتبوا المعلومات الناقصة.' },
     { id: 'i5c', x: 193, y: 1153, w: 275, h: 28, text: 'Schreiben Sie eine Antwort.', ar: 'اكتبوا رد.' },

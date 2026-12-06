@@ -8,7 +8,7 @@ export const p56: ScanPage = {
   width: 1241,
   height: 1754,
   words: [
-    { id: 'b1', x: 12, y: 11, w: 128, h: 93, text: '4', ar: '٤' },
+    { id: 'b1', x: 12, y: 11, w: 128, h: 93, text: '4', ar: '4' },
     { id: 'b2', x: 204, y: 57, w: 137, h: 17, text: 'Lernwortschatz', ar: 'مفردات للحفظ' },
     { id: 'b3', x: 81, y: 144, w: 117, h: 17, text: 'Lebensmittel', ar: 'أكل ومواد غذائية' },
     { id: 'b4', x: 80, y: 180, w: 41, h: 16, text: 'Obst', ar: 'فاكهة' },
@@ -87,7 +87,7 @@ export const p56: ScanPage = {
     { id: 'b77', x: 624, y: 1494, w: 61, h: 16, text: 'ich …?', ar: '…؟' },
     { id: 'b78', x: 623, y: 1529, w: 131, h: 20, text: 'Wo gibt es …?', ar: 'فين فيه …؟' },
     { id: 'b79', x: 111, y: 1582, w: 134, h: 18, text: 'sechsundfünfzig', ar: 'ستة وخمسين' },
-    { id: 'b80', x: 64, y: 1579, w: 22, h: 16, text: '56', ar: '٥٦' },
+    { id: 'b80', x: 64, y: 1579, w: 22, h: 16, text: '56', ar: '56' },
   ],
   audio: [],
   fields: [],

@@ -1,82 +1,82 @@
 {
-  "track": "2-043",
-  "book": "a1-kb",
-  "page": 122,
-  "label": "11b",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.53,
-      "end": 5.51,
-      "de": "Firma Hölke, guten Tag. Sie sprechen mit Tom Müller.",
-      "ar": "شركة هولكه، نهار سعيد. أنت بتتكلم مع توم مولر."
-    },
-    {
-      "start": 5.51,
-      "end": 17.85,
-      "de": "Guten Tag, hier ist Claudia Lange. Ich habe Ihre Anzeige gesehen. Sie suchen eine Sekretärin. Ich habe eine Frage zu der Anzeige.",
-      "ar": "نهار سعيد، أنا كلوديا لانجه. شفت إعلانكم. إنتم بتدوروا على سكرتيرة. عندي سؤال عن الإعلان."
-    },
-    {
-      "start": 17.85,
-      "end": 25.8,
-      "de": "Tut mir leid. Da kann ich Ihnen nicht helfen. Sie müssen mit Frau Selmicz sprechen.",
-      "ar": "للأسف. أنا مش هقدر أساعد حضرتك. لازم تتكلم مع مدام زلميتش."
-    },
-    {
-      "start": 25.8,
-      "end": 34.03,
-      "de": "Entschuldigung, das habe ich nicht verstanden. Können Sie den Namen bitte wiederholen?",
-      "ar": "معلش، أنا مفهمتش. ممكن تعيد الاسم لو سمحت؟"
-    },
-    {
-      "start": 34.03,
-      "end": 36.23,
-      "de": "Selmicz. S E L M I C Z.",
-      "ar": "زلميتش. إس إي إل إم آي سي زد."
-    },
-    {
-      "start": 36.23,
-      "end": 41.01,
-      "de": "Danke. Können Sie mich mit Frau Selmicz verbinden?",
-      "ar": "شكراً. ممكن توصلني بمدام زلميتش؟"
-    },
-    {
-      "start": 41.01,
-      "end": 48.48,
-      "de": "Frau Selmicz ist heute leider nicht da. Können Sie morgen noch einmal anrufen?",
-      "ar": "مدام زلميتش للأسف مش موجودة النهاردة. ممكن تتصل تاني بكرة؟"
-    },
-    {
-      "start": 48.48,
-      "end": 54.89,
-      "de": "Ja, natürlich. Können Sie mir die Durchwahl von Frau Selmicz geben?",
-      "ar": "أكيد. ممكن تديني الرقم الداخلي بتاع مدام زلميتش؟"
-    },
-    {
-      "start": 54.89,
-      "end": 56.9,
-      "de": "Ja, das ist die 4319.",
-      "ar": "أيوه، ده ٤٣١٩."
-    },
-    {
-      "start": 56.9,
-      "end": 58.05,
-      "de": "Vielen Dank.",
-      "ar": "شكراً جزيلاً."
-    },
-    {
-      "start": 58.05,
-      "end": 60.25,
-      "de": "Bitte. Auf Wiederhören.",
-      "ar": "العفو. مع السلامة."
-    },
-    {
-      "start": 60.25,
-      "end": 61.78,
-      "de": "Auf Wiederhören.",
-      "ar": "مع السلامة."
-    }
-  ]
+ "track": "2-043",
+ "book": "a1-kb",
+ "page": 122,
+ "label": "11b",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.53,
+   "end": 5.51,
+   "de": "Firma Hölke, guten Tag. Sie sprechen mit Tom Müller.",
+   "ar": "شركة هولكه، نهار سعيد. أنت بتتكلم مع توم مولر."
+  },
+  {
+   "start": 5.51,
+   "end": 17.85,
+   "de": "Guten Tag, hier ist Claudia Lange. Ich habe Ihre Anzeige gesehen. Sie suchen eine Sekretärin. Ich habe eine Frage zu der Anzeige.",
+   "ar": "نهار سعيد، أنا كلوديا لانجه. شفت إعلانكم. إنتم بتدوروا على سكرتيرة. عندي سؤال عن الإعلان."
+  },
+  {
+   "start": 17.85,
+   "end": 25.8,
+   "de": "Tut mir leid. Da kann ich Ihnen nicht helfen. Sie müssen mit Frau Selmicz sprechen.",
+   "ar": "للأسف. أنا مش هقدر أساعد حضرتك. لازم تتكلم مع مدام زلميتش."
+  },
+  {
+   "start": 25.8,
+   "end": 34.03,
+   "de": "Entschuldigung, das habe ich nicht verstanden. Können Sie den Namen bitte wiederholen?",
+   "ar": "معلش، أنا مفهمتش. ممكن تعيد الاسم لو سمحت؟"
+  },
+  {
+   "start": 34.03,
+   "end": 36.23,
+   "de": "Selmicz. S E L M I C Z.",
+   "ar": "زلميتش. إس إي إل إم آي سي زد."
+  },
+  {
+   "start": 36.23,
+   "end": 41.01,
+   "de": "Danke. Können Sie mich mit Frau Selmicz verbinden?",
+   "ar": "شكراً. ممكن توصلني بمدام زلميتش؟"
+  },
+  {
+   "start": 41.01,
+   "end": 48.48,
+   "de": "Frau Selmicz ist heute leider nicht da. Können Sie morgen noch einmal anrufen?",
+   "ar": "مدام زلميتش للأسف مش موجودة النهاردة. ممكن تتصل تاني بكرة؟"
+  },
+  {
+   "start": 48.48,
+   "end": 54.89,
+   "de": "Ja, natürlich. Können Sie mir die Durchwahl von Frau Selmicz geben?",
+   "ar": "أكيد. ممكن تديني الرقم الداخلي بتاع مدام زلميتش؟"
+  },
+  {
+   "start": 54.89,
+   "end": 56.9,
+   "de": "Ja, das ist die 4319.",
+   "ar": "أيوه، ده 4319."
+  },
+  {
+   "start": 56.9,
+   "end": 58.05,
+   "de": "Vielen Dank.",
+   "ar": "شكراً جزيلاً."
+  },
+  {
+   "start": 58.05,
+   "end": 60.25,
+   "de": "Bitte. Auf Wiederhören.",
+   "ar": "العفو. مع السلامة."
+  },
+  {
+   "start": 60.25,
+   "end": 61.78,
+   "de": "Auf Wiederhören.",
+   "ar": "مع السلامة."
+  }
+ ]
 }

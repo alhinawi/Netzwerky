@@ -1,118 +1,118 @@
 {
-  "track": "1-039",
-  "book": "a2-kb",
-  "page": 50,
-  "label": "Aufgabe 10b (1.39)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.4,
-      "end": 3.9,
-      "de": "Ach schade, dass die Kieler Woche schon wieder vorbei ist.",
-      "ar": "يا خسارة، إن أسبوع كيل خلص تاني."
-    },
-    {
-      "start": 4.0,
-      "end": 8.3,
-      "de": "Ja, es war schön, aber es waren viel zu viele Leute da.",
-      "ar": "أيوه، كان حلو، بس كان فيه ناس كتير أوي."
-    },
-    {
-      "start": 9.0,
-      "end": 11.0,
-      "de": "Überall war es eng und voll.",
-      "ar": "في كل مكان كان زحمة وضيق."
-    },
-    {
-      "start": 11.4,
-      "end": 12.9,
-      "de": "Das hat mir nicht gefallen.",
-      "ar": "ده ما عجبنيش."
-    },
-    {
-      "start": 13.1,
-      "end": 18.2,
-      "de": "Stimmt, aber mir gefällt es, wenn Menschen aus der ganzen Welt zu so einem Fest kommen.",
-      "ar": "صح، بس أنا بحب لما ناس من العالم كله بتيجي لاحتفال زي ده."
-    },
-    {
-      "start": 19.0,
-      "end": 23.4,
-      "de": "Es war richtig international, überall hat man unterschiedliche Sprachen gehört.",
-      "ar": "كان عالمي بجد، في كل مكان كنت تسمع لغات مختلفة."
-    },
-    {
-      "start": 23.8,
-      "end": 25.6,
-      "de": "Und das Essen war auch so international.",
-      "ar": "والأكل كمان كان عالمي."
-    },
-    {
-      "start": 26.4,
-      "end": 29.0,
-      "de": "Ich habe viele verschiedene Sachen probiert.",
-      "ar": "جربت حاجات مختلفة كتير."
-    },
-    {
-      "start": 29.0,
-      "end": 31.6,
-      "de": "Aber das war manchmal ganz schön teuer, oder?",
-      "ar": "بس ساعات كان غالي أوي، مش كده؟"
-    },
-    {
-      "start": 32.0,
-      "end": 35.0,
-      "de": "Ja, aber ich habe auch billige Sachen gefunden.",
-      "ar": "أيوه، بس لقيت حاجات رخيصة كمان."
-    },
-    {
-      "start": 35.7,
-      "end": 38.4,
-      "de": "Sag mal, warst du auf einem Konzert?",
-      "ar": "قولي، رحت حفلة موسيقية؟"
-    },
-    {
-      "start": 38.7,
-      "end": 43.1,
-      "de": "Klar, Musikveranstaltungen gefallen mir immer besonders gut.",
-      "ar": "أكيد، الفعاليات الموسيقية دايما بتعجبني خصوصا."
-    },
-    {
-      "start": 43.7,
-      "end": 45.9,
-      "de": "Ich war insgesamt auf vier Konzerten.",
-      "ar": "رحت إجمالا ٤ حفلات."
-    },
-    {
-      "start": 45.9,
-      "end": 46.7,
-      "de": "Und du?",
-      "ar": "وإنت؟"
-    },
-    {
-      "start": 47.0,
-      "end": 49.0,
-      "de": "Ich war auf keinem Konzert.",
-      "ar": "ما رحتش ولا حفلة."
-    },
-    {
-      "start": 49.5,
-      "end": 53.5,
-      "de": "Ich finde die Segelboote und die Regatta toll, mehr brauche ich nicht.",
-      "ar": "أنا شايف مراكب الشراع والريغاتا حلوين، ومش محتاج أكتر."
-    },
-    {
-      "start": 53.9,
-      "end": 56.5,
-      "de": "Aber das Feuerwerk am Ende war super, oder?",
-      "ar": "بس الألعاب النارية في الآخر كانت جامدة، مش كده؟"
-    },
-    {
-      "start": 56.5,
-      "end": 58.6,
-      "de": "Ja, das war wunderbar!",
-      "ar": "أيوه، كانت رائعة!"
-    }
-  ]
+ "track": "1-039",
+ "book": "a2-kb",
+ "page": 50,
+ "label": "Aufgabe 10b (1.39)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.4,
+   "end": 3.9,
+   "de": "Ach schade, dass die Kieler Woche schon wieder vorbei ist.",
+   "ar": "يا خسارة، إن أسبوع كيل خلص تاني."
+  },
+  {
+   "start": 4.0,
+   "end": 8.3,
+   "de": "Ja, es war schön, aber es waren viel zu viele Leute da.",
+   "ar": "أيوه، كان حلو، بس كان فيه ناس كتير أوي."
+  },
+  {
+   "start": 9.0,
+   "end": 11.0,
+   "de": "Überall war es eng und voll.",
+   "ar": "في كل مكان كان زحمة وضيق."
+  },
+  {
+   "start": 11.4,
+   "end": 12.9,
+   "de": "Das hat mir nicht gefallen.",
+   "ar": "ده ما عجبنيش."
+  },
+  {
+   "start": 13.1,
+   "end": 18.2,
+   "de": "Stimmt, aber mir gefällt es, wenn Menschen aus der ganzen Welt zu so einem Fest kommen.",
+   "ar": "صح، بس أنا بحب لما ناس من العالم كله بتيجي لاحتفال زي ده."
+  },
+  {
+   "start": 19.0,
+   "end": 23.4,
+   "de": "Es war richtig international, überall hat man unterschiedliche Sprachen gehört.",
+   "ar": "كان عالمي بجد، في كل مكان كنت تسمع لغات مختلفة."
+  },
+  {
+   "start": 23.8,
+   "end": 25.6,
+   "de": "Und das Essen war auch so international.",
+   "ar": "والأكل كمان كان عالمي."
+  },
+  {
+   "start": 26.4,
+   "end": 29.0,
+   "de": "Ich habe viele verschiedene Sachen probiert.",
+   "ar": "جربت حاجات مختلفة كتير."
+  },
+  {
+   "start": 29.0,
+   "end": 31.6,
+   "de": "Aber das war manchmal ganz schön teuer, oder?",
+   "ar": "بس ساعات كان غالي أوي، مش كده؟"
+  },
+  {
+   "start": 32.0,
+   "end": 35.0,
+   "de": "Ja, aber ich habe auch billige Sachen gefunden.",
+   "ar": "أيوه، بس لقيت حاجات رخيصة كمان."
+  },
+  {
+   "start": 35.7,
+   "end": 38.4,
+   "de": "Sag mal, warst du auf einem Konzert?",
+   "ar": "قولي، رحت حفلة موسيقية؟"
+  },
+  {
+   "start": 38.7,
+   "end": 43.1,
+   "de": "Klar, Musikveranstaltungen gefallen mir immer besonders gut.",
+   "ar": "أكيد، الفعاليات الموسيقية دايما بتعجبني خصوصا."
+  },
+  {
+   "start": 43.7,
+   "end": 45.9,
+   "de": "Ich war insgesamt auf vier Konzerten.",
+   "ar": "رحت إجمالا 4 حفلات."
+  },
+  {
+   "start": 45.9,
+   "end": 46.7,
+   "de": "Und du?",
+   "ar": "وإنت؟"
+  },
+  {
+   "start": 47.0,
+   "end": 49.0,
+   "de": "Ich war auf keinem Konzert.",
+   "ar": "ما رحتش ولا حفلة."
+  },
+  {
+   "start": 49.5,
+   "end": 53.5,
+   "de": "Ich finde die Segelboote und die Regatta toll, mehr brauche ich nicht.",
+   "ar": "أنا شايف مراكب الشراع والريغاتا حلوين، ومش محتاج أكتر."
+  },
+  {
+   "start": 53.9,
+   "end": 56.5,
+   "de": "Aber das Feuerwerk am Ende war super, oder?",
+   "ar": "بس الألعاب النارية في الآخر كانت جامدة، مش كده؟"
+  },
+  {
+   "start": 56.5,
+   "end": 58.6,
+   "de": "Ja, das war wunderbar!",
+   "ar": "أيوه، كانت رائعة!"
+  }
+ ]
 }

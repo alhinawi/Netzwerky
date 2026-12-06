@@ -15,7 +15,7 @@ export const p44: ScanPage = {
     { id: 'b5', x: 133, y: 805, w: 118, h: 22, text: 'Briefträgerin', ar: 'ساعية بريد' },
     { id: 'b6', x: 692, y: 630, w: 24, h: 24, text: 'B', ar: 'ب' },
     { id: 'b7', x: 693, y: 668, w: 105, h: 22, text: 'Chemikerin', ar: 'كيميائية' },
-    { id: 'b8', x: 168, y: 948, w: 1018, h: 30, text: '1a Welche Berufe kennen Sie? Sammeln Sie zu zweit. Notieren Sie für jeden Beruf eine typische Aktivität.', ar: '١أ إيه الوظايف اللي تعرفوها؟ اجمعوا في ثنائي. اكتبوا لكل وظيفة نشاط تقليدي بيتعمل فيها.' },
+    { id: 'b8', x: 168, y: 948, w: 1018, h: 30, text: '1a Welche Berufe kennen Sie? Sammeln Sie zu zweit. Notieren Sie für jeden Beruf eine typische Aktivität.', ar: '1أ إيه الوظايف اللي تعرفوها؟ اجمعوا في ثنائي. اكتبوا لكل وظيفة نشاط تقليدي بيتعمل فيها.' },
     { id: 'b9', x: 193, y: 1003, w: 22, h: 26, text: 'b', ar: 'ب' },
     { id: 'b10', x: 236, y: 1003, w: 908, h: 28, text: 'Sehen Sie die Fotos an und ordnen Sie die Aktivitäten den Fotos zu. Sprechen Sie über die Berufe.', ar: 'بصوا على الصور واربطوا الأنشطة بالصور. اتكلموا عن الوظايف.' },
     { id: 'b11', x: 234, y: 1040, w: 950, h: 26, text: 'am Computer arbeiten | bei jedem Wetter im Freien sein | etwas von Technik und Elektronik verstehen |', ar: 'يشتغل على الكمبيوتر | يشتغل بره في أي جو | يفهم في التكنيك والإلكترونيات |' },

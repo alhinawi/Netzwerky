@@ -9,7 +9,7 @@ export const p135: ScanPage = {
   height: 1680,
   words: [
     { id: 'w0', x: 612, y: 50, w: 400, h: 32, text: 'kurz und klar: Redemittel und Grammatik', ar: 'باختصار: عبارات وقواعد' },
-    { id: 'w1', x: 1100, y: 6, w: 70, h: 64, text: '11', ar: '١١' },
+    { id: 'w1', x: 1100, y: 6, w: 70, h: 64, text: '11', ar: '11' },
     { id: 'w2', x: 68, y: 173, w: 156, h: 28, text: 'Wünsche äußern', ar: 'التعبير عن الرغبات' },
     { id: 'w3', x: 474, y: 173, w: 196, h: 28, text: 'Ratschläge geben', ar: 'إعطاء نصائح' },
     { id: 'w4', x: 70, y: 203, w: 320, h: 28, text: 'Ich wäre gern mehr mit Freunden', ar: 'كنت أحب أكون مع أصحابي أكتر' },

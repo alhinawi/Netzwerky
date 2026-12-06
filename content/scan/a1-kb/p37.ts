@@ -9,7 +9,7 @@ export const p37: ScanPage = {
   height: 1753,
   words: [
     { id: 'hb', x: 651, y: 97, w: 390, h: 20, text: 'kurz und klar: Redemittel und Grammatik', ar: 'باختصار: تعبيرات وقواعد' },
-    { id: 'chn', x: 1140, y: 76, w: 36, h: 58, text: '3', ar: 'الفصل ٣' },
+    { id: 'chn', x: 1140, y: 76, w: 36, h: 58, text: '3', ar: 'الفصل 3' },
     { id: 's1h', x: 135, y: 203, w: 370, h: 24, text: 'Fragen zu Orten stellen und antworten', ar: 'السؤال عن الأماكن والإجابة' },
     { id: 's1l', x: 135, y: 231, w: 220, h: 76, text: 'Was ist das? Ist das eine Kirche? Ist das ein Hotel?', ar: 'إيه ده؟ دي كنيسة؟ ده فندق؟' },
     { id: 's1r', x: 674, y: 231, w: 326, h: 78, text: 'Das ist der Hafen / eine Kirche / … Ja. / Ja, das ist die Michaeliskirche. Nein, das ist das Rathaus / …', ar: 'ده الميناء / كنيسة / … · أيوه. / أيوه، دي كنيسة ميخائيليس. · لأ، دي قاعة البلدية / …' },
@@ -32,7 +32,7 @@ export const p37: ScanPage = {
     { id: 'impr', x: 144, y: 980, w: 305, h: 52, text: 'gehen → Gehen Sie links. fahren → Fahren Sie rechts.', ar: 'يمشي → روح شمال. · يروح (بمواصلات) → روح يمين.' },
     { id: 'impn', x: 135, y: 1060, w: 385, h: 22, text: 'Das Verb im Imperativ steht auf Position 1.', ar: 'الفعل في صيغة الأمر بيبقى في المكان الأول.' },
     { id: 'adjh', x: 135, y: 1105, w: 160, h: 22, text: 'Adjektiv mit sein', ar: 'الصفة مع sein (يكون)' },
-    { id: 'adjb', x: 135, y: 1153, w: 310, h: 58, text: 'Der Turm ist 112 Meter hoch. Der Hafen ist groß.', ar: 'البرج عالي ١١٢ متر. الميناء كبير.' },
+    { id: 'adjb', x: 135, y: 1153, w: 310, h: 58, text: 'Der Turm ist 112 Meter hoch. Der Hafen ist groß.', ar: 'البرج عالي 112 متر. الميناء كبير.' },
   ],
   audio: [],
   fields: [],
@@ -45,6 +45,6 @@ export const p37: ScanPage = {
     { id: 's-s3l', text: '(Entschuldigung.) Wo ist bitte …? Also, hier rechts/links/geradeaus und dann …? Vielen Dank.', ar: '(لو سمحت.) فين من فضلك …؟ يعني من هنا يمين/شمال/على طول وبعدين …؟ شكراً جداً.', words: ['s3l'] },
     { id: 's-s3r', text: 'Das ist ganz einfach. Gehen Sie rechts/links/geradeaus und dann … Da ist … Ja. / Ja, genau. Bitte. / Bitte, gern.', ar: 'ده سهل جداً. روح يمين/شمال/على طول وبعدين … هناك في … أيوه. / أيوه بالظبط. العفو. / العفو من عيني.', words: ['s3r'] },
     { id: 's-impn', text: 'Das Verb im Imperativ steht auf Position 1.', ar: 'الفعل في صيغة الأمر بيبقى في المكان الأول.', words: ['impn'] },
-    { id: 's-adjb', text: 'Der Turm ist 112 Meter hoch. Der Hafen ist groß.', ar: 'البرج عالي ١١٢ متر. الميناء كبير.', words: ['adjb'] },
+    { id: 's-adjb', text: 'Der Turm ist 112 Meter hoch. Der Hafen ist groß.', ar: 'البرج عالي 112 متر. الميناء كبير.', words: ['adjb'] },
   ],
 }

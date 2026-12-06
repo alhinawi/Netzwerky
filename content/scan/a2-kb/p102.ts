@@ -10,7 +10,7 @@ export const p102: ScanPage = {
   words: [
     { id: 'w1', x: 200, y: 35, w: 560, h: 45, text: 'Begeisterung, Hoffnung und Enttäuschung ausdrücken', ar: 'يعبّر عن الحماس والأمل وخيبة الأمل' },
     { id: 'w2', x: 200, y: 135, w: 370, h: 50, text: 'Ich bin Fan von …', ar: 'أنا مشجع لـ…' },
-    { id: 'w3', x: 140, y: 180, w: 1010, h: 75, text: '3a Was ist typisch für einen Fan von einem Sportverein, einem Sportler / einer Sportlerin oder einer anderen bekannten Person? Sammeln Sie in Gruppen und vergleichen Sie im Kurs.', ar: '٣ا إيه اللي بيميّز مشجع نادي رياضي أو لاعب/لاعبة أو شخصية مشهورة تانية؟ اجمعوا في مجموعات وقارنوا في الحصة.' },
+    { id: 'w3', x: 140, y: 180, w: 1010, h: 75, text: '3a Was ist typisch für einen Fan von einem Sportverein, einem Sportler / einer Sportlerin oder einer anderen bekannten Person? Sammeln Sie in Gruppen und vergleichen Sie im Kurs.', ar: '3ا إيه اللي بيميّز مشجع نادي رياضي أو لاعب/لاعبة أو شخصية مشهورة تانية؟ اجمعوا في مجموعات وقارنوا في الحصة.' },
     { id: 'w4', x: 700, y: 250, w: 345, h: 48, text: 'kauft Fanartikel (z. B. Schal)', ar: 'بيشتري حاجات المشجعين (مثلاً شال)' },
     { id: 'w5', x: 640, y: 365, w: 110, h: 45, text: 'Fan', ar: 'مشجع' },
     { id: 'w6', x: 165, y: 540, w: 625, h: 40, text: 'b Sehen Sie die Fotos an und beschreiben Sie die Situationen.', ar: 'ب شوفوا الصور واوصفوا المواقف.' },
@@ -36,7 +36,7 @@ export const p102: ScanPage = {
     { id: 'w26', x: 958, y: 1202, w: 240, h: 58, text: 'Das ist wirklich eine Katastrophe.', ar: 'ده فعلاً كارثة.' },
     { id: 'w27', x: 958, y: 1256, w: 160, h: 30, text: 'So ein Mist!', ar: 'ياخرابي!' },
     { id: 'w28', x: 958, y: 1282, w: 200, h: 30, text: 'Das ist echt schade.', ar: 'ده حرام بجد.' },
-    { id: 'w29', x: 170, y: 1355, w: 920, h: 80, text: '4 So ein Glück – so ein Pech! Arbeiten Sie zu zweit. Wählen Sie drei Situationen und lesen Sie sie vor. Ihr Partner / Ihre Partnerin reagiert. Wechseln Sie dann.', ar: '٤ يا سعدك – يا حظك! اشتغلوا اتنين اتنين. اختاروا تلات مواقف واقرأوها بصوت عالي. شريكك/شريكتك يرد. بعدين بدّلوا.' },
+    { id: 'w29', x: 170, y: 1355, w: 920, h: 80, text: '4 So ein Glück – so ein Pech! Arbeiten Sie zu zweit. Wählen Sie drei Situationen und lesen Sie sie vor. Ihr Partner / Ihre Partnerin reagiert. Wechseln Sie dann.', ar: '4 يا سعدك – يا حظك! اشتغلوا اتنين اتنين. اختاروا تلات مواقف واقرأوها بصوت عالي. شريكك/شريكتك يرد. بعدين بدّلوا.' },
     { id: 'w30', x: 170, y: 1428, w: 920, h: 170, text: 'Ihre Lieblingsband gibt ein Konzert in Ihrer Stadt. | Das Konzert von Ihrer Lieblingsband fällt aus, der Sänger ist krank. | Ihre Lieblingsschauspielerin spielt vielleicht bald in Ihrer Lieblingsserie mit. | Sie haben eine Reise nach Berlin gewonnen. | Sie wollen mit Freunden eine Radtour machen. Ihr Fahrrad ist kaputt. | Sie wollen mit Freunden klettern, aber es regnet. Der Wetterbericht ist aber gut. | Ihr Lieblingsverein hat ein wichtiges Spiel verloren. | Sie haben Ihr Handy verloren. Sie suchen es zusammen mit einem Freund.', ar: 'الفريق الموسيقي المفضل بتاعك بيعمل حفلة في مدينتك. | حفلة فريقك المفضل اتلغت، المغني عيان. | ممثلتك المفضلة ممكن تمثل قريب في مسلسلك المفضل. | كسبت رحلة لبرلين. | عايز تعمل رحلة عجل مع صحابك، بس عجلتك خربانة. | عايز تتسلق مع صحابك بس الدنيا بتمطر، بس النشرة الجوية كويسة. | فريقك المفضل خسر ماتش مهم. | موبايلك ضاع وبتدور عليه مع صاحبك.' },
   ],
   audio: [
@@ -68,7 +68,7 @@ export const p102: ScanPage = {
   sentences: [
     { id: 's1', text: 'Begeisterung, Hoffnung und Enttäuschung ausdrücken', ar: 'يعبّر عن الحماس والأمل وخيبة الأمل', words: ['w1'] },
     { id: 's2', text: 'Ich bin Fan von …', ar: 'أنا مشجع لـ…', words: ['w2'] },
-    { id: 's3', text: '3a Was ist typisch für einen Fan von einem Sportverein, einem Sportler / einer Sportlerin oder einer anderen bekannten Person? Sammeln Sie in Gruppen und vergleichen Sie im Kurs.', ar: '٣ا إيه اللي بيميّز مشجع نادي رياضي أو لاعب/لاعبة أو شخصية مشهورة تانية؟ اجمعوا في مجموعات وقارنوا في الحصة.', words: ['w3'] },
+    { id: 's3', text: '3a Was ist typisch für einen Fan von einem Sportverein, einem Sportler / einer Sportlerin oder einer anderen bekannten Person? Sammeln Sie in Gruppen und vergleichen Sie im Kurs.', ar: '3ا إيه اللي بيميّز مشجع نادي رياضي أو لاعب/لاعبة أو شخصية مشهورة تانية؟ اجمعوا في مجموعات وقارنوا في الحصة.', words: ['w3'] },
     { id: 's4', text: 'kauft Fanartikel (z. B. Schal)', ar: 'بيشتري حاجات المشجعين (مثلاً شال)', words: ['w4'] },
     { id: 's5', text: 'Fan', ar: 'مشجع', words: ['w5'] },
     { id: 's6', text: 'b Sehen Sie die Fotos an und beschreiben Sie die Situationen.', ar: 'ب شوفوا الصور واوصفوا المواقف.', words: ['w6'] },
@@ -94,7 +94,7 @@ export const p102: ScanPage = {
     { id: 's26', text: 'Das ist wirklich eine Katastrophe.', ar: 'ده فعلاً كارثة.', words: ['w26'] },
     { id: 's27', text: 'So ein Mist!', ar: 'ياخرابي!', words: ['w27'] },
     { id: 's28', text: 'Das ist echt schade.', ar: 'ده حرام بجد.', words: ['w28'] },
-    { id: 's29', text: '4 So ein Glück – so ein Pech! Arbeiten Sie zu zweit. Wählen Sie drei Situationen und lesen Sie sie vor. Ihr Partner / Ihre Partnerin reagiert. Wechseln Sie dann.', ar: '٤ يا سعدك – يا حظك! اشتغلوا اتنين اتنين. اختاروا تلات مواقف واقرأوها بصوت عالي. شريكك/شريكتك يرد. بعدين بدّلوا.', words: ['w29'] },
+    { id: 's29', text: '4 So ein Glück – so ein Pech! Arbeiten Sie zu zweit. Wählen Sie drei Situationen und lesen Sie sie vor. Ihr Partner / Ihre Partnerin reagiert. Wechseln Sie dann.', ar: '4 يا سعدك – يا حظك! اشتغلوا اتنين اتنين. اختاروا تلات مواقف واقرأوها بصوت عالي. شريكك/شريكتك يرد. بعدين بدّلوا.', words: ['w29'] },
     { id: 's30', text: 'Ihre Lieblingsband gibt ein Konzert in Ihrer Stadt. | Das Konzert von Ihrer Lieblingsband fällt aus, der Sänger ist krank. | Ihre Lieblingsschauspielerin spielt vielleicht bald in Ihrer Lieblingsserie mit. | Sie haben eine Reise nach Berlin gewonnen. | Sie wollen mit Freunden eine Radtour machen. Ihr Fahrrad ist kaputt. | Sie wollen mit Freunden klettern, aber es regnet. Der Wetterbericht ist aber gut. | Ihr Lieblingsverein hat ein wichtiges Spiel verloren. | Sie haben Ihr Handy verloren. Sie suchen es zusammen mit einem Freund.', ar: 'الفريق الموسيقي المفضل بتاعك بيعمل حفلة في مدينتك. | حفلة فريقك المفضل اتلغت، المغني عيان. | ممثلتك المفضلة ممكن تمثل قريب في مسلسلك المفضل. | كسبت رحلة لبرلين. | عايز تعمل رحلة عجل مع صحابك، بس عجلتك خربانة. | عايز تتسلق مع صحابك بس الدنيا بتمطر، بس النشرة الجوية كويسة. | فريقك المفضل خسر ماتش مهم. | موبايلك ضاع وبتدور عليه مع صاحبك.', words: ['w30'] },
   ],
   patches: [

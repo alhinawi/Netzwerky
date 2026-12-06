@@ -10,7 +10,7 @@ export const p24: ScanPage = {
   words: [
     { id: 'hb', x: 200, y: 105, w: 155, h: 28, text: 'Artikel lernen', ar: 'تعلّم أدوات التعريف' },
     { id: 't', x: 203, y: 182, w: 265, h: 48, text: 'Artikel lernen', ar: 'تعلّم أدوات التعريف' },
-    { id: 'i10a', x: 120, y: 242, w: 1010, h: 52, text: '10a Wörterbücher. Sehen Sie die Beispiele an. Wo steht der Artikel, wo der Plural? Markieren Sie mit zwei Farben.', ar: '١٠أ قواميس. بص على الأمثلة. الأداة فين والجمع فين؟ علّم بلونين.' },
+    { id: 'i10a', x: 120, y: 242, w: 1010, h: 52, text: '10a Wörterbücher. Sehen Sie die Beispiele an. Wo steht der Artikel, wo der Plural? Markieren Sie mit zwei Farben.', ar: '10أ قواميس. بص على الأمثلة. الأداة فين والجمع فين؟ علّم بلونين.' },
     { id: 'd1', x: 210, y: 322, w: 270, h: 26, text: 'Krankenhaus das; -(e)s', ar: 'المستشفى (محايد)' },
     { id: 'd1x', x: 215, y: 350, w: 425, h: 52, text: 'ein Gebäude, in dem Kranke untersucht und behandelt werden und längere Zeit bleiben', ar: 'مبنى بيتعالج فيه المرضى ويفضلوا فيه فترة.' },
     { id: 'd2', x: 700, y: 302, w: 495, h: 30, text: 'Buch <-(e)s, Bücher> buch, pl. bygge | SUBST nt', ar: 'الكتاب: جمعه Bücher (محايد)' },
@@ -23,7 +23,7 @@ export const p24: ScanPage = {
     { id: 'th2', x: 533, y: 752, w: 125, h: 26, text: 'das (neutrum)', ar: 'محايد' },
     { id: 'th3', x: 843, y: 752, w: 115, h: 26, text: 'die (feminin)', ar: 'مؤنّث' },
     { id: 'ex', x: 533, y: 796, w: 160, h: 32, text: 'Krankenhaus', ar: 'المستشفى' },
-    { id: 'i11a', x: 120, y: 948, w: 775, h: 28, text: '11a Das Artikelbild. Schreiben Sie die Wörter mit Artikel in die Zeichnung.', ar: '١١أ صورة الأدوات. اكتب الكلمات مع الأداة في الرسمة.' },
+    { id: 'i11a', x: 120, y: 948, w: 775, h: 28, text: '11a Das Artikelbild. Schreiben Sie die Wörter mit Artikel in die Zeichnung.', ar: '11أ صورة الأدوات. اكتب الكلمات مع الأداة في الرسمة.' },
     { id: 'w1', x: 205, y: 982, w: 870, h: 26, text: 'das Buch | die Studentin | die Universität | der Computer | das Restaurant | der Kellner', ar: 'الكتاب | الطالبة | الجامعة | الكمبيوتر | المطعم | الجرسون' },
     { id: 'w2', x: 205, y: 1008, w: 955, h: 26, text: 'die Rechnung | der Arzt | die Patientin | das Krankenhaus | das Taxi | der Taxifahrer | der Schlüssel', ar: 'الفاتورة | الدكتور | المريضة | المستشفى | التاكسي | سواق التاكسي | المفتاح' },
     { id: 'info', x: 1052, y: 1188, w: 175, h: 125, text: 'Merken Sie sich die Artikel mit Farben: der = blau, das = grün, die = rot', ar: 'افتكر الأدوات بالألوان: der أزرق، das أخضر، die أحمر' },

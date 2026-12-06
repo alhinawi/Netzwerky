@@ -1,46 +1,46 @@
 {
-  "track": "1-048",
-  "book": "a2-kb",
-  "page": 59,
-  "label": "Aufgabe 7a (1.48)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.0,
-      "end": 3.9,
-      "de": "1 Könnte ich mal telefonieren, bitte?",
-      "ar": "١ ممكن أتصل بالتليفون من فضلك؟"
-    },
-    {
-      "start": 6.3,
-      "end": 9.3,
-      "de": "2 Könntest du mir bitte helfen?",
-      "ar": "٢ ممكن تساعدني من فضلك؟"
-    },
-    {
-      "start": 11.9,
-      "end": 15.6,
-      "de": "3 Gib mir bitte kurz dein Buch.",
-      "ar": "٣ إديني كتابك شوية من فضلك."
-    },
-    {
-      "start": 17.9,
-      "end": 22.0,
-      "de": "4 Könnten Sie das bitte fertig machen?",
-      "ar": "٤ ممكن تخلصوا ده من فضلكم؟"
-    },
-    {
-      "start": 23.9,
-      "end": 27.9,
-      "de": "5 Kannst du bitte die Musik ausmachen?",
-      "ar": "٥ ممكن تقفل الموسيقى من فضلك؟"
-    },
-    {
-      "start": 30.2,
-      "end": 34.2,
-      "de": "6 Könntet ihr bitte zu mir kommen?",
-      "ar": "٦ ممكن تيجوا عندي من فضلكم؟"
-    }
-  ]
+ "track": "1-048",
+ "book": "a2-kb",
+ "page": 59,
+ "label": "Aufgabe 7a (1.48)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.9,
+   "de": "1 Könnte ich mal telefonieren, bitte?",
+   "ar": "1 ممكن أتصل بالتليفون من فضلك؟"
+  },
+  {
+   "start": 6.3,
+   "end": 9.3,
+   "de": "2 Könntest du mir bitte helfen?",
+   "ar": "2 ممكن تساعدني من فضلك؟"
+  },
+  {
+   "start": 11.9,
+   "end": 15.6,
+   "de": "3 Gib mir bitte kurz dein Buch.",
+   "ar": "3 إديني كتابك شوية من فضلك."
+  },
+  {
+   "start": 17.9,
+   "end": 22.0,
+   "de": "4 Könnten Sie das bitte fertig machen?",
+   "ar": "4 ممكن تخلصوا ده من فضلكم؟"
+  },
+  {
+   "start": 23.9,
+   "end": 27.9,
+   "de": "5 Kannst du bitte die Musik ausmachen?",
+   "ar": "5 ممكن تقفل الموسيقى من فضلك؟"
+  },
+  {
+   "start": 30.2,
+   "end": 34.2,
+   "de": "6 Könntet ihr bitte zu mir kommen?",
+   "ar": "6 ممكن تيجوا عندي من فضلكم؟"
+  }
+ ]
 }

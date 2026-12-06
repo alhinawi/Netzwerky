@@ -38,7 +38,7 @@ export const p58: ScanPage = {
   ],
   matchings: [],
   groups: [
-    { id: 'g10b', label: '10b', ar: 'التمرين ١٠b' },
+    { id: 'g10b', label: '10b', ar: 'التمرين 10b' },
     { id: 'g10g', label: 'Grammatik', ar: 'الجرامر' },
   ],
   sentences: [

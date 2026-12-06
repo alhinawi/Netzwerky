@@ -9,7 +9,7 @@ export const p137: ScanPage = {
   height: 1753,
   words: [
     { id: 'hdr', x: 76, y: 58, w: 612, h: 28, text: 'das Wetter beschreiben | über Reiseziele sprechen und schreiben', ar: 'نوصف الجو | نتكلم ونكتب عن أماكن السفر' },
-    { id: 'i2a', x: 193, y: 1035, w: 825, h: 61, text: '2 a · Koffer packen. Hören Sie das Gespräch. Wohin wollen Katharina und Johannes fahren? Welches Foto aus 1a passt?', ar: '٢ أ · حزم الشنطة. اسمع المحادثة. كاتارينا ويوهانس عايزين يروحوا فين؟ أنهي صورة من ١أ تيجي؟' },
+    { id: 'i2a', x: 193, y: 1035, w: 825, h: 61, text: '2 a · Koffer packen. Hören Sie das Gespräch. Wohin wollen Katharina und Johannes fahren? Welches Foto aus 1a passt?', ar: '2 أ · حزم الشنطة. اسمع المحادثة. كاتارينا ويوهانس عايزين يروحوا فين؟ أنهي صورة من 1أ تيجي؟' },
     { id: 'i2b', x: 138, y: 1142, w: 729, h: 30, text: 'b · Hören Sie noch einmal. Was packt Katharina ein? Machen Sie Notizen.', ar: 'ب · اسمع مرة كمان. كاتارينا بتحزم إيه؟ سجّل ملاحظات.' },
     { id: 'i2c', x: 138, y: 1205, w: 633, h: 30, text: 'c · Was braucht Katharina für ihren Urlaub noch? Sammeln Sie.', ar: 'ج · كاتارينا محتاجة إيه كمان للأجازة؟ اجمعوا.' },
     { id: 'i2d', x: 138, y: 1271, w: 344, h: 30, text: 'd · Spielen Sie „Kofferpacken“.', ar: 'د · العبوا "حزم الشنطة".' },

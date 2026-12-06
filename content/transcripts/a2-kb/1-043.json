@@ -1,262 +1,262 @@
 {
-  "track": "1-043",
-  "book": "a2-kb",
-  "page": 56,
-  "label": "Aufgabe 3b (1.43)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 5.9,
-      "end": 9.0,
-      "de": "Guten Tag, mein Name ist Valentina Sanzin.",
-      "ar": "يوم سعيد، اسمي فالنتينا سانزين."
-    },
-    {
-      "start": 9.2,
-      "end": 11.5,
-      "de": "Ich habe einen Termin mit Herrn Badura.",
-      "ar": "عندي موعد مع السيد بادورا."
-    },
-    {
-      "start": 11.5,
-      "end": 14.1,
-      "de": "Ach, hallo Frau Sanzin, ich bin Kassian Badura.",
-      "ar": "آه، أهلا مدام سانزين، أنا كاسيان بادورا."
-    },
-    {
-      "start": 15.4,
-      "end": 17.1,
-      "de": "Schön, dass Sie da sind.",
-      "ar": "سعيد إنك هنا."
-    },
-    {
-      "start": 17.2,
-      "end": 18.7,
-      "de": "Setzen wir uns doch am besten hier hin.",
-      "ar": "الأحسن نقعد هنا."
-    },
-    {
-      "start": 19.8,
-      "end": 20.6,
-      "de": "Danke.",
-      "ar": "شكرا."
-    },
-    {
-      "start": 22.1,
-      "end": 27.4,
-      "de": "Also, dann erzählen Sie doch mal: Haben Sie schon Erfahrung im Gastronomiebereich?",
-      "ar": "طيب احكيلي: عندك خبرة في مجال المطاعم؟"
-    },
-    {
-      "start": 27.7,
-      "end": 32.1,
-      "de": "Ja, also, ich habe in Argentinien schon in zwei Restaurants gearbeitet.",
-      "ar": "أيوه، اشتغلت في الأرجنتين في مطعمين."
-    },
-    {
-      "start": 32.1,
-      "end": 38.1,
-      "de": "Im ersten habe ich drei Jahre gearbeitet, zwei bis drei Mal in der Woche abends.",
-      "ar": "في الأول اشتغلت ٣ سنين، من مرتين لتلات مرات في الأسبوع بالليل."
-    },
-    {
-      "start": 38.5,
-      "end": 44.0,
-      "de": "Im zweiten Restaurant habe ich ein Jahr lang gearbeitet, dann bin ich nach Wien gekommen.",
-      "ar": "في المطعم التاني اشتغلت سنة، وبعدين جيت فيينا."
-    },
-    {
-      "start": 44.9,
-      "end": 50.4,
-      "de": "Die Arbeit im Restaurant macht mir viel Spaß und ich möchte auch hier gerne in einem Restaurant arbeiten.",
-      "ar": "الشغل في المطعم بيعجبني جدا وعايزة أشتغل في مطعم هنا كمان."
-    },
-    {
-      "start": 50.9,
-      "end": 52.5,
-      "de": "Na, das hört sich doch gut an.",
-      "ar": "ده كلام حلو."
-    },
-    {
-      "start": 52.5,
-      "end": 55.8,
-      "de": "Dann erzähle ich Ihnen ein bisschen über unser Restaurant.",
-      "ar": "يبقى هاحكيلكي شوية عن مطعمنا."
-    },
-    {
-      "start": 55.8,
-      "end": 58.9,
-      "de": "Also, unser Restaurant ist klein, aber fein.",
-      "ar": "مطعمنا صغير بس راقي."
-    },
-    {
-      "start": 58.9,
-      "end": 62.2,
-      "de": "Die Leute kommen zu uns, weil sie gut essen möchten.",
-      "ar": "الناس بتيجي عندنا لأنها عايزة تاكل كويس."
-    },
-    {
-      "start": 62.9,
-      "end": 68.2,
-      "de": "Wir haben zwei Köche, die abwechselnd arbeiten, und immer zwei Helfer in der Küche.",
-      "ar": "عندنا طباخين بيشتغلوا بالتبادل ودايما اتنين مساعدين في المطبخ."
-    },
-    {
-      "start": 68.6,
-      "end": 74.0,
-      "de": "An der Bar ist auch immer eine Person und im Service arbeiten zwei bis drei Personen.",
-      "ar": "وفي البار دايما شخص وفي الخدمة بيشتغل من ٢ لـ٣ أشخاص."
-    },
-    {
-      "start": 74.0,
-      "end": 74.3,
-      "de": "Hmm.",
-      "ar": "همم."
-    },
-    {
-      "start": 74.3,
-      "end": 77.4,
-      "de": "Wie oft können Sie denn bei uns arbeiten?",
-      "ar": "كام مرة تقدري تشتغلي عندنا؟"
-    },
-    {
-      "start": 77.9,
-      "end": 82.8,
-      "de": "Ich bin flexibel, ich arbeite gern drei bis vier Mal in der Woche abends.",
-      "ar": "أنا مرنة، بحب أشتغل من ٣ لـ٤ مرات في الأسبوع بالليل."
-    },
-    {
-      "start": 82.8,
-      "end": 84.8,
-      "de": "Die Wochentage sind mir egal.",
-      "ar": "أيام الأسبوع مش فارقة معايا."
-    },
-    {
-      "start": 85.3,
-      "end": 88.0,
-      "de": "Ich kann so arbeiten, wie es nötig ist.",
-      "ar": "أقدر أشتغل زي ما يلزم."
-    },
-    {
-      "start": 88.4,
-      "end": 90.0,
-      "de": "Das ist kein Problem für mich.",
-      "ar": "ده مش مشكلة ليا."
-    },
-    {
-      "start": 90.7,
-      "end": 91.7,
-      "de": "Das ist gut.",
-      "ar": "كويس."
-    },
-    {
-      "start": 91.7,
-      "end": 93.8,
-      "de": "Können Sie also auch spontan arbeiten?",
-      "ar": "يعني تقدري تشتغلي بشكل مفاجئ كمان؟"
-    },
-    {
-      "start": 94.4,
-      "end": 98.4,
-      "de": "Bei schönem Wetter sitzen die Leute auch draußen und wir brauchen mehr Personal.",
-      "ar": "لما الجو حلو الناس بتقعد بره كمان ومحتاجين موظفين أكتر."
-    },
-    {
-      "start": 98.5,
-      "end": 99.3,
-      "de": "Ja, natürlich.",
-      "ar": "أيوه، طبعا."
-    },
-    {
-      "start": 99.6,
-      "end": 100.5,
-      "de": "Das kann ich machen.",
-      "ar": "أقدر أعمل كده."
-    },
-    {
-      "start": 101.1,
-      "end": 102.0,
-      "de": "Sehr gut.",
-      "ar": "ممتاز."
-    },
-    {
-      "start": 102.1,
-      "end": 106.2,
-      "de": "Können Sie denn nächsten Donnerstag um 17:00 Uhr kommen und zur Probe arbeiten?",
-      "ar": "تقدري تيجي الخميس الجاي الساعة ٥ العصر وتشتغلي تجربة؟"
-    },
-    {
-      "start": 106.6,
-      "end": 108.7,
-      "de": "So ungefähr bis 22:00 Uhr?",
-      "ar": "تقريبا لحد ١٠ بالليل؟"
-    },
-    {
-      "start": 108.8,
-      "end": 109.8,
-      "de": "Ja, sehr gerne.",
-      "ar": "أيوه، بكل سرور."
-    },
-    {
-      "start": 110.4,
-      "end": 112.1,
-      "de": "Wie ist das mit der Kleidung?",
-      "ar": "إيه الموضوع بالنسبة للهدوم؟"
-    },
-    {
-      "start": 112.2,
-      "end": 113.3,
-      "de": "Was soll ich anziehen?",
-      "ar": "ألبس إيه؟"
-    },
-    {
-      "start": 114.2,
-      "end": 122.3,
-      "de": "Also, die Kellnerinnen und Kellner tragen hier alle immer ein Hemd oder eine Bluse in Weiß und eine Hose oder einen Rock in Schwarz.",
-      "ar": "الجرسون والجرسونات هنا كلهم بيلبسوا دايما قميص أو بلوزة بيضا وبنطلون أو جيبة سودا."
-    },
-    {
-      "start": 122.4,
-      "end": 123.5,
-      "de": "Das ist wichtig.",
-      "ar": "ده مهم."
-    },
-    {
-      "start": 123.9,
-      "end": 129.8,
-      "de": "Am besten haben Sie auch immer noch ein T-Shirt oder eine Bluse in Weiß hier – wenn mal ein kleiner Unfall passiert …",
-      "ar": "الأحسن يبقى معاكي تيشيرت أو بلوزة بيضا زيادة هنا – لو حصل حادث صغير …"
-    },
-    {
-      "start": 129.9,
-      "end": 132.7,
-      "de": "Okay, ja, das bringe ich gleich am Donnerstag mit.",
-      "ar": "تمام، هاجيبه على طول يوم الخميس."
-    },
-    {
-      "start": 133.9,
-      "end": 136.5,
-      "de": "Und darf ich fragen, wie es mit der Bezahlung ist?",
-      "ar": "وممكن أسأل بالنسبة للأجر؟"
-    },
-    {
-      "start": 136.8,
-      "end": 137.6,
-      "de": "Ja, natürlich.",
-      "ar": "أيوه، طبعا."
-    },
-    {
-      "start": 138.1,
-      "end": 143.2,
-      "de": "Also, wir zahlen pro Stunde 12,50 Euro und da kommt dann noch das Trinkgeld dazu.",
-      "ar": "احنا بندفع ١٢,٥٠ يورو في الساعة والبقشيش فوق كده."
-    },
-    {
-      "start": 143.3,
-      "end": 145.2,
-      "de": "Alles klar, das ist in Ordnung.",
-      "ar": "تمام، ده مناسب."
-    }
-  ]
+ "track": "1-043",
+ "book": "a2-kb",
+ "page": 56,
+ "label": "Aufgabe 3b (1.43)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 5.9,
+   "end": 9.0,
+   "de": "Guten Tag, mein Name ist Valentina Sanzin.",
+   "ar": "يوم سعيد، اسمي فالنتينا سانزين."
+  },
+  {
+   "start": 9.2,
+   "end": 11.5,
+   "de": "Ich habe einen Termin mit Herrn Badura.",
+   "ar": "عندي موعد مع السيد بادورا."
+  },
+  {
+   "start": 11.5,
+   "end": 14.1,
+   "de": "Ach, hallo Frau Sanzin, ich bin Kassian Badura.",
+   "ar": "آه، أهلا مدام سانزين، أنا كاسيان بادورا."
+  },
+  {
+   "start": 15.4,
+   "end": 17.1,
+   "de": "Schön, dass Sie da sind.",
+   "ar": "سعيد إنك هنا."
+  },
+  {
+   "start": 17.2,
+   "end": 18.7,
+   "de": "Setzen wir uns doch am besten hier hin.",
+   "ar": "الأحسن نقعد هنا."
+  },
+  {
+   "start": 19.8,
+   "end": 20.6,
+   "de": "Danke.",
+   "ar": "شكرا."
+  },
+  {
+   "start": 22.1,
+   "end": 27.4,
+   "de": "Also, dann erzählen Sie doch mal: Haben Sie schon Erfahrung im Gastronomiebereich?",
+   "ar": "طيب احكيلي: عندك خبرة في مجال المطاعم؟"
+  },
+  {
+   "start": 27.7,
+   "end": 32.1,
+   "de": "Ja, also, ich habe in Argentinien schon in zwei Restaurants gearbeitet.",
+   "ar": "أيوه، اشتغلت في الأرجنتين في مطعمين."
+  },
+  {
+   "start": 32.1,
+   "end": 38.1,
+   "de": "Im ersten habe ich drei Jahre gearbeitet, zwei bis drei Mal in der Woche abends.",
+   "ar": "في الأول اشتغلت 3 سنين، من مرتين لتلات مرات في الأسبوع بالليل."
+  },
+  {
+   "start": 38.5,
+   "end": 44.0,
+   "de": "Im zweiten Restaurant habe ich ein Jahr lang gearbeitet, dann bin ich nach Wien gekommen.",
+   "ar": "في المطعم التاني اشتغلت سنة، وبعدين جيت فيينا."
+  },
+  {
+   "start": 44.9,
+   "end": 50.4,
+   "de": "Die Arbeit im Restaurant macht mir viel Spaß und ich möchte auch hier gerne in einem Restaurant arbeiten.",
+   "ar": "الشغل في المطعم بيعجبني جدا وعايزة أشتغل في مطعم هنا كمان."
+  },
+  {
+   "start": 50.9,
+   "end": 52.5,
+   "de": "Na, das hört sich doch gut an.",
+   "ar": "ده كلام حلو."
+  },
+  {
+   "start": 52.5,
+   "end": 55.8,
+   "de": "Dann erzähle ich Ihnen ein bisschen über unser Restaurant.",
+   "ar": "يبقى هاحكيلكي شوية عن مطعمنا."
+  },
+  {
+   "start": 55.8,
+   "end": 58.9,
+   "de": "Also, unser Restaurant ist klein, aber fein.",
+   "ar": "مطعمنا صغير بس راقي."
+  },
+  {
+   "start": 58.9,
+   "end": 62.2,
+   "de": "Die Leute kommen zu uns, weil sie gut essen möchten.",
+   "ar": "الناس بتيجي عندنا لأنها عايزة تاكل كويس."
+  },
+  {
+   "start": 62.9,
+   "end": 68.2,
+   "de": "Wir haben zwei Köche, die abwechselnd arbeiten, und immer zwei Helfer in der Küche.",
+   "ar": "عندنا طباخين بيشتغلوا بالتبادل ودايما اتنين مساعدين في المطبخ."
+  },
+  {
+   "start": 68.6,
+   "end": 74.0,
+   "de": "An der Bar ist auch immer eine Person und im Service arbeiten zwei bis drei Personen.",
+   "ar": "وفي البار دايما شخص وفي الخدمة بيشتغل من 2 لـ3 أشخاص."
+  },
+  {
+   "start": 74.0,
+   "end": 74.3,
+   "de": "Hmm.",
+   "ar": "همم."
+  },
+  {
+   "start": 74.3,
+   "end": 77.4,
+   "de": "Wie oft können Sie denn bei uns arbeiten?",
+   "ar": "كام مرة تقدري تشتغلي عندنا؟"
+  },
+  {
+   "start": 77.9,
+   "end": 82.8,
+   "de": "Ich bin flexibel, ich arbeite gern drei bis vier Mal in der Woche abends.",
+   "ar": "أنا مرنة، بحب أشتغل من 3 لـ4 مرات في الأسبوع بالليل."
+  },
+  {
+   "start": 82.8,
+   "end": 84.8,
+   "de": "Die Wochentage sind mir egal.",
+   "ar": "أيام الأسبوع مش فارقة معايا."
+  },
+  {
+   "start": 85.3,
+   "end": 88.0,
+   "de": "Ich kann so arbeiten, wie es nötig ist.",
+   "ar": "أقدر أشتغل زي ما يلزم."
+  },
+  {
+   "start": 88.4,
+   "end": 90.0,
+   "de": "Das ist kein Problem für mich.",
+   "ar": "ده مش مشكلة ليا."
+  },
+  {
+   "start": 90.7,
+   "end": 91.7,
+   "de": "Das ist gut.",
+   "ar": "كويس."
+  },
+  {
+   "start": 91.7,
+   "end": 93.8,
+   "de": "Können Sie also auch spontan arbeiten?",
+   "ar": "يعني تقدري تشتغلي بشكل مفاجئ كمان؟"
+  },
+  {
+   "start": 94.4,
+   "end": 98.4,
+   "de": "Bei schönem Wetter sitzen die Leute auch draußen und wir brauchen mehr Personal.",
+   "ar": "لما الجو حلو الناس بتقعد بره كمان ومحتاجين موظفين أكتر."
+  },
+  {
+   "start": 98.5,
+   "end": 99.3,
+   "de": "Ja, natürlich.",
+   "ar": "أيوه، طبعا."
+  },
+  {
+   "start": 99.6,
+   "end": 100.5,
+   "de": "Das kann ich machen.",
+   "ar": "أقدر أعمل كده."
+  },
+  {
+   "start": 101.1,
+   "end": 102.0,
+   "de": "Sehr gut.",
+   "ar": "ممتاز."
+  },
+  {
+   "start": 102.1,
+   "end": 106.2,
+   "de": "Können Sie denn nächsten Donnerstag um 17:00 Uhr kommen und zur Probe arbeiten?",
+   "ar": "تقدري تيجي الخميس الجاي الساعة 5 العصر وتشتغلي تجربة؟"
+  },
+  {
+   "start": 106.6,
+   "end": 108.7,
+   "de": "So ungefähr bis 22:00 Uhr?",
+   "ar": "تقريبا لحد 10 بالليل؟"
+  },
+  {
+   "start": 108.8,
+   "end": 109.8,
+   "de": "Ja, sehr gerne.",
+   "ar": "أيوه، بكل سرور."
+  },
+  {
+   "start": 110.4,
+   "end": 112.1,
+   "de": "Wie ist das mit der Kleidung?",
+   "ar": "إيه الموضوع بالنسبة للهدوم؟"
+  },
+  {
+   "start": 112.2,
+   "end": 113.3,
+   "de": "Was soll ich anziehen?",
+   "ar": "ألبس إيه؟"
+  },
+  {
+   "start": 114.2,
+   "end": 122.3,
+   "de": "Also, die Kellnerinnen und Kellner tragen hier alle immer ein Hemd oder eine Bluse in Weiß und eine Hose oder einen Rock in Schwarz.",
+   "ar": "الجرسون والجرسونات هنا كلهم بيلبسوا دايما قميص أو بلوزة بيضا وبنطلون أو جيبة سودا."
+  },
+  {
+   "start": 122.4,
+   "end": 123.5,
+   "de": "Das ist wichtig.",
+   "ar": "ده مهم."
+  },
+  {
+   "start": 123.9,
+   "end": 129.8,
+   "de": "Am besten haben Sie auch immer noch ein T-Shirt oder eine Bluse in Weiß hier – wenn mal ein kleiner Unfall passiert …",
+   "ar": "الأحسن يبقى معاكي تيشيرت أو بلوزة بيضا زيادة هنا – لو حصل حادث صغير …"
+  },
+  {
+   "start": 129.9,
+   "end": 132.7,
+   "de": "Okay, ja, das bringe ich gleich am Donnerstag mit.",
+   "ar": "تمام، هاجيبه على طول يوم الخميس."
+  },
+  {
+   "start": 133.9,
+   "end": 136.5,
+   "de": "Und darf ich fragen, wie es mit der Bezahlung ist?",
+   "ar": "وممكن أسأل بالنسبة للأجر؟"
+  },
+  {
+   "start": 136.8,
+   "end": 137.6,
+   "de": "Ja, natürlich.",
+   "ar": "أيوه، طبعا."
+  },
+  {
+   "start": 138.1,
+   "end": 143.2,
+   "de": "Also, wir zahlen pro Stunde 12,50 Euro und da kommt dann noch das Trinkgeld dazu.",
+   "ar": "احنا بندفع 12,50 يورو في الساعة والبقشيش فوق كده."
+  },
+  {
+   "start": 143.3,
+   "end": 145.2,
+   "de": "Alles klar, das ist in Ordnung.",
+   "ar": "تمام، ده مناسب."
+  }
+ ]
 }

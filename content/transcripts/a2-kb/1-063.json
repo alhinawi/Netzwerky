@@ -1,202 +1,202 @@
 {
-  "track": "1-063",
-  "book": "a2-kb",
-  "page": 79,
-  "label": "7B (1.63)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 2.1,
-      "end": 4.0,
-      "de": "Also, wie ist das jetzt mit dem Picknick?",
-      "ar": "طيب، إيه الوضع بالنسبة للبيكنيك؟"
-    },
-    {
-      "start": 4.7,
-      "end": 6.1,
-      "de": "Wann können wir das denn machen?",
-      "ar": "إمتى نقدر نعمله؟"
-    },
-    {
-      "start": 6.2,
-      "end": 11.3,
-      "de": "Also, ich finde am Samstag um 11:00 Uhr ist eine gute Zeit.",
-      "ar": "أنا شايفة السبت الساعة ١١ وقت كويس."
-    },
-    {
-      "start": 11.3,
-      "end": 13.4,
-      "de": "Da können wir einen Brunch machen.",
-      "ar": "ممكن نعمل برانش."
-    },
-    {
-      "start": 13.5,
-      "end": 18.0,
-      "de": "Ich weiß nicht, am Samstag müssen bestimmt viele noch einkaufen und so.",
-      "ar": "مش عارف، يوم السبت أكيد ناس كتير لازم تتسوق."
-    },
-    {
-      "start": 18.5,
-      "end": 21.6,
-      "de": "Wollen wir uns nicht lieber am Sonntag um 11:00 Uhr treffen?",
-      "ar": "ما نتقابلش الأحد الساعة ١١ أحسن؟"
-    },
-    {
-      "start": 21.9,
-      "end": 23.4,
-      "de": "Ja, da hast du recht.",
-      "ar": "أيوه، عندك حق."
-    },
-    {
-      "start": 23.6,
-      "end": 25.3,
-      "de": "Sonntag finde ich auch gut.",
-      "ar": "الأحد كويس عندي كمان."
-    },
-    {
-      "start": 25.7,
-      "end": 28.6,
-      "de": "Okay, und wer bringt was mit?",
-      "ar": "تمام، ومين هيجيب إيه؟"
-    },
-    {
-      "start": 28.6,
-      "end": 34.9,
-      "de": "Also, ich denke, jeder bringt etwas zu trinken für sich selbst mit und das Essen teilen wir auf.",
-      "ar": "أنا شايفة كل واحد يجيب حاجة يشربها لنفسه والأكل نوزعه."
-    },
-    {
-      "start": 35.1,
-      "end": 36.8,
-      "de": "Ja, das finde ich gut.",
-      "ar": "أيوه، ده حلو."
-    },
-    {
-      "start": 37.2,
-      "end": 39.3,
-      "de": "Okay, dann kaufe ich Käse.",
-      "ar": "تمام، يبقى أنا هشتري جبنة."
-    },
-    {
-      "start": 40.5,
-      "end": 41.4,
-      "de": "Mh, lecker!",
-      "ar": "ممم، لذيذ!"
-    },
-    {
-      "start": 41.8,
-      "end": 45.1,
-      "de": "Aber ich denke, wir müssen das nicht genau festlegen.",
-      "ar": "بس أنا شايفة مش لازم نحدد ده بالظبط."
-    },
-    {
-      "start": 45.4,
-      "end": 49.4,
-      "de": "Jeder bringt einfach irgendetwas mit und alle dürfen davon essen.",
-      "ar": "كل واحد يجيب أي حاجة والكل ياكل منها."
-    },
-    {
-      "start": 49.4,
-      "end": 52.4,
-      "de": "Aber dann haben wir am Ende fünf Mal Nudelsalat!",
-      "ar": "بس كده هيبقى عندنا في الآخر خمس مرات سلطة مكرونة!"
-    },
-    {
-      "start": 52.4,
-      "end": 54.3,
-      "de": "Nein, das glaube ich nicht.",
-      "ar": "لا، مش متخيلة."
-    },
-    {
-      "start": 54.3,
-      "end": 57.4,
-      "de": "Es bringt doch immer jeder was anderes mit.",
-      "ar": "كل واحد دايما بيجيب حاجة مختلفة."
-    },
-    {
-      "start": 57.4,
-      "end": 59.3,
-      "de": "Ja, okay, wenn du meinst.",
-      "ar": "أيوه، ماشي، لو شايفة كده."
-    },
-    {
-      "start": 59.9,
-      "end": 62.7,
-      "de": "Wie machen wir das mit Tellern, Gläsern oder Bechern?",
-      "ar": "إيه الوضع بالنسبة للأطباق والكاسات؟"
-    },
-    {
-      "start": 63.2,
-      "end": 65.3,
-      "de": "Soll das auch jeder für sich selbst mitbringen?",
-      "ar": "كل واحد يجيبها لنفسه برضه؟"
-    },
-    {
-      "start": 65.3,
-      "end": 67.2,
-      "de": "Ja, das find‘ ich gut.",
-      "ar": "أيوه، ده حلو."
-    },
-    {
-      "start": 67.7,
-      "end": 69.1,
-      "de": "Und Decken oder Kissen.",
-      "ar": "وبطاطين أو مخدات."
-    },
-    {
-      "start": 69.2,
-      "end": 71.4,
-      "de": "Super, dann haben wir alles.",
-      "ar": "ممتاز، يبقى معانا كل حاجة."
-    },
-    {
-      "start": 71.5,
-      "end": 72.6,
-      "de": "Ich freue mich schon!",
-      "ar": "أنا متحمس!"
-    },
-    {
-      "start": 73.1,
-      "end": 75.1,
-      "de": "Ach, wo treffen wir uns eigentlich?",
-      "ar": "صحيح، هنتقابل فين؟"
-    },
-    {
-      "start": 75.3,
-      "end": 76.2,
-      "de": "Ach so, ja.",
-      "ar": "آه كده، أيوه."
-    },
-    {
-      "start": 77.0,
-      "end": 78.3,
-      "de": "Hm …",
-      "ar": "همم …"
-    },
-    {
-      "start": 78.3,
-      "end": 79.6,
-      "de": "Am Kiosk im Park?",
-      "ar": "عند الكشك في الحديقة؟"
-    },
-    {
-      "start": 79.9,
-      "end": 80.9,
-      "de": "Den kennt doch jeder.",
-      "ar": "الكل يعرفه."
-    },
-    {
-      "start": 81.1,
-      "end": 83.5,
-      "de": "Ja, das ist eine gute Idee.",
-      "ar": "أيوه، فكرة حلوة."
-    },
-    {
-      "start": 84.0,
-      "end": 85.5,
-      "de": "Ja, so machen wir’s.",
-      "ar": "أيوه، نعمل كده."
-    }
-  ]
+ "track": "1-063",
+ "book": "a2-kb",
+ "page": 79,
+ "label": "7B (1.63)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 2.1,
+   "end": 4.0,
+   "de": "Also, wie ist das jetzt mit dem Picknick?",
+   "ar": "طيب، إيه الوضع بالنسبة للبيكنيك؟"
+  },
+  {
+   "start": 4.7,
+   "end": 6.1,
+   "de": "Wann können wir das denn machen?",
+   "ar": "إمتى نقدر نعمله؟"
+  },
+  {
+   "start": 6.2,
+   "end": 11.3,
+   "de": "Also, ich finde am Samstag um 11:00 Uhr ist eine gute Zeit.",
+   "ar": "أنا شايفة السبت الساعة 11 وقت كويس."
+  },
+  {
+   "start": 11.3,
+   "end": 13.4,
+   "de": "Da können wir einen Brunch machen.",
+   "ar": "ممكن نعمل برانش."
+  },
+  {
+   "start": 13.5,
+   "end": 18.0,
+   "de": "Ich weiß nicht, am Samstag müssen bestimmt viele noch einkaufen und so.",
+   "ar": "مش عارف، يوم السبت أكيد ناس كتير لازم تتسوق."
+  },
+  {
+   "start": 18.5,
+   "end": 21.6,
+   "de": "Wollen wir uns nicht lieber am Sonntag um 11:00 Uhr treffen?",
+   "ar": "ما نتقابلش الأحد الساعة 11 أحسن؟"
+  },
+  {
+   "start": 21.9,
+   "end": 23.4,
+   "de": "Ja, da hast du recht.",
+   "ar": "أيوه، عندك حق."
+  },
+  {
+   "start": 23.6,
+   "end": 25.3,
+   "de": "Sonntag finde ich auch gut.",
+   "ar": "الأحد كويس عندي كمان."
+  },
+  {
+   "start": 25.7,
+   "end": 28.6,
+   "de": "Okay, und wer bringt was mit?",
+   "ar": "تمام، ومين هيجيب إيه؟"
+  },
+  {
+   "start": 28.6,
+   "end": 34.9,
+   "de": "Also, ich denke, jeder bringt etwas zu trinken für sich selbst mit und das Essen teilen wir auf.",
+   "ar": "أنا شايفة كل واحد يجيب حاجة يشربها لنفسه والأكل نوزعه."
+  },
+  {
+   "start": 35.1,
+   "end": 36.8,
+   "de": "Ja, das finde ich gut.",
+   "ar": "أيوه، ده حلو."
+  },
+  {
+   "start": 37.2,
+   "end": 39.3,
+   "de": "Okay, dann kaufe ich Käse.",
+   "ar": "تمام، يبقى أنا هشتري جبنة."
+  },
+  {
+   "start": 40.5,
+   "end": 41.4,
+   "de": "Mh, lecker!",
+   "ar": "ممم، لذيذ!"
+  },
+  {
+   "start": 41.8,
+   "end": 45.1,
+   "de": "Aber ich denke, wir müssen das nicht genau festlegen.",
+   "ar": "بس أنا شايفة مش لازم نحدد ده بالظبط."
+  },
+  {
+   "start": 45.4,
+   "end": 49.4,
+   "de": "Jeder bringt einfach irgendetwas mit und alle dürfen davon essen.",
+   "ar": "كل واحد يجيب أي حاجة والكل ياكل منها."
+  },
+  {
+   "start": 49.4,
+   "end": 52.4,
+   "de": "Aber dann haben wir am Ende fünf Mal Nudelsalat!",
+   "ar": "بس كده هيبقى عندنا في الآخر خمس مرات سلطة مكرونة!"
+  },
+  {
+   "start": 52.4,
+   "end": 54.3,
+   "de": "Nein, das glaube ich nicht.",
+   "ar": "لا، مش متخيلة."
+  },
+  {
+   "start": 54.3,
+   "end": 57.4,
+   "de": "Es bringt doch immer jeder was anderes mit.",
+   "ar": "كل واحد دايما بيجيب حاجة مختلفة."
+  },
+  {
+   "start": 57.4,
+   "end": 59.3,
+   "de": "Ja, okay, wenn du meinst.",
+   "ar": "أيوه، ماشي، لو شايفة كده."
+  },
+  {
+   "start": 59.9,
+   "end": 62.7,
+   "de": "Wie machen wir das mit Tellern, Gläsern oder Bechern?",
+   "ar": "إيه الوضع بالنسبة للأطباق والكاسات؟"
+  },
+  {
+   "start": 63.2,
+   "end": 65.3,
+   "de": "Soll das auch jeder für sich selbst mitbringen?",
+   "ar": "كل واحد يجيبها لنفسه برضه؟"
+  },
+  {
+   "start": 65.3,
+   "end": 67.2,
+   "de": "Ja, das find‘ ich gut.",
+   "ar": "أيوه، ده حلو."
+  },
+  {
+   "start": 67.7,
+   "end": 69.1,
+   "de": "Und Decken oder Kissen.",
+   "ar": "وبطاطين أو مخدات."
+  },
+  {
+   "start": 69.2,
+   "end": 71.4,
+   "de": "Super, dann haben wir alles.",
+   "ar": "ممتاز، يبقى معانا كل حاجة."
+  },
+  {
+   "start": 71.5,
+   "end": 72.6,
+   "de": "Ich freue mich schon!",
+   "ar": "أنا متحمس!"
+  },
+  {
+   "start": 73.1,
+   "end": 75.1,
+   "de": "Ach, wo treffen wir uns eigentlich?",
+   "ar": "صحيح، هنتقابل فين؟"
+  },
+  {
+   "start": 75.3,
+   "end": 76.2,
+   "de": "Ach so, ja.",
+   "ar": "آه كده، أيوه."
+  },
+  {
+   "start": 77.0,
+   "end": 78.3,
+   "de": "Hm …",
+   "ar": "همم …"
+  },
+  {
+   "start": 78.3,
+   "end": 79.6,
+   "de": "Am Kiosk im Park?",
+   "ar": "عند الكشك في الحديقة؟"
+  },
+  {
+   "start": 79.9,
+   "end": 80.9,
+   "de": "Den kennt doch jeder.",
+   "ar": "الكل يعرفه."
+  },
+  {
+   "start": 81.1,
+   "end": 83.5,
+   "de": "Ja, das ist eine gute Idee.",
+   "ar": "أيوه، فكرة حلوة."
+  },
+  {
+   "start": 84.0,
+   "end": 85.5,
+   "de": "Ja, so machen wir’s.",
+   "ar": "أيوه، نعمل كده."
+  }
+ ]
 }

@@ -1,106 +1,106 @@
 {
-  "track": "1-020",
-  "book": "a2-kb",
-  "page": 30,
-  "label": "Aufgabe 4b (1.19-21)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.0,
-      "end": 2.1,
-      "de": "2.",
-      "ar": "٢."
-    },
-    {
-      "start": 2.1,
-      "end": 4.3,
-      "de": "Warum willst du denn noch in den Buchladen?",
-      "ar": "ليه لسه عايز تروح مكتبة الكتب؟"
-    },
-    {
-      "start": 4.3,
-      "end": 5.9,
-      "de": "Hast du keinen E-Book-Reader?",
-      "ar": "معندكش قارئ كتب إلكترونية؟"
-    },
-    {
-      "start": 5.9,
-      "end": 7.2,
-      "de": "Nee, habe ich nicht.",
-      "ar": "لا، معنديش."
-    },
-    {
-      "start": 7.2,
-      "end": 10.1,
-      "de": "Ich weiß, E-Books sind praktischer als Bücher.",
-      "ar": "عارف إن الكتب الإلكترونية أعملي من الورقية."
-    },
-    {
-      "start": 10.1,
-      "end": 11.8,
-      "de": "Aber ich mag Bücher lieber.",
-      "ar": "بس أنا بحب الكتب الورقية أكتر."
-    },
-    {
-      "start": 11.8,
-      "end": 14.1,
-      "de": "Hast du es denn schon mal ausprobiert?",
-      "ar": "جربتها قبل كده؟"
-    },
-    {
-      "start": 14.1,
-      "end": 17.9,
-      "de": "Ich hab‘ seit einem Jahr einen E-Book-Reader und find‘ ihn super.",
-      "ar": "أنا عندي قارئ كتب إلكترونية من سنة وشايفاه جامد."
-    },
-    {
-      "start": 17.9,
-      "end": 21.9,
-      "de": "Aber viele E-Books sind doch auch nicht billiger als Bücher.",
-      "ar": "بس كتب إلكترونية كتير مش أرخص من الورقية."
-    },
-    {
-      "start": 21.9,
-      "end": 24.2,
-      "de": "Das stimmt, neue Bücher nicht.",
-      "ar": "صح، الكتب الجديدة لأ."
-    },
-    {
-      "start": 24.2,
-      "end": 27.7,
-      "de": "Aber es gibt viel kostenlos oder ganz billig.",
-      "ar": "بس فيه كتير ببلاش أو رخيص جدا."
-    },
-    {
-      "start": 27.7,
-      "end": 30.4,
-      "de": "Und nachts lesen ist viel angenehmer.",
-      "ar": "والقراية بالليل أريح بكتير."
-    },
-    {
-      "start": 30.4,
-      "end": 33.6,
-      "de": "Man braucht keine Lampe und stört niemanden.",
-      "ar": "مش محتاج لمبة ومش بتزعج حد."
-    },
-    {
-      "start": 33.6,
-      "end": 36.4,
-      "de": "Hmm, vielleicht probiere ich es mal aus.",
-      "ar": "همم، يمكن أجربه مرة."
-    },
-    {
-      "start": 36.4,
-      "end": 39.6,
-      "de": "Kannst du mir deinen E-Book-Reader mal leihen?",
-      "ar": "ينفع تسلفيني القارئ بتاعك؟"
-    },
-    {
-      "start": 39.6,
-      "end": 40.0,
-      "de": "Dann …",
-      "ar": "ساعتها …"
-    }
-  ]
+ "track": "1-020",
+ "book": "a2-kb",
+ "page": 30,
+ "label": "Aufgabe 4b (1.19-21)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.1,
+   "de": "2.",
+   "ar": "2."
+  },
+  {
+   "start": 2.1,
+   "end": 4.3,
+   "de": "Warum willst du denn noch in den Buchladen?",
+   "ar": "ليه لسه عايز تروح مكتبة الكتب؟"
+  },
+  {
+   "start": 4.3,
+   "end": 5.9,
+   "de": "Hast du keinen E-Book-Reader?",
+   "ar": "معندكش قارئ كتب إلكترونية؟"
+  },
+  {
+   "start": 5.9,
+   "end": 7.2,
+   "de": "Nee, habe ich nicht.",
+   "ar": "لا، معنديش."
+  },
+  {
+   "start": 7.2,
+   "end": 10.1,
+   "de": "Ich weiß, E-Books sind praktischer als Bücher.",
+   "ar": "عارف إن الكتب الإلكترونية أعملي من الورقية."
+  },
+  {
+   "start": 10.1,
+   "end": 11.8,
+   "de": "Aber ich mag Bücher lieber.",
+   "ar": "بس أنا بحب الكتب الورقية أكتر."
+  },
+  {
+   "start": 11.8,
+   "end": 14.1,
+   "de": "Hast du es denn schon mal ausprobiert?",
+   "ar": "جربتها قبل كده؟"
+  },
+  {
+   "start": 14.1,
+   "end": 17.9,
+   "de": "Ich hab‘ seit einem Jahr einen E-Book-Reader und find‘ ihn super.",
+   "ar": "أنا عندي قارئ كتب إلكترونية من سنة وشايفاه جامد."
+  },
+  {
+   "start": 17.9,
+   "end": 21.9,
+   "de": "Aber viele E-Books sind doch auch nicht billiger als Bücher.",
+   "ar": "بس كتب إلكترونية كتير مش أرخص من الورقية."
+  },
+  {
+   "start": 21.9,
+   "end": 24.2,
+   "de": "Das stimmt, neue Bücher nicht.",
+   "ar": "صح، الكتب الجديدة لأ."
+  },
+  {
+   "start": 24.2,
+   "end": 27.7,
+   "de": "Aber es gibt viel kostenlos oder ganz billig.",
+   "ar": "بس فيه كتير ببلاش أو رخيص جدا."
+  },
+  {
+   "start": 27.7,
+   "end": 30.4,
+   "de": "Und nachts lesen ist viel angenehmer.",
+   "ar": "والقراية بالليل أريح بكتير."
+  },
+  {
+   "start": 30.4,
+   "end": 33.6,
+   "de": "Man braucht keine Lampe und stört niemanden.",
+   "ar": "مش محتاج لمبة ومش بتزعج حد."
+  },
+  {
+   "start": 33.6,
+   "end": 36.4,
+   "de": "Hmm, vielleicht probiere ich es mal aus.",
+   "ar": "همم، يمكن أجربه مرة."
+  },
+  {
+   "start": 36.4,
+   "end": 39.6,
+   "de": "Kannst du mir deinen E-Book-Reader mal leihen?",
+   "ar": "ينفع تسلفيني القارئ بتاعك؟"
+  },
+  {
+   "start": 39.6,
+   "end": 40.0,
+   "de": "Dann …",
+   "ar": "ساعتها …"
+  }
+ ]
 }

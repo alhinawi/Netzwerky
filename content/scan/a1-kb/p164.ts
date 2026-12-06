@@ -24,7 +24,7 @@ export const p164: ScanPage = {
     { id: 'w13', x: 90, y: 472, w: 283, h: 22, text: 'Bildgeschichte, die, -n', ar: 'القصة بالصور' },
     { id: 'w14', x: 90, y: 496, w: 96, h: 22, text: 'billig', ar: 'رخيص' },
     { id: 'w15', x: 90, y: 520, w: 184, h: 22, text: 'Birne, die, -n', ar: 'الكمثرى / اللمبة' },
-    { id: 'w16', x: 90, y: 545, w: 340, h: 22, text: 'bis (+ D.) (Bauzeit: bis 2016)', ar: 'لحد (مدة البناء: لحد ٢٠١٦)' },
+    { id: 'w16', x: 90, y: 545, w: 340, h: 22, text: 'bis (+ D.) (Bauzeit: bis 2016)', ar: 'لحد (مدة البناء: لحد 2016)' },
     { id: 'w17', x: 90, y: 569, w: 118, h: 22, text: 'bis bald', ar: 'لقريب / نشوفك عن قريب' },
     { id: 'w18', x: 90, y: 593, w: 118, h: 22, text: 'bis dann', ar: 'لحد ما نشوفك' },
     { id: 'w19', x: 90, y: 617, w: 140, h: 22, text: 'bis später', ar: 'لحد بعدين' },

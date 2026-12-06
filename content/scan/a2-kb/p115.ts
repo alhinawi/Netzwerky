@@ -10,7 +10,7 @@ export const p115: ScanPage = {
   height: 1753,
   words: [
     { id: 't0', x: 825, y: 49, w: 191, h: 15, text: 'Plattform', ar: 'منصة' },
-    { id: 't1', x: 1140, y: 51, w: 36, h: 13, text: '3', ar: '٣' },
+    { id: 't1', x: 1140, y: 51, w: 36, h: 13, text: '3', ar: '3' },
     { id: 't2', x: 5, y: 517, w: 39, h: 13, text: 'E', ar: 'هـ' },
     { id: 't3', x: 22, y: 868, w: 27, h: 13, text: 'F', ar: 'و' },
     { id: 't4', x: 520, y: 863, w: 29, h: 13, text: 'G', ar: 'جي' },

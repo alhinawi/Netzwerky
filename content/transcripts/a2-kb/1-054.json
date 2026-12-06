@@ -1,226 +1,226 @@
 {
-  "track": "1-054",
-  "book": "a2-kb",
-  "page": 66,
-  "label": "Aufgabe 3c (1.54)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 1.5,
-      "end": 2.6,
-      "de": "Guten Morgen.",
-      "ar": "صباح الخير."
-    },
-    {
-      "start": 3.0,
-      "end": 6.4,
-      "de": "Guten Morgen, zwei Fahrkarten nach Wiesbaden, bitte.",
-      "ar": "صباح الخير، تذكرتين لفيسبادن من فضلك."
-    },
-    {
-      "start": 7.2,
-      "end": 8.1,
-      "de": "Gerne.",
-      "ar": "بكل سرور."
-    },
-    {
-      "start": 8.3,
-      "end": 9.5,
-      "de": "Wann möchten Sie fahren?",
-      "ar": "عايزين تسافروا امتى؟"
-    },
-    {
-      "start": 10.1,
-      "end": 11.8,
-      "de": "Jetzt gleich, um halb 10.",
-      "ar": "دلوقتي على طول، الساعة ٩ ونص."
-    },
-    {
-      "start": 13.1,
-      "end": 19.6,
-      "de": "Der nächste Zug fährt um 9:37 Uhr auf Gleis 5. Einfach oder hin und zurück?",
-      "ar": "القطر الجاي بيتحرك ٩:٣٧ من الرصيف ٥. ذهاب بس ولا ذهاب وعودة؟"
-    },
-    {
-      "start": 19.9,
-      "end": 21.2,
-      "de": "Hin und zurück, bitte.",
-      "ar": "ذهاب وعودة من فضلك."
-    },
-    {
-      "start": 21.8,
-      "end": 24.3,
-      "de": "Fährt der Zug direkt oder müssen wir umsteigen?",
-      "ar": "القطر مباشر ولا لازم نغير؟"
-    },
-    {
-      "start": 25.2,
-      "end": 30.5,
-      "de": "Sie müssen in Mannheim umsteigen, um 11:33 Uhr kommen Sie in Wiesbaden an.",
-      "ar": "لازم تغيروا في مانهايم، وهتوصلوا فيسبادن الساعة ١١:٣٣."
-    },
-    {
-      "start": 30.5,
-      "end": 32.8,
-      "de": "Und wann möchten Sie zurückfahren?",
-      "ar": "وعايزين ترجعوا امتى؟"
-    },
-    {
-      "start": 33.3,
-      "end": 35.5,
-      "de": "Morgen, am besten so um neun.",
-      "ar": "بكرة، الأحسن حوالي الساعة ٩."
-    },
-    {
-      "start": 36.5,
-      "end": 39.0,
-      "de": "9:02 Uhr?",
-      "ar": "٩:٠٢؟"
-    },
-    {
-      "start": 39.0,
-      "end": 42.5,
-      "de": "Ankunft in Stuttgart 11:08 Uhr, umsteigen in Frankfurt.",
-      "ar": "الوصول في شتوتجارت ١١:٠٨، التغيير في فرانكفورت."
-    },
-    {
-      "start": 42.9,
-      "end": 44.1,
-      "de": "Ja, das ist gut.",
-      "ar": "أيوه، ده كويس."
-    },
-    {
-      "start": 44.7,
-      "end": 46.5,
-      "de": "Möchten Sie auch Plätze reservieren?",
-      "ar": "عايزين تحجزوا مقاعد كمان؟"
-    },
-    {
-      "start": 47.1,
-      "end": 47.9,
-      "de": "Ja, bitte.",
-      "ar": "أيوه من فضلك."
-    },
-    {
-      "start": 48.4,
-      "end": 50.4,
-      "de": "Fahren Sie erste oder zweite Klasse?",
-      "ar": "درجة أولى ولا تانية؟"
-    },
-    {
-      "start": 50.4,
-      "end": 50.699999999999996,
-      "de": "Zweite Klasse.",
-      "ar": "تانية."
-    },
-    {
-      "start": 52.6,
-      "end": 54.1,
-      "de": "Wo möchten Sie sitzen?",
-      "ar": "عايزين تقعدوا فين؟"
-    },
-    {
-      "start": 54.5,
-      "end": 55.7,
-      "de": "Gang oder Fenster?",
-      "ar": "جنب الممر ولا الشباك؟"
-    },
-    {
-      "start": 56.1,
-      "end": 58.1,
-      "de": "Zwei Plätze nebeneinander, bitte.",
-      "ar": "مقعدين جنب بعض من فضلك."
-    },
-    {
-      "start": 58.5,
-      "end": 59.4,
-      "de": "Gut.",
-      "ar": "تمام."
-    },
-    {
-      "start": 59.7,
-      "end": 60.8,
-      "de": "Haben Sie beide eine BahnCard?",
-      "ar": "عندكم الاتنين بان كارد؟"
-    },
-    {
-      "start": 61.9,
-      "end": 63.0,
-      "de": "Ich habe keine.",
-      "ar": "معنديش."
-    },
-    {
-      "start": 63.1,
-      "end": 64.6,
-      "de": "Und du, Andreas?",
-      "ar": "وإنت يا أندرياس؟"
-    },
-    {
-      "start": 65.1,
-      "end": 66.2,
-      "de": "Ich auch nicht.",
-      "ar": "أنا كمان لأ."
-    },
-    {
-      "start": 66.8,
-      "end": 69.7,
-      "de": "Das macht dann 204 Euro für beide.",
-      "ar": "يبقى ٢٠٤ يورو للاتنين."
-    },
-    {
-      "start": 70.1,
-      "end": 71.6,
-      "de": "Zahlen Sie mit Kreditkarte?",
-      "ar": "هتدفعوا بكارت ائتمان؟"
-    },
-    {
-      "start": 72.4,
-      "end": 73.2,
-      "de": "Ja, bitte.",
-      "ar": "أيوه من فضلك."
-    },
-    {
-      "start": 75.6,
-      "end": 78.1,
-      "de": "Hier sind Ihre Tickets … und der Beleg.",
-      "ar": "اتفضلوا تذاكركم … والإيصال."
-    },
-    {
-      "start": 78.4,
-      "end": 80.2,
-      "de": "Vielen Dank und eine gute Reise.",
-      "ar": "شكرا جزيلا ورحلة سعيدة."
-    },
-    {
-      "start": 80.6,
-      "end": 81.4,
-      "de": "Danke.",
-      "ar": "شكرا."
-    },
-    {
-      "start": 81.5,
-      "end": 82.3,
-      "de": "Auf Wiedersehen.",
-      "ar": "مع السلامة."
-    },
-    {
-      "start": 83.7,
-      "end": 85.5,
-      "de": "Jetzt aber schnell zum Zug.",
-      "ar": "دلوقتي بسرعة للقطر."
-    },
-    {
-      "start": 86.1,
-      "end": 86.9,
-      "de": "Kein Stress.",
-      "ar": "من غير توتر."
-    },
-    {
-      "start": 87.0,
-      "end": 88.3,
-      "de": "Wir haben noch drei Minuten.",
-      "ar": "لسه عندنا ٣ دقايق."
-    }
-  ]
+ "track": "1-054",
+ "book": "a2-kb",
+ "page": 66,
+ "label": "Aufgabe 3c (1.54)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 1.5,
+   "end": 2.6,
+   "de": "Guten Morgen.",
+   "ar": "صباح الخير."
+  },
+  {
+   "start": 3.0,
+   "end": 6.4,
+   "de": "Guten Morgen, zwei Fahrkarten nach Wiesbaden, bitte.",
+   "ar": "صباح الخير، تذكرتين لفيسبادن من فضلك."
+  },
+  {
+   "start": 7.2,
+   "end": 8.1,
+   "de": "Gerne.",
+   "ar": "بكل سرور."
+  },
+  {
+   "start": 8.3,
+   "end": 9.5,
+   "de": "Wann möchten Sie fahren?",
+   "ar": "عايزين تسافروا امتى؟"
+  },
+  {
+   "start": 10.1,
+   "end": 11.8,
+   "de": "Jetzt gleich, um halb 10.",
+   "ar": "دلوقتي على طول، الساعة 9 ونص."
+  },
+  {
+   "start": 13.1,
+   "end": 19.6,
+   "de": "Der nächste Zug fährt um 9:37 Uhr auf Gleis 5. Einfach oder hin und zurück?",
+   "ar": "القطر الجاي بيتحرك 9:37 من الرصيف 5. ذهاب بس ولا ذهاب وعودة؟"
+  },
+  {
+   "start": 19.9,
+   "end": 21.2,
+   "de": "Hin und zurück, bitte.",
+   "ar": "ذهاب وعودة من فضلك."
+  },
+  {
+   "start": 21.8,
+   "end": 24.3,
+   "de": "Fährt der Zug direkt oder müssen wir umsteigen?",
+   "ar": "القطر مباشر ولا لازم نغير؟"
+  },
+  {
+   "start": 25.2,
+   "end": 30.5,
+   "de": "Sie müssen in Mannheim umsteigen, um 11:33 Uhr kommen Sie in Wiesbaden an.",
+   "ar": "لازم تغيروا في مانهايم، وهتوصلوا فيسبادن الساعة 11:33."
+  },
+  {
+   "start": 30.5,
+   "end": 32.8,
+   "de": "Und wann möchten Sie zurückfahren?",
+   "ar": "وعايزين ترجعوا امتى؟"
+  },
+  {
+   "start": 33.3,
+   "end": 35.5,
+   "de": "Morgen, am besten so um neun.",
+   "ar": "بكرة، الأحسن حوالي الساعة 9."
+  },
+  {
+   "start": 36.5,
+   "end": 39.0,
+   "de": "9:02 Uhr?",
+   "ar": "9:02؟"
+  },
+  {
+   "start": 39.0,
+   "end": 42.5,
+   "de": "Ankunft in Stuttgart 11:08 Uhr, umsteigen in Frankfurt.",
+   "ar": "الوصول في شتوتجارت 11:08، التغيير في فرانكفورت."
+  },
+  {
+   "start": 42.9,
+   "end": 44.1,
+   "de": "Ja, das ist gut.",
+   "ar": "أيوه، ده كويس."
+  },
+  {
+   "start": 44.7,
+   "end": 46.5,
+   "de": "Möchten Sie auch Plätze reservieren?",
+   "ar": "عايزين تحجزوا مقاعد كمان؟"
+  },
+  {
+   "start": 47.1,
+   "end": 47.9,
+   "de": "Ja, bitte.",
+   "ar": "أيوه من فضلك."
+  },
+  {
+   "start": 48.4,
+   "end": 50.4,
+   "de": "Fahren Sie erste oder zweite Klasse?",
+   "ar": "درجة أولى ولا تانية؟"
+  },
+  {
+   "start": 50.4,
+   "end": 50.699999999999996,
+   "de": "Zweite Klasse.",
+   "ar": "تانية."
+  },
+  {
+   "start": 52.6,
+   "end": 54.1,
+   "de": "Wo möchten Sie sitzen?",
+   "ar": "عايزين تقعدوا فين؟"
+  },
+  {
+   "start": 54.5,
+   "end": 55.7,
+   "de": "Gang oder Fenster?",
+   "ar": "جنب الممر ولا الشباك؟"
+  },
+  {
+   "start": 56.1,
+   "end": 58.1,
+   "de": "Zwei Plätze nebeneinander, bitte.",
+   "ar": "مقعدين جنب بعض من فضلك."
+  },
+  {
+   "start": 58.5,
+   "end": 59.4,
+   "de": "Gut.",
+   "ar": "تمام."
+  },
+  {
+   "start": 59.7,
+   "end": 60.8,
+   "de": "Haben Sie beide eine BahnCard?",
+   "ar": "عندكم الاتنين بان كارد؟"
+  },
+  {
+   "start": 61.9,
+   "end": 63.0,
+   "de": "Ich habe keine.",
+   "ar": "معنديش."
+  },
+  {
+   "start": 63.1,
+   "end": 64.6,
+   "de": "Und du, Andreas?",
+   "ar": "وإنت يا أندرياس؟"
+  },
+  {
+   "start": 65.1,
+   "end": 66.2,
+   "de": "Ich auch nicht.",
+   "ar": "أنا كمان لأ."
+  },
+  {
+   "start": 66.8,
+   "end": 69.7,
+   "de": "Das macht dann 204 Euro für beide.",
+   "ar": "يبقى 204 يورو للاتنين."
+  },
+  {
+   "start": 70.1,
+   "end": 71.6,
+   "de": "Zahlen Sie mit Kreditkarte?",
+   "ar": "هتدفعوا بكارت ائتمان؟"
+  },
+  {
+   "start": 72.4,
+   "end": 73.2,
+   "de": "Ja, bitte.",
+   "ar": "أيوه من فضلك."
+  },
+  {
+   "start": 75.6,
+   "end": 78.1,
+   "de": "Hier sind Ihre Tickets … und der Beleg.",
+   "ar": "اتفضلوا تذاكركم … والإيصال."
+  },
+  {
+   "start": 78.4,
+   "end": 80.2,
+   "de": "Vielen Dank und eine gute Reise.",
+   "ar": "شكرا جزيلا ورحلة سعيدة."
+  },
+  {
+   "start": 80.6,
+   "end": 81.4,
+   "de": "Danke.",
+   "ar": "شكرا."
+  },
+  {
+   "start": 81.5,
+   "end": 82.3,
+   "de": "Auf Wiedersehen.",
+   "ar": "مع السلامة."
+  },
+  {
+   "start": 83.7,
+   "end": 85.5,
+   "de": "Jetzt aber schnell zum Zug.",
+   "ar": "دلوقتي بسرعة للقطر."
+  },
+  {
+   "start": 86.1,
+   "end": 86.9,
+   "de": "Kein Stress.",
+   "ar": "من غير توتر."
+  },
+  {
+   "start": 87.0,
+   "end": 88.3,
+   "de": "Wir haben noch drei Minuten.",
+   "ar": "لسه عندنا 3 دقايق."
+  }
+ ]
 }

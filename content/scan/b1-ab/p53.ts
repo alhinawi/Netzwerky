@@ -66,7 +66,7 @@ export const p53: ScanPage = {
     { id: 'b56', x: 651, y: 1147, w: 280, h: 19, text: 'der Zweck, -e', ar: 'الغرض' },
     { id: 'b57', x: 651, y: 1182, w: 280, h: 18, text: 'zweifeln (an + D.)', ar: 'يشك (في)' },
     { id: 'b58', x: 898, y: 50, w: 208, h: 44, text: 'Lernwortschatz', ar: 'المفردات' },
-    { id: 'b59', x: 1116, y: 24, w: 119, h: 84, text: '4', ar: '٤' },
+    { id: 'b59', x: 1116, y: 24, w: 119, h: 84, text: '4', ar: '4' },
     { id: 'b60', x: 92, y: 1468, w: 759, h: 13, text: 'Haben die Wörter eine positive oder eine negative Bedeutung? Notieren Sie + oder -.', ar: 'الكلمات دي معناها إيجابي ولا سلبي؟ اكتب + أو -.' },
     { id: 'b61', x: 91, y: 1508, w: 83, h: 16, text: 'fair', ar: 'منصف' },
     { id: 'b62', x: 297, y: 1508, w: 181, h: 16, text: 'kommunikativ', ar: 'تواصلي' },

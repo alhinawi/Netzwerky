@@ -9,7 +9,7 @@ export const p125: ScanPage = {
   height: 1753,
   words: [
     { id: 'b1', x: 617, y: 53, w: 378, h: 22, text: 'kurz und klar: Redemittel und Grammatik', ar: 'باختصار ووضوح: عبارات وقواعد' },
-    { id: 'b2', x: 1092, y: 22, w: 70, h: 52, text: '10', ar: '١٠' },
+    { id: 'b2', x: 1092, y: 22, w: 70, h: 52, text: '10', ar: '10' },
     { id: 'b3', x: 101, y: 166, w: 198, h: 18, text: 'eine Auswahl treffen', ar: 'يعمل اختيار' },
     { id: 'b4', x: 103, y: 192, w: 385, h: 22, text: 'Ich würde gerne bei ... mithelfen, weil ...', ar: 'كنت أحب أساعد في ...، لأن ...' },
     { id: 'b5', x: 103, y: 221, w: 263, h: 17, text: 'Ich könnte mir vorstellen, ...', ar: 'أقدر أتخيل ...' },

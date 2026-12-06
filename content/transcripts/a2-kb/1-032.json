@@ -1,262 +1,262 @@
 {
-  "track": "1-032",
-  "book": "a2-kb",
-  "page": 48,
-  "label": "Aufgabe 5b (1.32)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 2.4,
-      "end": 3.3,
-      "de": "Hallo?",
-      "ar": "ألو؟"
-    },
-    {
-      "start": 3.6,
-      "end": 6.0,
-      "de": "Hi Tim, ich bin’s.",
-      "ar": "أهلا تيم، أنا."
-    },
-    {
-      "start": 6.1,
-      "end": 7.6,
-      "de": "Und, alles klar?",
-      "ar": "وإيه، كله تمام؟"
-    },
-    {
-      "start": 7.9,
-      "end": 10.2,
-      "de": "Hallo Alia, ja, alles okay.",
-      "ar": "أهلا ألية، أيوه، كله تمام."
-    },
-    {
-      "start": 10.4,
-      "end": 11.1,
-      "de": "Und bei dir?",
-      "ar": "وإنتي؟"
-    },
-    {
-      "start": 11.1,
-      "end": 13.0,
-      "de": "Auch alles gut.",
-      "ar": "كله تمام برضه."
-    },
-    {
-      "start": 13.0,
-      "end": 18.1,
-      "de": "Ähm, du, sag mal, du hast doch bald Geburtstag …",
-      "ar": "ممم، اسمع، قريب عيد ميلادك …"
-    },
-    {
-      "start": 19.0,
-      "end": 21.8,
-      "de": "Machst du jetzt eigentlich eine Party oder nicht?",
-      "ar": "هتعمل حفلة ولا لأ؟"
-    },
-    {
-      "start": 22.6,
-      "end": 23.8,
-      "de": "Hast du dich entschieden?",
-      "ar": "قررت؟"
-    },
-    {
-      "start": 24.5,
-      "end": 27.5,
-      "de": "Ach, ich bin irgendwie viel zu spät dran mit allem.",
-      "ar": "آه، أنا متأخرة أوي في كل حاجة."
-    },
-    {
-      "start": 27.9,
-      "end": 31.7,
-      "de": "Vielleicht will ich eine Feier machen, aber ich weiß nicht, wann und wo.",
-      "ar": "يمكن أعمل حفلة، بس مش عارفة امتى وفين."
-    },
-    {
-      "start": 32.6,
-      "end": 34.8,
-      "de": "Na, vielleicht kann ich dir ja helfen.",
-      "ar": "طيب، يمكن أقدر أساعدك."
-    },
-    {
-      "start": 35.5,
-      "end": 37.5,
-      "de": "Und klar machst du eine Feier!",
-      "ar": "وأكيد هتعملي حفلة!"
-    },
-    {
-      "start": 37.9,
-      "end": 42.0,
-      "de": "Ich erinnere mich noch gut an letztes Jahr, die Party war doch super!",
-      "ar": "فاكر كويس السنة اللي فاتت، الحفلة كانت جامدة!"
-    },
-    {
-      "start": 42.3,
-      "end": 43.2,
-      "de": "Ja, vielleicht.",
-      "ar": "أيوه، يمكن."
-    },
-    {
-      "start": 43.7,
-      "end": 44.7,
-      "de": "Hast du eine Idee?",
-      "ar": "عندك فكرة؟"
-    },
-    {
-      "start": 44.9,
-      "end": 47.0,
-      "de": "Warum feierst du nicht bei dir zu Hause?",
-      "ar": "ليه ما تعمليهاش في بيتك؟"
-    },
-    {
-      "start": 47.5,
-      "end": 51.6,
-      "de": "Jeder bringt was zu Essen mit, dann ist es doch gar nicht so viel Arbeit.",
-      "ar": "كل واحد يجيب أكل، فمش هيبقى شغل كتير."
-    },
-    {
-      "start": 51.7,
-      "end": 54.4,
-      "de": "Ja, aber du kennst doch unseren Nachbarn.",
-      "ar": "أيوه، بس إنت عارف جارنا."
-    },
-    {
-      "start": 54.8,
-      "end": 57.9,
-      "de": "Der mag uns nicht und schimpft immer, dass wir so laut sind …",
-      "ar": "مش بيحبنا وبيزعق دايما إننا صوتنا عالي …"
-    },
-    {
-      "start": 58.4,
-      "end": 60.6,
-      "de": "Ich glaube, da kann ich nicht zu Hause feiern.",
-      "ar": "أعتقد إني مقدرش أعملها في البيت."
-    },
-    {
-      "start": 60.6,
-      "end": 62.0,
-      "de": "Das gibt nur Ärger.",
-      "ar": "هيجيب مشاكل بس."
-    },
-    {
-      "start": 62.5,
-      "end": 67.1,
-      "de": "Ich will ja, dass die Leute auf meiner Party Spaß haben, sich unterhalten und tanzen.",
-      "ar": "أنا عايزة الناس تستمتع في حفلتي وتتكلم وترقص."
-    },
-    {
-      "start": 67.2,
-      "end": 69.2,
-      "de": "Ach so – hm.",
-      "ar": "آه كده – همم."
-    },
-    {
-      "start": 69.2,
-      "end": 71.2,
-      "de": "Vielleicht kannst du in einer Bar feiern?",
-      "ar": "يمكن تعمليها في بار؟"
-    },
-    {
-      "start": 72.1,
-      "end": 75.0,
-      "de": "Weißt du denn schon, wie viele Leute du einladen willst?",
-      "ar": "عارفة هتعزمي كام واحد؟"
-    },
-    {
-      "start": 75.4,
-      "end": 79.2,
-      "de": "Ich weiß noch nicht, vielleicht 30 oder 40 Personen.",
-      "ar": "لسه مش عارفة، يمكن ٣٠ أو ٤٠ شخص."
-    },
-    {
-      "start": 79.6,
-      "end": 82.1,
-      "de": "Aber ich weiß ja auch gar nicht, wer Zeit hat.",
-      "ar": "وكمان مش عارفة مين عنده وقت."
-    },
-    {
-      "start": 82.1,
-      "end": 85.0,
-      "de": "Also komm, jetzt sei mal nicht so negativ!",
-      "ar": "يلا بقى، ما تبقيش سلبية كده!"
-    },
-    {
-      "start": 85.5,
-      "end": 87.0,
-      "de": "Hast du heute Abend Zeit?",
-      "ar": "عندك وقت الليلة؟"
-    },
-    {
-      "start": 87.5,
-      "end": 91.0,
-      "de": "Wir können uns doch treffen und deine Party richtig planen.",
-      "ar": "ممكن نتقابل ونخطط لحفلتك صح."
-    },
-    {
-      "start": 91.0,
-      "end": 91.8,
-      "de": "Echt?",
-      "ar": "بجد؟"
-    },
-    {
-      "start": 92.0,
-      "end": 93.4,
-      "de": "Das ist wirklich nett.",
-      "ar": "ده لطيف بجد."
-    },
-    {
-      "start": 93.5,
-      "end": 94.1,
-      "de": "Danke!",
-      "ar": "شكرا!"
-    },
-    {
-      "start": 94.3,
-      "end": 95.3,
-      "de": "Na also!",
-      "ar": "أهو كده!"
-    },
-    {
-      "start": 95.5,
-      "end": 98.4,
-      "de": "Treffen wir uns im „Café Kosmos“ um halb acht?",
-      "ar": "نتقابل في «كافيه كوزموس» الساعة ٧ ونص؟"
-    },
-    {
-      "start": 98.4,
-      "end": 98.7,
-      "de": "Im „Café Kosmos“?",
-      "ar": "في «كافيه كوزموس»؟"
-    },
-    {
-      "start": 99.8,
-      "end": 103.6,
-      "de": "Das ist eine super Idee – vielleicht kann ich ja auch da feiern.",
-      "ar": "فكرة جامدة – يمكن أعمل الحفلة هناك كمان."
-    },
-    {
-      "start": 103.9,
-      "end": 106.3,
-      "de": "Das können wir ja dann nachher gleich fragen.",
-      "ar": "ممكن نسألهم على طول بعدين."
-    },
-    {
-      "start": 106.9,
-      "end": 110.0,
-      "de": "Also, ich freue mich schon sehr auf die Party!",
-      "ar": "أنا متحمسة أوي للحفلة!"
-    },
-    {
-      "start": 110.0,
-      "end": 111.7,
-      "de": "Super, bis heute Abend!",
-      "ar": "جامد، أشوفك الليلة!"
-    },
-    {
-      "start": 111.8,
-      "end": 112.3,
-      "de": "Ciao!",
-      "ar": "سلام!"
-    }
-  ]
+ "track": "1-032",
+ "book": "a2-kb",
+ "page": 48,
+ "label": "Aufgabe 5b (1.32)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 2.4,
+   "end": 3.3,
+   "de": "Hallo?",
+   "ar": "ألو؟"
+  },
+  {
+   "start": 3.6,
+   "end": 6.0,
+   "de": "Hi Tim, ich bin’s.",
+   "ar": "أهلا تيم، أنا."
+  },
+  {
+   "start": 6.1,
+   "end": 7.6,
+   "de": "Und, alles klar?",
+   "ar": "وإيه، كله تمام؟"
+  },
+  {
+   "start": 7.9,
+   "end": 10.2,
+   "de": "Hallo Alia, ja, alles okay.",
+   "ar": "أهلا ألية، أيوه، كله تمام."
+  },
+  {
+   "start": 10.4,
+   "end": 11.1,
+   "de": "Und bei dir?",
+   "ar": "وإنتي؟"
+  },
+  {
+   "start": 11.1,
+   "end": 13.0,
+   "de": "Auch alles gut.",
+   "ar": "كله تمام برضه."
+  },
+  {
+   "start": 13.0,
+   "end": 18.1,
+   "de": "Ähm, du, sag mal, du hast doch bald Geburtstag …",
+   "ar": "ممم، اسمع، قريب عيد ميلادك …"
+  },
+  {
+   "start": 19.0,
+   "end": 21.8,
+   "de": "Machst du jetzt eigentlich eine Party oder nicht?",
+   "ar": "هتعمل حفلة ولا لأ؟"
+  },
+  {
+   "start": 22.6,
+   "end": 23.8,
+   "de": "Hast du dich entschieden?",
+   "ar": "قررت؟"
+  },
+  {
+   "start": 24.5,
+   "end": 27.5,
+   "de": "Ach, ich bin irgendwie viel zu spät dran mit allem.",
+   "ar": "آه، أنا متأخرة أوي في كل حاجة."
+  },
+  {
+   "start": 27.9,
+   "end": 31.7,
+   "de": "Vielleicht will ich eine Feier machen, aber ich weiß nicht, wann und wo.",
+   "ar": "يمكن أعمل حفلة، بس مش عارفة امتى وفين."
+  },
+  {
+   "start": 32.6,
+   "end": 34.8,
+   "de": "Na, vielleicht kann ich dir ja helfen.",
+   "ar": "طيب، يمكن أقدر أساعدك."
+  },
+  {
+   "start": 35.5,
+   "end": 37.5,
+   "de": "Und klar machst du eine Feier!",
+   "ar": "وأكيد هتعملي حفلة!"
+  },
+  {
+   "start": 37.9,
+   "end": 42.0,
+   "de": "Ich erinnere mich noch gut an letztes Jahr, die Party war doch super!",
+   "ar": "فاكر كويس السنة اللي فاتت، الحفلة كانت جامدة!"
+  },
+  {
+   "start": 42.3,
+   "end": 43.2,
+   "de": "Ja, vielleicht.",
+   "ar": "أيوه، يمكن."
+  },
+  {
+   "start": 43.7,
+   "end": 44.7,
+   "de": "Hast du eine Idee?",
+   "ar": "عندك فكرة؟"
+  },
+  {
+   "start": 44.9,
+   "end": 47.0,
+   "de": "Warum feierst du nicht bei dir zu Hause?",
+   "ar": "ليه ما تعمليهاش في بيتك؟"
+  },
+  {
+   "start": 47.5,
+   "end": 51.6,
+   "de": "Jeder bringt was zu Essen mit, dann ist es doch gar nicht so viel Arbeit.",
+   "ar": "كل واحد يجيب أكل، فمش هيبقى شغل كتير."
+  },
+  {
+   "start": 51.7,
+   "end": 54.4,
+   "de": "Ja, aber du kennst doch unseren Nachbarn.",
+   "ar": "أيوه، بس إنت عارف جارنا."
+  },
+  {
+   "start": 54.8,
+   "end": 57.9,
+   "de": "Der mag uns nicht und schimpft immer, dass wir so laut sind …",
+   "ar": "مش بيحبنا وبيزعق دايما إننا صوتنا عالي …"
+  },
+  {
+   "start": 58.4,
+   "end": 60.6,
+   "de": "Ich glaube, da kann ich nicht zu Hause feiern.",
+   "ar": "أعتقد إني مقدرش أعملها في البيت."
+  },
+  {
+   "start": 60.6,
+   "end": 62.0,
+   "de": "Das gibt nur Ärger.",
+   "ar": "هيجيب مشاكل بس."
+  },
+  {
+   "start": 62.5,
+   "end": 67.1,
+   "de": "Ich will ja, dass die Leute auf meiner Party Spaß haben, sich unterhalten und tanzen.",
+   "ar": "أنا عايزة الناس تستمتع في حفلتي وتتكلم وترقص."
+  },
+  {
+   "start": 67.2,
+   "end": 69.2,
+   "de": "Ach so – hm.",
+   "ar": "آه كده – همم."
+  },
+  {
+   "start": 69.2,
+   "end": 71.2,
+   "de": "Vielleicht kannst du in einer Bar feiern?",
+   "ar": "يمكن تعمليها في بار؟"
+  },
+  {
+   "start": 72.1,
+   "end": 75.0,
+   "de": "Weißt du denn schon, wie viele Leute du einladen willst?",
+   "ar": "عارفة هتعزمي كام واحد؟"
+  },
+  {
+   "start": 75.4,
+   "end": 79.2,
+   "de": "Ich weiß noch nicht, vielleicht 30 oder 40 Personen.",
+   "ar": "لسه مش عارفة، يمكن 30 أو 40 شخص."
+  },
+  {
+   "start": 79.6,
+   "end": 82.1,
+   "de": "Aber ich weiß ja auch gar nicht, wer Zeit hat.",
+   "ar": "وكمان مش عارفة مين عنده وقت."
+  },
+  {
+   "start": 82.1,
+   "end": 85.0,
+   "de": "Also komm, jetzt sei mal nicht so negativ!",
+   "ar": "يلا بقى، ما تبقيش سلبية كده!"
+  },
+  {
+   "start": 85.5,
+   "end": 87.0,
+   "de": "Hast du heute Abend Zeit?",
+   "ar": "عندك وقت الليلة؟"
+  },
+  {
+   "start": 87.5,
+   "end": 91.0,
+   "de": "Wir können uns doch treffen und deine Party richtig planen.",
+   "ar": "ممكن نتقابل ونخطط لحفلتك صح."
+  },
+  {
+   "start": 91.0,
+   "end": 91.8,
+   "de": "Echt?",
+   "ar": "بجد؟"
+  },
+  {
+   "start": 92.0,
+   "end": 93.4,
+   "de": "Das ist wirklich nett.",
+   "ar": "ده لطيف بجد."
+  },
+  {
+   "start": 93.5,
+   "end": 94.1,
+   "de": "Danke!",
+   "ar": "شكرا!"
+  },
+  {
+   "start": 94.3,
+   "end": 95.3,
+   "de": "Na also!",
+   "ar": "أهو كده!"
+  },
+  {
+   "start": 95.5,
+   "end": 98.4,
+   "de": "Treffen wir uns im „Café Kosmos“ um halb acht?",
+   "ar": "نتقابل في «كافيه كوزموس» الساعة 7 ونص؟"
+  },
+  {
+   "start": 98.4,
+   "end": 98.7,
+   "de": "Im „Café Kosmos“?",
+   "ar": "في «كافيه كوزموس»؟"
+  },
+  {
+   "start": 99.8,
+   "end": 103.6,
+   "de": "Das ist eine super Idee – vielleicht kann ich ja auch da feiern.",
+   "ar": "فكرة جامدة – يمكن أعمل الحفلة هناك كمان."
+  },
+  {
+   "start": 103.9,
+   "end": 106.3,
+   "de": "Das können wir ja dann nachher gleich fragen.",
+   "ar": "ممكن نسألهم على طول بعدين."
+  },
+  {
+   "start": 106.9,
+   "end": 110.0,
+   "de": "Also, ich freue mich schon sehr auf die Party!",
+   "ar": "أنا متحمسة أوي للحفلة!"
+  },
+  {
+   "start": 110.0,
+   "end": 111.7,
+   "de": "Super, bis heute Abend!",
+   "ar": "جامد، أشوفك الليلة!"
+  },
+  {
+   "start": 111.8,
+   "end": 112.3,
+   "de": "Ciao!",
+   "ar": "سلام!"
+  }
+ ]
 }

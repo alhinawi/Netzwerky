@@ -20,7 +20,7 @@ export const p65: ScanPage = {
     { id: 'capF1', x: 812, y: 840, w: 358, h: 22, text: 'In jedem Haushalt gibt es Roboter,', ar: 'في كل بيت هيبقى فيه روبوتات،' },
     { id: 'capF2', x: 812, y: 864, w: 300, h: 22, text: 'die staubsaugen oder andere', ar: 'بتكنس أو بتعمل' },
     { id: 'capF3', x: 812, y: 892, w: 260, h: 22, text: 'Hausarbeiten übernehmen.', ar: 'شغل البيت التاني.' },
-    { id: 'i2a', x: 117, y: 1208, w: 875, h: 26, text: '2 a Arbeiten Sie in Gruppen. Was ändert sich noch in der Zukunft? Notieren Sie fünf Ideen.', ar: '٢ أ اشتغلوا في جروبات. إيه اللي هيتغير كمان في المستقبل؟ اكتبوا خمس أفكار.' },
+    { id: 'i2a', x: 117, y: 1208, w: 875, h: 26, text: '2 a Arbeiten Sie in Gruppen. Was ändert sich noch in der Zukunft? Notieren Sie fünf Ideen.', ar: '2 أ اشتغلوا في جروبات. إيه اللي هيتغير كمان في المستقبل؟ اكتبوا خمس أفكار.' },
     { id: 'bsp1', x: 183, y: 1245, w: 787, h: 24, text: 'In der Zukunft gibt es keine Schulen mehr und alle lernen nur noch digital', ar: 'في المستقبل مش هيبقى فيه مدارس وكل الناس هتذاكر أونلاين بس' },
     { id: 'bsp2', x: 183, y: 1273, w: 190, h: 24, text: 'von zu Hause aus.', ar: 'من البيت.' },
     { id: 'i2b1', x: 144, y: 1332, w: 881, h: 24, text: 'b Tauschen Sie Ihre Ideen mit einer anderen Gruppe und diskutieren Sie. Was ist realistisch?', ar: 'ب تبادلوا أفكاركم مع جروب تاني واتناقشوا. إيه الواقعي؟' },

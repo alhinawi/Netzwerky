@@ -1,250 +1,250 @@
 {
-  "track": "1-007",
-  "book": "a2-kb",
-  "page": 14,
-  "label": "Aufgabe 9a (1.7)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.0,
-      "end": 3.0,
-      "de": "Hast du es auch schon gehört, Gloria?",
-      "ar": "سمعتي ده كمان يا جلوريا؟"
-    },
-    {
-      "start": 3.0,
-      "end": 8.1,
-      "de": "In der Vorstadt gibt es ein neues Lokal, das „lichtlos“.",
-      "ar": "في الضاحية فيه مكان جديد اسمه «ليشتلوس» (بلا نور)."
-    },
-    {
-      "start": 8.1,
-      "end": 14.3,
-      "de": "Man kann dort Kaffee trinken und auch essen, aber es ist total dunkel, ohne Licht.",
-      "ar": "تقدر تشرب قهوة وتاكل هناك، بس المكان ضلمة خالص، من غير نور."
-    },
-    {
-      "start": 14.3,
-      "end": 16.1,
-      "de": "Eben lichtlos.",
-      "ar": "يعني بلا نور فعلا."
-    },
-    {
-      "start": 16.1,
-      "end": 18.1,
-      "de": "Warst du schon dort, Nele?",
-      "ar": "روحتيه قبل كده يا نيلي؟"
-    },
-    {
-      "start": 18.1,
-      "end": 21.1,
-      "de": "Nein, aber ein paar Freunde von mir.",
-      "ar": "لا، بس كام واحد من أصحابي."
-    },
-    {
-      "start": 21.1,
-      "end": 23.1,
-      "de": "Es hat ihnen super gefallen.",
-      "ar": "عجبهم جدا."
-    },
-    {
-      "start": 23.1,
-      "end": 28.1,
-      "de": "Man isst und trinkt, aber man sieht nichts dabei, gar nichts.",
-      "ar": "بتاكل وبتشرب، بس مش بتشوف حاجة خالص."
-    },
-    {
-      "start": 28.1,
-      "end": 30.3,
-      "de": "Ich möchte da auch gerne mal hingehen.",
-      "ar": "نفسي أروحه أنا كمان مرة."
-    },
-    {
-      "start": 30.3,
-      "end": 32.2,
-      "de": "Kommst du mit?",
-      "ar": "جاية معايا؟"
-    },
-    {
-      "start": 32.2,
-      "end": 34.1,
-      "de": "Ich weiß nicht.",
-      "ar": "مش عارفة."
-    },
-    {
-      "start": 34.1,
-      "end": 36.1,
-      "de": "Ich finde das ziemlich komisch.",
-      "ar": "شايفاه غريب شوية."
-    },
-    {
-      "start": 36.1,
-      "end": 38.1,
-      "de": "Plötzlich ist das Licht aus.",
-      "ar": "فجأة النور بيطفي."
-    },
-    {
-      "start": 38.1,
-      "end": 41.1,
-      "de": "Nein, nein, da ist es immer dunkel.",
-      "ar": "لا لا، هناك دايما ضلمة."
-    },
-    {
-      "start": 41.1,
-      "end": 44.0,
-      "de": "Komm, das wird spannend.",
-      "ar": "تعالي، هتبقى مثيرة."
-    },
-    {
-      "start": 44.0,
-      "end": 46.0,
-      "de": "Und wie findet man seinen Platz?",
-      "ar": "وإزاي الواحد يلاقي مكانه؟"
-    },
-    {
-      "start": 46.0,
-      "end": 51.2,
-      "de": "Die Kellnerinnen und Kellner nehmen dich an der Hand und bringen dich zum Tisch.",
-      "ar": "الجرسونات والجرسون بيمسكوا إيدك ويوصلوك للترابيزة."
-    },
-    {
-      "start": 51.2,
-      "end": 53.1,
-      "de": "Und wie bestellt man?",
-      "ar": "وإزاي بنطلب؟"
-    },
-    {
-      "start": 53.1,
-      "end": 55.1,
-      "de": "Man kann ja keine Speisekarte lesen.",
-      "ar": "ما ينفعش نقرا المنيو أصلا."
-    },
-    {
-      "start": 55.1,
-      "end": 58.1,
-      "de": "Das macht man beim Eingang, an der Rezeption.",
-      "ar": "ده بيتعمل عند الدخول، في الاستقبال."
-    },
-    {
-      "start": 58.1,
-      "end": 61.2,
-      "de": "Dort bezahlt man auch nach dem Essen.",
-      "ar": "وهناك بتدفع بعد الأكل كمان."
-    },
-    {
-      "start": 61.2,
-      "end": 63.1,
-      "de": "Aber Essen ohne Licht?",
-      "ar": "بس أكل من غير نور؟"
-    },
-    {
-      "start": 63.1,
-      "end": 65.1,
-      "de": "Das ist schon komisch.",
-      "ar": "ده غريب فعلا."
-    },
-    {
-      "start": 65.1,
-      "end": 68.1,
-      "de": "Da kann man das Essen auf dem Teller gar nicht finden.",
-      "ar": "مش هتلاقي الأكل في الطبق أصلا."
-    },
-    {
-      "start": 68.1,
-      "end": 70.2,
-      "de": "Das sieht bestimmt dumm aus.",
-      "ar": "أكيد شكلي هيبقى غبي."
-    },
-    {
-      "start": 70.2,
-      "end": 72.1,
-      "de": "Das macht doch nichts.",
-      "ar": "مفيش مشكلة."
-    },
-    {
-      "start": 72.1,
-      "end": 76.1,
-      "de": "Du siehst nichts, aber alle anderen sehen auch nichts.",
-      "ar": "إنتي مش شايفة حاجة، بس كل الناس مش شايفة برضه."
-    },
-    {
-      "start": 76.1,
-      "end": 78.1,
-      "de": "Ich finde das interessant.",
-      "ar": "أنا شايفاه مثير للاهتمام."
-    },
-    {
-      "start": 78.1,
-      "end": 80.1,
-      "de": "Man muss da ganz anders aufpassen.",
-      "ar": "لازم تنتبه بطريقة مختلفة خالص."
-    },
-    {
-      "start": 80.1,
-      "end": 82.1,
-      "de": "Das möchte ich erleben.",
-      "ar": "عايزة أجرب ده."
-    },
-    {
-      "start": 82.1,
-      "end": 84.1,
-      "de": "Wann willst du denn dahin?",
-      "ar": "عايزة تروحي امتى؟"
-    },
-    {
-      "start": 84.1,
-      "end": 86.2,
-      "de": "Vielleicht am Freitag in zwei Wochen.",
-      "ar": "يمكن يوم الجمعة بعد أسبوعين."
-    },
-    {
-      "start": 86.2,
-      "end": 89.2,
-      "de": "Hast du am 22. Zeit?",
-      "ar": "عندك وقت يوم ٢٢؟"
-    },
-    {
-      "start": 89.2,
-      "end": 91.0,
-      "de": "Moment.",
-      "ar": "لحظة."
-    },
-    {
-      "start": 91.0,
-      "end": 96.1,
-      "de": "Am Freitag, am 22.",
-      "ar": "الجمعة، يوم ٢٢."
-    },
-    {
-      "start": 96.1,
-      "end": 98.0,
-      "de": "Ja, das geht.",
-      "ar": "أيوه، ينفع."
-    },
-    {
-      "start": 98.0,
-      "end": 100.0,
-      "de": "Wir können auch Ole und Simon fragen.",
-      "ar": "ممكن نسأل أولي وسايمون كمان."
-    },
-    {
-      "start": 100.0,
-      "end": 102.0,
-      "de": "Vielleicht kommen sie auch mit.",
-      "ar": "يمكن ييجوا معانا."
-    },
-    {
-      "start": 102.0,
-      "end": 104.0,
-      "de": "Das ist eine gute Idee.",
-      "ar": "فكرة حلوة."
-    },
-    {
-      "start": 104.0,
-      "end": 106.0,
-      "de": "Ich reserviere uns gleich mal einen Tisch.",
-      "ar": "هحجزلنا ترابيزة حالا."
-    }
-  ]
+ "track": "1-007",
+ "book": "a2-kb",
+ "page": 14,
+ "label": "Aufgabe 9a (1.7)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.0,
+   "de": "Hast du es auch schon gehört, Gloria?",
+   "ar": "سمعتي ده كمان يا جلوريا؟"
+  },
+  {
+   "start": 3.0,
+   "end": 8.1,
+   "de": "In der Vorstadt gibt es ein neues Lokal, das „lichtlos“.",
+   "ar": "في الضاحية فيه مكان جديد اسمه «ليشتلوس» (بلا نور)."
+  },
+  {
+   "start": 8.1,
+   "end": 14.3,
+   "de": "Man kann dort Kaffee trinken und auch essen, aber es ist total dunkel, ohne Licht.",
+   "ar": "تقدر تشرب قهوة وتاكل هناك، بس المكان ضلمة خالص، من غير نور."
+  },
+  {
+   "start": 14.3,
+   "end": 16.1,
+   "de": "Eben lichtlos.",
+   "ar": "يعني بلا نور فعلا."
+  },
+  {
+   "start": 16.1,
+   "end": 18.1,
+   "de": "Warst du schon dort, Nele?",
+   "ar": "روحتيه قبل كده يا نيلي؟"
+  },
+  {
+   "start": 18.1,
+   "end": 21.1,
+   "de": "Nein, aber ein paar Freunde von mir.",
+   "ar": "لا، بس كام واحد من أصحابي."
+  },
+  {
+   "start": 21.1,
+   "end": 23.1,
+   "de": "Es hat ihnen super gefallen.",
+   "ar": "عجبهم جدا."
+  },
+  {
+   "start": 23.1,
+   "end": 28.1,
+   "de": "Man isst und trinkt, aber man sieht nichts dabei, gar nichts.",
+   "ar": "بتاكل وبتشرب، بس مش بتشوف حاجة خالص."
+  },
+  {
+   "start": 28.1,
+   "end": 30.3,
+   "de": "Ich möchte da auch gerne mal hingehen.",
+   "ar": "نفسي أروحه أنا كمان مرة."
+  },
+  {
+   "start": 30.3,
+   "end": 32.2,
+   "de": "Kommst du mit?",
+   "ar": "جاية معايا؟"
+  },
+  {
+   "start": 32.2,
+   "end": 34.1,
+   "de": "Ich weiß nicht.",
+   "ar": "مش عارفة."
+  },
+  {
+   "start": 34.1,
+   "end": 36.1,
+   "de": "Ich finde das ziemlich komisch.",
+   "ar": "شايفاه غريب شوية."
+  },
+  {
+   "start": 36.1,
+   "end": 38.1,
+   "de": "Plötzlich ist das Licht aus.",
+   "ar": "فجأة النور بيطفي."
+  },
+  {
+   "start": 38.1,
+   "end": 41.1,
+   "de": "Nein, nein, da ist es immer dunkel.",
+   "ar": "لا لا، هناك دايما ضلمة."
+  },
+  {
+   "start": 41.1,
+   "end": 44.0,
+   "de": "Komm, das wird spannend.",
+   "ar": "تعالي، هتبقى مثيرة."
+  },
+  {
+   "start": 44.0,
+   "end": 46.0,
+   "de": "Und wie findet man seinen Platz?",
+   "ar": "وإزاي الواحد يلاقي مكانه؟"
+  },
+  {
+   "start": 46.0,
+   "end": 51.2,
+   "de": "Die Kellnerinnen und Kellner nehmen dich an der Hand und bringen dich zum Tisch.",
+   "ar": "الجرسونات والجرسون بيمسكوا إيدك ويوصلوك للترابيزة."
+  },
+  {
+   "start": 51.2,
+   "end": 53.1,
+   "de": "Und wie bestellt man?",
+   "ar": "وإزاي بنطلب؟"
+  },
+  {
+   "start": 53.1,
+   "end": 55.1,
+   "de": "Man kann ja keine Speisekarte lesen.",
+   "ar": "ما ينفعش نقرا المنيو أصلا."
+  },
+  {
+   "start": 55.1,
+   "end": 58.1,
+   "de": "Das macht man beim Eingang, an der Rezeption.",
+   "ar": "ده بيتعمل عند الدخول، في الاستقبال."
+  },
+  {
+   "start": 58.1,
+   "end": 61.2,
+   "de": "Dort bezahlt man auch nach dem Essen.",
+   "ar": "وهناك بتدفع بعد الأكل كمان."
+  },
+  {
+   "start": 61.2,
+   "end": 63.1,
+   "de": "Aber Essen ohne Licht?",
+   "ar": "بس أكل من غير نور؟"
+  },
+  {
+   "start": 63.1,
+   "end": 65.1,
+   "de": "Das ist schon komisch.",
+   "ar": "ده غريب فعلا."
+  },
+  {
+   "start": 65.1,
+   "end": 68.1,
+   "de": "Da kann man das Essen auf dem Teller gar nicht finden.",
+   "ar": "مش هتلاقي الأكل في الطبق أصلا."
+  },
+  {
+   "start": 68.1,
+   "end": 70.2,
+   "de": "Das sieht bestimmt dumm aus.",
+   "ar": "أكيد شكلي هيبقى غبي."
+  },
+  {
+   "start": 70.2,
+   "end": 72.1,
+   "de": "Das macht doch nichts.",
+   "ar": "مفيش مشكلة."
+  },
+  {
+   "start": 72.1,
+   "end": 76.1,
+   "de": "Du siehst nichts, aber alle anderen sehen auch nichts.",
+   "ar": "إنتي مش شايفة حاجة، بس كل الناس مش شايفة برضه."
+  },
+  {
+   "start": 76.1,
+   "end": 78.1,
+   "de": "Ich finde das interessant.",
+   "ar": "أنا شايفاه مثير للاهتمام."
+  },
+  {
+   "start": 78.1,
+   "end": 80.1,
+   "de": "Man muss da ganz anders aufpassen.",
+   "ar": "لازم تنتبه بطريقة مختلفة خالص."
+  },
+  {
+   "start": 80.1,
+   "end": 82.1,
+   "de": "Das möchte ich erleben.",
+   "ar": "عايزة أجرب ده."
+  },
+  {
+   "start": 82.1,
+   "end": 84.1,
+   "de": "Wann willst du denn dahin?",
+   "ar": "عايزة تروحي امتى؟"
+  },
+  {
+   "start": 84.1,
+   "end": 86.2,
+   "de": "Vielleicht am Freitag in zwei Wochen.",
+   "ar": "يمكن يوم الجمعة بعد أسبوعين."
+  },
+  {
+   "start": 86.2,
+   "end": 89.2,
+   "de": "Hast du am 22. Zeit?",
+   "ar": "عندك وقت يوم 22؟"
+  },
+  {
+   "start": 89.2,
+   "end": 91.0,
+   "de": "Moment.",
+   "ar": "لحظة."
+  },
+  {
+   "start": 91.0,
+   "end": 96.1,
+   "de": "Am Freitag, am 22.",
+   "ar": "الجمعة، يوم 22."
+  },
+  {
+   "start": 96.1,
+   "end": 98.0,
+   "de": "Ja, das geht.",
+   "ar": "أيوه، ينفع."
+  },
+  {
+   "start": 98.0,
+   "end": 100.0,
+   "de": "Wir können auch Ole und Simon fragen.",
+   "ar": "ممكن نسأل أولي وسايمون كمان."
+  },
+  {
+   "start": 100.0,
+   "end": 102.0,
+   "de": "Vielleicht kommen sie auch mit.",
+   "ar": "يمكن ييجوا معانا."
+  },
+  {
+   "start": 102.0,
+   "end": 104.0,
+   "de": "Das ist eine gute Idee.",
+   "ar": "فكرة حلوة."
+  },
+  {
+   "start": 104.0,
+   "end": 106.0,
+   "de": "Ich reserviere uns gleich mal einen Tisch.",
+   "ar": "هحجزلنا ترابيزة حالا."
+  }
+ ]
 }

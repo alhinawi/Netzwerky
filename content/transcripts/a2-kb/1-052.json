@@ -1,244 +1,244 @@
 {
-  "track": "1-052",
-  "book": "a2-kb",
-  "page": 65,
-  "label": "Aufgabe 2a (1.52)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.6,
-      "end": 3.9,
-      "de": "Du hast ja noch gar nichts von der Fahrt nach Köln erzählt.",
-      "ar": "إنت لسه ما حكيتش حاجة عن الرحلة لكولن."
-    },
-    {
-      "start": 4.4,
-      "end": 5.8,
-      "de": "Wie war’s mit deiner Klasse?",
-      "ar": "كانت عاملة إزاي مع فصلك؟"
-    },
-    {
-      "start": 6.5,
-      "end": 9.3,
-      "de": "Es war anstrengend, aber gut.",
-      "ar": "كان مجهد، بس كويس."
-    },
-    {
-      "start": 10.0,
-      "end": 14.1,
-      "de": "Ich bin ja gern mit den Schülern unterwegs, es ist so anders als in der Schule.",
-      "ar": "أنا بحب أسافر مع الطلبة، ده مختلف جدا عن المدرسة."
-    },
-    {
-      "start": 14.6,
-      "end": 16.9,
-      "de": "Aber vorher muss man alles organisieren …",
-      "ar": "بس قبلها لازم الواحد ينظم كل حاجة …"
-    },
-    {
-      "start": 16.9,
-      "end": 18.9,
-      "de": "Ich weiß, das machst du nicht gern.",
-      "ar": "عارفة إنك مش بتحب ده."
-    },
-    {
-      "start": 19.1,
-      "end": 20.5,
-      "de": "Du bist lieber in der Klasse.",
-      "ar": "إنت بتفضل تكون في الفصل."
-    },
-    {
-      "start": 20.7,
-      "end": 22.3,
-      "de": "In der Klasse und draußen.",
-      "ar": "في الفصل وبره."
-    },
-    {
-      "start": 23.2,
-      "end": 25.6,
-      "de": "Am liebsten mache ich mit den Schülern Projekte.",
-      "ar": "أكتر حاجة بحبها إني أعمل مشاريع مع الطلبة."
-    },
-    {
-      "start": 25.8,
-      "end": 29.7,
-      "de": "Das macht ihnen Spaß, sie arbeiten selbst und ich kann sie beraten.",
-      "ar": "بتعجبهم، بيشتغلوا بنفسهم وأنا بنصحهم."
-    },
-    {
-      "start": 29.7,
-      "end": 31.9,
-      "de": "Da lernen sie auch am meisten.",
-      "ar": "وهناك بيتعلموا أكتر حاجة."
-    },
-    {
-      "start": 32.3,
-      "end": 32.8,
-      "de": "Aber …",
-      "ar": "بس …"
-    },
-    {
-      "start": 32.8,
-      "end": 33.6,
-      "de": "Aber was?",
-      "ar": "بس إيه؟"
-    },
-    {
-      "start": 33.9,
-      "end": 36.4,
-      "de": "Die Schule beginnt viel zu früh am Morgen.",
-      "ar": "المدرسة بتبدأ بدري أوي الصبح."
-    },
-    {
-      "start": 37.0,
-      "end": 39.1,
-      "de": "Um 8:00 Uhr sind die Schüler noch nicht wach.",
-      "ar": "الساعة ٨ الطلبة لسه مش صاحيين."
-    },
-    {
-      "start": 39.6,
-      "end": 42.8,
-      "de": "Das ist einfach blöd, für die Schüler und die Lehrer.",
-      "ar": "ده غبي ببساطة، للطلبة والمدرسين."
-    },
-    {
-      "start": 43.4,
-      "end": 47.6,
-      "de": "Aber wenigstens muss ich meistens nicht am Wochenende arbeiten wie du.",
-      "ar": "بس على الأقل غالبا مش لازم أشتغل في الويك إند زيكي."
-    },
-    {
-      "start": 48.3,
-      "end": 50.6,
-      "de": "Na ja, der letzte Monat war schon stressig.",
-      "ar": "أيوه، الشهر اللي فات كان مجهد فعلا."
-    },
-    {
-      "start": 50.9,
-      "end": 56.3,
-      "de": "Diese Baustelle ist einfach schwierig, aber das Haus muss in drei Monaten fertig sein.",
-      "ar": "موقع البناء ده صعب، بس البيت لازم يخلص في ٣ شهور."
-    },
-    {
-      "start": 56.8,
-      "end": 58.8,
-      "de": "Ich muss da die Termine einhalten.",
-      "ar": "لازم ألتزم بالمواعيد."
-    },
-    {
-      "start": 59.4,
-      "end": 63.1,
-      "de": "Das nervt manchmal, klar, aber es ist einfach so.",
-      "ar": "ده بيعصب ساعات، طبعا، بس هي كده."
-    },
-    {
-      "start": 63.1,
-      "end": 66.2,
-      "de": "Letzten Samstag hast du den ganzen Tag gearbeitet.",
-      "ar": "السبت اللي فات اشتغلت اليوم كله."
-    },
-    {
-      "start": 66.6,
-      "end": 68.7,
-      "de": "Das finde ich immer schade.",
-      "ar": "ده دايما بيزعلني."
-    },
-    {
-      "start": 68.7,
-      "end": 72.7,
-      "de": "Das passiert nicht oft, das finde ich überhaupt nicht schlimm.",
-      "ar": "ده مش بيحصل كتير، ومش شايفاه وحش خالص."
-    },
-    {
-      "start": 74.0,
-      "end": 78.73,
-      "de": "Ich kann ja dann an einem anderen Tag später beginnen oder ganz frei machen.",
-      "ar": "ممكن أبدأ متأخر يوم تاني أو آخد يوم إجازة كامل."
-    },
-    {
-      "start": 79.09,
-      "end": 80.7,
-      "de": "Du schon, aber ich nicht.",
-      "ar": "إنتي أيوه، لكن أنا لأ."
-    },
-    {
-      "start": 81.6,
-      "end": 83.8,
-      "de": "Wir haben so wenig Zeit zusammen.",
-      "ar": "عندنا وقت قليل سوا."
-    },
-    {
-      "start": 84.1,
-      "end": 87.5,
-      "de": "Wenn dieses Haus fertig ist, dann wird es wieder besser.",
-      "ar": "لما البيت ده يخلص، هتتحسن الأمور تاني."
-    },
-    {
-      "start": 88.2,
-      "end": 90.0,
-      "de": "Und wir haben den Urlaub.",
-      "ar": "وعندنا الإجازة."
-    },
-    {
-      "start": 90.2,
-      "end": 96.3,
-      "de": "Ich kann dieses Jahr drei Wochen am Stück freimachen und habe dann immer noch zwei Wochen in diesem Jahr.",
-      "ar": "أقدر السنة دي آخد ٣ أسابيع إجازة متواصلة وبعدين يفضلي أسبوعين كمان السنة دي."
-    },
-    {
-      "start": 98.9,
-      "end": 102.1,
-      "de": "Na ja, deine Ferien sind natürlich länger.",
-      "ar": "طبعا إجازاتك أطول."
-    },
-    {
-      "start": 102.1,
-      "end": 102.9,
-      "de": "Ist ja schon gut.",
-      "ar": "خلاص، ماشي."
-    },
-    {
-      "start": 103.3,
-      "end": 107.7,
-      "de": "Ich weiß ja, dass alle denken, wir Lehrer haben zu viel Urlaub und Ferien.",
-      "ar": "عارف إن كل الناس فاكرة إننا المدرسين عندنا إجازات كتير أوي."
-    },
-    {
-      "start": 108.0,
-      "end": 110.8,
-      "de": "Egal, ich wollte dich nur ein bisschen ärgern.",
-      "ar": "مش مهم، أنا كنت عايزة أغيظك شوية بس."
-    },
-    {
-      "start": 111.2,
-      "end": 119.2,
-      "de": "Und ich mag meinen Job ja, aber ich mag es einfach nicht, wenn ich auf einer Baustelle die Arbeit von anderen kontrollieren muss.",
-      "ar": "وأنا بحب شغلي، بس مش بحب إني أراقب شغل غيري في موقع بناء."
-    },
-    {
-      "start": 119.5,
-      "end": 122.9,
-      "de": "Das ist mega stressig, da gibt es oft Probleme.",
-      "ar": "ده مجهد جدا، وبتحصل مشاكل كتير."
-    },
-    {
-      "start": 123.7,
-      "end": 127.8,
-      "de": "Zu den Behörden gehen und verhandeln, das braucht Zeit und Geduld.",
-      "ar": "إني أروح الجهات الحكومية وأتفاوض، ده بياخد وقت وصبر."
-    },
-    {
-      "start": 128.2,
-      "end": 129.8,
-      "de": "Das macht mir eigentlich Spaß.",
-      "ar": "ده بيعجبني في الحقيقة."
-    },
-    {
-      "start": 130.0,
-      "end": 131.7,
-      "de": "Du, sag mal, wann …",
-      "ar": "اسمعي، قولي، امتى …"
-    }
-  ]
+ "track": "1-052",
+ "book": "a2-kb",
+ "page": 65,
+ "label": "Aufgabe 2a (1.52)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.6,
+   "end": 3.9,
+   "de": "Du hast ja noch gar nichts von der Fahrt nach Köln erzählt.",
+   "ar": "إنت لسه ما حكيتش حاجة عن الرحلة لكولن."
+  },
+  {
+   "start": 4.4,
+   "end": 5.8,
+   "de": "Wie war’s mit deiner Klasse?",
+   "ar": "كانت عاملة إزاي مع فصلك؟"
+  },
+  {
+   "start": 6.5,
+   "end": 9.3,
+   "de": "Es war anstrengend, aber gut.",
+   "ar": "كان مجهد، بس كويس."
+  },
+  {
+   "start": 10.0,
+   "end": 14.1,
+   "de": "Ich bin ja gern mit den Schülern unterwegs, es ist so anders als in der Schule.",
+   "ar": "أنا بحب أسافر مع الطلبة، ده مختلف جدا عن المدرسة."
+  },
+  {
+   "start": 14.6,
+   "end": 16.9,
+   "de": "Aber vorher muss man alles organisieren …",
+   "ar": "بس قبلها لازم الواحد ينظم كل حاجة …"
+  },
+  {
+   "start": 16.9,
+   "end": 18.9,
+   "de": "Ich weiß, das machst du nicht gern.",
+   "ar": "عارفة إنك مش بتحب ده."
+  },
+  {
+   "start": 19.1,
+   "end": 20.5,
+   "de": "Du bist lieber in der Klasse.",
+   "ar": "إنت بتفضل تكون في الفصل."
+  },
+  {
+   "start": 20.7,
+   "end": 22.3,
+   "de": "In der Klasse und draußen.",
+   "ar": "في الفصل وبره."
+  },
+  {
+   "start": 23.2,
+   "end": 25.6,
+   "de": "Am liebsten mache ich mit den Schülern Projekte.",
+   "ar": "أكتر حاجة بحبها إني أعمل مشاريع مع الطلبة."
+  },
+  {
+   "start": 25.8,
+   "end": 29.7,
+   "de": "Das macht ihnen Spaß, sie arbeiten selbst und ich kann sie beraten.",
+   "ar": "بتعجبهم، بيشتغلوا بنفسهم وأنا بنصحهم."
+  },
+  {
+   "start": 29.7,
+   "end": 31.9,
+   "de": "Da lernen sie auch am meisten.",
+   "ar": "وهناك بيتعلموا أكتر حاجة."
+  },
+  {
+   "start": 32.3,
+   "end": 32.8,
+   "de": "Aber …",
+   "ar": "بس …"
+  },
+  {
+   "start": 32.8,
+   "end": 33.6,
+   "de": "Aber was?",
+   "ar": "بس إيه؟"
+  },
+  {
+   "start": 33.9,
+   "end": 36.4,
+   "de": "Die Schule beginnt viel zu früh am Morgen.",
+   "ar": "المدرسة بتبدأ بدري أوي الصبح."
+  },
+  {
+   "start": 37.0,
+   "end": 39.1,
+   "de": "Um 8:00 Uhr sind die Schüler noch nicht wach.",
+   "ar": "الساعة 8 الطلبة لسه مش صاحيين."
+  },
+  {
+   "start": 39.6,
+   "end": 42.8,
+   "de": "Das ist einfach blöd, für die Schüler und die Lehrer.",
+   "ar": "ده غبي ببساطة، للطلبة والمدرسين."
+  },
+  {
+   "start": 43.4,
+   "end": 47.6,
+   "de": "Aber wenigstens muss ich meistens nicht am Wochenende arbeiten wie du.",
+   "ar": "بس على الأقل غالبا مش لازم أشتغل في الويك إند زيكي."
+  },
+  {
+   "start": 48.3,
+   "end": 50.6,
+   "de": "Na ja, der letzte Monat war schon stressig.",
+   "ar": "أيوه، الشهر اللي فات كان مجهد فعلا."
+  },
+  {
+   "start": 50.9,
+   "end": 56.3,
+   "de": "Diese Baustelle ist einfach schwierig, aber das Haus muss in drei Monaten fertig sein.",
+   "ar": "موقع البناء ده صعب، بس البيت لازم يخلص في 3 شهور."
+  },
+  {
+   "start": 56.8,
+   "end": 58.8,
+   "de": "Ich muss da die Termine einhalten.",
+   "ar": "لازم ألتزم بالمواعيد."
+  },
+  {
+   "start": 59.4,
+   "end": 63.1,
+   "de": "Das nervt manchmal, klar, aber es ist einfach so.",
+   "ar": "ده بيعصب ساعات، طبعا، بس هي كده."
+  },
+  {
+   "start": 63.1,
+   "end": 66.2,
+   "de": "Letzten Samstag hast du den ganzen Tag gearbeitet.",
+   "ar": "السبت اللي فات اشتغلت اليوم كله."
+  },
+  {
+   "start": 66.6,
+   "end": 68.7,
+   "de": "Das finde ich immer schade.",
+   "ar": "ده دايما بيزعلني."
+  },
+  {
+   "start": 68.7,
+   "end": 72.7,
+   "de": "Das passiert nicht oft, das finde ich überhaupt nicht schlimm.",
+   "ar": "ده مش بيحصل كتير، ومش شايفاه وحش خالص."
+  },
+  {
+   "start": 74.0,
+   "end": 78.73,
+   "de": "Ich kann ja dann an einem anderen Tag später beginnen oder ganz frei machen.",
+   "ar": "ممكن أبدأ متأخر يوم تاني أو آخد يوم إجازة كامل."
+  },
+  {
+   "start": 79.09,
+   "end": 80.7,
+   "de": "Du schon, aber ich nicht.",
+   "ar": "إنتي أيوه، لكن أنا لأ."
+  },
+  {
+   "start": 81.6,
+   "end": 83.8,
+   "de": "Wir haben so wenig Zeit zusammen.",
+   "ar": "عندنا وقت قليل سوا."
+  },
+  {
+   "start": 84.1,
+   "end": 87.5,
+   "de": "Wenn dieses Haus fertig ist, dann wird es wieder besser.",
+   "ar": "لما البيت ده يخلص، هتتحسن الأمور تاني."
+  },
+  {
+   "start": 88.2,
+   "end": 90.0,
+   "de": "Und wir haben den Urlaub.",
+   "ar": "وعندنا الإجازة."
+  },
+  {
+   "start": 90.2,
+   "end": 96.3,
+   "de": "Ich kann dieses Jahr drei Wochen am Stück freimachen und habe dann immer noch zwei Wochen in diesem Jahr.",
+   "ar": "أقدر السنة دي آخد 3 أسابيع إجازة متواصلة وبعدين يفضلي أسبوعين كمان السنة دي."
+  },
+  {
+   "start": 98.9,
+   "end": 102.1,
+   "de": "Na ja, deine Ferien sind natürlich länger.",
+   "ar": "طبعا إجازاتك أطول."
+  },
+  {
+   "start": 102.1,
+   "end": 102.9,
+   "de": "Ist ja schon gut.",
+   "ar": "خلاص، ماشي."
+  },
+  {
+   "start": 103.3,
+   "end": 107.7,
+   "de": "Ich weiß ja, dass alle denken, wir Lehrer haben zu viel Urlaub und Ferien.",
+   "ar": "عارف إن كل الناس فاكرة إننا المدرسين عندنا إجازات كتير أوي."
+  },
+  {
+   "start": 108.0,
+   "end": 110.8,
+   "de": "Egal, ich wollte dich nur ein bisschen ärgern.",
+   "ar": "مش مهم، أنا كنت عايزة أغيظك شوية بس."
+  },
+  {
+   "start": 111.2,
+   "end": 119.2,
+   "de": "Und ich mag meinen Job ja, aber ich mag es einfach nicht, wenn ich auf einer Baustelle die Arbeit von anderen kontrollieren muss.",
+   "ar": "وأنا بحب شغلي، بس مش بحب إني أراقب شغل غيري في موقع بناء."
+  },
+  {
+   "start": 119.5,
+   "end": 122.9,
+   "de": "Das ist mega stressig, da gibt es oft Probleme.",
+   "ar": "ده مجهد جدا، وبتحصل مشاكل كتير."
+  },
+  {
+   "start": 123.7,
+   "end": 127.8,
+   "de": "Zu den Behörden gehen und verhandeln, das braucht Zeit und Geduld.",
+   "ar": "إني أروح الجهات الحكومية وأتفاوض، ده بياخد وقت وصبر."
+  },
+  {
+   "start": 128.2,
+   "end": 129.8,
+   "de": "Das macht mir eigentlich Spaß.",
+   "ar": "ده بيعجبني في الحقيقة."
+  },
+  {
+   "start": 130.0,
+   "end": 131.7,
+   "de": "Du, sag mal, wann …",
+   "ar": "اسمعي، قولي، امتى …"
+  }
+ ]
 }

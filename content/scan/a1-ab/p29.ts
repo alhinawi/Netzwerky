@@ -8,7 +8,7 @@ export const p29: ScanPage = {
   width: 1241,
   height: 1754,
   words: [
-    { id: 'b1', x: 1012, y: 11, w: 216, h: 92, text: '2', ar: '٢' },
+    { id: 'b1', x: 1012, y: 11, w: 216, h: 92, text: '2', ar: '2' },
     { id: 'b2', x: 901, y: 58, w: 139, h: 16, text: 'Lernwortschatz', ar: 'كلمات الدرس' },
     { id: 'b3', x: 97, y: 150, w: 119, h: 19, text: 'der Termin, -e', ar: 'الميعاد / الموعد (جمعه -e)' },
     { id: 'b4', x: 98, y: 189, w: 66, h: 17, text: 'morgen', ar: 'بكرة' },

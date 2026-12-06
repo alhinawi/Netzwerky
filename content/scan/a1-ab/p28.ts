@@ -8,7 +8,7 @@ export const p28: ScanPage = {
   width: 1241,
   height: 1754,
   words: [
-    { id: 'b1', x: 12, y: 11, w: 126, h: 91, text: '2', ar: '٢' },
+    { id: 'b1', x: 12, y: 11, w: 126, h: 91, text: '2', ar: '2' },
     { id: 'b2', x: 204, y: 56, w: 138, h: 16, text: 'Lernwortschatz', ar: 'كلمات الدرس' },
     { id: 'b3', x: 919, y: 67, w: 142, h: 20, text: 'der Friseur, -e', ar: 'الحلاق (مذكر) — العلامة ♂ معناها المهن المذكرة' },
     { id: 'b4', x: 919, y: 99, w: 182, h: 20, text: 'die Friseurin, -nen', ar: 'الحلاقة (مؤنث) — العلامة ♀ معناها المهن المؤنثة' },

@@ -11,11 +11,11 @@ export const p149: ScanPage = {
   words: [
     { id: 'hdr', x: 860, y: 72, w: 289, h: 39, text: 'Plattform', ar: 'منصة (مراجعة)' },
     { id: 't5', x: 209, y: 165, w: 365, h: 48, text: 'Die Kollegen helfen', ar: 'الزمايل بيساعدوا' },
-    { id: 'i5a', x: 144, y: 209, w: 1032, h: 55, text: '5 a · Andrea schreibt vor dem Urlaub eine Mail an ihre Kollegen. Markieren Sie: Was sollen Anna und Daniel machen?', ar: '٥ أ · أندريا بتكتب إيميل لزمايلها قبل الأجازة. علّم: المفروض آنا ودانيال يعملوا إيه؟' },
+    { id: 'i5a', x: 144, y: 209, w: 1032, h: 55, text: '5 a · Andrea schreibt vor dem Urlaub eine Mail an ihre Kollegen. Markieren Sie: Was sollen Anna und Daniel machen?', ar: '5 أ · أندريا بتكتب إيميل لزمايلها قبل الأجازة. علّم: المفروض آنا ودانيال يعملوا إيه؟' },
     { id: 'mP1', x: 220, y: 292, w: 695, h: 96, text: 'Liebe Anna, lieber Daniel, danke für eure Hilfe. Ich bin ab morgen im Urlaub und in einer Woche wieder in der Arbeit. Leider habe ich diese Woche nicht alles geschafft.', ar: 'آنا العزيزة، دانيال العزيز، شكرًا على مساعدتكم. أنا هكون في أجازة من بكرة وهرجع الشغل بعد أسبوع. للأسف مقدرتش أخلص كل حاجة الأسبوع ده.' },
     { id: 'mP2', x: 220, y: 388, w: 695, h: 80, text: 'Für unser Projekt mit der Firma „Lele" ist die Präsentation noch nicht fertig. Könntet ihr sie bitte mit dem Chef besprechen? Die Powerpoint schicke ich euch mit.', ar: 'العرض بتاع مشروعنا مع شركة "ليلي" لسه مش جاهز. ممكن تتكلموا فيه مع المدير لو سمحتوا؟ هبعتلكم الباوربوينت معايا.' },
     { id: 'mP3', x: 220, y: 493, w: 695, h: 62, text: 'Nach der Besprechung mit dem Chef müsst ihr auch noch Frau Peschl anrufen. Sie hat noch Fragen zur Bestellung und war heute nicht im Büro.', ar: 'بعد الاجتماع مع المدير لازم كمان تتصلوا بالسيدة بيشل. عندها أسئلة عن الطلبية ومكانتش في المكتب النهارده.' },
-    { id: 'mP4', x: 220, y: 561, w: 695, h: 113, text: 'Bitte denkt auch an den Geburtstag vom Chef – wir brauchen noch ein Geschenk. Wir haben vierzig Euro gesammelt. Habt ihr eine Idee? Er fährt ja täglich mit dem Fahrrad in die Arbeit – vielleicht kaufen wir ihm Fahrrad-Handschuhe und eine Lampe. Oder doch einfach nur Blumen?', ar: 'برضه متنسوش عيد ميلاد المدير، لسه محتاجين هدية. جمعنا ٤٠ يورو. عندكم فكرة؟ هو بيروح الشغل بالعجلة كل يوم، يمكن نشتريله جوانتي عجلة ولمبة. ولا باقة ورد بس؟' },
+    { id: 'mP4', x: 220, y: 561, w: 695, h: 113, text: 'Bitte denkt auch an den Geburtstag vom Chef – wir brauchen noch ein Geschenk. Wir haben vierzig Euro gesammelt. Habt ihr eine Idee? Er fährt ja täglich mit dem Fahrrad in die Arbeit – vielleicht kaufen wir ihm Fahrrad-Handschuhe und eine Lampe. Oder doch einfach nur Blumen?', ar: 'برضه متنسوش عيد ميلاد المدير، لسه محتاجين هدية. جمعنا 40 يورو. عندكم فكرة؟ هو بيروح الشغل بالعجلة كل يوم، يمكن نشتريله جوانتي عجلة ولمبة. ولا باقة ورد بس؟' },
     { id: 'mP5', x: 220, y: 680, w: 695, h: 58, text: 'Und noch eine Bitte: Miguel aus der Marketing-Abteilung hat Info-Material für uns. Könnt ihr das abholen? Ich brauche es am Montag.', ar: 'وطلب كمان: ميجيل من قسم التسويق معاه مطبوعات معلومات لينا. تقدروا تستلموها؟ محتاجاها يوم الاتنين.' },
     { id: 'mP6', x: 220, y: 743, w: 550, h: 52, text: 'Tausend Dank und bis Montag – Andrea', ar: 'ألف شكر ونشوفكم يوم الاتنين، أندريا' },
     { id: 'i5b', x: 144, y: 837, w: 997, h: 66, text: 'b · Arbeiten Sie zu zweit. A liest die Mail von Anna, B liest die Mail von Daniel. Welche Aufgaben von Andrea haben sie gemacht? Notieren Sie in Stichpunkten.', ar: 'ب · اشتغلوا في ثنائي. أ يقرأ إيميل آنا، ب يقرأ إيميل دانيال. أنهي مهام من مهام أندريا عملوها؟ سجّلوها في نقاط.' },
@@ -29,7 +29,7 @@ export const p149: ScanPage = {
     { id: 'dP4', x: 709, y: 1321, w: 427, h: 66, text: 'Bis Montag und liebe Grüße – Daniel', ar: 'نشوفكم يوم الاتنين وتحياتي، دانيال' },
     { id: 'lblA', x: 204, y: 1415, w: 220, h: 30, text: 'schon gemacht:', ar: 'اتعمل خلاص:' },
     { id: 'lblD', x: 695, y: 1415, w: 220, h: 30, text: 'schon gemacht:', ar: 'اتعمل خلاص:' },
-    { id: 'i5c', x: 193, y: 1544, w: 963, h: 58, text: 'c · Vergleichen Sie Ihre Stichpunkte mit der Mail von Andrea in 5a. Was muss Andrea am Montag noch machen?', ar: 'ج · قارنوا نقاطكم بإيميل أندريا في ٥ أ. لازم أندريا تعمل إيه يوم الاتنين؟' },
+    { id: 'i5c', x: 193, y: 1544, w: 963, h: 58, text: 'c · Vergleichen Sie Ihre Stichpunkte mit der Mail von Andrea in 5a. Was muss Andrea am Montag noch machen?', ar: 'ج · قارنوا نقاطكم بإيميل أندريا في 5 أ. لازم أندريا تعمل إيه يوم الاتنين؟' },
   ],
   audio: [],
   fields: [

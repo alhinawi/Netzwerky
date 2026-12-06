@@ -1,34 +1,34 @@
 {
-  "track": "1-037",
-  "book": "a2-kb",
-  "page": 49,
-  "label": "Aufgabe 9b (1.37)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.0,
-      "end": 6.1,
-      "de": "1 lalalalalala",
-      "ar": "١ لا-لا-لا-لا"
-    },
-    {
-      "start": 6.1,
-      "end": 11.1,
-      "de": "2 lalalalalala",
-      "ar": "٢ لا-لا-لا-لا"
-    },
-    {
-      "start": 11.1,
-      "end": 17.0,
-      "de": "3 lalalalalala",
-      "ar": "٣ لا-لا-لا-لا"
-    },
-    {
-      "start": 17.0,
-      "end": 20.6,
-      "de": "4 lalalalalala",
-      "ar": "٤ لا-لا-لا-لا"
-    }
-  ]
+ "track": "1-037",
+ "book": "a2-kb",
+ "page": 49,
+ "label": "Aufgabe 9b (1.37)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.1,
+   "de": "1 lalalalalala",
+   "ar": "1 لا-لا-لا-لا"
+  },
+  {
+   "start": 6.1,
+   "end": 11.1,
+   "de": "2 lalalalalala",
+   "ar": "2 لا-لا-لا-لا"
+  },
+  {
+   "start": 11.1,
+   "end": 17.0,
+   "de": "3 lalalalalala",
+   "ar": "3 لا-لا-لا-لا"
+  },
+  {
+   "start": 17.0,
+   "end": 20.6,
+   "de": "4 lalalalalala",
+   "ar": "4 لا-لا-لا-لا"
+  }
+ ]
 }

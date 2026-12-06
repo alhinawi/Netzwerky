@@ -9,7 +9,7 @@ export const p27: ScanPage = {
   height: 1751,
   words: [
     { id: 'hd', x: 638, y: 56, w: 415, h: 28, text: 'kurz und klar: Redemittel und Grammatik', ar: 'باختصار: تعبيرات وقواعد' },
-    { id: 'bn', x: 1173, y: 26, w: 41, h: 54, text: '2', ar: '٢' },
+    { id: 'bn', x: 1173, y: 26, w: 41, h: 54, text: '2', ar: '2' },
     { id: 'h1', x: 68, y: 173, w: 279, h: 28, text: 'über die Schulzeit sprechen', ar: 'نتكلم عن أيام المدرسة' },
     { id: 'q0', x: 70, y: 207, w: 484, h: 26, text: 'Wie lange musstest du Hausaufgaben machen?', ar: 'قد إيه كنت لازم تعمل واجبات؟' },
     { id: 'q1', x: 72, y: 238, w: 446, h: 26, text: 'Konntest du am Wochenende Sport machen?', ar: 'كنت تقدر تعمل رياضة في الويك إند؟' },

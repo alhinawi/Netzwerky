@@ -11,7 +11,7 @@ export const p150: ScanPage = {
   words: [
     { id: 'w1', x: 192, y: 39, w: 195, h: 47, text: 'Plattform', ar: 'منصة (مراجعة)' },
     { id: 'w2', x: 195, y: 145, w: 348, h: 50, text: 'Poesie und Prosa', ar: 'شعر ونثر' },
-    { id: 'w3', x: 128, y: 203, w: 50, h: 33, text: '7 a', ar: '٧ أ' },
+    { id: 'w3', x: 128, y: 203, w: 50, h: 33, text: '7 a', ar: '7 أ' },
     { id: 'w4', x: 200, y: 184, w: 904, h: 31, text: 'Wohnen. Hören und lesen Sie die Gedichte. Wählen Sie je ein Foto, das besonders gut zu', ar: 'السكن. اسمعوا واقروا القصايد. اختاروا لكل قصيدة صورة بتناسبها أوي.' },
     { id: 'w5', x: 200, y: 225, w: 362, h: 31, text: 'dem Gedicht passt. Begründen Sie.', ar: 'وضّحوا السبب.' },
     { id: 'w6', x: 225, y: 401, w: 209, h: 39, text: 'Hausspruch', ar: 'حكمة البيت' },
@@ -45,7 +45,7 @@ export const p150: ScanPage = {
   sentences: [
     { id: 's1', text: 'Plattform', ar: 'منصة (مراجعة)', words: ['w1'] },
     { id: 's2', text: 'Poesie und Prosa', ar: 'شعر ونثر', words: ['w2'] },
-    { id: 's3', text: '7 a', ar: '٧ أ', words: ['w3'] },
+    { id: 's3', text: '7 a', ar: '7 أ', words: ['w3'] },
     { id: 's4', text: 'Wohnen. Hören und lesen Sie die Gedichte. Wählen Sie je ein Foto, das besonders gut zu', ar: 'السكن. اسمعوا واقروا القصايد. اختاروا لكل قصيدة صورة بتناسبها أوي.', words: ['w4'] },
     { id: 's5', text: 'dem Gedicht passt. Begründen Sie.', ar: 'وضّحوا السبب.', words: ['w5'] },
     { id: 's6', text: 'Hausspruch', ar: 'حكمة البيت', words: ['w6'] },

@@ -1,238 +1,238 @@
 {
-  "track": "1-055",
-  "book": "a2-kb",
-  "page": 67,
-  "label": "Aufgabe 5b (1.55)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 1.2,
-      "end": 4.9,
-      "de": "So, endlich Feierabend.",
-      "ar": "أخيرا خلص الشغل."
-    },
-    {
-      "start": 5.2,
-      "end": 7.4,
-      "de": "Das ist doch gut gelaufen heute, oder?",
-      "ar": "النهارده مشي كويس، مش كده؟"
-    },
-    {
-      "start": 8.2,
-      "end": 10.5,
-      "de": "Ja, ich bin ziemlich zufrieden.",
-      "ar": "أيوه، أنا راضي جدا."
-    },
-    {
-      "start": 10.9,
-      "end": 12.9,
-      "de": "Und jetzt gehen wir erst mal zum Hotel.",
-      "ar": "ودلوقتي نروح الفندق الأول."
-    },
-    {
-      "start": 13.8,
-      "end": 15.0,
-      "de": "Ja, find‘ ich gut.",
-      "ar": "أيوه، حلو."
-    },
-    {
-      "start": 15.4,
-      "end": 18.2,
-      "de": "Aber schauen wir doch mal, was hier heute Abend so los ist.",
-      "ar": "بس نشوف إيه اللي بيحصل هنا الليلة."
-    },
-    {
-      "start": 19.5,
-      "end": 23.2,
-      "de": "Also, was ist los in Wiesbaden …",
-      "ar": "طيب، إيه الحاجة في فيسبادن …"
-    },
-    {
-      "start": 25.2,
-      "end": 29.6,
-      "de": "Hier, r(h)eintheater Wiesbaden, Der Besuch der alten Dame.",
-      "ar": "أهو، مسرح راينتيتر فيسبادن، «زيارة السيدة العجوز»."
-    },
-    {
-      "start": 30.6,
-      "end": 31.2,
-      "de": "Hä?",
-      "ar": "هه؟"
-    },
-    {
-      "start": 31.2,
-      "end": 32.1,
-      "de": "Was ist das?",
-      "ar": "إيه ده؟"
-    },
-    {
-      "start": 32.1,
-      "end": 33.2,
-      "de": "Wie?",
-      "ar": "إزاي؟"
-    },
-    {
-      "start": 33.2,
-      "end": 34.6,
-      "de": "Das kennst du nicht?",
-      "ar": "ما تعرفوش؟"
-    },
-    {
-      "start": 35.1,
-      "end": 37.5,
-      "de": "Ein Theaterstück von Friedrich Dürrenmatt.",
-      "ar": "مسرحية لفريدريش دورنمات."
-    },
-    {
-      "start": 37.8,
-      "end": 39.8,
-      "de": "Kennst du den etwa auch nicht?",
-      "ar": "ولا تعرفه هو كمان؟"
-    },
-    {
-      "start": 39.8,
-      "end": 41.9,
-      "de": "Doch, den Namen hab‘ ich schon mal gehört.",
-      "ar": "لأ، الاسم سمعته قبل كده."
-    },
-    {
-      "start": 42.7,
-      "end": 44.3,
-      "de": "Aber heute Abend ins Theater?",
-      "ar": "بس المسرح الليلة؟"
-    },
-    {
-      "start": 45.3,
-      "end": 47.4,
-      "de": "Nee, David, also wirklich nicht.",
-      "ar": "لا يا ديفيد، فعلا لأ."
-    },
-    {
-      "start": 47.9,
-      "end": 49.94,
-      "de": "Wir können doch ein bisschen Sport machen.",
-      "ar": "ممكن نعمل رياضة شوية."
-    },
-    {
-      "start": 50.6,
-      "end": 52.0,
-      "de": "Ich such‘ mal ein Fitness-Studio.",
-      "ar": "هادور على جيم."
-    },
-    {
-      "start": 52.6,
-      "end": 60.2,
-      "de": "Hier, das sieht doch nicht schlecht aus: Fit plus, auch für Tagesgäste, und hier schreiben sie „professionelle Trainer“.",
-      "ar": "أهو، ده شكله مش وحش: «فيت بلس»، حتى لزوار اليوم الواحد، ومكتوب هنا «مدربين محترفين»."
-    },
-    {
-      "start": 60.2,
-      "end": 62.8,
-      "de": "Aber das sagen doch alle Studios.",
-      "ar": "بس كل الجيمات بتقول كده."
-    },
-    {
-      "start": 63.5,
-      "end": 65.7,
-      "de": "Ich bin wirklich zu müde für Sport.",
-      "ar": "أنا تعبان أوي للرياضة."
-    },
-    {
-      "start": 66.0,
-      "end": 68.3,
-      "de": "Da mache ich lieber noch ein bisschen Kultur.",
-      "ar": "أفضل أعمل حاجة ثقافية شوية."
-    },
-    {
-      "start": 69.6,
-      "end": 77.2,
-      "de": "Wir können doch mal in eine Ausstellung gehen, Deutsche Malerei von Max Ernst bis Gerhard Richter.",
-      "ar": "ممكن نروح معرض، «الرسم الألماني من ماكس إرنست لجيرهارد ريشتر»."
-    },
-    {
-      "start": 77.4,
-      "end": 80.2,
-      "de": "Geöffnet von 10 bis 17 Uhr!",
-      "ar": "مفتوح من ١٠ لـ١٧!"
-    },
-    {
-      "start": 80.2,
-      "end": 81.5,
-      "de": "Die haben schon geschlossen.",
-      "ar": "قفلوا خلاص."
-    },
-    {
-      "start": 82.4,
-      "end": 84.9,
-      "de": "Hm, dann eher ein Konzert.",
-      "ar": "همم، يبقى حفلة موسيقية أحسن."
-    },
-    {
-      "start": 85.6,
-      "end": 91.7,
-      "de": "Ah, hier, schau mal, Konzerte, Musik, Namika und ihre Band.",
-      "ar": "آه، أهو، بص، حفلات، موسيقى، ناميكا وفرقتها."
-    },
-    {
-      "start": 92.1,
-      "end": 93.7,
-      "de": "Das klingt gar nicht schlecht.",
-      "ar": "ده شكله مش وحش خالص."
-    },
-    {
-      "start": 94.0,
-      "end": 95.4,
-      "de": "Vielleicht gibt es noch Tickets.",
-      "ar": "يمكن لسه فيه تذاكر."
-    },
-    {
-      "start": 95.8,
-      "end": 96.6,
-      "de": "Namika?",
-      "ar": "ناميكا؟"
-    },
-    {
-      "start": 96.9,
-      "end": 99.0,
-      "de": "Nee, die mag ich nicht.",
-      "ar": "لا، هي مش بحبها."
-    },
-    {
-      "start": 99.5,
-      "end": 101.6,
-      "de": "Wollen wir nicht einfach nur was essen gehen?",
-      "ar": "ما نروحش ناكل بس؟"
-    },
-    {
-      "start": 102.2,
-      "end": 104.3,
-      "de": "Na gut, gehen wir erst mal essen.",
-      "ar": "طيب، نروح ناكل الأول."
-    },
-    {
-      "start": 104.8,
-      "end": 106.2,
-      "de": "Restaurants gibt‘s ja genug.",
-      "ar": "المطاعم كتير."
-    },
-    {
-      "start": 106.6,
-      "end": 108.5,
-      "de": "Und dann gehen wir in einen Club.",
-      "ar": "وبعدين نروح نادي ليلي."
-    },
-    {
-      "start": 109.0,
-      "end": 110.2,
-      "de": "Ja, das machen wir.",
-      "ar": "أيوه، هنعمل كده."
-    },
-    {
-      "start": 110.2,
-      "end": 112.0,
-      "de": "Ich hab‘ auch schon eine Idee.",
-      "ar": "أنا عندي فكرة كمان."
-    }
-  ]
+ "track": "1-055",
+ "book": "a2-kb",
+ "page": 67,
+ "label": "Aufgabe 5b (1.55)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 1.2,
+   "end": 4.9,
+   "de": "So, endlich Feierabend.",
+   "ar": "أخيرا خلص الشغل."
+  },
+  {
+   "start": 5.2,
+   "end": 7.4,
+   "de": "Das ist doch gut gelaufen heute, oder?",
+   "ar": "النهارده مشي كويس، مش كده؟"
+  },
+  {
+   "start": 8.2,
+   "end": 10.5,
+   "de": "Ja, ich bin ziemlich zufrieden.",
+   "ar": "أيوه، أنا راضي جدا."
+  },
+  {
+   "start": 10.9,
+   "end": 12.9,
+   "de": "Und jetzt gehen wir erst mal zum Hotel.",
+   "ar": "ودلوقتي نروح الفندق الأول."
+  },
+  {
+   "start": 13.8,
+   "end": 15.0,
+   "de": "Ja, find‘ ich gut.",
+   "ar": "أيوه، حلو."
+  },
+  {
+   "start": 15.4,
+   "end": 18.2,
+   "de": "Aber schauen wir doch mal, was hier heute Abend so los ist.",
+   "ar": "بس نشوف إيه اللي بيحصل هنا الليلة."
+  },
+  {
+   "start": 19.5,
+   "end": 23.2,
+   "de": "Also, was ist los in Wiesbaden …",
+   "ar": "طيب، إيه الحاجة في فيسبادن …"
+  },
+  {
+   "start": 25.2,
+   "end": 29.6,
+   "de": "Hier, r(h)eintheater Wiesbaden, Der Besuch der alten Dame.",
+   "ar": "أهو، مسرح راينتيتر فيسبادن، «زيارة السيدة العجوز»."
+  },
+  {
+   "start": 30.6,
+   "end": 31.2,
+   "de": "Hä?",
+   "ar": "هه؟"
+  },
+  {
+   "start": 31.2,
+   "end": 32.1,
+   "de": "Was ist das?",
+   "ar": "إيه ده؟"
+  },
+  {
+   "start": 32.1,
+   "end": 33.2,
+   "de": "Wie?",
+   "ar": "إزاي؟"
+  },
+  {
+   "start": 33.2,
+   "end": 34.6,
+   "de": "Das kennst du nicht?",
+   "ar": "ما تعرفوش؟"
+  },
+  {
+   "start": 35.1,
+   "end": 37.5,
+   "de": "Ein Theaterstück von Friedrich Dürrenmatt.",
+   "ar": "مسرحية لفريدريش دورنمات."
+  },
+  {
+   "start": 37.8,
+   "end": 39.8,
+   "de": "Kennst du den etwa auch nicht?",
+   "ar": "ولا تعرفه هو كمان؟"
+  },
+  {
+   "start": 39.8,
+   "end": 41.9,
+   "de": "Doch, den Namen hab‘ ich schon mal gehört.",
+   "ar": "لأ، الاسم سمعته قبل كده."
+  },
+  {
+   "start": 42.7,
+   "end": 44.3,
+   "de": "Aber heute Abend ins Theater?",
+   "ar": "بس المسرح الليلة؟"
+  },
+  {
+   "start": 45.3,
+   "end": 47.4,
+   "de": "Nee, David, also wirklich nicht.",
+   "ar": "لا يا ديفيد، فعلا لأ."
+  },
+  {
+   "start": 47.9,
+   "end": 49.94,
+   "de": "Wir können doch ein bisschen Sport machen.",
+   "ar": "ممكن نعمل رياضة شوية."
+  },
+  {
+   "start": 50.6,
+   "end": 52.0,
+   "de": "Ich such‘ mal ein Fitness-Studio.",
+   "ar": "هادور على جيم."
+  },
+  {
+   "start": 52.6,
+   "end": 60.2,
+   "de": "Hier, das sieht doch nicht schlecht aus: Fit plus, auch für Tagesgäste, und hier schreiben sie „professionelle Trainer“.",
+   "ar": "أهو، ده شكله مش وحش: «فيت بلس»، حتى لزوار اليوم الواحد، ومكتوب هنا «مدربين محترفين»."
+  },
+  {
+   "start": 60.2,
+   "end": 62.8,
+   "de": "Aber das sagen doch alle Studios.",
+   "ar": "بس كل الجيمات بتقول كده."
+  },
+  {
+   "start": 63.5,
+   "end": 65.7,
+   "de": "Ich bin wirklich zu müde für Sport.",
+   "ar": "أنا تعبان أوي للرياضة."
+  },
+  {
+   "start": 66.0,
+   "end": 68.3,
+   "de": "Da mache ich lieber noch ein bisschen Kultur.",
+   "ar": "أفضل أعمل حاجة ثقافية شوية."
+  },
+  {
+   "start": 69.6,
+   "end": 77.2,
+   "de": "Wir können doch mal in eine Ausstellung gehen, Deutsche Malerei von Max Ernst bis Gerhard Richter.",
+   "ar": "ممكن نروح معرض، «الرسم الألماني من ماكس إرنست لجيرهارد ريشتر»."
+  },
+  {
+   "start": 77.4,
+   "end": 80.2,
+   "de": "Geöffnet von 10 bis 17 Uhr!",
+   "ar": "مفتوح من 10 لـ17!"
+  },
+  {
+   "start": 80.2,
+   "end": 81.5,
+   "de": "Die haben schon geschlossen.",
+   "ar": "قفلوا خلاص."
+  },
+  {
+   "start": 82.4,
+   "end": 84.9,
+   "de": "Hm, dann eher ein Konzert.",
+   "ar": "همم، يبقى حفلة موسيقية أحسن."
+  },
+  {
+   "start": 85.6,
+   "end": 91.7,
+   "de": "Ah, hier, schau mal, Konzerte, Musik, Namika und ihre Band.",
+   "ar": "آه، أهو، بص، حفلات، موسيقى، ناميكا وفرقتها."
+  },
+  {
+   "start": 92.1,
+   "end": 93.7,
+   "de": "Das klingt gar nicht schlecht.",
+   "ar": "ده شكله مش وحش خالص."
+  },
+  {
+   "start": 94.0,
+   "end": 95.4,
+   "de": "Vielleicht gibt es noch Tickets.",
+   "ar": "يمكن لسه فيه تذاكر."
+  },
+  {
+   "start": 95.8,
+   "end": 96.6,
+   "de": "Namika?",
+   "ar": "ناميكا؟"
+  },
+  {
+   "start": 96.9,
+   "end": 99.0,
+   "de": "Nee, die mag ich nicht.",
+   "ar": "لا، هي مش بحبها."
+  },
+  {
+   "start": 99.5,
+   "end": 101.6,
+   "de": "Wollen wir nicht einfach nur was essen gehen?",
+   "ar": "ما نروحش ناكل بس؟"
+  },
+  {
+   "start": 102.2,
+   "end": 104.3,
+   "de": "Na gut, gehen wir erst mal essen.",
+   "ar": "طيب، نروح ناكل الأول."
+  },
+  {
+   "start": 104.8,
+   "end": 106.2,
+   "de": "Restaurants gibt‘s ja genug.",
+   "ar": "المطاعم كتير."
+  },
+  {
+   "start": 106.6,
+   "end": 108.5,
+   "de": "Und dann gehen wir in einen Club.",
+   "ar": "وبعدين نروح نادي ليلي."
+  },
+  {
+   "start": 109.0,
+   "end": 110.2,
+   "de": "Ja, das machen wir.",
+   "ar": "أيوه، هنعمل كده."
+  },
+  {
+   "start": 110.2,
+   "end": 112.0,
+   "de": "Ich hab‘ auch schon eine Idee.",
+   "ar": "أنا عندي فكرة كمان."
+  }
+ ]
 }

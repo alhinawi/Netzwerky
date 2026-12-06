@@ -9,9 +9,9 @@ export const p15: ScanPage = {
   height: 1722,
   words: [
     { id: 'b1', x: 738, y: 48, w: 303, h: 28, text: 'Wörter mit allen Sinnen lernen', ar: 'نتعلم كلمات بكل الحواس' },
-    { id: 'b2', x: 1160, y: 22, w: 38, h: 52, text: '1', ar: '١' },
+    { id: 'b2', x: 1160, y: 22, w: 38, h: 52, text: '1', ar: '1' },
     { id: 'b3', x: 158, y: 132, w: 492, h: 56, text: 'Lernen mit allen Sinnen', ar: 'نتعلم بكل الحواس' },
-    { id: 'b4', x: 77, y: 191, w: 61, h: 28, text: '10 a', ar: '١٠ أ' },
+    { id: 'b4', x: 77, y: 191, w: 61, h: 28, text: '10 a', ar: '10 أ' },
     { id: 'b5', x: 161, y: 197, w: 643, h: 28, text: 'Lernerfahrungen. Bereiten Sie gemeinsam die Stationen A–E vor.', ar: 'تجارب تعلّم. جهّزوا سوا المحطات من A لـ E.' },
     { id: 'b6', x: 161, y: 227, w: 679, h: 28, text: 'Jede/r muss etwas mitbringen und darf es den anderen nicht zeigen.', ar: 'كل واحد لازم يجيب حاجة وممنوع يوريها للباقيين.' },
     { id: 'b7', x: 119, y: 294, w: 19, h: 28, text: 'b', ar: 'ب' },
@@ -63,7 +63,7 @@ export const p15: ScanPage = {
   sentences: [
     { id: 's-b1', text: 'Wörter mit allen Sinnen lernen', ar: 'نتعلم كلمات بكل الحواس', words: ['b1'] },
     { id: 's-b3', text: 'Lernen mit allen Sinnen', ar: 'نتعلم بكل الحواس', words: ['b3'] },
-    { id: 's-b4', text: '10 a', ar: '١٠ أ', words: ['b4'] },
+    { id: 's-b4', text: '10 a', ar: '10 أ', words: ['b4'] },
     { id: 's-b5', text: 'Lernerfahrungen. Bereiten Sie gemeinsam die Stationen A–E vor.', ar: 'تجارب تعلّم. جهّزوا سوا المحطات من A لـ E.', words: ['b5'] },
     { id: 's-b6', text: 'Jede/r muss etwas mitbringen und darf es den anderen nicht zeigen.', ar: 'كل واحد لازم يجيب حاجة وممنوع يوريها للباقيين.', words: ['b6'] },
     { id: 's-b8', text: 'Spielen Sie zu dritt oder zu viert. Gehen Sie von Station zu Station.', ar: 'العبوا في تلاتة أو أربعة. روحوا من محطة لمحطة.', words: ['b8'] },

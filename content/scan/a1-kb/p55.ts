@@ -27,7 +27,7 @@ export const p55: ScanPage = {
     { id: 'f1b-G', group: 'g1b', x: 860, y: 915, w: 33, h: 39, label: 'Foto G', kind: 'text' },
   ],
   matchings: [],
-  groups: [{ id: 'g1b', label: '1b', ar: 'التمرين ١b' }],
+  groups: [{ id: 'g1b', label: '1b', ar: 'التمرين 1b' }],
   sentences: [
     { id: 's-b1', text: 'Am Sonntag schläft Kaan lange.', ar: 'يوم الحد كان بينام كتير.', words: ['b1'] },
     { id: 's-b3a1', text: 'Morgens trinke ich einen Kaffee und esse Müsli mit Obst. Dann gehe ich ins Büro …', ar: 'الصبح بشرب قهوة وبياكل ميوزلي بالفاكهة. بعدين بروح المكتب …', words: ['b3a1'] },

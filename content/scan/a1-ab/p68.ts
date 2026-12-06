@@ -8,7 +8,7 @@ export const p68: ScanPage = {
   width: 1241,
   height: 1754,
   words: [
-    { id: 'b1', x: 12, y: 11, w: 128, h: 93, text: '5', ar: '٥' },
+    { id: 'b1', x: 12, y: 11, w: 128, h: 93, text: '5', ar: '5' },
     { id: 'b2', x: 204, y: 56, w: 138, h: 17, text: 'Lernwortschatz', ar: 'مفردات الوحدة' },
     { id: 'b3', x: 81, y: 145, w: 53, h: 18, text: 'Alltag', ar: 'الحياة اليومية' },
     { id: 'b4', x: 80, y: 178, w: 171, h: 18, text: 'schlafen, er schläft', ar: 'ينام، هو ينام' },
@@ -86,7 +86,7 @@ export const p68: ScanPage = {
     { id: 'b76', x: 627, y: 1441, w: 129, h: 20, text: 'der Kalender, -', ar: 'التقويم، تقاويم' },
     { id: 'b77', x: 627, y: 1476, w: 190, h: 21, text: 'die Besprechung, -en', ar: 'الاجتماع، اجتماعات' },
     { id: 'b78', x: 626, y: 1511, w: 254, h: 18, text: 'Was kann ich für Sie tun?', ar: 'أقدر أساعد حضرتك إزاي؟' },
-    { id: 'b79', x: 66, y: 1578, w: 22, h: 16, text: '68', ar: '٦٨' },
+    { id: 'b79', x: 66, y: 1578, w: 22, h: 16, text: '68', ar: '68' },
     { id: 'b80', x: 113, y: 1581, w: 128, h: 18, text: 'achtundsechzig', ar: 'ثمانية وستين' },
   ],
   audio: [],

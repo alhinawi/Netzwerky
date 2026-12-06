@@ -9,7 +9,7 @@ export const p127: ScanPage = {
   height: 1753,
   words: [
     { id: 'hdr', x: 76, y: 55, w: 523, h: 28, text: 'Informationen über Berlin verstehen und recherchieren', ar: 'نفهم معلومات عن برلين وندوّر عليها' },
-    { id: 'i2a', x: 193, y: 1134, w: 929, h: 50, text: '2 a · Welche Kleidung tragen Sie wann oder wo? Sammeln Sie Wörter aus 1a und ergänzen Sie mit dem Wörterbuch. Erzählen Sie dann.', ar: '٢ أ · بتلبس أنهي هدوم إمتى أو فين؟ اجمع كلمات من ١أ وكمّل بالقاموس. وبعدين احكي.' },
+    { id: 'i2a', x: 193, y: 1134, w: 929, h: 50, text: '2 a · Welche Kleidung tragen Sie wann oder wo? Sammeln Sie Wörter aus 1a und ergänzen Sie mit dem Wörterbuch. Erzählen Sie dann.', ar: '2 أ · بتلبس أنهي هدوم إمتى أو فين؟ اجمع كلمات من 1أ وكمّل بالقاموس. وبعدين احكي.' },
     { id: 'v1', x: 289, y: 1208, w: 131, h: 30, text: 'das Kleid', ar: 'الفستان' },
     { id: 'v2', x: 770, y: 1194, w: 117, h: 30, text: 'der Anzug', ar: 'البدلة' },
     { id: 'v3', x: 223, y: 1288, w: 165, h: 33, text: 'beim Ausgehen', ar: 'في الخروج' },

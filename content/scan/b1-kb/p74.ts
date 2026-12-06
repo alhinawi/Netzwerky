@@ -11,7 +11,7 @@ export const p74: ScanPage = {
   words: [
     { id: 'w1', x: 229, y: 38, w: 180, h: 32, text: 'Plattform', ar: 'منصة' },
     { id: 'w2', x: 227, y: 129, w: 383, h: 41, text: 'Wiederholungsspiel', ar: 'لعبة مراجعة' },
-    { id: 'w3', x: 185, y: 182, w: 568, h: 29, text: '1 Rundlauf. Spielen Sie in Gruppen (3 bis 5 Spieler/innen).', ar: '١ دورة. العبوا في مجموعات (٣ لـ ٥ لاعبين).' },
+    { id: 'w3', x: 185, y: 182, w: 568, h: 29, text: '1 Rundlauf. Spielen Sie in Gruppen (3 bis 5 Spieler/innen).', ar: '1 دورة. العبوا في مجموعات (3 لـ 5 لاعبين).' },
     { id: 'w4', x: 70, y: 253, w: 358, h: 26, text: 'Stellen Sie Ihre Spielfigur auf ein grünes', ar: 'حطوا قطعتكم على خانة خضرا.' },
     { id: 'w5', x: 71, y: 280, w: 348, h: 26, text: 'Feld. Wer hat als Nächstes Geburtstag?', ar: 'مين عيد ميلاده الجاي؟' },
     { id: 'w6', x: 71, y: 307, w: 357, h: 26, text: 'Er/Sie darf anfangen. Er/Sie würfelt zum', ar: 'هو/هي يبدأ. يرمي النرد' },

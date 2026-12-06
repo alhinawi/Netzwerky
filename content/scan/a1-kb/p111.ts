@@ -9,7 +9,7 @@ export const p111: ScanPage = {
   width: 1241,
   height: 1753,
   words: [
-    { id: 'hdr', x: 846, y: 72, w: 316, h: 50, text: 'Plattform 3', ar: 'منصّة ٣' },
+    { id: 'hdr', x: 846, y: 72, w: 316, h: 50, text: 'Plattform 3', ar: 'منصّة 3' },
     { id: 'f4', x: 39, y: 323, w: 248, h: 186, text: 'Formulieren Sie Aufforderungen wie ein Fitness-Trainer. – aufstehen – mitmachen – aktiv sein – Wasser trinken', ar: 'صيغوا طلبات زي مدرّب لياقة. – يقوم – يشارك – يكون نشيط – يشرب مية' },
     { id: 'hw4', x: 110, y: 520, w: 110, h: 30, text: 'Steh auf!', ar: 'قوم!' },
     { id: 'f5', x: 319, y: 323, w: 241, h: 162, text: 'Wie finden Sie die Möbel? – der Schrank – 🙁 – das Sofa und der Sessel – 🙂 – das Regal – 🙂 – die Stühle – 🙁', ar: 'شايفين الأثاث إزاي؟ – الدولاب – 🙁 – الكنبة والكرسي – 🙂 – الأرفف – 🙂 – الكراسي – 🙁' },

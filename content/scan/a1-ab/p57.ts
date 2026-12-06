@@ -8,7 +8,7 @@ export const p57: ScanPage = {
   width: 1241,
   height: 1754,
   words: [
-    { id: 'b1', x: 1083, y: 26, w: 145, h: 71, text: '4', ar: '٤' },
+    { id: 'b1', x: 1083, y: 26, w: 145, h: 71, text: '4', ar: '4' },
     { id: 'b2', x: 891, y: 58, w: 138, h: 15, text: 'Lernwortschatz', ar: 'مفردات للحفظ' },
     { id: 'b3', x: 90, y: 159, w: 55, h: 16, text: 'kosten', ar: 'يكلّف' },
     { id: 'b4', x: 89, y: 190, w: 101, h: 20, text: 'der Preis, -e', ar: 'السعر' },
@@ -69,7 +69,7 @@ export const p57: ScanPage = {
     { id: 'b59', x: 92, y: 1383, w: 598, h: 17, text: 'Schreiben Sie einen Einkaufszettel für ein Grillfest mit Freunden.', ar: 'اكتبوا قايمة مشتريات لحفلة شوي مع أصحابكم.' },
     { id: 'b60', x: 91, y: 1490, w: 772, h: 21, text: 'Welche Lebensmittel, Gerichte und Getränke mögen Sie? Markieren Sie in der Liste.', ar: 'إيه الأكل والأطباق والمشروبات اللي بتحبوها؟ علّموا في القايمة.' },
     { id: 'b61', x: 966, y: 1581, w: 143, h: 16, text: 'siebenundfünfzig', ar: 'سبعة وخمسين' },
-    { id: 'b62', x: 1134, y: 1578, w: 22, h: 16, text: '57', ar: '٥٧' },
+    { id: 'b62', x: 1134, y: 1578, w: 22, h: 16, text: '57', ar: '57' },
   ],
   audio: [],
   fields: [],

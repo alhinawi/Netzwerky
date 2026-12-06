@@ -9,7 +9,7 @@ export const p89: ScanPage = {
   height: 1755,
   words: [
     { id: 'w1', x: 626, y: 50, w: 408, h: 28, text: 'kurz und klar: Redemittel und Grammatik', ar: 'مختصر وواضح: تعبيرات وقواعد' },
-    { id: 'w2', x: 1156, y: 14, w: 55, h: 58, text: '7', ar: '٧' },
+    { id: 'w2', x: 1156, y: 14, w: 55, h: 58, text: '7', ar: '7' },
     { id: 'w3', x: 69, y: 176, w: 233, h: 21, text: 'Informationen erfragen', ar: 'نسأل عن معلومات' },
     { id: 'w4', x: 69, y: 203, w: 404, h: 27, text: 'Könnten Sie / Könntest du mir sagen, …?', ar: 'ممكن تقول لي …؟ (رسمي / غير رسمي)' },
     { id: 'w5', x: 70, y: 233, w: 376, h: 27, text: 'Können Sie / Kannst du mir sagen, …?', ar: 'تقدر تقول لي …؟ (رسمي / غير رسمي)' },

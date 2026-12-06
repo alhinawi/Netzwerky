@@ -9,7 +9,7 @@ export const p35: ScanPage = {
   height: 1753,
   words: [
     { id: 'hb', x: 492, y: 99, w: 550, h: 20, text: 'Jahreszeiten und Monate benennen, über Hobbys sprechen', ar: 'تسمية الفصول والشهور، الكلام عن الهوايات' },
-    { id: 'chn', x: 1140, y: 76, w: 36, h: 60, text: '3', ar: 'الفصل ٣' },
+    { id: 'chn', x: 1140, y: 76, w: 36, h: 60, text: '3', ar: 'الفصل 3' },
     { id: 't', x: 204, y: 173, w: 445, h: 40, text: 'Jahreszeiten in D-A-CH', ar: 'فصول السنة في ألمانيا والنمسا وسويسرا' },
     { id: 't10a', x: 204, y: 231, w: 548, h: 22, text: 'Notieren Sie die Monate auf Deutsch und in Ihrer Sprache.', ar: 'اكتب الشهور بالألماني وبلغتك.' },
     { id: 'fru', x: 418, y: 314, w: 58, h: 70, text: 'Frühling', ar: 'الربيع' },
@@ -20,9 +20,9 @@ export const p35: ScanPage = {
     { id: 'lb', x: 149, y: 608, w: 25, h: 22, text: 'B', ar: 'ب' },
     { id: 'lc', x: 1046, y: 314, w: 25, h: 22, text: 'C', ar: 'ج' },
     { id: 'ld', x: 1094, y: 562, w: 25, h: 22, text: 'D', ar: 'د' },
-    { id: 'n1', x: 209, y: 767, w: 800, h: 22, text: '1 2 3 4 5 6', ar: 'الشهور من ١ لـ ٦' },
+    { id: 'n1', x: 209, y: 767, w: 800, h: 22, text: '1 2 3 4 5 6', ar: 'الشهور من 1 لـ 6' },
     { id: 'wjan', x: 209, y: 811, w: 120, h: 24, text: 'Januar', ar: 'يناير' },
-    { id: 'n2', x: 209, y: 921, w: 800, h: 22, text: '7 8 9 10 11 12', ar: 'الشهور من ٧ لـ ١٢' },
+    { id: 'n2', x: 209, y: 921, w: 800, h: 22, text: '7 8 9 10 11 12', ar: 'الشهور من 7 لـ 12' },
     { id: 'wsep', x: 495, y: 962, w: 140, h: 24, text: 'September', ar: 'سبتمبر' },
     { id: 't10b', x: 204, y: 1070, w: 528, h: 22, text: 'Welche Jahreszeit sehen Sie auf den Fotos? Notieren Sie.', ar: 'أنهي فصل شايفه في الصور؟ اكتب.' },
     { id: 't10c', x: 204, y: 1224, w: 660, h: 22, text: 'Hören Sie. Was machen die Leute? Wann machen sie das? Notieren Sie.', ar: 'اسمع. الناس بتعمل إيه؟ وبيتعمل ده امتى؟ اكتب.' },
@@ -53,8 +53,8 @@ export const p35: ScanPage = {
   ],
   matchings: [],
   groups: [
-    { id: '10b', label: '10b', ar: 'تمرين ١٠ب' },
-    { id: '10c', label: '10c', ar: 'تمرين ١٠ج' },
+    { id: '10b', label: '10b', ar: 'تمرين 10ب' },
+    { id: '10c', label: '10c', ar: 'تمرين 10ج' },
   ],
   sentences: [
     { id: 's-t', text: 'Jahreszeiten in D-A-CH', ar: 'فصول السنة في ألمانيا والنمسا وسويسرا', words: ['t'] },

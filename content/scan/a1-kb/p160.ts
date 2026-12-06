@@ -26,7 +26,7 @@ export const p160: ScanPage = {
     { id: 'kf1', x: 849, y: 211, w: 103, h: 25, text: 'Kurzformen', ar: 'الصيغ المختصرة' },
     { id: 'kf2', x: 849, y: 237, w: 165, h: 58, text: 'in + dem → im | in + das → ins', ar: 'im = في الـ | ins = في الـ (دمج in مع أداة التعريف)' },
     { id: 't2', x: 151, y: 498, w: 186, h: 39, text: 'Fragewörter', ar: 'أدوات السؤال' },
-    { id: 'ref1', x: 1097, y: 512, w: 30, h: 25, text: 'K7', ar: 'فصل ٧' },
+    { id: 'ref1', x: 1097, y: 512, w: 30, h: 25, text: 'K7', ar: 'فصل 7' },
     { id: 'fh1', x: 165, y: 555, w: 488, h: 25, text: 'Frage nach | Nominativ | Akkusativ | Dativ', ar: 'السؤال عن | الفاعل | المفعول | المضاف إليه' },
     { id: 'fh2', x: 725, y: 555, w: 103, h: 25, text: 'Frage nach', ar: 'السؤال عن' },
     { id: 'fr1', x: 165, y: 589, w: 103, h: 66, text: 'Person | Sache', ar: 'شخص | حاجة' },

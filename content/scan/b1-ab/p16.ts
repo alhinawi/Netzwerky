@@ -63,7 +63,7 @@ export const p16: ScanPage = {
     { id: 'b53', x: 645, y: 549, w: 164, h: 19, text: 'das Urlaubsziel, -e', ar: 'وجهة الإجازة' },
     { id: 'b54', x: 645, y: 584, w: 173, h: 20, text: 'die Entfernung, -en', ar: 'المسافة' },
     { id: 'b55', x: 645, y: 619, w: 151, h: 18, text: 'die Fahrzeit, -en', ar: 'وقت الرحلة' },
-    { id: 'b56', x: 645, y: 654, w: 212, h: 20, text: 'gegen (gegen acht Uhr)', ar: 'حوالي (حوالي الساعة ٨)' },
+    { id: 'b56', x: 645, y: 654, w: 212, h: 20, text: 'gegen (gegen acht Uhr)', ar: 'حوالي (حوالي الساعة 8)' },
     { id: 'b57', x: 645, y: 689, w: 196, h: 20, text: 'der Hauptbahnhof, ¨e', ar: 'محطة القطر الرئيسية' },
     { id: 'b58', x: 645, y: 724, w: 89, h: 18, text: 'der ICE, -s', ar: 'قطر ICE السريع' },
     { id: 'b59', x: 645, y: 759, w: 164, h: 16, text: 'der Kofferraum ¨e', ar: 'شنطة العربية' },

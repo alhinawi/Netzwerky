@@ -10,7 +10,7 @@ export const p70: ScanPage = {
   words: [
     { id: 'w1', x: 232, y: 52, w: 436, h: 23, text: 'über Erwartungen sprechen, ein Lied verstehen', ar: 'نتكلم عن التوقعات ونفهم أغنية' },
     { id: 'w2', x: 231, y: 136, w: 300, h: 30, text: 'Kaum erwarten', ar: 'مش قادر أستنى' },
-    { id: 'w3', x: 167, y: 182, w: 596, h: 27, text: '9 a Worauf freuen Sie sich? Was können Sie kaum erwarten?', ar: '٩ أ إيه اللي مستنيه بفرحة؟ إيه اللي مش قادر تستناه؟' },
+    { id: 'w3', x: 167, y: 182, w: 596, h: 27, text: '9 a Worauf freuen Sie sich? Was können Sie kaum erwarten?', ar: '9 أ إيه اللي مستنيه بفرحة؟ إيه اللي مش قادر تستناه؟' },
     { id: 'w4', x: 231, y: 211, w: 238, h: 25, text: 'Sprechen Sie in Gruppen.', ar: 'اتكلموا في مجموعات.' },
     { id: 'w5', x: 249, y: 245, w: 242, h: 23, text: 'Ich werde Tante! Ich kann', ar: 'هبقى خالة! مش قادرة' },
     { id: 'w6', x: 282, y: 275, w: 175, h: 20, text: 'es kaum erwarten.', ar: 'أستنى.' },
@@ -21,7 +21,7 @@ export const p70: ScanPage = {
     { id: 'w11', x: 901, y: 219, w: 251, h: 25, text: 'Ich zähle die Tage bis zu …', ar: 'بعدّ الأيام لحد …' },
     { id: 'w12', x: 899, y: 247, w: 264, h: 22, text: 'Wann ist es endlich so weit?', ar: 'إمتى بقى يجي الوقت؟' },
     { id: 'w13', x: 899, y: 276, w: 287, h: 21, text: 'Wenn doch nur schon … wäre!', ar: 'ياريت بس … جه بقى!' },
-    { id: 'w14', x: 189, y: 348, w: 995, h: 25, text: 'b Hören Sie das Lied „Kaum erwarten" von Wincent Weiss. Wie gefällt es Ihnen? Markieren Sie ein bis vier', ar: 'ب اسمعوا أغنية "Kaum erwarten" لـ Wincent Weiss. عجبتكم إزاي؟ علّموا من نجمة لـ ٤ نجوم' },
+    { id: 'w14', x: 189, y: 348, w: 995, h: 25, text: 'b Hören Sie das Lied „Kaum erwarten" von Wincent Weiss. Wie gefällt es Ihnen? Markieren Sie ein bis vier', ar: 'ب اسمعوا أغنية "Kaum erwarten" لـ Wincent Weiss. عجبتكم إزاي؟ علّموا من نجمة لـ 4 نجوم' },
     { id: 'w15', x: 229, y: 378, w: 611, h: 24, text: 'Sterne: ★ nicht so gut, ★★★★ sehr gut. Vergleichen Sie im Kurs.', ar: 'النجوم: ★ مش حلوة أوي، ★★★★ حلوة جدًا. قارنوا في الفصل.' },
     { id: 'w16', x: 229, y: 415, w: 216, h: 24, text: 'Melodie und Rhythmus', ar: 'اللحن والإيقاع' },
     { id: 'w17', x: 529, y: 418, w: 192, h: 24, text: 'Stimme des Sängers', ar: 'صوت المغني' },

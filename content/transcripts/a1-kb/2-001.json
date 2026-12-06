@@ -1,70 +1,70 @@
 {
-  "track": "2-001",
-  "book": "a1-kb",
-  "page": 80,
-  "label": "1c",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.62,
-      "end": 2.4,
-      "de": "Guten Morgen.",
-      "ar": "صباح الخير."
-    },
-    {
-      "start": 2.4,
-      "end": 3.35,
-      "de": "Morgen!",
-      "ar": "صباح الخير!"
-    },
-    {
-      "start": 3.35,
-      "end": 8.0,
-      "de": "Einen Kaffee zum Mitnehmen, bitte.",
-      "ar": "قهوة تيك أواي، لو سمحت."
-    },
-    {
-      "start": 8.0,
-      "end": 10.19,
-      "de": "Groß oder klein?",
-      "ar": "كبير ولا صغير؟"
-    },
-    {
-      "start": 10.19,
-      "end": 10.87,
-      "de": "Groß.",
-      "ar": "كبير."
-    },
-    {
-      "start": 10.87,
-      "end": 15.52,
-      "de": "Alles klar. Das macht dann 3,60 €.",
-      "ar": "تمام. يبقى ٣٫٦٠ يورو."
-    },
-    {
-      "start": 15.52,
-      "end": 17.02,
-      "de": "Hier bitte.",
-      "ar": "اتفضل."
-    },
-    {
-      "start": 17.02,
-      "end": 20.85,
-      "de": "Äh, haben Sie keinen Zucker?",
-      "ar": "آه، مفيش سكر؟"
-    },
-    {
-      "start": 20.85,
-      "end": 23.58,
-      "de": "Doch. Hier steht er.",
-      "ar": "لأ فيه، اهو موجود."
-    },
-    {
-      "start": 23.58,
-      "end": 24.95,
-      "de": "Ah, danke.",
-      "ar": "آه، شكراً."
-    }
-  ]
+ "track": "2-001",
+ "book": "a1-kb",
+ "page": 80,
+ "label": "1c",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.62,
+   "end": 2.4,
+   "de": "Guten Morgen.",
+   "ar": "صباح الخير."
+  },
+  {
+   "start": 2.4,
+   "end": 3.35,
+   "de": "Morgen!",
+   "ar": "صباح الخير!"
+  },
+  {
+   "start": 3.35,
+   "end": 8.0,
+   "de": "Einen Kaffee zum Mitnehmen, bitte.",
+   "ar": "قهوة تيك أواي، لو سمحت."
+  },
+  {
+   "start": 8.0,
+   "end": 10.19,
+   "de": "Groß oder klein?",
+   "ar": "كبير ولا صغير؟"
+  },
+  {
+   "start": 10.19,
+   "end": 10.87,
+   "de": "Groß.",
+   "ar": "كبير."
+  },
+  {
+   "start": 10.87,
+   "end": 15.52,
+   "de": "Alles klar. Das macht dann 3,60 €.",
+   "ar": "تمام. يبقى 3٫60 يورو."
+  },
+  {
+   "start": 15.52,
+   "end": 17.02,
+   "de": "Hier bitte.",
+   "ar": "اتفضل."
+  },
+  {
+   "start": 17.02,
+   "end": 20.85,
+   "de": "Äh, haben Sie keinen Zucker?",
+   "ar": "آه، مفيش سكر؟"
+  },
+  {
+   "start": 20.85,
+   "end": 23.58,
+   "de": "Doch. Hier steht er.",
+   "ar": "لأ فيه، اهو موجود."
+  },
+  {
+   "start": 23.58,
+   "end": 24.95,
+   "de": "Ah, danke.",
+   "ar": "آه، شكراً."
+  }
+ ]
 }

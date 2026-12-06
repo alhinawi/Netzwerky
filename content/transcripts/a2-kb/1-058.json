@@ -1,166 +1,166 @@
 {
-  "track": "1-058",
-  "book": "a2-kb",
-  "page": 70,
-  "label": "Aufgabe 12a (1.58-59)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.0,
-      "end": 6.4,
-      "de": "Gespräch 1.",
-      "ar": "المحادثة ١."
-    },
-    {
-      "start": 6.4,
-      "end": 9.6,
-      "de": "Firma IT Perfekt, mein Name ist Christina Mönch.",
-      "ar": "شركة «IT Perfekt»، اسمي كريستينا مونش."
-    },
-    {
-      "start": 9.7,
-      "end": 10.97,
-      "de": "Was kann ich für Sie tun?",
-      "ar": "أقدر أساعدك إزاي؟"
-    },
-    {
-      "start": 11.72,
-      "end": 13.6,
-      "de": "Äh ja, hallo, kann ich Herrn Weis sprechen?",
-      "ar": "آه أيوه، مرحبا، ينفع أتكلم مع السيد فايس؟"
-    },
-    {
-      "start": 15.1,
-      "end": 16.6,
-      "de": "Wie ist denn Ihr Name, bitte?",
-      "ar": "اسمك إيه من فضلك؟"
-    },
-    {
-      "start": 16.6,
-      "end": 18.76,
-      "de": "Lindner, Lars Lindner.",
-      "ar": "ليندنر، لارس ليندنر."
-    },
-    {
-      "start": 19.12,
-      "end": 19.7,
-      "de": "Einen Moment, bitte.",
-      "ar": "لحظة من فضلك."
-    },
-    {
-      "start": 20.6,
-      "end": 21.4,
-      "de": "Ich verbinde.",
-      "ar": "هوصلك."
-    },
-    {
-      "start": 28.5,
-      "end": 31.4,
-      "de": "Tut mir leid, Herr Lindner, Herr Weis ist heute krank.",
-      "ar": "آسفة يا سيد ليندنر، السيد فايس تعبان النهارده."
-    },
-    {
-      "start": 31.9,
-      "end": 32.6,
-      "de": "Ach so.",
-      "ar": "آه كده."
-    },
-    {
-      "start": 32.6,
-      "end": 34.2,
-      "de": "Kann ich Ihnen vielleicht weiterhelfen?",
-      "ar": "أقدر أساعدك بحاجة تانية؟"
-    },
-    {
-      "start": 34.9,
-      "end": 39.0,
-      "de": "Ah ja, also, wir haben hier ein Computerproblem im Laden.",
-      "ar": "آه، عندنا مشكلة كمبيوتر هنا في المحل."
-    },
-    {
-      "start": 39.4,
-      "end": 42.7,
-      "de": "Du, Manni, sag mal, was ist noch mal mit den Computern los?",
-      "ar": "اسمع يا ماني، إيه اللي بيحصل في الكمبيوترات تاني؟"
-    },
-    {
-      "start": 43.0,
-      "end": 46.0,
-      "de": "Das Rechnungsprogramm läuft nicht auf den neuen Computern.",
-      "ar": "برنامج الفواتير مش شغال على الكمبيوترات الجديدة."
-    },
-    {
-      "start": 46.0,
-      "end": 47.4,
-      "de": "Ja, also, das Rechnungsprogramm läuft nicht auf den neuen Computern.",
-      "ar": "أيوه، برنامج الفواتير مش شغال على الكمبيوترات الجديدة."
-    },
-    {
-      "start": 49.9,
-      "end": 52.6,
-      "de": "Herr Weis hat gesagt, er kommt vorbei, wenn es Probleme gibt.",
-      "ar": "السيد فايس قال إنه هييجي لو حصلت مشاكل."
-    },
-    {
-      "start": 52.6,
-      "end": 54.2,
-      "de": "Aber jetzt ist er ja nicht da!",
-      "ar": "بس دلوقتي هو مش موجود!"
-    },
-    {
-      "start": 54.5,
-      "end": 59.7,
-      "de": "Gut, dann gebe ich Ihnen jetzt mal die Telefonnummer von einem anderen Kollegen im Außendienst.",
-      "ar": "كويس، يبقى هديك رقم تليفون زميل تاني في الخدمة الخارجية."
-    },
-    {
-      "start": 60.3,
-      "end": 61.3,
-      "de": "Ja, in Ordnung.",
-      "ar": "أيوه، تمام."
-    },
-    {
-      "start": 61.8,
-      "end": 63.31,
-      "de": "Haben Sie etwas zu schreiben?",
-      "ar": "معاك حاجة تكتب عليها؟"
-    },
-    {
-      "start": 64.31,
-      "end": 67.1,
-      "de": "Äh, Moment, gleich.",
-      "ar": "آه، لحظة، حالا."
-    },
-    {
-      "start": 67.1,
-      "end": 68.0,
-      "de": "So, jetzt.",
-      "ar": "أهو، دلوقتي."
-    },
-    {
-      "start": 68.0,
-      "end": 81.2,
-      "de": "Also, die Nummer von Herrn Petri ist 0162 – 901 301 492. Er kann sicher auch …",
-      "ar": "رقم السيد بيتري هو ٠١٦٢ – ٩٠١ ٣٠١ ٤٩٢. هو أكيد يقدر كمان …"
-    },
-    {
-      "start": 81.2,
-      "end": 82.4,
-      "de": "Ja, ja, hab‘ ich notiert.",
-      "ar": "أيوه أيوه، كتبته."
-    },
-    {
-      "start": 82.4,
-      "end": 84.1,
-      "de": "Also, tschüs.",
-      "ar": "طيب، سلام."
-    },
-    {
-      "start": 84.1,
-      "end": 85.0,
-      "de": "Wiederhören.",
-      "ar": "مع السلامة"
-    }
-  ]
+ "track": "1-058",
+ "book": "a2-kb",
+ "page": 70,
+ "label": "Aufgabe 12a (1.58-59)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.4,
+   "de": "Gespräch 1.",
+   "ar": "المحادثة 1."
+  },
+  {
+   "start": 6.4,
+   "end": 9.6,
+   "de": "Firma IT Perfekt, mein Name ist Christina Mönch.",
+   "ar": "شركة «IT Perfekt»، اسمي كريستينا مونش."
+  },
+  {
+   "start": 9.7,
+   "end": 10.97,
+   "de": "Was kann ich für Sie tun?",
+   "ar": "أقدر أساعدك إزاي؟"
+  },
+  {
+   "start": 11.72,
+   "end": 13.6,
+   "de": "Äh ja, hallo, kann ich Herrn Weis sprechen?",
+   "ar": "آه أيوه، مرحبا، ينفع أتكلم مع السيد فايس؟"
+  },
+  {
+   "start": 15.1,
+   "end": 16.6,
+   "de": "Wie ist denn Ihr Name, bitte?",
+   "ar": "اسمك إيه من فضلك؟"
+  },
+  {
+   "start": 16.6,
+   "end": 18.76,
+   "de": "Lindner, Lars Lindner.",
+   "ar": "ليندنر، لارس ليندنر."
+  },
+  {
+   "start": 19.12,
+   "end": 19.7,
+   "de": "Einen Moment, bitte.",
+   "ar": "لحظة من فضلك."
+  },
+  {
+   "start": 20.6,
+   "end": 21.4,
+   "de": "Ich verbinde.",
+   "ar": "هوصلك."
+  },
+  {
+   "start": 28.5,
+   "end": 31.4,
+   "de": "Tut mir leid, Herr Lindner, Herr Weis ist heute krank.",
+   "ar": "آسفة يا سيد ليندنر، السيد فايس تعبان النهارده."
+  },
+  {
+   "start": 31.9,
+   "end": 32.6,
+   "de": "Ach so.",
+   "ar": "آه كده."
+  },
+  {
+   "start": 32.6,
+   "end": 34.2,
+   "de": "Kann ich Ihnen vielleicht weiterhelfen?",
+   "ar": "أقدر أساعدك بحاجة تانية؟"
+  },
+  {
+   "start": 34.9,
+   "end": 39.0,
+   "de": "Ah ja, also, wir haben hier ein Computerproblem im Laden.",
+   "ar": "آه، عندنا مشكلة كمبيوتر هنا في المحل."
+  },
+  {
+   "start": 39.4,
+   "end": 42.7,
+   "de": "Du, Manni, sag mal, was ist noch mal mit den Computern los?",
+   "ar": "اسمع يا ماني، إيه اللي بيحصل في الكمبيوترات تاني؟"
+  },
+  {
+   "start": 43.0,
+   "end": 46.0,
+   "de": "Das Rechnungsprogramm läuft nicht auf den neuen Computern.",
+   "ar": "برنامج الفواتير مش شغال على الكمبيوترات الجديدة."
+  },
+  {
+   "start": 46.0,
+   "end": 47.4,
+   "de": "Ja, also, das Rechnungsprogramm läuft nicht auf den neuen Computern.",
+   "ar": "أيوه، برنامج الفواتير مش شغال على الكمبيوترات الجديدة."
+  },
+  {
+   "start": 49.9,
+   "end": 52.6,
+   "de": "Herr Weis hat gesagt, er kommt vorbei, wenn es Probleme gibt.",
+   "ar": "السيد فايس قال إنه هييجي لو حصلت مشاكل."
+  },
+  {
+   "start": 52.6,
+   "end": 54.2,
+   "de": "Aber jetzt ist er ja nicht da!",
+   "ar": "بس دلوقتي هو مش موجود!"
+  },
+  {
+   "start": 54.5,
+   "end": 59.7,
+   "de": "Gut, dann gebe ich Ihnen jetzt mal die Telefonnummer von einem anderen Kollegen im Außendienst.",
+   "ar": "كويس، يبقى هديك رقم تليفون زميل تاني في الخدمة الخارجية."
+  },
+  {
+   "start": 60.3,
+   "end": 61.3,
+   "de": "Ja, in Ordnung.",
+   "ar": "أيوه، تمام."
+  },
+  {
+   "start": 61.8,
+   "end": 63.31,
+   "de": "Haben Sie etwas zu schreiben?",
+   "ar": "معاك حاجة تكتب عليها؟"
+  },
+  {
+   "start": 64.31,
+   "end": 67.1,
+   "de": "Äh, Moment, gleich.",
+   "ar": "آه، لحظة، حالا."
+  },
+  {
+   "start": 67.1,
+   "end": 68.0,
+   "de": "So, jetzt.",
+   "ar": "أهو، دلوقتي."
+  },
+  {
+   "start": 68.0,
+   "end": 81.2,
+   "de": "Also, die Nummer von Herrn Petri ist 0162 – 901 301 492. Er kann sicher auch …",
+   "ar": "رقم السيد بيتري هو 0162 – 901 301 492. هو أكيد يقدر كمان …"
+  },
+  {
+   "start": 81.2,
+   "end": 82.4,
+   "de": "Ja, ja, hab‘ ich notiert.",
+   "ar": "أيوه أيوه، كتبته."
+  },
+  {
+   "start": 82.4,
+   "end": 84.1,
+   "de": "Also, tschüs.",
+   "ar": "طيب، سلام."
+  },
+  {
+   "start": 84.1,
+   "end": 85.0,
+   "de": "Wiederhören.",
+   "ar": "مع السلامة"
+  }
+ ]
 }

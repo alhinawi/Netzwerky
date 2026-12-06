@@ -24,7 +24,7 @@ export const p19: ScanPage = {
     { id: 'b15', x: 197, y: 1247, w: 250, h: 22, text: 'Türöffner mit', ar: 'قفل الباب' },
     { id: 'b16', x: 197, y: 1281, w: 151, h: 26, text: 'Fingerabdruck', ar: 'بالبصمة' },
     { id: 'b17', x: 382, y: 1251, w: 300, h: 22, text: 'ohne Schlüssel Tür öffnen', ar: 'تفتح الباب من غير مفتاح' },
-    { id: 'b18', x: 136, y: 1347, w: 22, h: 28, text: '2', ar: '٢' },
+    { id: 'b18', x: 136, y: 1347, w: 22, h: 28, text: '2', ar: '2' },
     { id: 'b19', x: 183, y: 1347, w: 920, h: 28, text: 'Welche drei Dinge finden Sie im Alltag besonders praktisch? Warum? Sprechen Sie in Gruppen und', ar: 'إيه تلات حاجات شايفينها عملية جدًا في الحياة اليومية؟ ليه؟ اتكلموا في مجموعات و' },
     { id: 'b20', x: 185, y: 1379, w: 501, h: 20, text: 'sammeln Sie dann im Kurs. Machen Sie eine Statistik.', ar: 'بعدين اجمعوا في المجموعة. اعملوا إحصائية.' },
     { id: 'b21', x: 314, y: 1430, w: 586, h: 22, text: 'Ich finde meine Smartwatch total praktisch, weil ich dort sofort', ar: 'أنا شايف الساعة الذكية بتاعتي عملية جدًا، عشان أقدر أقرا' },

@@ -31,7 +31,7 @@ export const p30: ScanPage = {
     { id: 'b21', x: 225, y: 879, w: 372, h: 18, text: '2. Was hat die Lebenswende verursacht?', ar: 'إيه اللي سبب التحول في حياته؟' },
     { id: 'b22', x: 225, y: 907, w: 280, h: 20, text: '3. Was macht die Person jetzt?', ar: 'الشخص بيعمل إيه دلوقتي؟' },
     { id: 'b23', x: 221, y: 964, w: 262, h: 20, text: '„Seid mutig, seid ihr selbst!"', ar: '"كونوا شجعان، كونوا نفسكم!"' },
-    { id: 'b24', x: 223, y: 990, w: 522, h: 23, text: 'Sebastian Hilpert war zwölf Jahre lang Berufssoldat, aber', ar: 'سيباستيان هيلبرت كان عسكري محترف ١٢ سنة، بس' },
+    { id: 'b24', x: 223, y: 990, w: 522, h: 23, text: 'Sebastian Hilpert war zwölf Jahre lang Berufssoldat, aber', ar: 'سيباستيان هيلبرت كان عسكري محترف 12 سنة، بس' },
     { id: 'b25', x: 222, y: 1018, w: 522, h: 22, text: 'dann fühlte er sich nicht mehr glücklich und suchte be-', ar: 'بعدين بطل يحس إنه مبسوط وبدأ يدوّر على-' },
     { id: 'b26', x: 222, y: 1045, w: 521, h: 22, text: 'ruflich andere Herausforderungen. Er wollte sein Leben', ar: 'تحديات تانية في الشغل. هو كان عايز' },
     { id: 'b27', x: 222, y: 1072, w: 521, h: 23, text: 'ändern. Zufällig sah er einen Bericht über ein Schutzpro-', ar: 'يغيّر حياته. بالصدفة شاف تقرير عن مشروع-' },

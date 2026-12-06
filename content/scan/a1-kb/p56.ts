@@ -29,7 +29,7 @@ export const p56: ScanPage = {
     { id: 'ck10', x: 410, y: 1090, w: 88, h: 22, text: 'halb acht', ar: 'halb acht (الثامنة والنص)' },
     { id: 'sb', x: 892, y: 795, w: 323, h: 296, text: 'Wie spät ist es? / Wie viel Uhr ist es? 14:45 Uhr. inoffiziell: Es ist Viertel vor drei. offiziell: Es ist vierzehn Uhr fünfundvierzig. Wann? Um Viertel vor drei. Um vierzehn Uhr fünfundvierzig.', ar: 'الساعة كام؟ 14:45 غير رسمي: الساعة الثالثة إلا ربع. رسمي: الساعة أربعتاشر وخمسة وأربعين. امتى؟ الساعة الثالثة إلا ربع. الساعة أربعتاشر وخمسة وأربعين.' },
     { id: 't5b', x: 202, y: 1295, w: 564, h: 28, text: 'Uhrzeit offiziell. Wann? Hören Sie und notieren Sie die Uhrzeit.', ar: 'الساعة الرسمية. امتى؟ اسمعوا واكتبوا الساعة.' },
-    { id: 'b5b1', x: 202, y: 1336, w: 138, h: 28, text: '1. um 13:10', ar: '١. الساعة 13:10' },
+    { id: 'b5b1', x: 202, y: 1336, w: 138, h: 28, text: '1. um 13:10', ar: '1. الساعة 13:10' },
     { id: 't5c', x: 202, y: 1442, w: 490, h: 28, text: 'Wie sagt man die Uhrzeiten in Ihrer Sprache? Vergleichen Sie.', ar: 'بتقولوا المواعيد إزاي بلغتكم؟ قارنوا.' },
     { id: 't6', x: 202, y: 1511, w: 942, h: 30, text: 'Wann …? – Um … Notieren Sie fünf Fragen. Arbeiten Sie dann zu zweit. Fragen und antworten Sie.', ar: 'امتى …؟ – الساعة … اكتبوا خمس أسئلة. بعدين اشتغلوا اتنين. اسألوا وجاوبوا.' },
     { id: 'b61', x: 217, y: 1560, w: 212, h: 30, text: 'Wann frühstückst du?', ar: 'بتفطر الساعة كام؟' },
@@ -54,9 +54,9 @@ export const p56: ScanPage = {
   ],
   matchings: [],
   groups: [
-    { id: 'g4a', label: '4a', ar: 'التمرين ٤a' },
-    { id: 'g4b', label: '4b', ar: 'التمرين ٤b' },
-    { id: 'g5b', label: '5b', ar: 'التمرين ٥b' },
+    { id: 'g4a', label: '4a', ar: 'التمرين 4a' },
+    { id: 'g4b', label: '4b', ar: 'التمرين 4b' },
+    { id: 'g5b', label: '5b', ar: 'التمرين 5b' },
   ],
   sentences: [
     { id: 's-t', text: 'Wie spät ist es?', ar: 'الساعة كام؟', words: ['t'] },

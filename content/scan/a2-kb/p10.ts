@@ -9,9 +9,9 @@ export const p10: ScanPage = {
   height: 1742,
   words: [
     { id: 'b1', x: 175, y: 54, w: 283, h: 32, text: 'über Vergangenes berichten', ar: 'نحكي عن الماضي' },
-    { id: 'b2', x: 15, y: 25, w: 37, h: 57, text: '1', ar: '١' },
+    { id: 'b2', x: 15, y: 25, w: 37, h: 57, text: '1', ar: '1' },
     { id: 'b3', x: 180, y: 125, w: 555, h: 72, text: 'Und was hast du gemacht?', ar: 'وإنت عملت إيه؟' },
-    { id: 'b4', x: 110, y: 205, w: 43, h: 34, text: '3 a', ar: '٣ أ' },
+    { id: 'b4', x: 110, y: 205, w: 43, h: 34, text: '3 a', ar: '3 أ' },
     { id: 'b5', x: 182, y: 166, w: 953, h: 75, text: 'Das letzte Jahr. Arbeiten Sie zu zweit. Jede/r liest einen Text und wählt eine Überschrift. Zwei', ar: 'السنة اللي فاتت. اشتغلوا مع بعض. كل واحد يقرا نص ويختار عنوان. اتنين من العناوين مش مناسبين.' },
     { id: 'b6', x: 183, y: 239, w: 277, h: 32, text: 'Überschriften passen nicht.', ar: 'العناوين مش مناسبة.' },
     { id: 'b7', x: 190, y: 283, w: 285, h: 32, text: 'A Meine Hochzeit in Spanien', ar: 'A فرحي في إسبانيا' },
@@ -90,7 +90,7 @@ export const p10: ScanPage = {
   sentences: [
     { id: 's-b1', text: 'über Vergangenes berichten', ar: 'نحكي عن الماضي', words: ['b1'] },
     { id: 's-b3', text: 'Und was hast du gemacht?', ar: 'وإنت عملت إيه؟', words: ['b3'] },
-    { id: 's-b4', text: '3 a', ar: '٣ أ', words: ['b4'] },
+    { id: 's-b4', text: '3 a', ar: '3 أ', words: ['b4'] },
     { id: 's-b5', text: 'Das letzte Jahr. Arbeiten Sie zu zweit. Jede/r liest einen Text und wählt eine Überschrift. Zwei', ar: 'السنة اللي فاتت. اشتغلوا مع بعض. كل واحد يقرا نص ويختار عنوان. اتنين من العناوين مش مناسبين.', words: ['b5'] },
     { id: 's-b6', text: 'Überschriften passen nicht.', ar: 'العناوين مش مناسبة.', words: ['b6'] },
     { id: 's-b7', text: 'A Meine Hochzeit in Spanien', ar: 'A فرحي في إسبانيا', words: ['b7'] },

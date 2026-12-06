@@ -86,7 +86,7 @@ export const p173: ScanPage = {
     { id: 'b76', x: 436, y: 685, w: 334, h: 19, text: 'Hast du schon mit deinem Bruder gesprochen?', ar: 'كلّمت أخوك ولا لسه؟' },
     { id: 'b77', x: 119, y: 723, w: 66, h: 14, text: 'stammen', ar: 'يرجع أصله' },
     { id: 'b78', x: 297, y: 717, w: 55, h: 13, text: 'aus + D.', ar: 'aus + D. (الجر)' },
-    { id: 'b79', x: 436, y: 706, w: 325, h: 19, text: 'Die Möbel stammen aus dem 18. Jahrhundert.', ar: 'الأثاث ده يرجع للقرن الـ١٨.' },
+    { id: 'b79', x: 436, y: 706, w: 325, h: 19, text: 'Die Möbel stammen aus dem 18. Jahrhundert.', ar: 'الأثاث ده يرجع للقرن الـ18.' },
     { id: 'b80', x: 120, y: 743, w: 53, h: 15, text: 'stecken', ar: 'كامن / موجود' },
     { id: 'b81', x: 298, y: 739, w: 43, h: 13, text: 'in + D.', ar: 'in + D. (الجر)' },
     { id: 'b82', x: 435, y: 728, w: 351, h: 19, text: 'Welche Lebensweisheit steckt in der Geschichte?', ar: 'إيه الحكمة اللي في القصة؟' },

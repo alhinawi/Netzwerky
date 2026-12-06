@@ -8,10 +8,10 @@ export const p14: ScanPage = {
   width: 1241,
   height: 1748,
   words: [
-    { id: 'b1', x: 38, y: 28, w: 42, h: 56, text: '1', ar: '١' },
+    { id: 'b1', x: 38, y: 28, w: 42, h: 56, text: '1', ar: '1' },
     { id: 'b2', x: 196, y: 22, w: 722, h: 76, text: 'Informationen auf einer Homepage verstehen, ein Restaurant vorstellen', ar: 'نفهم معلومات على موقع ونعرّف بمطعم' },
     { id: 'b3', x: 198, y: 142, w: 350, h: 60, text: 'Essen ohne Licht', ar: 'أكل من غير نور' },
-    { id: 'b4', x: 128, y: 206, w: 46, h: 28, text: '9 a', ar: '٩ أ' },
+    { id: 'b4', x: 128, y: 206, w: 46, h: 28, text: '9 a', ar: '9 أ' },
     { id: 'b5', x: 200, y: 178, w: 892, h: 58, text: 'Hören Sie das Gespräch von Nele und Gloria. Welche Sätze sind richtig? Kreuzen Sie an.', ar: 'اسمعوا الحوار بين نيلي وجلوريا. إيه الجمل الصح؟ حطوا علامة.' },
     { id: 'b6', x: 235, y: 246, w: 549, h: 40, text: '1. Nele möchte gern das Restaurant „lichtlos" besuchen.', ar: '1. نيلي عايزة تزور مطعم „lichtlos" (من غير نور).' },
     { id: 'b7', x: 235, y: 278, w: 515, h: 38, text: '2. Neles Freundin Gloria möchte dort Kaffee trinken.', ar: '2. صاحبة نيلي جلوريا عايزة تشرب قهوة هناك.' },
@@ -85,7 +85,7 @@ export const p14: ScanPage = {
   sentences: [
     { id: 's-b2', text: 'Informationen auf einer Homepage verstehen, ein Restaurant vorstellen', ar: 'نفهم معلومات على موقع ونعرّف بمطعم', words: ['b2'] },
     { id: 's-b3', text: 'Essen ohne Licht', ar: 'أكل من غير نور', words: ['b3'] },
-    { id: 's-b4', text: '9 a', ar: '٩ أ', words: ['b4'] },
+    { id: 's-b4', text: '9 a', ar: '9 أ', words: ['b4'] },
     { id: 's-b5', text: 'Hören Sie das Gespräch von Nele und Gloria. Welche Sätze sind richtig? Kreuzen Sie an.', ar: 'اسمعوا الحوار بين نيلي وجلوريا. إيه الجمل الصح؟ حطوا علامة.', words: ['b5'] },
     { id: 's-b6', text: '1. Nele möchte gern das Restaurant „lichtlos" besuchen.', ar: '1. نيلي عايزة تزور مطعم „lichtlos" (من غير نور).', words: ['b6'] },
     { id: 's-b7', text: '2. Neles Freundin Gloria möchte dort Kaffee trinken.', ar: '2. صاحبة نيلي جلوريا عايزة تشرب قهوة هناك.', words: ['b7'] },

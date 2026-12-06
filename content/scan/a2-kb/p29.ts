@@ -10,7 +10,7 @@ export const p29: ScanPage = {
   words: [
     { id: 'h1', x: 6, y: 15, w: 222, h: 27, text: 'eine Film beschreiben', ar: 'وصف فيلم' },
     { id: 'h2', x: 256, y: 22, w: 526, h: 33, text: 'Kommentare zu einem Film verstehen und schreiben', ar: 'فهم وكتابة تعليقات عن فيلم' },
-    { id: 'w3', x: 1078, y: 140, w: 106, h: 126, text: '3', ar: '٣' },
+    { id: 'w3', x: 1078, y: 140, w: 106, h: 126, text: '3', ar: '3' },
     { id: 'w4', x: 106, y: 1226, w: 20, h: 25, text: 'b', ar: 'ب' },
     { id: 'w5', x: 151, y: 1218, w: 886, h: 33, text: 'Was machen Sie wie oft mit dem Handy? Bringen Sie Ihre Aktivitäten in eine Reihenfolge.', ar: 'بتعملوا إيه وكل قد إيه على الموبايل؟ رتّبوا أنشطتكم بالترتيب.' },
     { id: 'w6', x: 151, y: 1246, w: 251, h: 38, text: 'Vergleichen Sie zu zweit.', ar: 'قارنوا مع بعض.' },
@@ -18,7 +18,7 @@ export const p29: ScanPage = {
     { id: 'w8', x: 458, y: 1307, w: 103, h: 24, text: 'manchmal', ar: 'أحيانًا' },
     { id: 'w9', x: 791, y: 1297, w: 88, h: 37, text: 'selten', ar: 'نادرًا' },
     { id: 'w10', x: 1106, y: 1305, w: 44, h: 21, text: 'nie', ar: 'أبدًا' },
-    { id: 'w11', x: 106, y: 1386, w: 19, h: 27, text: '3', ar: '٣' },
+    { id: 'w11', x: 106, y: 1386, w: 19, h: 27, text: '3', ar: '3' },
     { id: 'w12', x: 151, y: 1380, w: 455, h: 32, text: 'Wie heißt das in Ihrer Sprache? Ergänzen Sie.', ar: 'اسمها إيه بلغتك؟ كمّلوا.' },
     { id: 'w13', x: 165, y: 1441, w: 84, h: 27, text: 'Englisch', ar: 'إنجليزي' },
     { id: 'w14', x: 325, y: 1436, w: 82, h: 23, text: 'Deutsch', ar: 'ألماني' },

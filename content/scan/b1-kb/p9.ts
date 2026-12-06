@@ -53,7 +53,7 @@ export const p9: ScanPage = {
     { id: 'b44', x: 903, y: 1345, w: 173, h: 19, text: 'Sie wissen, was Sie', ar: 'عارفين إيه اللي' },
     { id: 'b45', x: 903, y: 1371, w: 224, h: 18, text: 'erwartet. Dort fühlen Sie', ar: 'مستنيهم. هناك حاسين' },
     { id: 'b46', x: 903, y: 1399, w: 165, h: 17, text: 'sich wie zu Hause.', ar: 'إنهم في بيتهم.' },
-    { id: 'b47', x: 48, y: 1526, w: 46, h: 24, text: '1–3', ar: '١–٣' },
+    { id: 'b47', x: 48, y: 1526, w: 46, h: 24, text: '1–3', ar: '1–3' },
     { id: 'b48', x: 137, y: 1524, w: 24, h: 26, text: 'c', ar: 'ج' },
     { id: 'b49', x: 180, y: 1525, w: 950, h: 28, text: 'Und Sie? Welcher Urlaubstyp passt zu Ihnen? Wo und wie machen Sie Urlaub? Arbeiten Sie zu viert und', ar: 'وانتوا؟ أنهي نوع مسافر يناسبكم؟ بتعملوا أجازة فين وإزاي؟ اشتغلوا أربعة أربعة' },
     { id: 'b50', x: 180, y: 1562, w: 119, h: 16, text: 'erzählen Sie.', ar: 'واحكوا.' },

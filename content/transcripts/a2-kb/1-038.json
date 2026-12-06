@@ -1,46 +1,46 @@
 {
-  "track": "1-038",
-  "book": "a2-kb",
-  "page": 49,
-  "label": "Aufgabe 9c (1.38)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.0,
-      "end": 3.0,
-      "de": "1 Wie toll!",
-      "ar": "١ يا سلام!"
-    },
-    {
-      "start": 6.2,
-      "end": 8.8,
-      "de": "2 Na und?",
-      "ar": "٢ وبعدين؟"
-    },
-    {
-      "start": 12.1,
-      "end": 14.7,
-      "de": "3 Wie schön!",
-      "ar": "٣ إيه الجمال ده!"
-    },
-    {
-      "start": 16.8,
-      "end": 19.8,
-      "de": "4 Wie schade!",
-      "ar": "٤ يا خسارة!"
-    },
-    {
-      "start": 22.4,
-      "end": 24.5,
-      "de": "5 Super!",
-      "ar": "٥ جامد!"
-    },
-    {
-      "start": 27.2,
-      "end": 29.7,
-      "de": "6 Das tut mir leid!",
-      "ar": "٦ أنا آسف!"
-    }
-  ]
+ "track": "1-038",
+ "book": "a2-kb",
+ "page": 49,
+ "label": "Aufgabe 9c (1.38)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.0,
+   "de": "1 Wie toll!",
+   "ar": "1 يا سلام!"
+  },
+  {
+   "start": 6.2,
+   "end": 8.8,
+   "de": "2 Na und?",
+   "ar": "2 وبعدين؟"
+  },
+  {
+   "start": 12.1,
+   "end": 14.7,
+   "de": "3 Wie schön!",
+   "ar": "3 إيه الجمال ده!"
+  },
+  {
+   "start": 16.8,
+   "end": 19.8,
+   "de": "4 Wie schade!",
+   "ar": "4 يا خسارة!"
+  },
+  {
+   "start": 22.4,
+   "end": 24.5,
+   "de": "5 Super!",
+   "ar": "5 جامد!"
+  },
+  {
+   "start": 27.2,
+   "end": 29.7,
+   "de": "6 Das tut mir leid!",
+   "ar": "6 أنا آسف!"
+  }
+ ]
 }

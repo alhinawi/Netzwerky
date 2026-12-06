@@ -9,7 +9,7 @@ export const p133: ScanPage = {
   height: 1753,
   words: [
     { id: 'hdr', x: 665, y: 91, w: 378, h: 28, text: 'Informationen über Berlin recherchieren', ar: 'ندوّر على معلومات عن برلين' },
-    { id: 'i12b', x: 206, y: 169, w: 743, h: 55, text: 'b · In Berlin unterwegs. Lesen Sie die Tipps. Zu welchen Stichpunkten passen sie? Sie finden nichts: Notieren Sie 0.', ar: 'ب · بتتحرك في برلين. اقرا النصايح. بتنفع مع أنهي نقطة؟ لو ملقتش حاجة: اكتب ٠.' },
+    { id: 'i12b', x: 206, y: 169, w: 743, h: 55, text: 'b · In Berlin unterwegs. Lesen Sie die Tipps. Zu welchen Stichpunkten passen sie? Sie finden nichts: Notieren Sie 0.', ar: 'ب · بتتحرك في برلين. اقرا النصايح. بتنفع مع أنهي نقطة؟ لو ملقتش حاجة: اكتب 0.' },
     { id: 'sp1', x: 213, y: 252, w: 103, h: 28, text: 'Architektur', ar: 'عمارة' },
     { id: 'sp2', x: 447, y: 252, w: 206, h: 28, text: 'Souvenirs/Geschenke', ar: 'تذكارات/هدايا' },
     { id: 'sp3', x: 784, y: 252, w: 76, h: 28, text: 'Schuhe', ar: 'جزم' },
@@ -24,9 +24,9 @@ export const p133: ScanPage = {
     { id: 'sp12', x: 984, y: 326, w: 62, h: 28, text: 'Mode', ar: 'موضة' },
     { id: 'i12c', x: 193, y: 389, w: 977, h: 55, text: 'c · Welche zwei Orte möchten Sie besuchen? Arbeiten Sie zu zweit. Recherchieren Sie eine neue Information dazu, zum Beispiel: Preise, Öffnungszeiten, Fotos … Präsentieren Sie die neuen Informationen im Kurs.', ar: 'ج · عايز تزور أنهي مكانين؟ اشتغلوا اتنين اتنين. دوّروا على معلومة جديدة عنهم، مثلا: أسعار، مواعيد فتح، صور … اعرضوا المعلومات الجديدة في المجموعة.' },
     { id: 'dh', x: 479, y: 1424, w: 316, h: 33, text: 'Hackesche Höfe', ar: 'حوش هاكيشه' },
-    { id: 'dt', x: 479, y: 1459, w: 316, h: 138, text: 'Tolle Architektur, tolle Geschäfte, tolle Cafés – mehr kann man über die acht Höfe aus dem Jahr 1907 nicht sagen. Immer noch topaktuell!', ar: 'عمارة جامدة، محلات جامدة، كافيهات جامدة – مفيش أكتر من كده يتقال عن الحوش التمانية اللي من سنة ١٩٠٧. ولسه حديث لحد دلوقتي!' },
+    { id: 'dt', x: 479, y: 1459, w: 316, h: 138, text: 'Tolle Architektur, tolle Geschäfte, tolle Cafés – mehr kann man über die acht Höfe aus dem Jahr 1907 nicht sagen. Immer noch topaktuell!', ar: 'عمارة جامدة، محلات جامدة، كافيهات جامدة – مفيش أكتر من كده يتقال عن الحوش التمانية اللي من سنة 1907. ولسه حديث لحد دلوقتي!' },
     { id: 'eh', x: 850, y: 1311, w: 255, h: 55, text: 'Gibt es nicht? – Oh, doch! Der erfinderladen', ar: 'مش موجود؟ – لأ، موجود! محل إرفيندرلادن (محل الاختراعات)' },
-    { id: 'et', x: 850, y: 1366, w: 261, h: 227, text: 'Lieben Sie Erfindungen und Gadgets? Alles das gibt es im erfinderladen-berlin. Praktische Dinge und Geschenke – für Freundinnen und Freunde, für Kinder und für sich selbst – finden Sie im Geschäft in der Lychener Str. 8 oder online.', ar: 'بتحب الاختراعات والأدوات الذكية؟ كل ده موجود في erfinderladen-berlin. حاجات عملية وهدايا – لصحابك، وللأطفال، ولنفسك – هتلاقيها في المحل في شارع ليخنر ٨ أو أونلاين.' },
+    { id: 'et', x: 850, y: 1366, w: 261, h: 227, text: 'Lieben Sie Erfindungen und Gadgets? Alles das gibt es im erfinderladen-berlin. Praktische Dinge und Geschenke – für Freundinnen und Freunde, für Kinder und für sich selbst – finden Sie im Geschäft in der Lychener Str. 8 oder online.', ar: 'بتحب الاختراعات والأدوات الذكية؟ كل ده موجود في erfinderladen-berlin. حاجات عملية وهدايا – لصحابك، وللأطفال، ولنفسك – هتلاقيها في المحل في شارع ليخنر 8 أو أونلاين.' },
   ],
   audio: [],
   fields: [

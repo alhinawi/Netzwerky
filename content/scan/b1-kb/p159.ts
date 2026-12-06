@@ -9,7 +9,7 @@ export const p159: ScanPage = {
   height: 1753,
   words: [
     { id: 'b1', x: 828, y: 43, w: 189, h: 24, text: 'Grammatikübersicht', ar: 'نظرة عامة على القواعد' },
-    { id: 'b2', x: 990, y: 152, w: 104, h: 20, text: 'A2 K4 B1 K8', ar: 'A٢ الفصل ٤ B١ الفصل ٨' },
+    { id: 'b2', x: 990, y: 152, w: 104, h: 20, text: 'A2 K4 B1 K8', ar: 'A2 الفصل 4 B1 الفصل 8' },
     { id: 'b3', x: 126, y: 162, w: 151, h: 22, text: 'reflexive Verben', ar: 'الأفعال الانعكاسية' },
     { id: 'b4', x: 247, y: 203, w: 101, h: 21, text: 'sich freuen', ar: 'يفرح' },
     { id: 'b5', x: 382, y: 201, w: 126, h: 21, text: 'sich anziehen', ar: 'يلبس' },
@@ -40,7 +40,7 @@ export const p159: ScanPage = {
     { id: 'b30', x: 127, y: 401, w: 842, h: 33, text: 'Wenn es bei reflexiven Verben ein Reflexivpronomen und ein Akkusativobjekt gibt, steht das', ar: 'لما يبقى في الفعل الانعكاسي ضمير انعكاسي ومفعول به منصوب، بيبقى الضمير الانعكاسي في حالة Dativ.' },
     { id: 'b31', x: 128, y: 438, w: 249, h: 26, text: 'Reflexivpronomen im Dativ.', ar: 'الضمير الانعكاسي في حالة Dativ.' },
     { id: 'b32', x: 129, y: 484, w: 493, h: 27, text: 'Eine Liste mit reflexiven Verben finden Sie im Anhang.', ar: 'هتلاقوا قائمة بالأفعال الانعكاسية في الملحق.' },
-    { id: 'b33', x: 952, y: 530, w: 145, h: 22, text: 'A1 K10, K11 A2 K1', ar: 'A١ الفصل ١٠، ١١ A٢ الفصل ١' },
+    { id: 'b33', x: 952, y: 530, w: 145, h: 22, text: 'A1 K10, K11 A2 K1', ar: 'A1 الفصل 10، 11 A2 الفصل 1' },
     { id: 'b34', x: 129, y: 543, w: 69, h: 20, text: 'Perfekt', ar: 'الماضي التام' },
     { id: 'b35', x: 140, y: 579, w: 170, h: 25, text: 'haben + Partizip II', ar: 'haben + اسم المفعول' },
     { id: 'b36', x: 381, y: 576, w: 57, h: 21, text: 'Daniel', ar: 'دانيال' },

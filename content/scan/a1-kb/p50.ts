@@ -42,7 +42,7 @@ export const p50: ScanPage = {
     { id: 'f10b-essen', group: 'g10b', x: 622, y: 791, w: 213, h: 26, label: 'Essen und …', kind: 'text' },
   ],
   matchings: [],
-  groups: [{ id: 'g10b', label: '10b', ar: 'التمرين ١٠b' }],
+  groups: [{ id: 'g10b', label: '10b', ar: 'التمرين 10b' }],
   sentences: [
     { id: 's-goal', text: 'Wörter ordnen und lernen', ar: 'ترتيب الكلمات وحفظها', words: ['goal'] },
     { id: 's-t10a', text: 'Eine Mindmap machen. Arbeiten Sie in Gruppen und machen Sie Plakate.', ar: 'نعمل خريطة ذهنية. اشتغلوا في مجموعات واعملوا بوسترات.', words: ['t10a'] },

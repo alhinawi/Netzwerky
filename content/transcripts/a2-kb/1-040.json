@@ -1,52 +1,52 @@
 {
-  "track": "1-040",
-  "book": "a2-kb",
-  "page": 55,
-  "label": "Aufgabe 1c (1.40-42)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 2.2,
-      "end": 6.7,
-      "de": "1 Ich arbeite hier schon seit vier Jahren und ich mag meine Arbeit.",
-      "ar": "١ أنا بشتغل هنا من ٤ سنين وبحب شغلي."
-    },
-    {
-      "start": 7.1,
-      "end": 9.0,
-      "de": "Aber der Job ist nicht einfach.",
-      "ar": "بس الشغل مش سهل."
-    },
-    {
-      "start": 9.4,
-      "end": 24.7,
-      "de": "Meine Arbeitszeiten sind immer unterschiedlich: Mal arbeite ich von sechs bis zwei Uhr, mal habe ich Nachtdienst von Viertel vor neun bis Viertel nach sechs – oder ich arbeite am Nachmittag von eins bis Viertel nach neun abends.",
-      "ar": "مواعيد شغلي دايما مختلفة: مرة بشتغل من ٦ لـ٢، ومرة عندي مناوبة ليلية من ٨:٤٥ لـ٦:١٥ – أو بشتغل بعد الضهر من ١ لـ٩:١٥ بالليل."
-    },
-    {
-      "start": 24.8,
-      "end": 27.6,
-      "de": "Das ist schon anstrengend, aber auch toll.",
-      "ar": "ده مجهد فعلا، بس حلو كمان."
-    },
-    {
-      "start": 27.9,
-      "end": 35.4,
-      "de": "Wenn ich Spätdienst hab‘, kann ich am Vormittag viel erledigen und die Geschäfte sind leer, weil alle anderen arbeiten.",
-      "ar": "لما يبقى عندي مناوبة متأخرة، بقدر أخلص حاجات كتير الصبح والمحلات بتبقى فاضية لأن كل الناس بتشتغل."
-    },
-    {
-      "start": 36.0,
-      "end": 41.0,
-      "de": "Das schönste an meinem Beruf als Krankenpfleger ist, dass ich Leuten helfen kann.",
-      "ar": "أحلى حاجة في شغلي كممرض إني أقدر أساعد الناس."
-    },
-    {
-      "start": 41.4,
-      "end": 50.2,
-      "de": "In einer Stadt wie Wien mit so vielen Menschen ist mein Beruf wichtig: Es werden immer Leute krank und natürlich gibt es auch jeden Tag Unfälle.",
-      "ar": "في مدينة زي فيينا فيها ناس كتير، شغلي مهم: دايما فيه ناس بتمرض وطبعا فيه حوادث كل يوم."
-    }
-  ]
+ "track": "1-040",
+ "book": "a2-kb",
+ "page": 55,
+ "label": "Aufgabe 1c (1.40-42)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 2.2,
+   "end": 6.7,
+   "de": "1 Ich arbeite hier schon seit vier Jahren und ich mag meine Arbeit.",
+   "ar": "1 أنا بشتغل هنا من 4 سنين وبحب شغلي."
+  },
+  {
+   "start": 7.1,
+   "end": 9.0,
+   "de": "Aber der Job ist nicht einfach.",
+   "ar": "بس الشغل مش سهل."
+  },
+  {
+   "start": 9.4,
+   "end": 24.7,
+   "de": "Meine Arbeitszeiten sind immer unterschiedlich: Mal arbeite ich von sechs bis zwei Uhr, mal habe ich Nachtdienst von Viertel vor neun bis Viertel nach sechs – oder ich arbeite am Nachmittag von eins bis Viertel nach neun abends.",
+   "ar": "مواعيد شغلي دايما مختلفة: مرة بشتغل من 6 لـ2، ومرة عندي مناوبة ليلية من 8:45 لـ6:15 – أو بشتغل بعد الضهر من 1 لـ9:15 بالليل."
+  },
+  {
+   "start": 24.8,
+   "end": 27.6,
+   "de": "Das ist schon anstrengend, aber auch toll.",
+   "ar": "ده مجهد فعلا، بس حلو كمان."
+  },
+  {
+   "start": 27.9,
+   "end": 35.4,
+   "de": "Wenn ich Spätdienst hab‘, kann ich am Vormittag viel erledigen und die Geschäfte sind leer, weil alle anderen arbeiten.",
+   "ar": "لما يبقى عندي مناوبة متأخرة، بقدر أخلص حاجات كتير الصبح والمحلات بتبقى فاضية لأن كل الناس بتشتغل."
+  },
+  {
+   "start": 36.0,
+   "end": 41.0,
+   "de": "Das schönste an meinem Beruf als Krankenpfleger ist, dass ich Leuten helfen kann.",
+   "ar": "أحلى حاجة في شغلي كممرض إني أقدر أساعد الناس."
+  },
+  {
+   "start": 41.4,
+   "end": 50.2,
+   "de": "In einer Stadt wie Wien mit so vielen Menschen ist mein Beruf wichtig: Es werden immer Leute krank und natürlich gibt es auch jeden Tag Unfälle.",
+   "ar": "في مدينة زي فيينا فيها ناس كتير، شغلي مهم: دايما فيه ناس بتمرض وطبعا فيه حوادث كل يوم."
+  }
+ ]
 }

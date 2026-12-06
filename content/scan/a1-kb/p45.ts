@@ -9,7 +9,7 @@ export const p45: ScanPage = {
   height: 1271,
   words: [
     { id: 'goal', x: 58, y: 46, w: 202, h: 16, text: 'mit W-Fragen Texte verstehen', ar: 'فهم نصوص بأسئلة الاستفهام W' },
-    { id: 'chn', x: 782, y: 114, w: 60, h: 78, text: '4', ar: 'الفصل ٤' },
+    { id: 'chn', x: 782, y: 114, w: 60, h: 78, text: '4', ar: 'الفصل 4' },
     { id: 'kk', x: 37, y: 164, w: 134, h: 52, text: 'Kaffee und Kuchen', ar: 'قهوة وكيك' },
     { id: 'kaffee', x: 37, y: 319, w: 94, h: 16, text: 'der Kaffee', ar: 'القهوة' },
     { id: 'kuchen', x: 37, y: 362, w: 92, h: 16, text: 'der Kuchen', ar: 'الكيك' },
@@ -39,7 +39,7 @@ export const p45: ScanPage = {
     { id: 'cb10', x: 697, y: 973, w: 66, h: 18, text: 'der Apfel', ar: 'التفاحة' },
     { id: 'cb11', x: 792, y: 951, w: 74, h: 18, text: 'die Banane', ar: 'الموزة' },
     { id: 'cb12', x: 792, y: 973, w: 66, h: 18, text: 'der Käse', ar: 'الجبنة' },
-    { id: 't2c', x: 150, y: 1021, w: 572, h: 20, text: 'Geschäfte: Wo kaufen Sie die Lebensmittel aus 2b? Ordnen Sie zu und vergleichen Sie.', ar: 'المحلات: بتشتروا الأكل اللي في ٢b منين؟ رتّبوا وقارنوا.' },
+    { id: 't2c', x: 150, y: 1021, w: 572, h: 20, text: 'Geschäfte: Wo kaufen Sie die Lebensmittel aus 2b? Ordnen Sie zu und vergleichen Sie.', ar: 'المحلات: بتشتروا الأكل اللي في 2b منين؟ رتّبوا وقارنوا.' },
     { id: 'col1', x: 150, y: 1050, w: 115, h: 18, text: 'in der Bäckerei', ar: 'في المخبز' },
     { id: 'col2', x: 330, y: 1050, w: 118, h: 18, text: 'auf dem Markt', ar: 'في السوق' },
     { id: 'col3', x: 503, y: 1050, w: 125, h: 18, text: 'in der Metzgerei', ar: 'في الجزارة' },
@@ -65,10 +65,10 @@ export const p45: ScanPage = {
     { id: 'f12', group: '2b', kind: 'check', x: 777, y: 975, w: 14, h: 14 },
   ],
   matchings: [],
-  groups: [{ id: '2b', label: '2b', ar: 'التمرين ٢b' }],
+  groups: [{ id: '2b', label: '2b', ar: 'التمرين 2b' }],
   sentences: [
     { id: 's-t2b', text: 'Hören Sie noch einmal. Welche Wörter hören Sie? Kreuzen Sie an.', ar: 'اسمعوا تاني. أنهي كلمات بتسمعوها؟ علّموا عليها.', words: ['t2b'] },
-    { id: 's-t2c', text: 'Geschäfte: Wo kaufen Sie die Lebensmittel aus 2b? Ordnen Sie zu und vergleichen Sie.', ar: 'المحلات: بتشتروا الأكل اللي في ٢b منين؟ رتّبوا وقارنوا.', words: ['t2c'] },
+    { id: 's-t2c', text: 'Geschäfte: Wo kaufen Sie die Lebensmittel aus 2b? Ordnen Sie zu und vergleichen Sie.', ar: 'المحلات: بتشتروا الأكل اللي في 2b منين؟ رتّبوا وقارنوا.', words: ['t2c'] },
     { id: 's-speech', text: 'Ich kaufe Brot in der Bäckerei.', ar: 'بشتري عيش من المخبز.', words: ['speech'] },
   ],
 }

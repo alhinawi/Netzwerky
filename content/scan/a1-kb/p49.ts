@@ -42,7 +42,7 @@ export const p49: ScanPage = {
     { id: 'f-n-ab', group: 'g9a', x: 748, y: 850, w: 60, h: 26, label: 'Nikolaj Hepp – abends', kind: 'text' },
   ],
   matchings: [],
-  groups: [{ id: 'g9a', label: '9a', ar: 'التمرين ٩a' }],
+  groups: [{ id: 'g9a', label: '9a', ar: 'التمرين 9a' }],
   sentences: [
     { id: 's-t1', text: 'Wir frühstücken morgens zusammen.', ar: 'بنفطر الصبح سوا.', words: ['t1'] },
     { id: 's-t2', text: 'Zum Frühstück mag ich sehr gerne Obst: Äpfel, Birnen oder Bananen.', ar: 'للفطار بحب الفاكهة جدًا: تفاح أو كمثرى أو موز.', words: ['t2'] },

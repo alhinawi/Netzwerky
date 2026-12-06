@@ -8,7 +8,7 @@ export const p37: ScanPage = {
   width: 1241,
   height: 1732,
   words: [
-    { id: 'w1', x: 1150, y: 27, w: 59, h: 36, text: '3', ar: '٣' },
+    { id: 'w1', x: 1150, y: 27, w: 59, h: 36, text: '3', ar: '3' },
     { id: 'w2', x: 632, y: 53, w: 406, h: 26, text: 'kurz und klar: Redemittel und Grammatik', ar: 'باختصار ووضوح: تعبيرات وقواعد' },
     { id: 'w3', x: 81, y: 175, w: 313, h: 26, text: 'die eigene Meinung ausdrücken', ar: 'التعبير عن الرأي الشخصي' },
     { id: 'w4', x: 83, y: 204, w: 461, h: 34, text: 'Ich glaube/denke/finde/meine (nicht), dass …', ar: 'أنا أعتقد/أفكر/أشوف/أرى (مش) إن …' },

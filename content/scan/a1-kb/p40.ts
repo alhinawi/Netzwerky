@@ -9,7 +9,7 @@ export const p40: ScanPage = {
   width: 1241,
   height: 1753,
   words: [
-    { id: 'chn', x: 62, y: 90, w: 38, h: 44, text: '1', ar: 'بلاتفورم ١' },
+    { id: 'chn', x: 62, y: 90, w: 38, h: 44, text: '1', ar: 'بلاتفورم 1' },
     { id: 'plat', x: 209, y: 92, w: 240, h: 32, text: 'Plattform', ar: 'المنصّة (بلاتفورم)' },
     { id: 't', x: 209, y: 184, w: 442, h: 36, text: 'Mit Buchstaben spielen', ar: 'لعبة بالحروف' },
     { id: 't2', x: 209, y: 234, w: 950, h: 132, text: 'Mein Buchstabe. Ein Spieler / Eine Spielerin notiert auf einem Zettel einen Buchstaben. Die anderen nennen Wörter. Der Lehrer / Die Lehrerin schreibt die Wörter an die Tafel. Ist der Buchstabe im Wort? Der Spieler / Die Spielerin ruft „ja!“ Ist der Buchstabe nicht im Wort? Der Spieler / Die Spielerin ruft „Nein!“ und der Lehrer / die Lehrerin streicht das Wort. Wer findet den Buchstaben?', ar: 'حرفي: لاعب/ة بيكتب حرف على ورقة. الباقي بيقولوا كلمات. المدرّس/ة بيكتب الكلمات على السبورة. الحرف في الكلمة؟ اللاعب/ة بيقول „أيوه!". الحرف مش في الكلمة؟ اللاعب/ة بيقول „لأ!" والمدرّس/ة بيشيل الكلمة. مين يلاقي الحرف؟' },
@@ -20,12 +20,12 @@ export const p40: ScanPage = {
     { id: 'gkarte', x: 1020, y: 394, w: 36, h: 32, text: 'G!', ar: 'جيم!' },
     { id: 't3a', x: 213, y: 679, w: 732, h: 24, text: 'a, e, i, o, u – Spiel mit Vokalen. Welche Vokale fehlen? Schreiben Sie die Wörter.', ar: 'لعبة بحروف العلة a, e, i, o, u: أنهي حروف علة ناقصة؟ اكتب الكلمات.' },
     { id: 't3b', x: 213, y: 868, w: 484, h: 26, text: 'Die Vokale sind falsch. Wie heißt das Wort richtig?', ar: 'حروف العلة غلط. الكلمة الصح اسمها إيه؟' },
-    { id: 't3c', x: 213, y: 1044, w: 632, h: 60, text: 'Arbeiten Sie zu zweit. Schreiben Sie je drei Wörter wie in 3a und 3b auf einen Zettel. Tauschen Sie die Zettel mit einem anderen Paar. Welches Paar kann alle lösen?', ar: 'اشتغلوا اتنين اتنين. اكتبوا ٣ كلمات لكل واحد زي ٣a و٣b على ورقة. بدّلوا الورق مع ثنائي تاني. أنهي ثنائي يقدر يحلهم كلهم؟' },
+    { id: 't3c', x: 213, y: 1044, w: 632, h: 60, text: 'Arbeiten Sie zu zweit. Schreiben Sie je drei Wörter wie in 3a und 3b auf einen Zettel. Tauschen Sie die Zettel mit einem anderen Paar. Welches Paar kann alle lösen?', ar: 'اشتغلوا اتنين اتنين. اكتبوا 3 كلمات لكل واحد زي 3a و3b على ورقة. بدّلوا الورق مع ثنائي تاني. أنهي ثنائي يقدر يحلهم كلهم؟' },
     { id: 'zettel1', x: 870, y: 1037, w: 144, h: 44, text: 'SP__L_N', ar: '→ Spielen (يلعب)' },
     { id: 'zettel2', x: 1025, y: 1044, w: 106, h: 44, text: 'der Pirk', ar: '→ der Park (الحديقة)' },
     { id: 't4', x: 213, y: 1151, w: 956, h: 48, text: 'Zeichnen Sie ein Bild im linken Feld. Arbeiten Sie zu zweit. Diktieren Sie dem Partner / der Partnerin die Zahlen. Er/Sie verbindet die Zahlen im rechten Feld. Was ist es?', ar: 'ارسم صورة في الجدول الشمال. اشتغلوا اتنين اتنين. قول الأرقام للزميل/ة. هو/هي بيوصّل الأرقام في الجدول اليمين. إيه هي؟' },
-    { id: 'grid1', x: 220, y: 1216, w: 442, h: 410, text: 'Zahlen 1 bis 100', ar: 'جدول الأرقام من ١ لـ ١٠٠' },
-    { id: 'grid2', x: 715, y: 1216, w: 450, h: 410, text: 'Zahlen 1 bis 100', ar: 'جدول الأرقام من ١ لـ ١٠٠' },
+    { id: 'grid1', x: 220, y: 1216, w: 442, h: 410, text: 'Zahlen 1 bis 100', ar: 'جدول الأرقام من 1 لـ 100' },
+    { id: 'grid2', x: 715, y: 1216, w: 450, h: 410, text: 'Zahlen 1 bis 100', ar: 'جدول الأرقام من 1 لـ 100' },
   ],
   audio: [],
   fields: [
@@ -46,8 +46,8 @@ export const p40: ScanPage = {
   ],
   matchings: [],
   groups: [
-    { id: 'g3a', label: '3a', ar: 'التمرين ٣a' },
-    { id: 'g3b', label: '3b', ar: 'التمرين ٣b' },
+    { id: 'g3a', label: '3a', ar: 'التمرين 3a' },
+    { id: 'g3b', label: '3b', ar: 'التمرين 3b' },
   ],
   sentences: [
     { id: 's-t2', text: 'Mein Buchstabe. Ein Spieler / Eine Spielerin notiert auf einem Zettel einen Buchstaben. Die anderen nennen Wörter.', ar: 'حرفي: لاعب/ة بيكتب حرف على ورقة. الباقي بيقولوا كلمات.', words: ['t2'] },

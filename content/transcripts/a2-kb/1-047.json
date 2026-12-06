@@ -1,148 +1,148 @@
 {
-  "track": "1-047",
-  "book": "a2-kb",
-  "page": 58,
-  "label": "Aufgabe 5b (1.45-47)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.0,
-      "end": 1.6,
-      "de": "Gespräch C.",
-      "ar": "المحادثة ج."
-    },
-    {
-      "start": 3.9,
-      "end": 4.8,
-      "de": "Ja, bitte?",
-      "ar": "أيوه، اتفضل؟"
-    },
-    {
-      "start": 5.6,
-      "end": 7.2,
-      "de": "Ich möchte einen Diebstahl melden.",
-      "ar": "عايز أبلّغ عن سرقة."
-    },
-    {
-      "start": 7.4,
-      "end": 9.3,
-      "de": "Man hat mir die Geldbörse gestohlen.",
-      "ar": "اتسرقتلي المحفظة."
-    },
-    {
-      "start": 9.8,
-      "end": 11.9,
-      "de": "Meine Kollegin ist gleich für Sie da.",
-      "ar": "زميلتي هتكون معاك حالا."
-    },
-    {
-      "start": 12.2,
-      "end": 12.9,
-      "de": "Danke.",
-      "ar": "شكرا."
-    },
-    {
-      "start": 15.1,
-      "end": 16.1,
-      "de": "Guten Tag!",
-      "ar": "يوم سعيد!"
-    },
-    {
-      "start": 16.7,
-      "end": 18.1,
-      "de": "Was ist das Problem?",
-      "ar": "إيه المشكلة؟"
-    },
-    {
-      "start": 18.9,
-      "end": 20.9,
-      "de": "Man hat mir die Geldbörse gestohlen.",
-      "ar": "اتسرقتلي المحفظة."
-    },
-    {
-      "start": 21.2,
-      "end": 23.8,
-      "de": "Wann und wo ist das passiert?",
-      "ar": "امتى وفين ده حصل؟"
-    },
-    {
-      "start": 24.2,
-      "end": 28.0,
-      "de": "In der U-Bahn-Station am Karlsplatz, vor ca. 15 Minuten.",
-      "ar": "في محطة المترو عند كارلسبلاتس، من حوالي ١٥ دقيقة."
-    },
-    {
-      "start": 28.3,
-      "end": 30.7,
-      "de": "Da müssen wir ein Protokoll machen.",
-      "ar": "لازم نعمل محضر."
-    },
-    {
-      "start": 31.1,
-      "end": 31.9,
-      "de": "Ihr Name?",
-      "ar": "اسمك؟"
-    },
-    {
-      "start": 31.9,
-      "end": 34.6,
-      "de": "Lars Ziegler.",
-      "ar": "لارس تسيجلر."
-    },
-    {
-      "start": 34.6,
-      "end": 37.0,
-      "de": "Ziegler mit i e?",
-      "ar": "تسيجلر بـ i e؟"
-    },
-    {
-      "start": 37.6,
-      "end": 38.2,
-      "de": "Ja.",
-      "ar": "أيوه."
-    },
-    {
-      "start": 39.8,
-      "end": 42.1,
-      "de": "Haben Sie einen Ausweis dabei?",
-      "ar": "معاك هوية؟"
-    },
-    {
-      "start": 42.5,
-      "end": 44.6,
-      "de": "Nein, der ist auch in der Geldbörse.",
-      "ar": "لا، هي كمان في المحفظة."
-    },
-    {
-      "start": 45.1,
-      "end": 47.0,
-      "de": "Was war denn alles drin?",
-      "ar": "كان فيها إيه كله؟"
-    },
-    {
-      "start": 47.7,
-      "end": 55.8,
-      "de": "Mein Personalausweis, die Bankkarte, die Kreditkarte, der Führerschein und ungefähr 150 Euro.",
-      "ar": "بطاقتي الشخصية، كارت البنك، كارت الائتمان، رخصة القيادة وحوالي ١٥٠ يورو."
-    },
-    {
-      "start": 57.1,
-      "end": 59.3,
-      "de": "Wie ist das passiert?",
-      "ar": "إزاي ده حصل؟"
-    },
-    {
-      "start": 59.4,
-      "end": 64.8,
-      "de": "Ich bin aus der U-Bahn ausgestiegen, aus der U1. Und da waren viele Leute.",
-      "ar": "نزلت من المترو، من خط U1. وكان فيه ناس كتير."
-    },
-    {
-      "start": 65.2,
-      "end": 69.0,
-      "de": "Jemand hat an meiner Jacke gezogen und ist gleich weggelaufen.",
-      "ar": "حد شد جاكيتي وجري على طول."
-    }
-  ]
+ "track": "1-047",
+ "book": "a2-kb",
+ "page": 58,
+ "label": "Aufgabe 5b (1.45-47)",
+ "status": "reviewed",
+ "timing": "approximate",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.6,
+   "de": "Gespräch C.",
+   "ar": "المحادثة ج."
+  },
+  {
+   "start": 3.9,
+   "end": 4.8,
+   "de": "Ja, bitte?",
+   "ar": "أيوه، اتفضل؟"
+  },
+  {
+   "start": 5.6,
+   "end": 7.2,
+   "de": "Ich möchte einen Diebstahl melden.",
+   "ar": "عايز أبلّغ عن سرقة."
+  },
+  {
+   "start": 7.4,
+   "end": 9.3,
+   "de": "Man hat mir die Geldbörse gestohlen.",
+   "ar": "اتسرقتلي المحفظة."
+  },
+  {
+   "start": 9.8,
+   "end": 11.9,
+   "de": "Meine Kollegin ist gleich für Sie da.",
+   "ar": "زميلتي هتكون معاك حالا."
+  },
+  {
+   "start": 12.2,
+   "end": 12.9,
+   "de": "Danke.",
+   "ar": "شكرا."
+  },
+  {
+   "start": 15.1,
+   "end": 16.1,
+   "de": "Guten Tag!",
+   "ar": "يوم سعيد!"
+  },
+  {
+   "start": 16.7,
+   "end": 18.1,
+   "de": "Was ist das Problem?",
+   "ar": "إيه المشكلة؟"
+  },
+  {
+   "start": 18.9,
+   "end": 20.9,
+   "de": "Man hat mir die Geldbörse gestohlen.",
+   "ar": "اتسرقتلي المحفظة."
+  },
+  {
+   "start": 21.2,
+   "end": 23.8,
+   "de": "Wann und wo ist das passiert?",
+   "ar": "امتى وفين ده حصل؟"
+  },
+  {
+   "start": 24.2,
+   "end": 28.0,
+   "de": "In der U-Bahn-Station am Karlsplatz, vor ca. 15 Minuten.",
+   "ar": "في محطة المترو عند كارلسبلاتس، من حوالي 15 دقيقة."
+  },
+  {
+   "start": 28.3,
+   "end": 30.7,
+   "de": "Da müssen wir ein Protokoll machen.",
+   "ar": "لازم نعمل محضر."
+  },
+  {
+   "start": 31.1,
+   "end": 31.9,
+   "de": "Ihr Name?",
+   "ar": "اسمك؟"
+  },
+  {
+   "start": 31.9,
+   "end": 34.6,
+   "de": "Lars Ziegler.",
+   "ar": "لارس تسيجلر."
+  },
+  {
+   "start": 34.6,
+   "end": 37.0,
+   "de": "Ziegler mit i e?",
+   "ar": "تسيجلر بـ i e؟"
+  },
+  {
+   "start": 37.6,
+   "end": 38.2,
+   "de": "Ja.",
+   "ar": "أيوه."
+  },
+  {
+   "start": 39.8,
+   "end": 42.1,
+   "de": "Haben Sie einen Ausweis dabei?",
+   "ar": "معاك هوية؟"
+  },
+  {
+   "start": 42.5,
+   "end": 44.6,
+   "de": "Nein, der ist auch in der Geldbörse.",
+   "ar": "لا، هي كمان في المحفظة."
+  },
+  {
+   "start": 45.1,
+   "end": 47.0,
+   "de": "Was war denn alles drin?",
+   "ar": "كان فيها إيه كله؟"
+  },
+  {
+   "start": 47.7,
+   "end": 55.8,
+   "de": "Mein Personalausweis, die Bankkarte, die Kreditkarte, der Führerschein und ungefähr 150 Euro.",
+   "ar": "بطاقتي الشخصية، كارت البنك، كارت الائتمان، رخصة القيادة وحوالي 150 يورو."
+  },
+  {
+   "start": 57.1,
+   "end": 59.3,
+   "de": "Wie ist das passiert?",
+   "ar": "إزاي ده حصل؟"
+  },
+  {
+   "start": 59.4,
+   "end": 64.8,
+   "de": "Ich bin aus der U-Bahn ausgestiegen, aus der U1. Und da waren viele Leute.",
+   "ar": "نزلت من المترو، من خط U1. وكان فيه ناس كتير."
+  },
+  {
+   "start": 65.2,
+   "end": 69.0,
+   "de": "Jemand hat an meiner Jacke gezogen und ist gleich weggelaufen.",
+   "ar": "حد شد جاكيتي وجري على طول."
+  }
+ ]
 }

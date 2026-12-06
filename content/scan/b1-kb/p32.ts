@@ -10,9 +10,9 @@ export const p32: ScanPage = {
   words: [
     { id: 'b1', x: 230, y: 54, w: 386, h: 22, text: 'über Glück sprechen, Zeitangaben machen', ar: 'الكلام عن الحظ، ذكر الأوقات' },
     { id: 'b2', x: 229, y: 134, w: 472, h: 33, text: 'Die Sache mit dem Glück', ar: 'موضوع الحظ ده' },
-    { id: 'b3', x: 169, y: 184, w: 1010, h: 31, text: '5a Was macht glücklich? Sammeln Sie im Kurs. Erstellen Sie Ihre persönliche Top-5-Liste und vergleichen Sie.', ar: 'إيه اللي بيسعّد؟ جمّعوا في المجموعة. اعملوا قائمة التوب ٥ الشخصية بتاعتكم وقارنوا.' },
+    { id: 'b3', x: 169, y: 184, w: 1010, h: 31, text: '5a Was macht glücklich? Sammeln Sie im Kurs. Erstellen Sie Ihre persönliche Top-5-Liste und vergleichen Sie.', ar: 'إيه اللي بيسعّد؟ جمّعوا في المجموعة. اعملوا قائمة التوب 5 الشخصية بتاعتكم وقارنوا.' },
     { id: 'b4', x: 228, y: 226, w: 551, h: 29, text: '1. Ich bin glücklich, wenn es mein Lieblingsessen gibt.', ar: 'أنا مبسوط لما بيكون فيه أكلي المفضل.' },
-    { id: 'b5', x: 225, y: 258, w: 18, h: 16, text: '2.', ar: '٢' },
+    { id: 'b5', x: 225, y: 258, w: 18, h: 16, text: '2.', ar: '2' },
     { id: 'b6', x: 184, y: 303, w: 24, h: 30, text: 'b', ar: 'ب' },
     { id: 'b7', x: 229, y: 307, w: 911, h: 32, text: 'Lesen Sie die Beiträge im Forum. Welche Themen nennen die Personen? Vergleichen Sie mit Ihrer', ar: 'اقرأوا المشاركات في المنتدى. الناس بتتكلم عن أنهي مواضيع؟ قارنوا مع' },
     { id: 'b8', x: 229, y: 338, w: 98, h: 16, text: 'Liste in 5a.', ar: 'القائمة بتاعتكم في 5a.' },

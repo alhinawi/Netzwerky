@@ -55,7 +55,7 @@ export const p29: ScanPage = {
     { id: 'b45', x: 651, y: 349, w: 156, h: 18, text: 'die Ausnahme, -n', ar: 'الاستثناء' },
     { id: 'b46', x: 651, y: 384, w: 62, h: 15, text: 'bereits', ar: 'بالفعل' },
     { id: 'b47', x: 651, y: 418, w: 194, h: 18, text: 'bloß (Das kostet bloß', ar: 'بس (ده بيكلّف بس' },
-    { id: 'b48', x: 651, y: 446, w: 77, h: 18, text: '10 Euro.)', ar: '١٠ يورو.)' },
+    { id: 'b48', x: 651, y: 446, w: 77, h: 18, text: '10 Euro.)', ar: '10 يورو.)' },
     { id: 'b49', x: 651, y: 481, w: 69, h: 16, text: 'diesmal', ar: 'المرة دي' },
     { id: 'b50', x: 651, y: 516, w: 220, h: 20, text: 'daher/darum/deswegen', ar: 'عشان كده' },
     { id: 'b51', x: 651, y: 552, w: 60, h: 15, text: 'sodass', ar: 'بحيث' },

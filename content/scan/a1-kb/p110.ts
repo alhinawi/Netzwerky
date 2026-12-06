@@ -44,7 +44,7 @@ export const p110: ScanPage = {
     { id: 'f24', x: 963, y: 1115, w: 261, h: 80, text: 'Wie heißen die Möbel? Nennen Sie die Wörter mit Artikel.', ar: 'أسماء الأثاث إيه؟ قول الكلمات بأداة التعريف.' },
     { id: 'f29', x: 396, y: 1383, w: 261, h: 107, text: 'Ihr Freund / Ihre Freundin ist krank. Er/Sie hat Bauchschmerzen. Geben Sie drei Tipps.', ar: 'صاحبك/صاحبتك عيان. عنده/عندها مغص. ادي تلات نصايح.' },
     { id: 'hw29', x: 475, y: 1503, w: 96, h: 30, text: 'Nimm …', ar: 'خد …' },
-    { id: 'f30', x: 677, y: 1383, w: 261, h: 200, text: 'Sie bekommen eine Einladung: Geburtstagfest von Christine am 15. Mai. Welche Informationen brauchen Sie noch? Stellen Sie zwei Fragen.', ar: 'جتلك دعوة: عيد ميلاد كريستينه يوم ١٥ مايو. محتاج إيه من معلومات كمان؟ اسأل سؤالين.' },
+    { id: 'f30', x: 677, y: 1383, w: 261, h: 200, text: 'Sie bekommen eine Einladung: Geburtstagfest von Christine am 15. Mai. Welche Informationen brauchen Sie noch? Stellen Sie zwei Fragen.', ar: 'جتلك دعوة: عيد ميلاد كريستينه يوم 15 مايو. محتاج إيه من معلومات كمان؟ اسأل سؤالين.' },
     { id: 'f31', x: 963, y: 1383, w: 261, h: 83, text: 'Anrede und Gruß im Brief. Nennen Sie je zwei Möglichkeiten.', ar: 'التحية والخاتمة في الخطاب. قول اتنين من كل نوع.' },
     { id: 'hw31', x: 1015, y: 1500, w: 179, h: 52, text: 'Anrede: Sehr geehrte …', ar: 'التحية: السيد/السيدة المحترم …' },
   ],

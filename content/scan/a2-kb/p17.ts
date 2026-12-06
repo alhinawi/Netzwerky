@@ -9,7 +9,7 @@ export const p17: ScanPage = {
   height: 1755,
   words: [
     { id: 'b1', x: 630, y: 56, w: 409, h: 28, text: 'kurz und klar: Redemittel und Grammatik', ar: 'باختصار: تعبيرات وقواعد' },
-    { id: 'bn', x: 1160, y: 24, w: 38, h: 54, text: '1', ar: '١' },
+    { id: 'bn', x: 1160, y: 24, w: 38, h: 54, text: '1', ar: '1' },
     { id: 'b2', x: 72, y: 177, w: 142, h: 28, text: 'sich vorstellen', ar: 'نعرّف بنفسنا' },
     { id: 'b3', x: 74, y: 210, w: 374, h: 28, text: 'Ich komme aus … / Ich lebe jetzt in …', ar: 'أنا جاي من … / أنا عايش دلوقتي في …' },
     { id: 'b4', x: 74, y: 239, w: 875, h: 28, text: 'Meine Eltern / Mein Bruder / Meine Schwester … / Ich bin verheiratet/geschieden/ledig. /', ar: 'أهلي / أخويا / أختي … / أنا متجوز/مطلّق/أعزب. /' },

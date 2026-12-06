@@ -9,7 +9,7 @@ export const p25: ScanPage = {
   height: 1740,
   words: [
     { id: 'hd', x: 778, y: 48, w: 256, h: 30, text: 'über Schultypen sprechen', ar: 'نتكلم عن أنواع المدارس' },
-    { id: 'bn', x: 1155, y: 12, w: 37, h: 52, text: '2', ar: '٢' },
+    { id: 'bn', x: 1155, y: 12, w: 37, h: 52, text: '2', ar: '2' },
     { id: 'd0', x: 125, y: 481, w: 133, h: 26, text: 'Defne Yilmaz', ar: 'Defne Yilmaz' },
     { id: 'd1', x: 127, y: 510, w: 466, h: 30, text: 'Ich habe vor zwei Monaten Abitur gemacht. Ich', ar: 'عملت الأبيتور من شهرين.' },
     { id: 'd2', x: 127, y: 539, w: 434, h: 29, text: 'möchte später Biologie studieren, aber jetzt', ar: 'عايزة أدرس أحياء بعدين، بس دلوقتي' },
@@ -43,7 +43,7 @@ export const p25: ScanPage = {
     { id: 'db1', x: 170, y: 1190, w: 379, h: 34, text: 'Bei uns dauert die Schule nur 11 Jahre.', ar: 'عندنا المدرسة بتاخد 11 سنة بس.' },
     { id: 'db2', x: 778, y: 1184, w: 350, h: 30, text: 'Die Grundschule dauert sechs Jahre.', ar: 'الابتدائية بتاخد ست سنين.' },
     { id: 'db3', x: 506, y: 1252, w: 277, h: 28, text: 'Es gibt auch ein Gymnasium.', ar: 'فيه كمان جيمنازيوم.' },
-    { id: 'a12', x: 82, y: 1364, w: 34, h: 28, text: '12', ar: '١٢' },
+    { id: 'a12', x: 82, y: 1364, w: 34, h: 28, text: '12', ar: '12' },
     { id: 'a12a', x: 120, y: 1366, w: 21, h: 26, text: 'a', ar: 'أ' },
     { id: 'a12t1', x: 166, y: 1342, w: 935, h: 48, text: 'Ihre Traumschule. Arbeiten Sie in Gruppen. Was ist eine ideale Schule für Sie? Sammeln Sie und', ar: 'مدرسة أحلامكم. اشتغلوا في مجموعات. إيه المدرسة المثالية بالنسبة لكم؟ اجمعوا أفكار و' },
     { id: 'a12t2', x: 166, y: 1391, w: 205, h: 27, text: 'machen Sie Notizen.', ar: 'اكتبوا ملاحظات.' },

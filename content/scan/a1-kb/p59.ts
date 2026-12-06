@@ -35,7 +35,7 @@ export const p59: ScanPage = {
     { id: 'f11c-7', group: 'g11c', x: 660, y: 1095, w: 83, h: 27, label: '(7)', kind: 'text' },
   ],
   matchings: [],
-  groups: [{ id: 'g11c', label: '11c', ar: 'التمرين ١١c' }],
+  groups: [{ id: 'g11c', label: '11c', ar: 'التمرين 11c' }],
   sentences: [
     { id: 's-em1', text: 'Wir können leider nicht ins Kino gehen.', ar: 'للأسف منقدرش نروح السينما.', words: ['em1'] },
     { id: 's-em1b', text: 'Wollen wir nächste Woche am Mittwoch zum Yoga gehen?', ar: 'نروح يوجا الأربع الجاي؟', words: ['em1'] },

@@ -8,7 +8,7 @@ export const p20: ScanPage = {
   width: 1241,
   height: 1754,
   words: [
-    { id: 'b1', x: 1076, y: 20, w: 134, h: 87, text: '2', ar: '٢' },
+    { id: 'b1', x: 1076, y: 20, w: 134, h: 87, text: '2', ar: '2' },
     { id: 'b2', x: 208, y: 64, w: 420, h: 20, text: 'über Hobbys sprechen, Wochentage benennen', ar: 'نتكلم عن الهوايات ونسمّي أيام الأسبوع' },
     { id: 'b3', x: 208, y: 147, w: 22, h: 18, text: 'e', ar: 'هـ' },
     { id: 'b4', x: 231, y: 145, w: 204, h: 20, text: 'Ergänzen Sie die Tabelle.', ar: 'كمّلوا الجدول.' },
@@ -41,7 +41,7 @@ export const p20: ScanPage = {
     { id: 'b31', x: 211, y: 1118, w: 318, h: 21, text: 'Eva / sprechen / gut / Deutsch / .', ar: 'إيفا / بتتكلم / كويس / ألماني.' },
     { id: 'b32', x: 211, y: 1159, w: 285, h: 20, text: 'Boris / nicht gern / kochen / .', ar: 'بوريس / مش بيحب / يطبخ.' },
     { id: 'b33', x: 212, y: 1239, w: 374, h: 31, text: 'Gehen wir ins Kino?', ar: 'نروح السينما؟' },
-    { id: 'b34', x: 212, y: 1295, w: 54, h: 15, text: '4 a', ar: '٤ أ' },
+    { id: 'b34', x: 212, y: 1295, w: 54, h: 15, text: '4 a', ar: '4 أ' },
     { id: 'b35', x: 268, y: 1294, w: 226, h: 19, text: 'Schreiben Sie die Wochentage.', ar: 'اكتبوا أيام الأسبوع.' },
     { id: 'b36', x: 265, y: 1342, w: 28, h: 15, text: 'Mo', ar: 'الاتنين' },
     { id: 'b37', x: 263, y: 1365, w: 36, h: 18, text: 'Di', ar: 'التلات' },

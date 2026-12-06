@@ -14,7 +14,7 @@ export const p126: ScanPage = {
     { id: 'b4', x: 125, y: 720, w: 32, h: 32, text: 'A', ar: 'أ' },
     { id: 'b5', x: 1145, y: 665, w: 32, h: 32, text: 'C', ar: 'ج' },
     { id: 'b6', x: 455, y: 1008, w: 34, h: 34, text: 'B', ar: 'ب' },
-    { id: 'b7', x: 170, y: 1146, w: 1005, h: 30, text: '1 a Sehen Sie die Fotos an. Welches finden Sie typisch für „Leben in der Stadt“? Welche Aspekte fehlen?', ar: '١ أ: بصوا على الصور. أنهي صورة نموذجية لـ"الحياة في المدينة"؟ أنهي جوانب ناقصة؟' },
+    { id: 'b7', x: 170, y: 1146, w: 1005, h: 30, text: '1 a Sehen Sie die Fotos an. Welches finden Sie typisch für „Leben in der Stadt“? Welche Aspekte fehlen?', ar: '1 أ: بصوا على الصور. أنهي صورة نموذجية لـ"الحياة في المدينة"؟ أنهي جوانب ناقصة؟' },
     { id: 'b8', x: 232, y: 1178, w: 315, h: 28, text: 'Vergleichen und begründen Sie.', ar: 'قارنوا وعلّلوا.' },
     { id: 'b9', x: 190, y: 1240, w: 1000, h: 30, text: 'b Arbeiten Sie zu dritt. Jede/r wählt zwei Fotos. Welche Wörter passen? Beschreiben Sie dann Ihre Fotos', ar: 'ب: اشتغلوا في مجموعات تلاتة. كل واحد يختار صورتين. أنهي كلمات تناسب؟ وبعدين اوصفوا صوركم' },
     { id: 'b10', x: 232, y: 1272, w: 145, h: 26, text: 'in der Gruppe.', ar: 'في المجموعة.' },
