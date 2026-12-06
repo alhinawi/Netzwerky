@@ -49,7 +49,6 @@ export const p51: ScanPage = {
     { id: 'b39', x: 213, y: 1007, w: 91, h: 18, text: 'Wir (10)', ar: 'إحنا (10)' },
     { id: 'b40', x: 512, y: 1007, w: 144, h: 20, text: 'gerne bezahlen.', ar: 'عايزين ندفع.' },
     { id: 'b41', x: 212, y: 1048, w: 290, h: 19, text: 'Ja, gern. Einen Moment, bitte.', ar: 'أيوه، بكل سرور. لحظة لو سمحت.' },
-    { id: 'b42', x: 170, y: 1097, w: 15, h: 19, text: 'b', ar: 'b' },
     { id: 'b43', x: 212, y: 1101, w: 404, h: 20, text: 'Spielen Sie zu viert Situationen beim Essen.', ar: 'مثّلوا مواقف وقت الأكل في مجموعة من أربعة.' },
     { id: 'b44', x: 212, y: 1181, w: 684, h: 39, text: 'Frühstück, Mittagessen, Abendessen', ar: 'الفطار، الغدا، العشا' },
     { id: 'b45', x: 149, y: 1231, w: 36, h: 20, text: '9 a', ar: '٩ a' },

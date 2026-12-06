@@ -10,7 +10,6 @@ export const p50: ScanPage = {
   words: [
     { id: 'b1', x: 12, y: 11, w: 128, h: 93, text: '4', ar: '٤' },
     { id: 'b2', x: 203, y: 58, w: 283, h: 20, text: 'Gespräche beim Einkauf führen', ar: 'نعمل حوارات وقت الشراء' },
-    { id: 'b3', x: 164, y: 142, w: 11, h: 13, text: 'c', ar: 'c' },
     { id: 'b4', x: 201, y: 138, w: 605, h: 20, text: 'Arbeiten Sie zu zweit. Was kostet das? Fragen und antworten Sie.', ar: 'اشتغلوا مع زميل. ده بكام؟ اسألوا وجاوبوا.' },
     { id: 'b5', x: 235, y: 187, w: 216, h: 19, text: 'A Emmas Supermarkt', ar: 'A سوبر ماركت إيما' },
     { id: 'b6', x: 231, y: 236, w: 223, h: 16, text: 'Milch €', ar: 'لبن €' },
@@ -37,7 +36,6 @@ export const p50: ScanPage = {
     { id: 'b27', x: 829, y: 317, w: 265, h: 20, text: 'achtundzwanzig. Was kosten', ar: 'وثمانية وعشرين. الطماطم بكام؟' },
     { id: 'b28', x: 904, y: 344, w: 120, h: 16, text: 'die Tomaten?', ar: '(تكملة السؤال)' },
     { id: 'b29', x: 883, y: 424, w: 139, h: 16, text: 'Die Tomaten ...', ar: 'الطماطم ...' },
-    { id: 'b30', x: 159, y: 526, w: 14, h: 19, text: 'd', ar: 'd' },
     { id: 'b31', x: 199, y: 529, w: 663, h: 20, text: 'Welche Verpackungen und Maße finden Sie? Notieren Sie in der Tabelle.', ar: 'إيه العبوات والمقاييس اللي بتلاقوها؟ دوّنوها في الجدول.' },
     { id: 'b32', x: 222, y: 830, w: 115, h: 31, text: 'Marmelade', ar: 'مربى' },
     { id: 'b33', x: 222, y: 860, w: 83, h: 22, text: '350 g Glas', ar: '٣٥٠ جرام برطمان' },
@@ -73,7 +71,6 @@ export const p50: ScanPage = {
     { id: 'b63', x: 680, y: 1020, w: 27, h: 15, text: 'der', ar: '—' },
     { id: 'b64', x: 838, y: 1020, w: 26, h: 16, text: 'die', ar: '—' },
     { id: 'b65', x: 995, y: 1021, w: 27, h: 15, text: 'die', ar: '—' },
-    { id: 'b66', x: 158, y: 1153, w: 13, h: 14, text: 'e', ar: 'e' },
     { id: 'b67', x: 197, y: 1151, w: 797, h: 21, text: 'Was sagt der Kunde / die Kundin? Ergänzen Sie die Dialoge. Spielen Sie dann zu zweit.', ar: 'إيه اللي بيقوله الزبون / الزبونة؟ كمّلوا الحوارات. وبعدين مثّلوها مع زميل.' },
     { id: 'b68', x: 197, y: 1192, w: 694, h: 20, text: 'Ja, bitte. | wo finde ich | Ich, bitte. | Ja, danke. | was kostet | Ich möchte', ar: 'أيوه، اتفضل. | فين ألاقي | أنا، اتفضل. | أيوه، شكرًا. | بكام | أنا عايز' },
     { id: 'b69', x: 197, y: 1234, w: 186, h: 20, text: 'A Entschuldigung,', ar: 'A لو سمحت،' },

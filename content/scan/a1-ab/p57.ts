@@ -68,8 +68,6 @@ export const p57: ScanPage = {
     { id: 'b58', x: 91, y: 1227, w: 153, h: 20, text: 'Wichtig für mich:', ar: 'المهم بالنسبة لي:' },
     { id: 'b59', x: 92, y: 1383, w: 598, h: 17, text: 'Schreiben Sie einen Einkaufszettel für ein Grillfest mit Freunden.', ar: 'اكتبوا قايمة مشتريات لحفلة شوي مع أصحابكم.' },
     { id: 'b60', x: 91, y: 1490, w: 772, h: 21, text: 'Welche Lebensmittel, Gerichte und Getränke mögen Sie? Markieren Sie in der Liste.', ar: 'إيه الأكل والأطباق والمشروبات اللي بتحبوها؟ علّموا في القايمة.' },
-    { id: 'b61', x: 966, y: 1581, w: 143, h: 16, text: 'siebenundfünfzig', ar: 'سبعة وخمسين' },
-    { id: 'b62', x: 1134, y: 1578, w: 22, h: 16, text: '57', ar: '٥٧' },
   ],
   audio: [],
   fields: [],

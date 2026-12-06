@@ -10,7 +10,6 @@ export const p52: ScanPage = {
   words: [
     { id: 'b1', x: 12, y: 11, w: 128, h: 93, text: '4', ar: '٤' },
     { id: 'b2', x: 200, y: 59, w: 881, h: 26, text: 'Texte über Essgewohnheiten verstehen, über Vorlieben und Gewohnheiten beim Essen sprechen', ar: 'نفهم نصوص عن عادات الأكل ونتكلم عن اللي بنحبه وعاداتنا في الأكل' },
-    { id: 'b3', x: 158, y: 137, w: 15, h: 19, text: 'b', ar: 'b' },
     { id: 'b4', x: 200, y: 140, w: 587, h: 20, text: 'Jonah Okeke isst gern ... Schreiben Sie die Sätze. Beginnen Sie', ar: 'جونا أوكيكي بيحب ياكل ... اكتبوا الجمل. ابدأوا' },
     { id: 'b5', x: 200, y: 167, w: 265, h: 16, text: 'mit den markierten Wörtern.', ar: 'بالكلمات اللي متعلّم عليها.' },
     { id: 'b6', x: 200, y: 208, w: 507, h: 19, text: '1. zum Frühstück / ich / essen / ein Brot mit Marmelade', ar: '١. على الفطار / أنا / باكل / عيش مع مربى' },
@@ -23,7 +22,6 @@ export const p52: ScanPage = {
     { id: 'b13', x: 212, y: 462, w: 13, h: 15, text: '3.', ar: '٣.' },
     { id: 'b14', x: 211, y: 501, w: 14, h: 15, text: '4.', ar: '٤.' },
     { id: 'b15', x: 212, y: 541, w: 13, h: 15, text: '5.', ar: '٥.' },
-    { id: 'b16', x: 161, y: 616, w: 11, h: 14, text: 'c', ar: 'c' },
     { id: 'b17', x: 198, y: 614, w: 895, h: 19, text: 'Wer mag was? Würfeln Sie zwei Mal: zuerst für die Person, dann für das Lebensmittel. Bilden Sie', ar: 'مين بيحب إيه؟ ارموا النرد مرتين: الأول للشخص، وبعدين للأكل. كوّنوا' },
     { id: 'b18', x: 199, y: 641, w: 201, h: 16, text: 'Sätze mit den Verben.', ar: 'جمل بالأفعال.' },
     { id: 'b19', x: 251, y: 776, w: 23, h: 16, text: 'ich', ar: 'أنا' },
@@ -43,7 +41,6 @@ export const p52: ScanPage = {
     { id: 'b33', x: 198, y: 1019, w: 99, h: 20, text: '4. (mögen)', ar: '٤. (يحب)' },
     { id: 'b34', x: 199, y: 1060, w: 110, h: 18, text: '5. (nehmen)', ar: '٥. (ياخد)' },
     { id: 'b35', x: 198, y: 1100, w: 116, h: 19, text: '6. (möchten)', ar: '٦. (يحب/عايز)' },
-    { id: 'b36', x: 156, y: 1164, w: 15, h: 20, text: 'd', ar: 'd' },
     { id: 'b37', x: 197, y: 1168, w: 567, h: 20, text: 'Was mögen Sie zum ...? Was mögen Sie nicht? Sammeln Sie.', ar: 'إيه اللي بتحبوه على ...؟ وإيه اللي مش بتحبوه؟ اجمعوا.' },
     { id: 'b38', x: 428, y: 1210, w: 114, h: 20, text: 'Das mag ich.', ar: 'ده بحبه.' },
     { id: 'b39', x: 796, y: 1211, w: 165, h: 19, text: 'Das mag ich nicht.', ar: 'ده مش بحبه.' },

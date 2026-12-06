@@ -86,8 +86,6 @@ export const p56: ScanPage = {
     { id: 'b76', x: 625, y: 1468, w: 229, h: 20, text: 'Entschuldigung, wo finde', ar: 'لو سمحت، ألاقي فين' },
     { id: 'b77', x: 624, y: 1494, w: 61, h: 16, text: 'ich …?', ar: '…؟' },
     { id: 'b78', x: 623, y: 1529, w: 131, h: 20, text: 'Wo gibt es …?', ar: 'فين فيه …؟' },
-    { id: 'b79', x: 111, y: 1582, w: 134, h: 18, text: 'sechsundfünfzig', ar: 'ستة وخمسين' },
-    { id: 'b80', x: 64, y: 1579, w: 22, h: 16, text: '56', ar: '٥٦' },
   ],
   audio: [],
   fields: [],
