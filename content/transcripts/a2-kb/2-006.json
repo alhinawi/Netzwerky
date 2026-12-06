@@ -46,7 +46,7 @@
    "start": 25.44,
    "end": 35.28,
    "de": "Sie hat sehr laut telefoniert und über Details wie Zahlen, Probleme in der Firma, mit Geschäftspartnern oder auch mit Kollegen gesprochen.",
-   "ar": "كانت بتتكلم في التليفون بصوت عالي أوي وبتحكي تفاصيل زي أرقام ومشاكل في الشركة، مع شركا الشغل أو كمان مع الزمايل."
+   "ar": "كانت بتتكلم في التليفون بصوت عالي أوي وبتحكي تفاصيل زي أرقام ومشاكل في الشركة، مع شركاء الشغل أو كمان مع الزمايل."
   },
   {
    "start": 35.28,
@@ -88,7 +88,7 @@
    "start": 57.34,
    "end": 60.66,
    "de": "Ich glaube, so schnell telefoniert die Frau nicht mehr laut im Zug.",
-   "ar": "أظن الست دي مش هتتكلم بصوت عالي في القطر بالسرعة دي تاني."
+   "ar": "أظن الست دي مش هتتكلم بصوت عالي في القطر تاني قريب."
   }
  ],
  "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
