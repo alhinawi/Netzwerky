@@ -69,7 +69,6 @@ export const p14: ScanPage = {
     { id: 'b59', x: 201, y: 1184, w: 13, h: 14, text: '5.', ar: '٥' },
     { id: 'b60', x: 160, y: 1252, w: 13, h: 14, text: 'e', ar: 'هـ' },
     { id: 'b61', x: 207, y: 1251, w: 431, h: 19, text: 'Hören Sie und ergänzen Sie die Informationen.', ar: 'اسمع وكمّل المعلومات.' },
-    { id: 'b62', x: 79, y: 1280, w: 52, h: 13, text: '1.13-14', ar: '١٫١٣-١٤' },
     { id: 'b63', x: 200, y: 1292, w: 78, h: 15, text: '1. Name:', ar: '١. الاسم:' },
     { id: 'b64', x: 222, y: 1332, w: 47, h: 15, text: 'Land:', ar: 'البلد:' },
     { id: 'b65', x: 221, y: 1372, w: 52, h: 15, text: 'Stadt:', ar: 'المدينة:' },

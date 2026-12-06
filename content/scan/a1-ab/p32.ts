@@ -81,7 +81,6 @@ export const p32: ScanPage = {
     { id: 'b71', x: 217, y: 1192, w: 795, h: 21, text: '5. Der Michel ist ____ Kirche. ____ Kirche ist das Symbol von Hamburg.', ar: '5. Der Michel ist ____ Kirche. ____ Kirche ist das Symbol von Hamburg.' },
     { id: 'b72', x: 216, y: 1233, w: 791, h: 19, text: '6. Die Elbe und die Weser sind ____ Flüsse. ____ Flüsse sind sehr breit.', ar: '6. Die Elbe und die Weser sind ____ Flüsse. ____ Flüsse sind sehr breit.' },
     { id: 'b73', x: 215, y: 1273, w: 714, h: 20, text: '7. Das „Capitol“ ist ____ Kino. ____ Kino ist sehr alt und schön.', ar: '7. Das „Capitol“ ist ____ Kino. ____ Kino ist sehr alt und schön.' },
-    { id: 'b74', x: 94, y: 1370, w: 29, h: 12, text: '1.30', ar: '١٫٣٠' },
     { id: 'b75', x: 153, y: 1336, w: 35, h: 20, text: '5 a', ar: '٥ أ' },
     { id: 'b76', x: 216, y: 1341, w: 362, h: 20, text: 'Hören Sie. Ist der Vokal lang oder kurz?', ar: 'اسمعوا. الحرف المتحرك طويل ولا قصير؟' },
     { id: 'b77', x: 358, y: 1369, w: 97, h: 22, text: 'lang kurz', ar: 'طويل قصير' },

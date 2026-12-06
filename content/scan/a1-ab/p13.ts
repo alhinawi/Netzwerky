@@ -10,7 +10,6 @@ export const p13: ScanPage = {
   words: [
     { id: 'b1', x: 1087, y: 29, w: 112, h: 60, text: '1', ar: '١' },
     { id: 'b2', x: 451, y: 61, w: 547, h: 19, text: 'buchstabieren, die E-Mail-Adresse nennen, über Länder sprechen', ar: 'نتهجّى، ونقول الإيميل، ونتكلم عن البلاد' },
-    { id: 'b3', x: 98, y: 181, w: 23, h: 14, text: '1.11', ar: '١٫١١' },
     { id: 'b4', x: 154, y: 144, w: 13, h: 20, text: '7', ar: '٧' },
     { id: 'b5', x: 177, y: 150, w: 12, h: 13, text: 'a', ar: 'أ' },
     { id: 'b6', x: 217, y: 142, w: 681, h: 21, text: 'Das Alphabet. Hören Sie den Buchstaben-Rap und lesen Sie dann laut mit.', ar: 'الحروف الأبجدية. اسمعوا راب الحروف وبعدين اقرأوه بصوت عالي.' },
@@ -44,7 +43,6 @@ export const p13: ScanPage = {
     { id: 'b34', x: 880, y: 380, w: 58, h: 54, text: 'Ö ö', ar: 'أو (ö)' },
     { id: 'b35', x: 967, y: 381, w: 58, h: 53, text: 'Ü ü', ar: 'أو (ü)' },
     { id: 'b36', x: 174, y: 479, w: 14, h: 19, text: 'b', ar: 'ب' },
-    { id: 'b37', x: 97, y: 515, w: 26, h: 13, text: '1.12', ar: '١٫١٢' },
     { id: 'b38', x: 216, y: 480, w: 532, h: 17, text: 'Hören Sie. Wie heißen die Leute? Notieren Sie die Namen.', ar: 'اسمعوا. إيه أسماء الناس؟ اكتبوا الأسماء.' },
     { id: 'b39', x: 215, y: 523, w: 410, h: 15, text: '1.', ar: '١.' },
     { id: 'b40', x: 215, y: 563, w: 410, h: 15, text: '2.', ar: '٢.' },

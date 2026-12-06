@@ -10,7 +10,6 @@ export const p33: ScanPage = {
   words: [
     { id: 'b1', x: 1036, y: 11, w: 192, h: 93, text: '3', ar: '٣' },
     { id: 'b2', x: 440, y: 58, w: 594, h: 20, text: 'Verkehrsmittel benennen, Fragen zu Orten stellen und antworten', ar: 'تسمية وسائل المواصلات وأسئلة عن الأماكن وإجاباتها' },
-    { id: 'b3', x: 92, y: 179, w: 25, h: 14, text: '1.31', ar: '١٫٣١' },
     { id: 'b4', x: 172, y: 147, w: 10, h: 13, text: 'c', ar: 'ج' },
     { id: 'b5', x: 209, y: 140, w: 107, h: 18, text: 'Wählen Sie.', ar: 'اختاروا.' },
     { id: 'b6', x: 209, y: 184, w: 11, h: 15, text: 'A', ar: 'أ' },

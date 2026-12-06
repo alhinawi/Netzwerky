@@ -28,7 +28,6 @@ export const p18: ScanPage = {
     { id: 'b18', x: 869, y: 789, w: 249, h: 22, text: 'b Ich lerne gern Spanisch.', ar: 'ب. بحب أتعلم إسباني.' },
     { id: 'b19', x: 157, y: 838, w: 14, h: 19, text: 'b', ar: 'ب' },
     { id: 'b20', x: 199, y: 842, w: 486, h: 21, text: 'Hören Sie. Welche Sätze sind richtig? Kreuzen Sie an.', ar: 'اسمعوا. أنهي جمل صح؟ علّموا.' },
-    { id: 'b21', x: 78, y: 872, w: 52, h: 13, text: '1.15-17', ar: '١٫١٥-١٧' },
     { id: 'b22', x: 197, y: 1085, w: 303, h: 21, text: '1. a Nina Weber schwimmt gern.', ar: '١. أ. نينا فيبر بتحب تعوم.' },
     { id: 'b23', x: 220, y: 1111, w: 277, h: 22, text: 'b Sie geht nicht gern ins Kino.', ar: 'ب. هي مش بتحب تروح السينما.' },
     { id: 'b24', x: 220, y: 1138, w: 193, h: 21, text: 'c Sie liest sehr gern.', ar: 'ج. هي بتحب تقرأ جداً.' },

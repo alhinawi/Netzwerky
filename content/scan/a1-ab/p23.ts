@@ -10,7 +10,6 @@ export const p23: ScanPage = {
   words: [
     { id: 'b1', x: 1070, y: 12, w: 157, h: 94, text: '2', ar: '٢' },
     { id: 'b2', x: 429, y: 60, w: 616, h: 20, text: 'Zahlen ab 20 nennen, über Arbeit, Beruf und Arbeitszeiten sprechen', ar: 'نقول الأرقام من ٢٠، ونتكلم عن الشغل والوظيفة ومواعيد الشغل' },
-    { id: 'b3', x: 104, y: 181, w: 27, h: 13, text: '1.23', ar: '١٫٢٣' },
     { id: 'b4', x: 185, y: 149, w: 10, h: 13, text: 'c', ar: 'ج' },
     { id: 'b5', x: 223, y: 141, w: 642, h: 19, text: 'Hören Sie und notieren Sie die Zahlen. Schreiben Sie dann die Wörter.', ar: 'اسمعوا واكتبوا الأرقام. وبعدين اكتبوا الكلمات.' },
     { id: 'b6', x: 221, y: 186, w: 12, h: 15, text: 'A', ar: 'أ' },
@@ -28,7 +27,6 @@ export const p23: ScanPage = {
     { id: 'b18', x: 221, y: 399, w: 225, h: 21, text: 'Sprechen Sie die Zahlen.', ar: 'قولوا الأرقام.' },
     { id: 'b19', x: 181, y: 525, w: 13, h: 13, text: 'e', ar: 'هـ' },
     { id: 'b20', x: 221, y: 520, w: 511, h: 17, text: 'Lesen Sie die Zahlen laut. Hören Sie dann zur Kontrolle.', ar: 'اقروا الأرقام بصوت عالي. وبعدين اسمعوا عشان تتأكدوا.' },
-    { id: 'b21', x: 102, y: 554, w: 28, h: 13, text: '1.24', ar: '١٫٢٤' },
     { id: 'b22', x: 220, y: 562, w: 54, h: 15, text: 'A 984', ar: 'أ ٩٨٤' },
     { id: 'b23', x: 349, y: 561, w: 65, h: 15, text: 'C 7.532', ar: 'ج ٧٫٥٣٢' },
     { id: 'b24', x: 502, y: 561, w: 45, h: 15, text: 'E 611', ar: 'هـ ٦١١' },

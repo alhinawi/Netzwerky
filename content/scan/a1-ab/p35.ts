@@ -13,7 +13,6 @@ export const p35: ScanPage = {
     { id: 'b3', x: 213, y: 138, w: 452, h: 38, text: 'Links, rechts, geradeaus', ar: 'شمال، يمين، على طول' },
     { id: 'b4', x: 153, y: 194, w: 35, h: 20, text: '7 a', ar: '٧ أ' },
     { id: 'b5', x: 213, y: 191, w: 651, h: 20, text: 'Hören Sie und sehen Sie den Plan an. Welcher Weg ist das: 1, 2 oder 3?', ar: 'اسمعوا وبصّوا على الخريطة. أنهي طريق ده: ١ ولا ٢ ولا ٣؟' },
-    { id: 'b6', x: 94, y: 231, w: 55, h: 14, text: '1.32-34', ar: '١.٣٢-٣٤' },
     { id: 'b7', x: 980, y: 286, w: 126, h: 20, text: 'Dialog A: Weg', ar: 'حوار أ: الطريق' },
     { id: 'b8', x: 980, y: 395, w: 126, h: 19, text: 'Dialog B: Weg', ar: 'حوار ب: الطريق' },
     { id: 'b9', x: 980, y: 503, w: 124, h: 20, text: 'Dialog C: Weg', ar: 'حوار ج: الطريق' },
