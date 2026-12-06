@@ -1,178 +1,179 @@
 {
-  "track": "2-001",
-  "book": "a2-kb",
-  "page": 80,
-  "label": "Aufgabe 1c (2.1)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 1.7,
-      "end": 6.8,
-      "de": "Ah, super, die U-Bahn kommt gleich.",
-      "ar": "آه، تمام، المترو جاي على طول."
-    },
-    {
-      "start": 6.8,
-      "end": 13.6,
-      "de": "Am Max-Weber-Platz steige ich dann in die Tram.",
-      "ar": "عند ميدان ماكس فيبر هنزل أركب الترام."
-    },
-    {
-      "start": 16.5,
-      "end": 19.4,
-      "de": "Und jetzt noch zum Verkehr.",
-      "ar": "ودلوقتي نشوف المرور."
-    },
-    {
-      "start": 19.4,
-      "end": 24.0,
-      "de": "Es ist immer noch viel los auf den Straßen.",
-      "ar": "لسه في زحمة كتير على الطرق."
-    },
-    {
-      "start": 24.0,
-      "end": 29.6,
-      "de": "Am Isartor nach einem Unfall Stau in alle Richtungen.",
-      "ar": "عند بوابة إيزار بعد حادثة زحمة في كل الاتجاهات."
-    },
-    {
-      "start": 29.6,
-      "end": 32.1,
-      "de": "Auf dem Mittleren Ring.",
-      "ar": "على الطريق الدائري الوسطاني."
-    },
-    {
-      "start": 32.1,
-      "end": 33.3,
-      "de": "So ein Mist.",
-      "ar": "يا خيبة!"
-    },
-    {
-      "start": 33.3,
-      "end": 36.9,
-      "de": "Wo fahr ich denn jetzt am besten?",
-      "ar": "أروح منين دلوقتي أحسن؟"
-    },
-    {
-      "start": 36.9,
-      "end": 42.3,
-      "de": "Komm, Navi, sag mir mal schnell einen besseren Weg.",
-      "ar": "يلا يا نافي، قوللي بسرعة طريق أحسن."
-    },
-    {
-      "start": 42.3,
-      "end": 44.6,
-      "de": "Jetzt rechts abbiegen.",
-      "ar": "دلوقتي خد يمين."
-    },
-    {
-      "start": 44.6,
-      "end": 47.8,
-      "de": "Danach in 50 m links abbiegen.",
-      "ar": "وبعدين بعد ٥٠ متر خد شمال."
-    },
-    {
-      "start": 47.8,
-      "end": 52.1,
-      "de": "Na, hoffentlich geht das dann schneller.",
-      "ar": "يا رب يبقى أسرع كده."
-    },
-    {
-      "start": 55.2,
-      "end": 67.3,
-      "de": "Nächster Halt, Am Gasteig.",
-      "ar": "المحطة الجاية، أم جاستايج."
-    },
-    {
-      "start": 70.8,
-      "end": 72.1,
-      "de": "Wie immer.",
-      "ar": "زي كل مرة."
-    },
-    {
-      "start": 72.1,
-      "end": 75.9,
-      "de": "Leon ist echt nie pünktlich.",
-      "ar": "ليون عمره ما بيجي في المعاد."
-    },
-    {
-      "start": 75.9,
-      "end": 79.4,
-      "de": "Ich rufe ihn jetzt mal an.",
-      "ar": "هكلمه دلوقتي."
-    },
-    {
-      "start": 79.4,
-      "end": 83.5,
-      "de": "Das Konzert geht ja gleich los.",
-      "ar": "الحفلة هتبدأ حالًا."
-    },
-    {
-      "start": 83.5,
-      "end": 89.7,
-      "de": "Die Nummer ist vorübergehend nicht erreichbar.",
-      "ar": "الرقم مش متاح مؤقتًا."
-    },
-    {
-      "start": 92.2,
-      "end": 94.6,
-      "de": "Geht es hier nie weiter?",
-      "ar": "هو إحنا مش هنتحرك هنا؟"
-    },
-    {
-      "start": 94.6,
-      "end": 96.9,
-      "de": "Warum fahren die nicht?",
-      "ar": "ليه مش بيمشوا؟"
-    },
-    {
-      "start": 96.9,
-      "end": 98.5,
-      "de": "Ist das nervig.",
-      "ar": "ده منرفز."
-    },
-    {
-      "start": 98.5,
-      "end": 106.3,
-      "de": "Immer ist so viel Verkehr und immer stehe ich im Stau, wenn ich es eilig habe.",
-      "ar": "دايمًا زحمة ودايمًا واقف في الزحمة لما أكون مستعجل."
-    },
-    {
-      "start": 106.3,
-      "end": 109.3,
-      "de": "Jetzt fahrt doch mal, Mensch.",
-      "ar": "يلا اتحركوا بقى يا ناس."
-    },
-    {
-      "start": 109.3,
-      "end": 111.6,
-      "de": "Das gibt es doch nicht.",
-      "ar": "ده مش معقول."
-    },
-    {
-      "start": 111.6,
-      "end": 112.2,
-      "de": "Hallo?",
-      "ar": "ألو؟"
-    },
-    {
-      "start": 115.2,
-      "end": 117.8,
-      "de": "Jetzt aber schnell.",
-      "ar": "دلوقتي بسرعة."
-    },
-    {
-      "start": 117.8,
-      "end": 122.2,
-      "de": "Hoffentlich schaffe ich es noch.",
-      "ar": "يا رب ألحق."
-    },
-    {
-      "start": 122.2,
-      "end": 125.7,
-      "de": "Tamara ist bestimmt sauer.",
-      "ar": "تامارا أكيد متضايقة."
-    }
-  ]
+ "track": "2-001",
+ "book": "a2-kb",
+ "page": 80,
+ "label": "Aufgabe 1c (2.1)",
+ "status": "reviewed",
+ "timing": "measured",
+ "segments": [
+  {
+   "start": 5.04,
+   "end": 9.0,
+   "de": "Ah, super, die U-Bahn kommt gleich.",
+   "ar": "آه، تمام، المترو جاي على طول."
+  },
+  {
+   "start": 9.0,
+   "end": 21.24,
+   "de": "Am Max-Weber-Platz steige ich dann in die Tram.",
+   "ar": "عند ميدان ماكس فيبر هنزل أركب الترام."
+  },
+  {
+   "start": 21.24,
+   "end": 23.86,
+   "de": "Und jetzt noch zum Verkehr.",
+   "ar": "ودلوقتي نشوف المرور."
+  },
+  {
+   "start": 23.86,
+   "end": 25.74,
+   "de": "Es ist immer noch viel los auf den Straßen.",
+   "ar": "لسه في زحمة كتير على الطرق."
+  },
+  {
+   "start": 25.74,
+   "end": 30.68,
+   "de": "Am Isartor nach einem Unfall Stau in alle Richtungen.",
+   "ar": "عند بوابة إيزار بعد حادثة زحمة في كل الاتجاهات."
+  },
+  {
+   "start": 30.68,
+   "end": 32.8,
+   "de": "Auf dem Mittleren Ring.",
+   "ar": "على الطريق الدائري الوسطاني."
+  },
+  {
+   "start": 32.8,
+   "end": 34.3,
+   "de": "So ein Mist.",
+   "ar": "يا خيبة!"
+  },
+  {
+   "start": 34.3,
+   "end": 36.48,
+   "de": "Wo fahr ich denn jetzt am besten?",
+   "ar": "أروح منين دلوقتي أحسن؟"
+  },
+  {
+   "start": 36.48,
+   "end": 40.42,
+   "de": "Komm, Navi, sag mir mal schnell einen besseren Weg.",
+   "ar": "يلا يا نافي، قوللي بسرعة طريق أحسن."
+  },
+  {
+   "start": 40.42,
+   "end": 42.54,
+   "de": "Jetzt rechts abbiegen.",
+   "ar": "دلوقتي خد يمين."
+  },
+  {
+   "start": 42.54,
+   "end": 46.54,
+   "de": "Danach in 50 m links abbiegen.",
+   "ar": "وبعدين بعد ٥٠ متر خد شمال."
+  },
+  {
+   "start": 46.54,
+   "end": 60.86,
+   "de": "Na, hoffentlich geht das dann schneller.",
+   "ar": "يا رب يبقى أسرع كده."
+  },
+  {
+   "start": 60.86,
+   "end": 73.08,
+   "de": "Nächster Halt, Am Gasteig.",
+   "ar": "المحطة الجاية، أم جاستايج."
+  },
+  {
+   "start": 73.08,
+   "end": 74.84,
+   "de": "Wie immer.",
+   "ar": "زي كل مرة."
+  },
+  {
+   "start": 74.84,
+   "end": 76.98,
+   "de": "Leon ist echt nie pünktlich.",
+   "ar": "ليون عمره ما بيجي في المعاد."
+  },
+  {
+   "start": 76.98,
+   "end": 79.78,
+   "de": "Ich rufe ihn jetzt mal an.",
+   "ar": "هكلمه دلوقتي."
+  },
+  {
+   "start": 79.78,
+   "end": 84.32,
+   "de": "Das Konzert geht ja gleich los.",
+   "ar": "الحفلة هتبدأ حالًا."
+  },
+  {
+   "start": 84.32,
+   "end": 93.34,
+   "de": "Die Nummer ist vorübergehend nicht erreichbar.",
+   "ar": "الرقم مش متاح مؤقتًا."
+  },
+  {
+   "start": 93.34,
+   "end": 95.7,
+   "de": "Geht es hier nie weiter?",
+   "ar": "هو إحنا مش هنتحرك هنا؟"
+  },
+  {
+   "start": 95.7,
+   "end": 98.0,
+   "de": "Warum fahren die nicht?",
+   "ar": "ليه مش بيمشوا؟"
+  },
+  {
+   "start": 98.0,
+   "end": 100.1,
+   "de": "Ist das nervig.",
+   "ar": "ده منرفز."
+  },
+  {
+   "start": 100.1,
+   "end": 104.3,
+   "de": "Immer ist so viel Verkehr und immer stehe ich im Stau, wenn ich es eilig habe.",
+   "ar": "دايمًا زحمة ودايمًا واقف في الزحمة لما أكون مستعجل."
+  },
+  {
+   "start": 104.3,
+   "end": 107.62,
+   "de": "Jetzt fahrt doch mal, Mensch.",
+   "ar": "يلا اتحركوا بقى يا ناس."
+  },
+  {
+   "start": 107.62,
+   "end": 109.58,
+   "de": "Das gibt es doch nicht.",
+   "ar": "ده مش معقول."
+  },
+  {
+   "start": 109.58,
+   "end": 117.46,
+   "de": "Hallo?",
+   "ar": "ألو؟"
+  },
+  {
+   "start": 117.46,
+   "end": 119.86,
+   "de": "Jetzt aber schnell.",
+   "ar": "دلوقتي بسرعة."
+  },
+  {
+   "start": 119.86,
+   "end": 122.08,
+   "de": "Hoffentlich schaffe ich es noch.",
+   "ar": "يا رب ألحق."
+  },
+  {
+   "start": 122.08,
+   "end": 123.88,
+   "de": "Tamara ist bestimmt sauer.",
+   "ar": "تامارا أكيد متضايقة."
+  }
+ ],
+ "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
 }

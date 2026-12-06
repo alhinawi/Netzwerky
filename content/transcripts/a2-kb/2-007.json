@@ -1,124 +1,125 @@
 {
-  "track": "2-007",
-  "book": "a2-kb",
-  "page": 87,
-  "label": "Aufgabe 11b/11c · Geschichte 2 (2.7)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 3.0,
-      "end": 3.4,
-      "de": "Zwei.",
-      "ar": "اتنين."
-    },
-    {
-      "start": 3.4,
-      "end": 5.5,
-      "de": "Eine Zuggeschichte von mir.",
-      "ar": "حكاية قطر مني أنا."
-    },
-    {
-      "start": 5.5,
-      "end": 8.2,
-      "de": "Ach ja, ich fahre viel mit dem Zug.",
-      "ar": "آه، أنا بركب القطر كتير."
-    },
-    {
-      "start": 8.2,
-      "end": 12.0,
-      "de": "Ich pendle jeden Morgen nach Frankfurt zur Arbeit.",
-      "ar": "أنا بروح فرانكفورت الشغل كل صباح."
-    },
-    {
-      "start": 12.0,
-      "end": 15.0,
-      "de": "Einmal war ich morgens sehr spät dran.",
-      "ar": "مرة كنت متأخر أوي الصبح."
-    },
-    {
-      "start": 15.0,
-      "end": 21.0,
-      "de": "Ich hatte es eilig und der Zug war schon am Gleis und sollte gleich losfahren.",
-      "ar": "كنت مستعجل والقطر كان واقف على الرصيف وعلى وشك يتحرك."
-    },
-    {
-      "start": 21.0,
-      "end": 26.2,
-      "de": "Ich bin so schnell ich konnte zum Zug gelaufen und hineingesprungen.",
-      "ar": "جريت على القطر بأقصى سرعتي ونطيت جوّه."
-    },
-    {
-      "start": 26.2,
-      "end": 27.0,
-      "de": "Geschafft.",
-      "ar": "لحقت."
-    },
-    {
-      "start": 27.0,
-      "end": 32.6,
-      "de": "Direkt hinter mir sind die Türen zugegangen und der Zug ist losgefahren.",
-      "ar": "ورايا على طول الأبواب قفلت والقطر اتحرك."
-    },
-    {
-      "start": 32.6,
-      "end": 37.1,
-      "de": "Ich habe mich auf einen Platz gesetzt und ein Buch gelesen.",
-      "ar": "قعدت على كرسي وقرأت كتاب."
-    },
-    {
-      "start": 37.1,
-      "end": 42.8,
-      "de": "An der dritten oder vierten Haltestelle habe ich aus dem Fenster gesehen.",
-      "ar": "عند تالت أو رابع محطة بصيت من الشباك."
-    },
-    {
-      "start": 42.8,
-      "end": 43.6,
-      "de": "Wo war ich?",
-      "ar": "أنا فين؟"
-    },
-    {
-      "start": 43.6,
-      "end": 46.5,
-      "de": "Ich habe den Bahnhof noch nie gesehen.",
-      "ar": "المحطة دي عمري ما شوفتها."
-    },
-    {
-      "start": 46.5,
-      "end": 49.1,
-      "de": "Ich habe meinen Nachbarn gefragt.",
-      "ar": "سألت اللي قاعد جنبي."
-    },
-    {
-      "start": 49.1,
-      "end": 52.7,
-      "de": "Entschuldigung, ist das der Zug nach Frankfurt?",
-      "ar": "لو سمحت، ده القطر اللي رايح فرانكفورت؟"
-    },
-    {
-      "start": 52.7,
-      "end": 53.5,
-      "de": "Frankfurt?",
-      "ar": "فرانكفورت؟"
-    },
-    {
-      "start": 53.5,
-      "end": 56.0,
-      "de": "Nein, der Zug fährt nach Hamburg.",
-      "ar": "لأ، القطر ده رايح هامبورج."
-    },
-    {
-      "start": 56.0,
-      "end": 59.0,
-      "de": "Ich bin in den falschen Zug gestiegen.",
-      "ar": "أنا ركبت قطر غلط."
-    },
-    {
-      "start": 59.0,
-      "end": 63.6,
-      "de": "An dem Tag bin ich zwei Stunden zu spät zur Arbeit gekommen.",
-      "ar": "اليوم ده وصلت الشغل متأخر ساعتين."
-    }
-  ]
+ "track": "2-007",
+ "book": "a2-kb",
+ "page": 87,
+ "label": "Aufgabe 11b/11c · Geschichte 2 (2.7)",
+ "status": "reviewed",
+ "timing": "measured",
+ "segments": [
+  {
+   "start": 2.8,
+   "end": 3.0999999999999996,
+   "de": "Zwei.",
+   "ar": "اتنين."
+  },
+  {
+   "start": 3.0999999999999996,
+   "end": 5.84,
+   "de": "Eine Zuggeschichte von mir.",
+   "ar": "حكاية قطر مني أنا."
+  },
+  {
+   "start": 5.84,
+   "end": 9.6,
+   "de": "Ach ja, ich fahre viel mit dem Zug.",
+   "ar": "آه، أنا بركب القطر كتير."
+  },
+  {
+   "start": 9.6,
+   "end": 13.22,
+   "de": "Ich pendle jeden Morgen nach Frankfurt zur Arbeit.",
+   "ar": "أنا بروح فرانكفورت الشغل كل صباح."
+  },
+  {
+   "start": 13.22,
+   "end": 15.9,
+   "de": "Einmal war ich morgens sehr spät dran.",
+   "ar": "مرة كنت متأخر أوي الصبح."
+  },
+  {
+   "start": 15.9,
+   "end": 20.9,
+   "de": "Ich hatte es eilig und der Zug war schon am Gleis und sollte gleich losfahren.",
+   "ar": "كنت مستعجل والقطر كان واقف على الرصيف وعلى وشك يتحرك."
+  },
+  {
+   "start": 20.9,
+   "end": 25.84,
+   "de": "Ich bin so schnell ich konnte zum Zug gelaufen und hineingesprungen.",
+   "ar": "جريت على القطر بأقصى سرعتي ونطيت جوّه."
+  },
+  {
+   "start": 25.84,
+   "end": 27.42,
+   "de": "Geschafft.",
+   "ar": "لحقت."
+  },
+  {
+   "start": 27.42,
+   "end": 32.18,
+   "de": "Direkt hinter mir sind die Türen zugegangen und der Zug ist losgefahren.",
+   "ar": "ورايا على طول الأبواب قفلت والقطر اتحرك."
+  },
+  {
+   "start": 32.18,
+   "end": 36.26,
+   "de": "Ich habe mich auf einen Platz gesetzt und ein Buch gelesen.",
+   "ar": "قعدت على كرسي وقرأت كتاب."
+  },
+  {
+   "start": 36.26,
+   "end": 40.94,
+   "de": "An der dritten oder vierten Haltestelle habe ich aus dem Fenster gesehen.",
+   "ar": "عند تالت أو رابع محطة بصيت من الشباك."
+  },
+  {
+   "start": 40.94,
+   "end": 42.96,
+   "de": "Wo war ich?",
+   "ar": "أنا فين؟"
+  },
+  {
+   "start": 42.96,
+   "end": 46.28,
+   "de": "Ich habe den Bahnhof noch nie gesehen.",
+   "ar": "المحطة دي عمري ما شوفتها."
+  },
+  {
+   "start": 46.28,
+   "end": 48.88,
+   "de": "Ich habe meinen Nachbarn gefragt.",
+   "ar": "سألت اللي قاعد جنبي."
+  },
+  {
+   "start": 48.88,
+   "end": 52.36,
+   "de": "Entschuldigung, ist das der Zug nach Frankfurt?",
+   "ar": "لو سمحت، ده القطر اللي رايح فرانكفورت؟"
+  },
+  {
+   "start": 52.36,
+   "end": 53.64,
+   "de": "Frankfurt?",
+   "ar": "فرانكفورت؟"
+  },
+  {
+   "start": 53.64,
+   "end": 57.24,
+   "de": "Nein, der Zug fährt nach Hamburg.",
+   "ar": "لأ، القطر ده رايح هامبورج."
+  },
+  {
+   "start": 57.24,
+   "end": 60.24,
+   "de": "Ich bin in den falschen Zug gestiegen.",
+   "ar": "أنا ركبت قطر غلط."
+  },
+  {
+   "start": 60.24,
+   "end": 63.48,
+   "de": "An dem Tag bin ich zwei Stunden zu spät zur Arbeit gekommen.",
+   "ar": "اليوم ده وصلت الشغل متأخر ساعتين."
+  }
+ ],
+ "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
 }

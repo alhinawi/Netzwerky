@@ -1,94 +1,95 @@
 {
-  "track": "2-006",
-  "book": "a2-kb",
-  "page": 87,
-  "label": "Aufgabe 11b/11c · Geschichte 1 (2.6)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 2.4,
-      "end": 2.8,
-      "de": "Eins.",
-      "ar": "واحد."
-    },
-    {
-      "start": 2.8,
-      "end": 4.9,
-      "de": "Eine Geschichte aus dem Zug?",
-      "ar": "حكاية من القطر؟"
-    },
-    {
-      "start": 4.9,
-      "end": 6.4,
-      "de": "Ja, da weiß ich was.",
-      "ar": "أيوه، أنا عندي حاجة."
-    },
-    {
-      "start": 6.4,
-      "end": 7.8,
-      "de": "Das kennt ja jeder.",
-      "ar": "دي حاجة الكل عارفها."
-    },
-    {
-      "start": 7.8,
-      "end": 19.5,
-      "de": "Man sitzt im Zug, möchte lesen oder arbeiten, aber es geht nicht, weil z.B. eine lustige und laute Reisegruppe im Zug ist oder weil jemand laut telefoniert.",
-      "ar": "الواحد بيقعد في القطر عايز يقرا أو يشتغل، بس مش بيقدر، لأن مثلًا في جماعة مسافرين مبسوطين وعاليين في الصوت، أو لأن حد بيتكلم في التليفون بصوت عالي."
-    },
-    {
-      "start": 19.5,
-      "end": 22.7,
-      "de": "Wie die Geschäftsfrau letzte Woche im Zug.",
-      "ar": "زي الست صاحبة الشغل الأسبوع اللي فات في القطر."
-    },
-    {
-      "start": 22.7,
-      "end": 33.1,
-      "de": "Sie hat sehr laut telefoniert und über Details wie Zahlen, Probleme in der Firma, mit Geschäftspartnern oder auch mit Kollegen gesprochen.",
-      "ar": "كانت بتتكلم في التليفون بصوت عالي أوي وبتحكي تفاصيل زي أرقام ومشاكل في الشركة، مع شركا الشغل أو كمان مع الزمايل."
-    },
-    {
-      "start": 33.1,
-      "end": 36.4,
-      "de": "Alle im Abteil konnten und mussten mithören.",
-      "ar": "كل اللي في الكوبيه كانوا بيسمعوا، وكان لازم يسمعوا."
-    },
-    {
-      "start": 36.4,
-      "end": 40.7,
-      "de": "Nach einiger Zeit hat die Geschäftsfrau plötzlich gesagt:",
-      "ar": "بعد شوية الست قالت فجأة:"
-    },
-    {
-      "start": 40.7,
-      "end": 44.4,
-      "de": "„Ach, entschuldige, ich muss jetzt Schluss machen.",
-      "ar": "آه، آسفة، لازم أقفل دلوقتي."
-    },
-    {
-      "start": 44.4,
-      "end": 47.8,
-      "de": "Ich schreibe dir alles andere in einer Mail.“",
-      "ar": "هكتبلك كل حاجة تانية في إيميل."
-    },
-    {
-      "start": 47.8,
-      "end": 49.9,
-      "de": "Mein Nachbar hat geklatscht.",
-      "ar": "اللي قاعد جنبي صفّق."
-    },
-    {
-      "start": 49.9,
-      "end": 55.8,
-      "de": "Ich habe sofort mitgemacht und dann haben fast alle Leute im Wagen geklatscht.",
-      "ar": "أنا صفّقت معاه على طول وبعدين تقريبًا كل اللي في العربية صفّقوا."
-    },
-    {
-      "start": 55.8,
-      "end": 60.8,
-      "de": "Ich glaube, so schnell telefoniert die Frau nicht mehr laut im Zug.",
-      "ar": "أظن الست دي مش هتتكلم بصوت عالي في القطر بالسرعة دي تاني."
-    }
-  ]
+ "track": "2-006",
+ "book": "a2-kb",
+ "page": 87,
+ "label": "Aufgabe 11b/11c · Geschichte 1 (2.6)",
+ "status": "reviewed",
+ "timing": "measured",
+ "segments": [
+  {
+   "start": 2.4,
+   "end": 2.6999999999999997,
+   "de": "Eins.",
+   "ar": "واحد."
+  },
+  {
+   "start": 2.6999999999999997,
+   "end": 4.72,
+   "de": "Eine Geschichte aus dem Zug?",
+   "ar": "حكاية من القطر؟"
+  },
+  {
+   "start": 4.72,
+   "end": 7.46,
+   "de": "Ja, da weiß ich was.",
+   "ar": "أيوه، أنا عندي حاجة."
+  },
+  {
+   "start": 7.46,
+   "end": 9.56,
+   "de": "Das kennt ja jeder.",
+   "ar": "دي حاجة الكل عارفها."
+  },
+  {
+   "start": 9.56,
+   "end": 22.4,
+   "de": "Man sitzt im Zug, möchte lesen oder arbeiten, aber es geht nicht, weil z.B. eine lustige und laute Reisegruppe im Zug ist oder weil jemand laut telefoniert.",
+   "ar": "الواحد بيقعد في القطر عايز يقرا أو يشتغل، بس مش بيقدر، لأن مثلًا في جماعة مسافرين مبسوطين وعاليين في الصوت، أو لأن حد بيتكلم في التليفون بصوت عالي."
+  },
+  {
+   "start": 22.4,
+   "end": 25.44,
+   "de": "Wie die Geschäftsfrau letzte Woche im Zug.",
+   "ar": "زي الست صاحبة الشغل الأسبوع اللي فات في القطر."
+  },
+  {
+   "start": 25.44,
+   "end": 35.28,
+   "de": "Sie hat sehr laut telefoniert und über Details wie Zahlen, Probleme in der Firma, mit Geschäftspartnern oder auch mit Kollegen gesprochen.",
+   "ar": "كانت بتتكلم في التليفون بصوت عالي أوي وبتحكي تفاصيل زي أرقام ومشاكل في الشركة، مع شركا الشغل أو كمان مع الزمايل."
+  },
+  {
+   "start": 35.28,
+   "end": 39.18,
+   "de": "Alle im Abteil konnten und mussten mithören.",
+   "ar": "كل اللي في الكوبيه كانوا بيسمعوا، وكان لازم يسمعوا."
+  },
+  {
+   "start": 39.18,
+   "end": 42.88,
+   "de": "Nach einiger Zeit hat die Geschäftsfrau plötzlich gesagt:",
+   "ar": "بعد شوية الست قالت فجأة:"
+  },
+  {
+   "start": 42.88,
+   "end": 46.4,
+   "de": "„Ach, entschuldige, ich muss jetzt Schluss machen.",
+   "ar": "آه، آسفة، لازم أقفل دلوقتي."
+  },
+  {
+   "start": 46.4,
+   "end": 49.5,
+   "de": "Ich schreibe dir alles andere in einer Mail.“",
+   "ar": "هكتبلك كل حاجة تانية في إيميل."
+  },
+  {
+   "start": 49.5,
+   "end": 51.52,
+   "de": "Mein Nachbar hat geklatscht.",
+   "ar": "اللي قاعد جنبي صفّق."
+  },
+  {
+   "start": 51.52,
+   "end": 57.34,
+   "de": "Ich habe sofort mitgemacht und dann haben fast alle Leute im Wagen geklatscht.",
+   "ar": "أنا صفّقت معاه على طول وبعدين تقريبًا كل اللي في العربية صفّقوا."
+  },
+  {
+   "start": 57.34,
+   "end": 60.66,
+   "de": "Ich glaube, so schnell telefoniert die Frau nicht mehr laut im Zug.",
+   "ar": "أظن الست دي مش هتتكلم بصوت عالي في القطر بالسرعة دي تاني."
+  }
+ ],
+ "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
 }
