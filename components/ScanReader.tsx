@@ -909,7 +909,10 @@ export default function ScanReader({
   }
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
-  const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
+  // a line whose times were interpolated is never the line being heard: no highlight for it
+  const trActive = transcript
+    ? transcript.segments.findIndex((g) => g.timing !== 'interpolated' && g.start <= trNow && trNow < g.end)
+    : -1
   const looping = (g: { start: number; end: number }) =>
     !!loop && !!transcript && loop.track === transcript.track && loop.start === g.start && loop.end === g.end
   // follow the audio inside the panel without moving the page
