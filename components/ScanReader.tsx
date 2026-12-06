@@ -893,6 +893,8 @@ export default function ScanReader({
   // a track with no transcript still opens the panel with one line saying why, so a student
   // never reads a blank box as a broken app
   const trNote = transcript || !trSrc ? null : noteFor(page.book, trSrc)
+  // the record's own length, so the bar can say how long the clip is before the audio loads
+  const trEnd = transcript && transcript.segments.length ? transcript.segments[transcript.segments.length - 1].end : 0
   // every clip on the page, named the way the book names it: a page can carry two
   // exercises (a2-kb/84) or one exercise with two stories (a2-kb/87), and the panel
   // must reach each of them without the reader first hunting for its player
@@ -1771,7 +1773,9 @@ export default function ScanReader({
                     >
                       <span dir="ltr" className="mb-0.5 flex items-center gap-1 tabular-nums text-[10px] leading-none text-neutral-500">
                         {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
-                        {fmt(g.start)}
+                        {/* start floors, so two lines inside the same second would print the same
+                            time: only the first of them carries it, one time per moment */}
+                        {i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start) ? fmt(g.start) : '\u00A0'}
                         {loading !== null && trSeek.current === g.start && (
                           <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label={t('rowLoading')} />
                         )}
@@ -1830,7 +1834,7 @@ export default function ScanReader({
             </span>
             <span className="flex shrink-0 items-center gap-1.5 tabular-nums text-neutral-400">
               {loading && <span className="block h-3 w-3 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" aria-hidden="true" />}
-              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : '0:00'}
+              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : fmt(trEnd)}
             </span>
           </div>
           <div className="flex items-center gap-2 pb-2 pt-1">
