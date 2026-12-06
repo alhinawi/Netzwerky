@@ -201,6 +201,8 @@ export default function ScanReader({
   const [chapterMenu, setChapterMenu] = useState(false)
   const [gloss, setGloss] = useState<Record<string, string> | null>(null)
   const [wordHit, setWordHit] = useState<{ text: string; ar: string } | null>(null)
+  // the single sentence under the finger, when the box holds several
+  const [sentenceHit, setSentenceHit] = useState<{ text: string; ar: string } | null>(null)
   // per-popup sentence fallback: shows the box's sentence view without flipping
   // the user's global كلمة/جملة mode (setTab would poison every later tap)
   const [forceSent, setForceSent] = useState(false)
@@ -754,6 +756,19 @@ export default function ScanReader({
     startPron(urls, text, say)
   }
 
+  /** which sentence of a multi-sentence box a tapped word belongs to */
+  const partAt = (w: { text: string; parts?: { text: string; ar: string }[] }, idx: number) => {
+    const parts = w.parts
+    if (!parts || parts.length < 2 || idx < 0) return null
+    let acc = 0
+    for (const part of parts) {
+      const n = part.text.split(/\s+/).filter(Boolean).length
+      if (idx < acc + n) return part
+      acc += n
+    }
+    return parts[parts.length - 1] ?? null
+  }
+
   /** which word of a line box a tap landed on, proportional to character count */
   const tokenAt = (text: string, frac: number) => {
     const tokens = text.split(/\s+/).filter(Boolean)
@@ -1027,14 +1042,15 @@ export default function ScanReader({
         ? { id: `box-${word.id}`, text: word.text, ar: word.ar, words: [word.id] }
         : undefined)
     : undefined
-  const showSentence = Boolean(sentence)
+  const shownSentence = sentenceHit ?? sentence
+  const showSentence = Boolean(shownSentence)
   /** a box whose text is a whole sentence (Redemittel block) is a sentence, not a word */
-  const boxIsSentence = Boolean(sentence && word && norm(sentence.text) === norm(word.text))
+  const boxIsSentence = Boolean(shownSentence && word && norm(shownSentence.text) === norm(word.text))
   const effectiveTab: 'word' | 'sentence' =
-    forceSent && sentence ? 'sentence' : tab === 'sentence' && !sentence ? 'word' : tab === 'word' && !wordHit && sentence ? 'sentence' : tab
+    forceSent && shownSentence ? 'sentence' : tab === 'sentence' && !shownSentence ? 'word' : tab === 'word' && !wordHit && shownSentence ? 'sentence' : tab
   // the popup shows and speaks the sentence itself: a printed label or item number
   // ("A", "1.", "8a") stays in the book, never in the popup text or the TTS input
-  const sentenceView = effectiveTab === 'sentence' && sentence ? stripSentenceLabels(sentence.text, sentence.ar) : null
+  const sentenceView = effectiveTab === 'sentence' && shownSentence ? stripSentenceLabels(shownSentence.text, shownSentence.ar) : null
   const popupText = sentenceView
     ? sentenceView.text
     : (wordHit?.text ?? word?.text ?? '')
@@ -1410,9 +1426,8 @@ export default function ScanReader({
               onClick={(e) => {
                 e.stopPropagation()
                 if (ap && sound) unlockPron()
-                // one translation popup at a time: while one is open, taps on other
-                // words do nothing until it is closed (x, or a tap outside / same word)
-                if (activeWord && activeWord !== w.id) return
+                // one popup at a time: a tap on another box closes the open one and
+                // opens the new one in its place, never two at once
                 // boxes holding only separators (a bare hyphen, pipe, dashes) open
                 // nothing — unless the box itself carries a real gloss to show
                 if (!/[a-zäöüßA-ZÄÖÜ0-9]/.test(w.text)) {
@@ -1449,6 +1464,8 @@ export default function ScanReader({
                 speakWord(tok, w.text)
                 const hasSentence = (page.sentences ?? []).some((s) => (s.words ?? []).includes(w.id) || s.text.includes(w.text))
                 const open = (gg: Record<string, string> | null) => {
+                  // a box that carries sentence parts opens on the sentence that was tapped
+                  setSentenceHit(res ? partAt(w, res.idx) : null)
                   // the clicked word's own entry first, then the box meaning, then a stemmed guess
                   const boxAr = w.ar && !/^[ـ\-—–\s]+$/.test(w.ar.trim()) && w.ar.trim().toLowerCase() !== w.text.trim().toLowerCase() ? w.ar.trim() : ''
                   // the box meaning counts as a word gloss only when it is short

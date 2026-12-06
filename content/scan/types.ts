@@ -1,6 +1,13 @@
 export type Box = { x: number; y: number; w: number; h: number }
 
-export type ScanWord = Box & { id: string; text: string; ar: string }
+export type ScanWord = Box & {
+  id: string
+  text: string
+  ar: string
+  /** a box holding several sentences: each one with its own Arabic, so a tap opens the
+      sentence under the finger and never the whole chunk */
+  parts?: { text: string; ar: string }[]
+}
 export type ScanAudio = Box & {
   id: string
   src: string[]
