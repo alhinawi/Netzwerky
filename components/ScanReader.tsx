@@ -763,17 +763,26 @@ export default function ScanReader({
     startPron(urls, text, say)
   }
 
-  /** which sentence of a multi-sentence box a tapped word belongs to */
-  const partAt = (w: { text: string; parts?: { text: string; ar: string }[] }, idx: number) => {
+  /** which sentence of a multi-sentence box a tap belongs to.
+   *  Both axes: a chunk wraps over several printed lines, and a left-edge tap on the
+   *  last line was returning the first sentence (reviewer, a2-kb/80). The tap's place
+   *  in the box is measured down the box and across the line, then read against each
+   *  sentence's share of the text. */
+  const partAt = (w: { text: string; h?: number; parts?: { text: string; ar: string }[] }, xFrac: number, yFrac: number) => {
     const parts = w.parts
-    if (!parts || parts.length < 2 || idx < 0) return null
+    if (!parts || parts.length < 2) return null
+    // one printed line of these pages is about 25 book px tall
+    const lines = Math.max(1, Math.round((w.h ?? 25) / 25))
+    const line = Math.min(lines - 1, Math.floor(Math.min(0.999, Math.max(0, yFrac)) * lines))
+    const at = (line + Math.min(0.999, Math.max(0, xFrac))) / lines
+    const lens = parts.map((p) => p.text.length)
+    const total = lens.reduce((a, b) => a + b, 0) || 1
     let acc = 0
-    for (const part of parts) {
-      const n = part.text.split(/\s+/).filter(Boolean).length
-      if (idx < acc + n) return part
-      acc += n
+    for (let i = 0; i < parts.length; i++) {
+      acc += lens[i] / total
+      if (at < acc - 1e-9) return parts[i]
     }
-    return parts[parts.length - 1] ?? null
+    return parts[parts.length - 1]
   }
 
   /** which word of a line box a tap landed on, proportional to character count */
@@ -1459,6 +1468,7 @@ export default function ScanReader({
                 }
                 const rect = e.currentTarget.getBoundingClientRect()
                 const frac = rect.width ? (e.clientX - rect.left) / rect.width : 0.5
+                const yfrac = rect.height ? (e.clientY - rect.top) / rect.height : 0.5
                 const res = tokenAt(w.text, frac)
                 // an article in front of a noun is not a tap target: use the noun after it
                 let tok = res?.tok ?? w.text
@@ -1479,7 +1489,7 @@ export default function ScanReader({
                 const hasSentence = (page.sentences ?? []).some((s) => (s.words ?? []).includes(w.id) || s.text.includes(w.text))
                 const open = (gg: Record<string, string> | null) => {
                   // a box that carries sentence parts opens on the sentence that was tapped
-                  setSentenceHit(res ? partAt(w, res.idx) : null)
+                  setSentenceHit(partAt(w, frac, yfrac))
                   // the clicked word's own entry first, then the box meaning, then a stemmed guess
                   const boxAr = w.ar && !/^[ـ\-—–\s]+$/.test(w.ar.trim()) && w.ar.trim().toLowerCase() !== w.text.trim().toLowerCase() ? w.ar.trim() : ''
                   // the box meaning counts as a word gloss only when it is short
