@@ -70,7 +70,7 @@
    "start": 35.7,
    "end": 38.4,
    "de": "Sag mal, warst du auf einem Konzert?",
-   "ar": "قولي، رحت حفلة موسيقية؟"
+   "ar": "قولي، كنت في حفلة موسيقية؟"
   },
   {
    "start": 38.7,
@@ -82,7 +82,7 @@
    "start": 43.7,
    "end": 45.9,
    "de": "Ich war insgesamt auf vier Konzerten.",
-   "ar": "رحت إجمالا 4 حفلات."
+   "ar": "كنت في أربع حفلات."
   },
   {
    "start": 45.9,
@@ -94,7 +94,7 @@
    "start": 47.0,
    "end": 49.0,
    "de": "Ich war auf keinem Konzert.",
-   "ar": "ما رحتش ولا حفلة."
+   "ar": "ما كنتش في ولا حفلة."
   },
   {
    "start": 49.5,
