@@ -20,8 +20,8 @@ export const p80: ScanPage = {
     { id: 'w10', x: 808, y: 1155, w: 345, h: 100, text: 'Habe die Karten. Treffpunkt morgen 19:15 Uhr vor dem Konzertsaal. Bitte sei pünktlich! Bis dann.', ar: 'التذاكر معايا. الميعاد بكرة الساعة ١٩:١٥ قدام قاعة الحفلات. لو سمحت متتأخرش! نشوفك.' },
     { id: 'w11', x: 348, y: 1228, w: 245, h: 95, text: 'Morgen Abend Konzert in der Philharmonie? Kommst du mit? LG Tamara', ar: 'بكرة بالليل حفلة في الفيلهارموني؟ هتيجي معايا؟ تحياتي تامارا' },
     { id: 'w12', x: 773, y: 1333, w: 215, h: 68, text: 'Ja, gerne! Kaufst du die Karten?', ar: 'أيوه، بكل سرور! هتشتري التذاكر؟' },
-    { id: 'w13', x: 170, y: 1415, w: 465, h: 45, text: 'b Sehen Sie die Fotos an. Was ist das Problem?', ar: 'ب بصّ على الصور. إيه المشكلة؟' },
-    { id: 'w14', x: 170, y: 1480, w: 550, h: 48, text: 'c Hören Sie die Szenen und ordnen Sie sie den Fotos zu.', ar: 'ج اسمع المشاهد ووصّلها بالصور.' },
+    { id: 'w13', x: 170, y: 1415, w: 465, h: 45, text: 'b Sehen Sie die Fotos an. Was ist das Problem?', ar: 'ب بصّوا على الصور. إيه المشكلة؟' },
+    { id: 'w14', x: 170, y: 1480, w: 550, h: 48, text: 'c Hören Sie die Szenen und ordnen Sie sie den Fotos zu.', ar: 'ج اسمعوا المشاهد ووصّلوها بالصور.' },
   ],
   audio: [
     { id: 'a2_1', x: 118, y: 1468, w: 42, h: 54, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-001.mp3'], label: 'Aufgabe 1c (2.1)' },
@@ -49,8 +49,8 @@ export const p80: ScanPage = {
     { id: 's10', text: 'Habe die Karten. Treffpunkt morgen 19:15 Uhr vor dem Konzertsaal. Bitte sei pünktlich! Bis dann.', ar: 'التذاكر معايا. الميعاد بكرة الساعة ١٩:١٥ قدام قاعة الحفلات. لو سمحت متتأخرش! نشوفك.', words: ['w10'] },
     { id: 's11', text: 'Morgen Abend Konzert in der Philharmonie? Kommst du mit? LG Tamara', ar: 'بكرة بالليل حفلة في الفيلهارموني؟ هتيجي معايا؟ تحياتي تامارا', words: ['w11'] },
     { id: 's12', text: 'Ja, gerne! Kaufst du die Karten?', ar: 'أيوه، بكل سرور! هتشتري التذاكر؟', words: ['w12'] },
-    { id: 's13', text: 'b Sehen Sie die Fotos an. Was ist das Problem?', ar: 'ب بصّ على الصور. إيه المشكلة؟', words: ['w13'] },
-    { id: 's14', text: 'c Hören Sie die Szenen und ordnen Sie sie den Fotos zu.', ar: 'ج اسمع المشاهد ووصّلها بالصور.', words: ['w14'] },
+    { id: 's13', text: 'b Sehen Sie die Fotos an. Was ist das Problem?', ar: 'ب بصّوا على الصور. إيه المشكلة؟', words: ['w13'] },
+    { id: 's14', text: 'c Hören Sie die Szenen und ordnen Sie sie den Fotos zu.', ar: 'ج اسمعوا المشاهد ووصّلوها بالصور.', words: ['w14'] },
   ],
   patches: [
   ],
