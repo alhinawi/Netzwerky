@@ -46,7 +46,10 @@ export const p84: ScanPage = {
     { id: 'w34', x: 1025, y: 1552, w: 160, h: 32, text: '8. Wegbeschreibung', ar: '٨. وصف طريق' },
     { id: 'w35', x: 163, y: 1582, w: 815, h: 48, text: 'b Wählen Sie vier Wörter aus 9a und lesen Sie sie erst langsam und dann schnell.', ar: 'ب اختار أربع كلمات من ٩أ واقراهم الأول ببطء وبعدين بسرعة.' },
   ],
-  audio: [],
+  audio: [
+    { id: 'a2_4', x: 79, y: 356, w: 46, h: 46, src: ['NWn_A2_KB_Audio_2-004.mp3'], label: 'Aufgabe 8b (2.4)' },
+    { id: 'a2_5', x: 70, y: 1418, w: 46, h: 46, src: ['NWn_A2_KB_Audio_2-005.mp3'], label: 'Aufgabe 9a (2.5)' },
+  ],
   fields: [
     { id: 'f1', group: '8d', x: 920, y: 880, w: 150, h: 25, answer: 'D', label: 'Regel an ... vorbei' },
     { id: 'f2', group: '8d', x: 920, y: 955, w: 150, h: 25, answer: 'A', label: 'Regel durch' },

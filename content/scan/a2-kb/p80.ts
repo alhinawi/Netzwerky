@@ -23,7 +23,9 @@ export const p80: ScanPage = {
     { id: 'w13', x: 170, y: 1415, w: 465, h: 45, text: 'b Sehen Sie die Fotos an. Was ist das Problem?', ar: 'ب بصّ على الصور. إيه المشكلة؟' },
     { id: 'w14', x: 170, y: 1480, w: 550, h: 48, text: 'c Hören Sie die Szenen und ordnen Sie sie den Fotos zu.', ar: 'ج اسمع المشاهد ووصّلها بالصور.' },
   ],
-  audio: [],
+  audio: [
+    { id: 'a2_1', x: 118, y: 1468, w: 42, h: 54, src: ['NWn_A2_KB_Audio_2-001.mp3'], label: 'Aufgabe 1c (2.1)' },
+  ],
   fields: [
     { id: 'f1aA', group: '1a', x: 255, y: 1065, w: 31, h: 26, answer: '4', label: '1a A' },
     { id: 'f1aB', group: '1a', x: 282, y: 1221, w: 23, h: 25, answer: '1', label: '1a B' },

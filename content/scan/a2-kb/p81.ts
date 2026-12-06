@@ -38,7 +38,9 @@ export const p81: ScanPage = {
     { id: 'w28', x: 204, y: 1566, w: 375, h: 68, text: 'Ich fahre meistens mit dem Bus. Das ist praktisch, aber ich muss ...', ar: 'أنا غالبًا بتحرك بالأتوبيس. ده عملي، بس لازم ...' },
     { id: 'au', x: 53, y: 987, w: 30, h: 22, text: '🔊', ar: 'صوت' },
   ],
-  audio: [],
+  audio: [
+    { id: 'a2_2', x: 44, y: 976, w: 46, h: 44, src: ['NWn_A2_KB_Audio_2-002.mp3'], label: 'Aufgabe 2 (2.2)' },
+  ],
   fields: [
     { id: 'f1cC', group: '1c', x: 719, y: 546, w: 22, h: 22, answer: '2', label: '1c Foto C' },
     { id: 'f1cD', group: '1c', x: 310, y: 888, w: 25, h: 24, answer: '4', label: '1c Foto D' },
