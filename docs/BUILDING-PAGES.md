@@ -137,10 +137,10 @@ pronoun that goes with it.** The sentence already prints its subject
 has learned a mistake. Ask "what does this form mean", never "which person is
 it", on every choice exercise from here on.
 
-**This shape needs a nesting-capable reader.** The option boxes sit inside the line
-box, so a tap must resolve by coordinates with the innermost box winning: the
-option gives the form, the rest of the line gives the sentence. Do not ship the
-shape on a page until the hit-test supports parent and child boxes.
+**The option box comes after the line box in the page's `words` array.** A tap goes
+to the last box in the array that contains the point, so a child placed after its
+parent wins that point and the option gives the form while the rest of the line
+gives the sentence. Put the line box first, its option boxes straight after it.
 
 ## Word-search (letter soup) exercises
 
@@ -192,6 +192,33 @@ the same slug at runtime, so you only have to generate files for new text:
 ```bash
 python3 scripts/gen_audio.py     # idempotent: skips texts that already have a file
 ```
+
+## The two gates, and running them before you ship
+
+Both are scripts, neither runs by itself:
+
+```bash
+npm run check:overlaps   # node scripts/validate-scan-overlaps.mjs
+npm run check:glossary   # node scripts/validate-glossary.mjs
+npm run check            # both
+```
+
+**Overlap gate.** Fails on two tap defects: a box whose center is covered by a box
+that renders later in the same page (the later box wins the tap, so the reader gets
+the neighbour's popup), and an overlapping pair where the earlier box clears the
+later one by less than 4 page-px (at phone scale that rounds into the neighbour).
+Fix by separating the boxes onto their printed lines, never by shrinking a box off
+its ink. It reads every book under `content/scan`, and prints the count per root so
+no book is silently outside the gate.
+
+**Glossary gate.** Fails on a box whose gloss echoes the printed word back, on a
+footer page number or running head carrying a box, and on a gloss that is only
+punctuation or an ellipsis.
+
+Neither gate is wired into `prebuild` or a workflow, and both are red today: the
+overlap gate at 18 (all in `a1-ab`), the glossary gate at 252 (mostly `a1-ab`).
+Wiring them in now would fail every deploy, so they stay a step the builder runs.
+Run both before you open a PR, and put the two counts in the PR body.
 
 ## Verification checklist (before the PR)
 
