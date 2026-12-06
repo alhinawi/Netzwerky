@@ -383,6 +383,15 @@ export default function ScanReader({
     try { localStorage.setItem('nw-transcript', next ? '1' : '0') } catch {}
     setTrWanted(next)
   }
+  // the same bookkeeping as toggleTr's off branch, for the paths that close the panel
+  // without the button: Escape and a tap on the page
+  const closeTr = () => {
+    if (!trWanted) return
+    clearLoop()
+    trWantedMem = false
+    try { localStorage.setItem('nw-transcript', '0') } catch {}
+    setTrWanted(false)
+  }
 
   const play = (src: string[], label?: string, srcLabels?: string[]) => {
     clipLabels.current = new Map(src.map((s, i) => [s, srcLabels?.[i] ?? label ?? '']))
@@ -1176,17 +1185,28 @@ export default function ScanReader({
     const visibleTop = Math.max(wrapRect.top, sheetRect.top)
     const spaceBelow = visibleBot - wordVpBot - 8
     const spaceAbove = wordVpTop - visibleTop - 8
-    if (popupH <= spaceBelow) return style // default: opens over the word, downward
-    if (popupH <= spaceAbove) {
-      // flip: popup bottom sits just above the tapped word
-      style.top = `${Math.max(w.y * sc - popupH - 6, 4)}px`
+    // the card never covers the box that opened it: that box is also the way to close the
+    // card, and a card over it swallows the press (a2-kb/80, box near the top of the page)
+    const below = (w.y + w.h) * sc + 6
+    const above = w.y * sc - popupH - 6
+    if (popupH <= spaceBelow) {
+      style.top = `${below}px`
       return style
     }
-    // neither side fits: take the whole visible band, from the top of the scroll window to the
-    // bottom bar, and only then scroll inside. Clamping to one side gave a 215px card on a long
-    // paragraph, so the meaning sat under the fold (K7 reviewer, a2-kb/85).
-    style.top = `${Math.max(visibleTop - sheetRect.top + 4, 4)}px`
-    style.maxHeight = `${Math.max(visibleBot - visibleTop - 8, 96)}px`
+    if (popupH <= spaceAbove) {
+      // flip: popup bottom sits just above the tapped word
+      style.top = `${Math.max(above, 4)}px`
+      return style
+    }
+    // neither side fits: the larger side, clear of the box, scrolled inside. Taking the whole
+    // visible band covered the box, which is the one thing this card may not do.
+    if (spaceBelow >= spaceAbove) {
+      style.top = `${below}px`
+      style.maxHeight = `${Math.max(spaceBelow, 96)}px`
+    } else {
+      style.top = `${Math.max(visibleTop - sheetRect.top + 4, 4)}px`
+      style.maxHeight = `${Math.max(spaceAbove, 96)}px`
+    }
     style.overflowY = 'auto'
     return style
   }
@@ -1209,6 +1229,21 @@ export default function ScanReader({
     window.addEventListener('resize', on)
     return () => { el?.removeEventListener('scroll', on); window.removeEventListener('resize', on) }
   }, [activeWord])
+
+  // Escape closes what is open on top: the word card first, then the transcript panel
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      if (activeWord) {
+        setActiveWord(null)
+        setForceSent(false)
+        return
+      }
+      closeTr()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [activeWord, trWanted])
 
   const pageSrc = (n: number) => `/pages/${page.book}/${String(n).padStart(3, '0')}.jpg?v=${scanVer(page.book, n)}`
   const gridPages = useMemo(() => {
@@ -1300,7 +1335,7 @@ export default function ScanReader({
           className={`relative mx-auto select-none overflow-hidden bg-white ${shake ? 'shake' : flip === 'next' ? 'turn-next' : flip === 'prev' ? 'turn-prev' : entered ? '' : 'fade-in'}`}
           onAnimationEnd={(e) => { if (e.animationName === 'fade') setEntered(true) }}
           style={{ width: `${zoom * 100}%`, aspectRatio: `${W} / ${H}` }}
-          onClick={() => setActiveWord(null)}
+          onClick={() => { setActiveWord(null); closeTr() }}
           onTouchStart={(e) => { const t = e.touches[0]; touch.current = { x: t.clientX, y: t.clientY } }}
           onTouchEnd={(e) => {
             const start = touch.current
