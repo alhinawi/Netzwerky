@@ -104,6 +104,8 @@ export default function ScanReader({
   const [showWords, setShowWords] = useState(true)
   const [paused, setPaused] = useState(false)
   const [audioLabel, setAudioLabel] = useState<string | null>(null)
+  /** a spot can list several recordings: the name each one goes by while it plays */
+  const clipLabels = useRef<Map<string, string>>(new Map())
   // interface language of the chrome: the visitor's own choice, else the country the
   // time zone points at, else the device language, else English. Applied to every
   // label and aria-label without a reload.
@@ -366,13 +368,14 @@ export default function ScanReader({
     setTrWanted(next)
   }
 
-  const play = (src: string[], label?: string) => {
+  const play = (src: string[], label?: string, srcLabels?: string[]) => {
+    clipLabels.current = new Map(src.map((s, i) => [s, srcLabels?.[i] ?? label ?? '']))
     queue.current = [...src]
     const first = queue.current.shift()
     if (!first) return
     lastTrack.current = first
     if (loopRef.current && trackIdOf(first) !== loopRef.current.track) clearLoop() // another track ends the loop
-    setAudioLabel(label ?? null)
+    setAudioLabel(clipLabels.current.get(first) || label || null)
     setPaused(false)
     pausedRef.current = false
     setPlaying(first)
@@ -424,6 +427,8 @@ export default function ScanReader({
       lastTrack.current = nxt
       setPlaying(nxt)
       setTrTrack(nxt) // a spot can list several clips: the panel follows the clip that is playing
+      const nxtLabel = clipLabels.current.get(nxt)
+      if (nxtLabel) setAudioLabel(nxtLabel) // and says which of them is playing
       setLoading(nxt)
       const tok = ++loadTok.current
       const el = audio.current
@@ -459,7 +464,7 @@ export default function ScanReader({
       return
     }
     trSeek.current = t
-    play(spot.src.slice(at), spot.label)
+    play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
   }
 
   /** repeat one sentence: starting another moves the loop, tapping the same one turns it off */
@@ -1552,7 +1557,7 @@ export default function ScanReader({
           {audioSpots.map((a) => (
             <button
               key={a.id}
-              onClick={(e) => { e.stopPropagation(); play(a.src, a.label) }}
+              onClick={(e) => { e.stopPropagation(); play(a.src, a.label, a.srcLabels) }}
               className={`absolute flex items-center justify-center font-bold text-white transition ${a.pill ? 'h-[22px] min-w-[46px] rounded-full px-2 text-[11px] tabular-nums' : 'rounded-full text-[11px]'} ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
               style={a.pill ? { left: pct(a.x, W), top: pct(a.y, H) } : boxStyle(a)}
               title={a.label}
@@ -1749,7 +1754,7 @@ export default function ScanReader({
                   pausedRef.current = true
                   return
                 }
-                if (!el || !playing) { const first = audioSpots[0]; if (first) play(first.src, first.label); return }
+                if (!el || !playing) { const first = audioSpots[0]; if (first) play(first.src, first.label, first.srcLabels); return }
                 if (el.paused) { void el.play().catch(() => {}); setPaused(false); pausedRef.current = false } else { el.pause(); setPaused(true); pausedRef.current = true }
               }}
               aria-label={loading ? t('loadingCancel') : paused ? t('play') : t('pause')}
