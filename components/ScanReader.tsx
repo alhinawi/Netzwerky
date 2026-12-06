@@ -1100,16 +1100,12 @@ export default function ScanReader({
       style.top = `${Math.max(w.y * sc - popupH - 6, 4)}px`
       return style
     }
-    // neither side fits: use the roomier side and let the content scroll inside
-    if (spaceBelow >= spaceAbove) {
-      style.maxHeight = `${Math.max(spaceBelow, 96)}px`
-      style.overflowY = 'auto'
-    } else {
-      const h = Math.min(popupH, Math.max(spaceAbove, 96))
-      style.top = `${Math.max(w.y * sc - h - 6, 4)}px`
-      style.maxHeight = `${h}px`
-      style.overflowY = 'auto'
-    }
+    // neither side fits: take the whole visible band, from the top of the scroll window to the
+    // bottom bar, and only then scroll inside. Clamping to one side gave a 215px card on a long
+    // paragraph, so the meaning sat under the fold (K7 reviewer, a2-kb/85).
+    style.top = `${Math.max(visibleTop - sheetRect.top + 4, 4)}px`
+    style.maxHeight = `${Math.max(visibleBot - visibleTop - 8, 96)}px`
+    style.overflowY = 'auto'
     return style
   }
 
@@ -1481,9 +1477,12 @@ export default function ScanReader({
                     // contain the same "(4)" gap marker (a2-kb/132 reviewer)
                     const parenNum = /^[([]\s*[0-9]+\s*[)\]]$/.test(tok)
                     if (parenNum && boxAr) { setWordHit({ text: tok, ar: boxAr }); setForceSent(false); return true }
-                    // no word-level gloss: open the box as a labeled sentence, never the word popup
-                    setWordHit(null)
+                    // no dictionary entry for this token: the box opens as its sentence, but the
+                    // Word tab stays, saying there is no entry. A popup with one pill made a
+                    // reader hunt for a tab that was never there (K7 reviewer, a2-kb/85).
+                    setWordHit({ text: tok, ar: '' })
                     if (boxAr || hasSentence) { setForceSent(true); return true } // labeled sentence view, global mode untouched
+                    setWordHit(null)
                     return false // no gloss and no sentence: show nothing
                   }
                   setWordHit({ text: tok, ar })
@@ -1513,7 +1512,7 @@ export default function ScanReader({
               onClick={(e) => e.stopPropagation()}
             >
               <div className="mb-1 flex items-center gap-1 text-[12px]">
-                {wordHit && (
+                {(wordHit || showSentence) && (
                   <button
                     onClick={() => { setForceSent(false); setTab('word') }}
                     className={`rounded px-2 py-0.5 ${effectiveTab === 'word' ? 'bg-white/20 font-semibold' : 'text-white/60'}`}
@@ -1531,10 +1530,23 @@ export default function ScanReader({
                 )}
                 <button onClick={() => { setActiveWord(null); setForceSent(false) }} aria-label={t('close')} className="ml-auto rounded px-1.5 text-white/60 hover:text-white">×</button>
               </div>
-              <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
-              <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
-                {shownMeaning || <span className="opacity-60">…</span>}
-              </div>
+              {sentenceView ? (
+                <>
+                  {/* the meaning leads: on a long paragraph the German would fill the card and
+                      the Arabic would sit under the fold, which is the thing he opened it for */}
+                  <div className={`text-[13px] font-semibold leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
+                    {shownMeaning || <span className="opacity-60">…</span>}
+                  </div>
+                  <div className="mt-1 text-[13px] leading-snug text-white/70">{popupText}</div>
+                </>
+              ) : (
+                <>
+                  <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
+                  <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
+                    {wordHit && !wordHit.ar ? <span className="opacity-70">{t('noGloss')}</span> : shownMeaning || <span className="opacity-60">…</span>}
+                  </div>
+                </>
+              )}
               {/* the English and German glosses come from machine translation, not the book */}
               {meaningLang !== 'ar' && !meaningIsFallback && (
                 <div className={`mt-0.5 text-[11px] leading-snug text-white/55 ${lc}`}>{t('machineTranslation')}</div>
