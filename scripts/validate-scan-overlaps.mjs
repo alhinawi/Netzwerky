@@ -11,7 +11,17 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
-const roots = ['content/scan/a1-kb', 'content/scan/a2-kb', 'content/scan/b1-kb', 'content/scan/a2-ab', 'content/scan/glossar-a1']
+// every book under content/scan is a root: a book that is not listed here is not
+// checked, and a page nobody checks is a page that ships its wrong popups
+const rootDir = 'content/scan'
+const roots = fs.existsSync(rootDir)
+  ? fs
+      .readdirSync(rootDir, { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => path.join(rootDir, entry.name))
+      .filter((dir) => fs.readdirSync(dir).some((f) => /^p\d+\.ts$/.test(f)))
+      .sort()
+  : []
 const violations = []
 for (const dir of roots) {
   if (!fs.existsSync(dir)) continue
@@ -44,11 +54,18 @@ for (const dir of roots) {
     })
   }
 }
+const perRoot = new Map(roots.map((dir) => [dir, 0]))
+for (const v of violations) {
+  const dir = roots.find((root) => v.page.startsWith(root + path.sep)) || '?'
+  perRoot.set(dir, (perRoot.get(dir) || 0) + 1)
+}
 if (violations.length) {
-  console.error(`scan overlap violations: ${violations.length}`)
+  console.error(`scan overlap violations: ${violations.length} in ${roots.length} roots`)
+  for (const dir of roots) console.error(`  ${dir}: ${perRoot.get(dir) || 0}`)
   for (const v of violations) {
     console.error(`  [${v.kind}] ${v.page} "${v.marker.text}" (${v.marker.id}) vs later "${v.coveredBy.text.slice(0, 30)}" (${v.coveredBy.id})`)
   }
   process.exit(1)
 }
-console.log('scan overlap validator: 0 violations')
+console.log(`scan overlap validator: 0 violations in ${roots.length} roots`)
+for (const dir of roots) console.log(`  ${dir}: 0`)

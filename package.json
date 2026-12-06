@@ -10,7 +10,10 @@
     "pretypecheck": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "typecheck": "tsc --noEmit",
     "start": "next start",
-    "check:tts-allow": "node scripts/check-tts-allow.mjs"
+    "check:overlaps": "node scripts/validate-scan-overlaps.mjs",
+  "check:glossary": "node scripts/validate-glossary.mjs",
+  "check": "npm run check:overlaps && npm run check:glossary",
+  "check:tts-allow": "node scripts/check-tts-allow.mjs"
   },
   "dependencies": {
     "hono": "^4.9.7",
