@@ -146,16 +146,22 @@ self.addEventListener('fetch', (event) => {
  *  often needs six, and being told the site is down is worse than waiting. The
  *  instant offline path is only for a browser that already knows it is offline. */
 const NAV_TIMEOUT_MS = 9000
+/** A page the device already has must never leave the reader in front of a blank screen while a
+ *  bad connection times out. It races the network for a moment, enough for a good connection to
+ *  win and hand over the new build, and then the copy on the device answers. */
+const NAV_TIMEOUT_CACHED_MS = 1750
 
 async function navigate(request) {
   const cached = await caches.match(request)
   // no connection: do not wait for a fetch that cannot answer, the copy on the device
   // (or the offline page) answers at once
   if (self.navigator.onLine === false) return cached || offlinePage()
+  // a page we cannot show yet may take its time; one we already have may not
+  const budget = cached ? NAV_TIMEOUT_CACHED_MS : NAV_TIMEOUT_MS
   try {
     const response = await Promise.race([
       fetch(request),
-      new Promise((resolve) => setTimeout(() => resolve(null), NAV_TIMEOUT_MS)),
+      new Promise((resolve) => setTimeout(() => resolve(null), budget)),
     ])
     // too slow to be an answer: the copy on the device serves the page
     if (!response) return cached || offlinePage()
