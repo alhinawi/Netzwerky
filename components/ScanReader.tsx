@@ -1748,7 +1748,7 @@ export default function ScanReader({
                           play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
                         }}
                         aria-pressed={trSrc === c.src && c.spotId === activeSpot?.id}
-                        className={`max-w-full shrink truncate rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
+                        className={`max-w-full shrink truncate rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src && c.spotId === activeSpot?.id ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
                       >
                         {c.label}
                       </button>
