@@ -9,8 +9,11 @@
  * phone: the shell is a few MB, a downloaded lesson is the book pages of that
  * chapter plus its tracks, and opportunistic caching stops at RUNTIME_MAX.
  *
- * Nothing here talks to the network for a downloaded lesson: a page that is not on
- * the device falls back to /offline instead of the browser's error page.
+ * Pages are asked of the network first, so a reader who reloads after a deploy gets the
+ * new build and not the copy on the device; the copy on the device answers when the
+ * network fails, is too slow, or the host is erroring, and a page on neither ends at
+ * /offline instead of the browser's own error page. Assets, scans and the tracks of a
+ * downloaded lesson stay cache-first: a tap is never waiting on the network.
  *
  * A cache entry may only hold the kind of file its URL names. A 200 HTML body stored
  * under an .mp3 key makes the player throw Format error and, because this worker is
@@ -126,7 +129,7 @@ self.addEventListener('fetch', (event) => {
   if (sameOrigin && url.pathname.startsWith('/api/')) return
 
   if (request.mode === 'navigate') {
-    event.respondWith(navigate(request))
+    event.respondWith(navigate(request, event))
     return
   }
   // the client router asks for <route>/index.txt?_rsc=<hash>: the hash changes with
@@ -143,23 +146,45 @@ self.addEventListener('fetch', (event) => {
  *  often needs six, and being told the site is down is worse than waiting. The
  *  instant offline path is only for a browser that already knows it is offline. */
 const NAV_TIMEOUT_MS = 9000
+/** A page the device already has must never leave the reader in front of a blank screen while a
+ *  bad connection times out. It races the network for a moment, enough for a good connection to
+ *  win and hand over the new build, and then the copy on the device answers. */
+const NAV_TIMEOUT_CACHED_MS = 1750
 
-async function navigate(request) {
-  const hit = await caches.match(request)
-  if (hit) return hit
-  // no connection: do not wait for a fetch that cannot answer, go straight to the
-  // offline page (a browser that gives up first shows its own error instead)
-  if (self.navigator.onLine === false) return offlinePage()
+async function navigate(request, event) {
+  const cached = await caches.match(request)
+  // no connection: do not wait for a fetch that cannot answer, the copy on the device
+  // (or the offline page) answers at once
+  if (self.navigator.onLine === false) return cached || offlinePage()
+  // a page we cannot show yet may take its time; one we already have may not
+  const budget = cached ? NAV_TIMEOUT_CACHED_MS : NAV_TIMEOUT_MS
+  const network = fetch(request)
   try {
     const response = await Promise.race([
-      fetch(request),
-      new Promise((resolve) => setTimeout(() => resolve(null), NAV_TIMEOUT_MS)),
+      network,
+      new Promise((resolve) => setTimeout(() => resolve(null), budget)),
     ])
-    if (!response) return offlinePage()
-    if (response.ok) remember(request, response.clone())
+    // too slow to be an answer: the copy on the device serves the page, and the answer that
+    // lost the race is stored behind the reader when it lands, so the next navigation is
+    // current. It never touches this response: a late answer may not delay or fail the page.
+    if (!response) {
+      if (cached) {
+        const late = network
+          .then((after) => { if (after && after.ok && !after.redirected) remember(request, after.clone()) })
+          .catch(() => {})
+        if (event && typeof event.waitUntil === 'function') event.waitUntil(late)
+      }
+      return cached || offlinePage()
+    }
+    if (response.ok) {
+      remember(request, response.clone())
+      return response
+    }
+    // the host is failing, not the page: the copy on the device beats a 5xx
+    if (response.status >= 500 && cached) return cached
     return response
   } catch (e) {
-    return offlinePage()
+    return cached || offlinePage()
   }
 }
 
@@ -183,14 +208,19 @@ async function offlinePage() {
 
 async function rsc(request, url) {
   const clean = url.origin + url.pathname
-  const hit = await caches.match(key(clean))
-  if (hit) return hit
+  const cached = await caches.match(key(clean))
+  const offline = () => new Response('', { status: 503, statusText: 'offline' })
+  if (self.navigator.onLine === false) return cached || offline()
   try {
     const response = await fetch(request)
-    if (response && response.ok) remember(clean, response.clone())
-    return response
+    if (response && response.ok) {
+      remember(clean, response.clone())
+      return response
+    }
+    if (cached && (!response || response.status >= 500)) return cached
+    return response || offline()
   } catch (e) {
-    return new Response('', { status: 503, statusText: 'offline' })
+    return cached || offline()
   }
 }
 
