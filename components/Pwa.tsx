@@ -5,15 +5,16 @@
  *  deploy takes control on its own, and the page reloads onto the same URL with its
  *  hash the moment that happens. No bar, no button, nothing to dismiss.
  *
- *  The reload is not optional: the worker drops the old shell when it activates, so a
- *  page left running on the old build would ask for JS chunks this deploy no longer
- *  has. A track that is playing holds the reload off until it ends. */
+ *  The reload is not optional and it is not deferred: the worker drops the old shell
+ *  when it activates, so a page left running on the old build would ask for JS chunks
+ *  this deploy no longer has. Holding the reload while a track played was tried and
+ *  dropped: it saved the audio only while the reader stayed put, and the first in-app
+ *  navigation then loaded a document anyway, with a React hydration error on top. */
 
 import { useEffect, useState } from 'react'
 import { tr } from '@/lib/i18n'
 import { useStoredLang } from '@/lib/use-lang'
 
-const TICK_MS = 2000
 const RELOAD_KEY = 'nw-sw-reload'
 const RELOAD_GUARD_MS = 5000
 
@@ -23,18 +24,9 @@ export default function PwaManager() {
     if (!('serviceWorker' in navigator)) return
 
     let checkTimer: ReturnType<typeof setInterval> | null = null
-    let tickTimer: ReturnType<typeof setInterval> | null = null
-    let wantReload = false
     let reloading = false
     // the worker that answered this load is not a build to move away from
     let controlled = !!navigator.serviceWorker.controller
-
-    const audioPlaying = () => {
-      for (const track of Array.from(document.querySelectorAll('audio'))) {
-        if (!track.paused && !track.ended) return true
-      }
-      return false
-    }
 
     const reload = () => {
       if (reloading) return
@@ -63,8 +55,7 @@ export default function PwaManager() {
         at = 0
       }
       if (at && Date.now() - at < RELOAD_GUARD_MS) return
-      wantReload = true
-      if (!audioPlaying()) reload()
+      reload()
     }
 
     navigator.serviceWorker.addEventListener('controllerchange', onControllerChange)
@@ -87,15 +78,11 @@ export default function PwaManager() {
     }
 
     document.addEventListener('visibilitychange', onVisible)
-    tickTimer = setInterval(() => {
-      if (wantReload && !audioPlaying()) reload()
-    }, TICK_MS)
 
     return () => {
       navigator.serviceWorker.removeEventListener('controllerchange', onControllerChange)
       document.removeEventListener('visibilitychange', onVisible)
       if (checkTimer) clearInterval(checkTimer)
-      if (tickTimer) clearInterval(tickTimer)
     }
   }, [])
 
