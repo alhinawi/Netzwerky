@@ -909,7 +909,10 @@ export default function ScanReader({
   }
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
-  const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
+  // a line whose times were interpolated is never the line being heard: no highlight for it
+  const trActive = transcript
+    ? transcript.segments.findIndex((g) => g.timing !== 'interpolated' && g.start <= trNow && trNow < g.end)
+    : -1
   const looping = (g: { start: number; end: number }) =>
     !!loop && !!transcript && loop.track === transcript.track && loop.start === g.start && loop.end === g.end
   // follow the audio inside the panel without moving the page
@@ -1722,7 +1725,7 @@ export default function ScanReader({
                   )}
                 </span>
                 {trackChoices.length > 1 ? (
-                  <span className="flex min-w-0 flex-wrap items-center justify-end gap-1">
+                  <span className="flex min-w-0 items-center gap-1 overflow-x-auto">
                     {trackChoices.map((c) => (
                       <button
                         key={c.src}
@@ -1732,16 +1735,13 @@ export default function ScanReader({
                           // picked is the one they hear: a page can queue two clips (2-006,
                           // 2-007) and the player must not stay on the first one
                           setTrTrack(c.src)
-                          // the card in hand names the clip: 11b and 11c queue the same two
-                          // stories, and the first card with this src is not always the one
-                          // the reader tapped (a2-kb/87: header read 11b for a 11c story)
-                          const spot = activeSpot && activeSpot.src.includes(c.src) ? activeSpot : audioSpots.find((a) => a.src.includes(c.src))
+                          const spot = audioSpots.find((a) => a.src.includes(c.src))
                           if (!spot) return
                           const at = Math.max(0, spot.src.findIndex((s) => s === c.src))
                           play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
                         }}
                         aria-pressed={trSrc === c.src}
-                        className={`max-w-full shrink truncate rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
+                        className={`shrink-0 rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
                       >
                         {c.label}
                       </button>
