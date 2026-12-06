@@ -193,6 +193,19 @@ the same slug at runtime, so you only have to generate files for new text:
 python3 scripts/gen_audio.py     # idempotent: skips texts that already have a file
 ```
 
+## Scan-overlap gate
+
+`node scripts/validate-scan-overlaps.mjs` fails on two tap defects: a box whose
+center is covered by a box that renders later in the same page (the later box wins
+the tap, so the reader gets the neighbour's popup), and an overlapping pair where
+the earlier box clears the later one by less than 4 page-px (at phone scale that
+rounds into the neighbour). Fix by separating the boxes onto their printed lines,
+never by shrinking a box off its ink.
+
+It reads every page of `content/scan/a1-kb`, `a2-kb`, `b1-kb`, `a2-ab` and
+`glossar-a1`, and prints `scan overlap validator: 0 violations` when those pages
+are clean.
+
 ## Verification checklist (before the PR)
 
 1. `node scripts/build-registry.mjs && npm run build` — no errors.
