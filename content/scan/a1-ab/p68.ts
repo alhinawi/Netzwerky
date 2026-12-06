@@ -86,8 +86,6 @@ export const p68: ScanPage = {
     { id: 'b76', x: 627, y: 1441, w: 129, h: 20, text: 'der Kalender, -', ar: 'التقويم، تقاويم' },
     { id: 'b77', x: 627, y: 1476, w: 190, h: 21, text: 'die Besprechung, -en', ar: 'الاجتماع، اجتماعات' },
     { id: 'b78', x: 626, y: 1511, w: 254, h: 18, text: 'Was kann ich für Sie tun?', ar: 'أقدر أساعد حضرتك إزاي؟' },
-    { id: 'b79', x: 66, y: 1578, w: 22, h: 16, text: '68', ar: '٦٨' },
-    { id: 'b80', x: 113, y: 1581, w: 128, h: 18, text: 'achtundsechzig', ar: 'ثمانية وستين' },
   ],
   audio: [],
   fields: [],

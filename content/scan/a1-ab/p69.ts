@@ -56,8 +56,6 @@ export const p69: ScanPage = {
     { id: 'b46', x: 86, y: 1205, w: 153, h: 22, text: '2. am Computer', ar: '٢. على الكمبيوتر' },
     { id: 'b47', x: 594, y: 1209, w: 160, h: 19, text: '4. Oma und Opa', ar: '٤. تيتة وجدو' },
     { id: 'b48', x: 86, y: 1274, w: 647, h: 20, text: 'Wie spät ist es? Schreiben Sie die offizielle und die inoffizielle Uhrzeit.', ar: 'الساعة كام؟ اكتبوا الوقت الرسمي وغير الرسمي.' },
-    { id: 'b49', x: 1125, y: 1586, w: 22, h: 16, text: '69', ar: '٦٩' },
-    { id: 'b50', x: 968, y: 1588, w: 133, h: 17, text: 'neunundsechzig', ar: 'تسعة وستين' },
   ],
   audio: [],
   fields: [],

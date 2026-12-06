@@ -10,7 +10,6 @@ export const p67: ScanPage = {
   words: [
     { id: 'b1', x: 1083, y: 26, w: 145, h: 71, text: '5', ar: '٥' },
     { id: 'b2', x: 787, y: 60, w: 248, h: 20, text: 'Das kann ich nach Kapitel 5', ar: 'أقدر أعمل إيه بعد الوحدة ٥' },
-    { id: 'b3', x: 87, y: 171, w: 33, h: 27, text: '1.53', ar: '1.53' },
     { id: 'b4', x: 151, y: 136, w: 32, h: 21, text: 'R1', ar: 'R1' },
     { id: 'b5', x: 210, y: 138, w: 411, h: 18, text: 'Welche Uhrzeiten hören Sie? Kreuzen Sie an.', ar: 'أنهي مواعيد بتسمعوها؟ حطوا علامة.' },
     { id: 'b6', x: 210, y: 174, w: 95, h: 33, text: '1. a 18:30', ar: '١. a 18:30' },
@@ -80,8 +79,6 @@ export const p67: ScanPage = {
     { id: 'b70', x: 296, y: 1396, w: 182, h: 16, text: '... mich verabreden.', ar: '... أتفق على ميعاد.' },
     { id: 'b71', x: 981, y: 1398, w: 18, h: 15, text: '12', ar: '—' },
     { id: 'b72', x: 1081, y: 1399, w: 19, h: 14, text: '12', ar: '—' },
-    { id: 'b73', x: 957, y: 1586, w: 146, h: 17, text: 'siebenundsechzig', ar: 'سبعة وستين' },
-    { id: 'b74', x: 1128, y: 1584, w: 22, h: 16, text: '67', ar: '٦٧' },
   ],
   audio: [],
   fields: [],
