@@ -763,6 +763,23 @@ export default function ScanReader({
     startPron(urls, text, say)
   }
 
+  /** one printed line of this page, in book px: the height the page's own word boxes most
+   *  often have. A fixed pitch is wrong wherever a scan is not 28 to the line, and it is
+   *  wrong by a whole line in the upper half of a tall box: on a2-kb/80 the 68 box is two
+   *  lines and not three, the 95 box is three and not four. */
+  const linePitch = (() => {
+    const counts = new Map<number, number>()
+    for (const w of page.words ?? []) {
+      const h = Math.round(w.h ?? 0)
+      if (h < 10 || h > 60) continue
+      counts.set(h, (counts.get(h) ?? 0) + 1)
+    }
+    let pitch = 0
+    let most = 0
+    for (const [h, n] of counts) if (n > most || (n === most && h < pitch)) { pitch = h; most = n }
+    return pitch || 28
+  })()
+
   /** which sentence of a multi-sentence box a tap belongs to.
    *  Both axes: a chunk wraps over several printed lines, and a left-edge tap on the
    *  last line was returning the first sentence (reviewer, a2-kb/80). The tap's place
@@ -771,8 +788,7 @@ export default function ScanReader({
   const partAt = (w: { text: string; h?: number; parts?: { text: string; ar: string }[] }, xFrac: number, yFrac: number) => {
     const parts = w.parts
     if (!parts || parts.length < 2) return null
-    // one printed line of these pages is about 25 book px tall
-    const lines = Math.max(1, Math.round((w.h ?? 25) / 25))
+    const lines = Math.max(1, Math.round((w.h ?? linePitch) / linePitch))
     const line = Math.min(lines - 1, Math.floor(Math.min(0.999, Math.max(0, yFrac)) * lines))
     const at = (line + Math.min(0.999, Math.max(0, xFrac))) / lines
     const lens = parts.map((p) => p.text.length)
