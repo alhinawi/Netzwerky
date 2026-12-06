@@ -10,7 +10,7 @@ export const p87: ScanPage = {
   words: [
     { id: 'w1', x: 149, y: 39, w: 841, h: 28, text: 'kurze Geschichten über Erlebnisse beim Zugfahren verstehen, eine Geschichte schreiben', ar: 'نفهم قصص قصيرة عن تجارب في ركوب القطر، ونكتب قصة' },
     { id: 'w2', x: 132, y: 130, w: 330, h: 41, text: 'Zug-Geschichten', ar: 'قصص القطر' },
-    { id: 'w3', x: 54, y: 176, w: 1041, h: 62, text: '13a Sehen Sie die Fotos an und notieren Sie zu zweit vier bis fünf Wörter zu jedem Foto. Vergleichen Sie dann im Kurs.', ar: '١٣أ بصوا على الصور واكتبوا اتنين اتنين من أربع لخمس كلمات لكل صورة. قارنوا في الكورس.' },
+    { id: 'w3', x: 54, y: 176, w: 1041, h: 62, text: '13a Sehen Sie die Fotos an und notieren Sie zu zweit vier bis fünf Wörter zu jedem Foto. Vergleichen Sie dann im Kurs.', ar: '١٣أ بصوا على الصور واكتبوا اتنين مع بعض من أربع لخمس كلمات لكل صورة. قارنوا في الكورس.' },
     { id: 'w4', x: 110, y: 895, w: 605, h: 30, text: 'b Hören Sie die Zug-Geschichten. Ordnen Sie sie den Fotos zu.', ar: 'ب اسمعوا قصص القطر. وصّلوها بالصور.' },
     { id: 'w5', x: 115, y: 963, w: 515, h: 28, text: 'c Hören Sie noch einmal und ergänzen Sie die Sätze.', ar: 'ج اسمعوا تاني وكملوا الجمل.' },
     { id: 'w6', x: 157, y: 1000, w: 455, h: 30, text: '1. Im Zug kann man oft nicht arbeiten, weil ...', ar: '١. في القطر الواحد مش بيقدر يشتغل غالبًا، عشان ...' },
@@ -48,7 +48,7 @@ export const p87: ScanPage = {
   sentences: [
     { id: 's1', text: 'kurze Geschichten über Erlebnisse beim Zugfahren verstehen, eine Geschichte schreiben', ar: 'نفهم قصص قصيرة عن تجارب في ركوب القطر، ونكتب قصة', words: ['w1'] },
     { id: 's2', text: 'Zug-Geschichten', ar: 'قصص القطر', words: ['w2'] },
-    { id: 's3', text: '13a Sehen Sie die Fotos an und notieren Sie zu zweit vier bis fünf Wörter zu jedem Foto. Vergleichen Sie dann im Kurs.', ar: '١٣أ بصوا على الصور واكتبوا اتنين اتنين من أربع لخمس كلمات لكل صورة. قارنوا في الكورس.', words: ['w3'] },
+    { id: 's3', text: '13a Sehen Sie die Fotos an und notieren Sie zu zweit vier bis fünf Wörter zu jedem Foto. Vergleichen Sie dann im Kurs.', ar: '١٣أ بصوا على الصور واكتبوا اتنين مع بعض من أربع لخمس كلمات لكل صورة. قارنوا في الكورس.', words: ['w3'] },
     { id: 's4', text: 'b Hören Sie die Zug-Geschichten. Ordnen Sie sie den Fotos zu.', ar: 'ب اسمعوا قصص القطر. وصّلوها بالصور.', words: ['w4'] },
     { id: 's5', text: 'c Hören Sie noch einmal und ergänzen Sie die Sätze.', ar: 'ج اسمعوا تاني وكملوا الجمل.', words: ['w5'] },
     { id: 's6', text: '1. Im Zug kann man oft nicht arbeiten, weil ...', ar: '١. في القطر الواحد مش بيقدر يشتغل غالبًا، عشان ...', words: ['w6'] },
