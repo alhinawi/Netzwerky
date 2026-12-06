@@ -758,8 +758,14 @@ export default function ScanReader({
     // the clip filed under the printed box text reads the label aloud ("A Meine Hochzeit ..."),
     // so the box clip is looked up under the clean text only
     const clipText = stripLabel(boxText)
-    const urls = [pronounceUrl(text)]
-    if (clipText !== text) urls.push(pronounceUrl(clipText))
+    // Prefer the cleaned box clip, then try the token. Do not retry known dead clips.
+    const urls: string[] = []
+    const addClip = (key: string) => {
+      const clip = pronounceUrl(key)
+      if (!deadClips.current.has(clip) && !urls.includes(clip)) urls.push(clip)
+    }
+    addClip(clipText)
+    if (clipText !== text) addClip(text)
     const tts = ttsUrl(text)
     if (tts) urls.push(tts)
     const say = () => {
