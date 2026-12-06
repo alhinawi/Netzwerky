@@ -9,6 +9,28 @@ export const AUDIO_BASE = (process.env.NEXT_PUBLIC_AUDIO_BASE ?? 'https://netzwe
 export const BOOK_AUDIO_BASE = (process.env.NEXT_PUBLIC_BOOK_AUDIO_BASE ?? 'https://netzwerky-audio-64.pages.dev').replace(/\/+$/, '')
 const baseFor = (path: string) => (/^\/audio\/(a1|a2)\//.test(path) ? BOOK_AUDIO_BASE : AUDIO_BASE)
 
+/** The second audio project, for books whose clips no longer fit in the first one.
+ *  Clips are keyed by their text (/audio/de/<slug>.mp3), not by book, so which host
+ *  holds a clip cannot be read from its path. The reader asks the main host first and
+ *  asks this one for the same path only when that misses: a clip on the wrong host
+ *  costs one request, never a machine voice standing in for the recording. */
+export const AUDIO2_BASE = (process.env.NEXT_PUBLIC_AUDIO2_BASE ?? 'https://netzwerky-audio2.pages.dev').replace(/\/+$/, '')
+
+/** the same clip on the second host, or null when the URL is not a /audio/de/ clip */
+export function clipFallback(url: string): string | null {
+  try {
+    const u = new URL(url)
+    if (!u.pathname.startsWith('/audio/de/')) return null
+    return AUDIO2_BASE + u.pathname
+  } catch {
+    return null
+  }
+}
+
+/** Counted so a post-build check can read what actually happened on a real page:
+ *  how often the main host missed, and how often the second host answered. */
+export const clipStats = { primaryMiss: 0, secondaryHit: 0, secondaryMiss: 0 }
+
 /** Build the URL for an audio path as stored in page data.
  *  Accepts '/audio/a1/kb/x.mp3', 'a1/kb/x.mp3' or a bare 'x.mp3' (relative to `dir`). */
 export function audioUrl(path: string, dir?: string): string {

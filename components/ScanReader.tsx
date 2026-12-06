@@ -16,6 +16,8 @@ import ProfileAccount from '@/components/ProfileAccount'
 import { getToken, consumeGoogleAuthCallback } from '@/lib/auth/api'
 import { startProgressSync } from '@/lib/auth/progress-sync'
 import { pronounceUrl } from '@/lib/pronounce'
+import { AUDIO2_BASE, clipFallback, clipStats } from '@/lib/audio'
+const AUDIO2_MARK = AUDIO2_BASE
 import { ttsUrl } from '@/lib/tts'
 import { stripLabel, stripLabelForSpeech, stripSentenceLabels } from '@/lib/scanLabel'
 import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
@@ -547,11 +549,17 @@ export default function ScanReader({
       else speakFallback(c.text)
       return
     }
+    if (failedUrl) {
+      if (failedUrl.startsWith(AUDIO2_MARK)) clipStats.secondaryMiss += 1
+      else clipStats.primaryMiss += 1
+    }
     c.i = next
     const url = c.urls[next]
     el.src = url
     el.currentTime = 0
-    void el.play().catch(() => advancePron(url))
+    void el.play().then(() => {
+      if (url.startsWith(AUDIO2_MARK)) clipStats.secondaryHit += 1
+    }).catch(() => advancePron(url))
   }
 
   /** start the chain on the shared pronunciation element; `last` replaces the device voice */
@@ -586,6 +594,8 @@ export default function ScanReader({
     const urls: string[] = []
     const clip = pronounceUrl(clipKey)
     if (!deadClips.current.has(clip)) urls.push(clip)
+    const spare = clipFallback(clip)
+    if (spare && !deadClips.current.has(spare)) urls.push(spare)
     const tts = ttsUrl(text) // ElevenLabs, between the recording and the device voice
     if (tts) urls.push(tts)
     startPron(urls, text)
@@ -745,8 +755,24 @@ export default function ScanReader({
     // the clip filed under the printed box text reads the label aloud ("A Meine Hochzeit ..."),
     // so the box clip is looked up under the clean text only
     const clipText = stripLabel(boxText)
-    const urls = [pronounceUrl(text)]
-    if (clipText !== text) urls.push(pronounceUrl(clipText))
+    // the box is what the book printed, and a clip was made from that; the tapped
+    // token is a guess out of it ("Bleistift" from "Bleistift, der, -e") that often has
+    // no clip at all. So the box text is asked for first, and a dead slug is skipped
+    // on the next tap instead of being asked for again.
+    const urls: string[] = []
+    const push = (url: string) => {
+      if (!deadClips.current.has(url)) urls.push(url)
+    }
+    if (clipText !== text) {
+      const boxed = pronounceUrl(clipText)
+      push(boxed)
+      const boxedSpare = clipFallback(boxed)
+      if (boxedSpare) push(boxedSpare)
+    }
+    const tokenClip = pronounceUrl(text)
+    push(tokenClip)
+    const tokenSpare = clipFallback(tokenClip)
+    if (tokenSpare) push(tokenSpare)
     const tts = ttsUrl(text)
     if (tts) urls.push(tts)
     const say = () => {
