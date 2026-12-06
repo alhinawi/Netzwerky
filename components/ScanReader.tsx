@@ -114,9 +114,10 @@ export default function ScanReader({
   useEffect(() => {
     const first = detectLang()
     setLangState(first)
-    setMeaningLangState(readMeaningLang() ?? first)
-    // a visitor who has not picked yet follows their country; nothing is saved
-    void applyGeoDefault((l) => { setLangState(l); setMeaningLangState(readMeaningLang() ?? l) })
+    // the meaning starts in the book's own language, Egyptian Arabic: the machine
+    // translation into English or German is only used when the reader picks it
+    setMeaningLangState(readMeaningLang() ?? 'ar')
+    void applyGeoDefault((l) => { setLangState(l); setMeaningLangState(readMeaningLang() ?? 'ar') })
   }, [])
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const setLang = (l: Lang) => {
@@ -1481,7 +1482,10 @@ export default function ScanReader({
                     return false // no gloss and no sentence: show nothing
                   }
                   setWordHit({ text: tok, ar })
-                  setForceSent(false)
+                  // a word tapped inside a sentence box opens on the sentence itself:
+                  // the box's meaning is the sentence, and the Word tab stays one tap
+                  // away for the single word under the finger
+                  setForceSent(hasSentence && (w.text.trim().split(/\s+/).length > 2 || (!!boxAr && boxAr.length > 25)))
                   return true
                 }
                 const toggle = () => setActiveWord((prev) => (prev === w.id ? null : w.id))
@@ -1506,7 +1510,7 @@ export default function ScanReader({
               <div className="mb-1 flex items-center gap-1 text-[12px]">
                 {wordHit && (
                   <button
-                    onClick={() => setTab('word')}
+                    onClick={() => { setForceSent(false); setTab('word') }}
                     className={`rounded px-2 py-0.5 ${effectiveTab === 'word' ? 'bg-white/20 font-semibold' : 'text-white/60'}`}
                   >
                     {t('modeWord')}
