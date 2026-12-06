@@ -23,7 +23,7 @@ export const p14: ScanPage = {
     { id: 'b13', x: 579, y: 1150, w: 78, h: 19, text: 'D rufen', ar: 'د. تنادي' },
     { id: 'b14', x: 192, y: 1233, w: 478, h: 33, text: 'Lernen mit allen Sinnen', ar: 'التعلّم بكل الحواس' },
     { id: 'b15', x: 198, y: 1288, w: 477, h: 20, text: 'Wie schmeckt das? Wie riecht das? Ordnen Sie zu.', ar: 'طعمه إيه؟ ريحته إيه؟ وصّلوا.' },
-    { id: 'b16', x: 199, y: 1330, w: 379, h: 23, text: 'salzig | süß | bitter | scharf | sauer', ar: 'مالح | حلو | مُر | حرّيف | حامض' },
+    { id: 'b16', x: 199, y: 1330, w: 379, h: 23, text: 'salzig | süß | bitter | scharf | sauer', ar: 'مالح | حلو | مُرّ | حرّاق | حامض' },
   ],
   audio: [],
   fields: [],
