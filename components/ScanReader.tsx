@@ -864,6 +864,16 @@ export default function ScanReader({
   // a track with no transcript still opens the panel with one line saying why, so a student
   // never reads a blank box as a broken app
   const trNote = transcript || !trSrc ? null : noteFor(page.book, trSrc)
+  // every clip on the page, named the way the book names it: a page can carry two
+  // exercises (a2-kb/84) or one exercise with two stories (a2-kb/87), and the panel
+  // must reach each of them without the reader first hunting for its player
+  const trackChoices: { src: string; label: string }[] = []
+  for (const a of audioSpots) {
+    a.src.forEach((s, i) => {
+      if (!trackIdOf(s) || trackChoices.some((c) => c.src === s)) return
+      trackChoices.push({ src: s, label: a.srcLabels?.[i] ?? a.label ?? trackIdOf(s) ?? s })
+    })
+  }
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
   const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
@@ -1676,7 +1686,23 @@ export default function ScanReader({
                   </button>
                   )}
                 </span>
-                {transcript && <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>}
+                {trackChoices.length > 1 ? (
+                  <span className="flex min-w-0 items-center gap-1 overflow-x-auto">
+                    {trackChoices.map((c) => (
+                      <button
+                        key={c.src}
+                        type="button"
+                        onClick={() => setTrTrack(c.src)}
+                        aria-pressed={trSrc === c.src}
+                        className={`shrink-0 rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
+                      >
+                        {c.label}
+                      </button>
+                    ))}
+                  </span>
+                ) : transcript ? (
+                  <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>
+                ) : null}
                 <button onClick={toggleTr} aria-label={t('transcriptClose')} className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-neutral-400 hover:bg-neutral-200">
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2"><path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /></svg>
                 </button>
