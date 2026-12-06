@@ -1422,6 +1422,9 @@ export default function ScanReader({
                 // a suffix token of a noun entry ("Festspiel, das, -e") opens no popup at all
                 if (res && /^[-–—]/.test(res.tok)) { setWordHit(null); return }
                 if (res && /^(der|die|das)$/i.test(res.tok) && res.idx < res.tokens.length - 1) tok = res.tokens[res.idx + 1]
+                // the Word tab prints the word itself, never the punctuation the
+                // sentence wrapped around it ("Büro." reads "Büro", a2-kb/85)
+                tok = tok.replace(/^[^\p{L}\p{N}]+/u, '').replace(/[^\p{L}\p{N}]+$/u, '') || tok
                 speakWord(tok, w.text)
                 const hasSentence = (page.sentences ?? []).some((s) => (s.words ?? []).includes(w.id) || s.text.includes(w.text))
                 const open = (gg: Record<string, string> | null) => {
