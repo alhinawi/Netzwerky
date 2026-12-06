@@ -899,12 +899,16 @@ export default function ScanReader({
   // the card the reader is on names the clips: 11b and 11c queue the same two stories,
   // so the pills must follow the player that was tapped, never always the first one
   const activeSpot = audioSpots.find((a) => a.id === activeSpotId) ?? audioSpots.find((a) => (playing && a.src.includes(playing)) || (trSrc && a.src.includes(trSrc))) ?? audioSpots[0]
-  const trackChoices: { src: string; label: string }[] = []
+  const trackChoices: { src: string; label: string; spotId: string }[] = []
   for (const a of [activeSpot, ...audioSpots]) {
     if (!a) continue
     a.src.forEach((s, i) => {
-      if (!trackIdOf(s) || trackChoices.some((c) => c.src === s)) return
-      trackChoices.push({ src: s, label: a.srcLabels?.[i] ?? a.label ?? trackIdOf(s) ?? s })
+      // 11b and 11c queue the same two recordings under different names: each card's name
+      // is its own entry, so a reader who never pressed play can still pick a story by the
+      // card he is on, and the player then says that card. With one entry per recording the
+      // panel could only ever offer the first card's names (a2-kb/87 read 11b for 11c).
+      if (!trackIdOf(s) || trackChoices.some((c) => c.src === s && c.spotId === a.id)) return
+      trackChoices.push({ src: s, label: a.srcLabels?.[i] ?? a.label ?? trackIdOf(s) ?? s, spotId: a.id })
     })
   }
   // the segment being heard: segments carry start/end in seconds
@@ -1728,22 +1732,22 @@ export default function ScanReader({
                   <span className="flex min-w-0 flex-wrap items-center justify-end gap-1">
                     {trackChoices.map((c) => (
                       <button
-                        key={c.src}
+                        key={`${c.spotId}:${c.src}`}
                         type="button"
                         onClick={() => {
                           // switching the panel also starts that clip, so the story the reader
                           // picked is the one they hear: a page can queue two clips (2-006,
                           // 2-007) and the player must not stay on the first one
                           setTrTrack(c.src)
-                          // the card in hand names the clip: 11b and 11c queue the same two
-                          // stories, and the first card with this src is not always the one
-                          // the reader tapped (a2-kb/87: header read 11b for a 11c story)
-                          const spot = activeSpot && activeSpot.src.includes(c.src) ? activeSpot : audioSpots.find((a) => a.src.includes(c.src))
+                          // the pill names the card it belongs to: the player then says that
+                          // card, never the first card that happens to queue the same recording
+                          setActiveSpotId(c.spotId)
+                          const spot = audioSpots.find((a) => a.id === c.spotId)
                           if (!spot) return
                           const at = Math.max(0, spot.src.findIndex((s) => s === c.src))
                           play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
                         }}
-                        aria-pressed={trSrc === c.src}
+                        aria-pressed={trSrc === c.src && c.spotId === activeSpot?.id}
                         className={`max-w-full shrink truncate rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
                       >
                         {c.label}
