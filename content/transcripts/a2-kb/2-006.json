@@ -10,85 +10,99 @@
    "start": 2.4,
    "end": 2.6999999999999997,
    "de": "Eins.",
-   "ar": "واحد."
+   "ar": "واحد.",
+   "timing": "interpolated"
   },
   {
    "start": 2.6999999999999997,
    "end": 4.72,
    "de": "Eine Geschichte aus dem Zug?",
-   "ar": "حكاية من القطر؟"
+   "ar": "حكاية من القطر؟",
+   "timing": "measured"
   },
   {
    "start": 4.72,
    "end": 7.46,
    "de": "Ja, da weiß ich was.",
-   "ar": "أيوه، أنا عندي حاجة."
+   "ar": "أيوه، أنا عندي حاجة.",
+   "timing": "measured"
   },
   {
    "start": 7.46,
    "end": 9.56,
    "de": "Das kennt ja jeder.",
-   "ar": "دي حاجة الكل عارفها."
+   "ar": "دي حاجة الكل عارفها.",
+   "timing": "measured"
   },
   {
    "start": 9.56,
    "end": 22.4,
    "de": "Man sitzt im Zug, möchte lesen oder arbeiten, aber es geht nicht, weil z.B. eine lustige und laute Reisegruppe im Zug ist oder weil jemand laut telefoniert.",
-   "ar": "الواحد بيقعد في القطر عايز يقرا أو يشتغل، بس مش بيقدر، لأن مثلًا في جماعة مسافرين مبسوطين وعاليين في الصوت، أو لأن حد بيتكلم في التليفون بصوت عالي."
+   "ar": "الواحد بيقعد في القطر عايز يقرا أو يشتغل، بس مش بيقدر، لأن مثلًا في جماعة مسافرين مبسوطين وعاليين في الصوت، أو لأن حد بيتكلم في التليفون بصوت عالي.",
+   "timing": "measured"
   },
   {
    "start": 22.4,
    "end": 25.44,
    "de": "Wie die Geschäftsfrau letzte Woche im Zug.",
-   "ar": "زي الست صاحبة الشغل الأسبوع اللي فات في القطر."
+   "ar": "زي الست صاحبة الشغل الأسبوع اللي فات في القطر.",
+   "timing": "measured"
   },
   {
    "start": 25.44,
    "end": 35.28,
    "de": "Sie hat sehr laut telefoniert und über Details wie Zahlen, Probleme in der Firma, mit Geschäftspartnern oder auch mit Kollegen gesprochen.",
-   "ar": "كانت بتتكلم في التليفون بصوت عالي أوي وبتحكي تفاصيل زي أرقام ومشاكل في الشركة، مع شركا الشغل أو كمان مع الزمايل."
+   "ar": "كانت بتتكلم في التليفون بصوت عالي أوي وبتحكي تفاصيل زي أرقام ومشاكل في الشركة، مع شركا الشغل أو كمان مع الزمايل.",
+   "timing": "measured"
   },
   {
    "start": 35.28,
    "end": 39.18,
    "de": "Alle im Abteil konnten und mussten mithören.",
-   "ar": "كل اللي في الكوبيه كانوا بيسمعوا، وكان لازم يسمعوا."
+   "ar": "كل اللي في الكوبيه كانوا بيسمعوا، وكان لازم يسمعوا.",
+   "timing": "measured"
   },
   {
    "start": 39.18,
    "end": 42.88,
    "de": "Nach einiger Zeit hat die Geschäftsfrau plötzlich gesagt:",
-   "ar": "بعد شوية الست قالت فجأة:"
+   "ar": "بعد شوية الست قالت فجأة:",
+   "timing": "measured"
   },
   {
    "start": 42.88,
    "end": 46.4,
    "de": "„Ach, entschuldige, ich muss jetzt Schluss machen.",
-   "ar": "آه، آسفة، لازم أقفل دلوقتي."
+   "ar": "آه، آسفة، لازم أقفل دلوقتي.",
+   "timing": "measured"
   },
   {
    "start": 46.4,
    "end": 49.5,
    "de": "Ich schreibe dir alles andere in einer Mail.“",
-   "ar": "هكتبلك كل حاجة تانية في إيميل."
+   "ar": "هكتبلك كل حاجة تانية في إيميل.",
+   "timing": "measured"
   },
   {
    "start": 49.5,
    "end": 51.52,
    "de": "Mein Nachbar hat geklatscht.",
-   "ar": "اللي قاعد جنبي صفّق."
+   "ar": "اللي قاعد جنبي صفّق.",
+   "timing": "measured"
   },
   {
    "start": 51.52,
    "end": 57.34,
    "de": "Ich habe sofort mitgemacht und dann haben fast alle Leute im Wagen geklatscht.",
-   "ar": "أنا صفّقت معاه على طول وبعدين تقريبًا كل اللي في العربية صفّقوا."
+   "ar": "أنا صفّقت معاه على طول وبعدين تقريبًا كل اللي في العربية صفّقوا.",
+   "timing": "measured"
   },
   {
    "start": 57.34,
    "end": 60.66,
    "de": "Ich glaube, so schnell telefoniert die Frau nicht mehr laut im Zug.",
-   "ar": "أظن الست دي مش هتتكلم بصوت عالي في القطر بالسرعة دي تاني."
+   "ar": "أظن الست دي مش هتتكلم بصوت عالي في القطر بالسرعة دي تاني.",
+   "timing": "measured"
   }
  ],
  "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"

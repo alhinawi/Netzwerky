@@ -12,6 +12,10 @@ export type TranscriptSegment = {
   de: string
   /** Egyptian Arabic translation */
   ar: string
+  /** how this line's times were obtained: measured against the audio, partial
+   *  (from its matched words only), or interpolated (no words matched, so the
+   *  panel must not claim it is the line being heard) */
+  timing?: 'measured' | 'partial' | 'interpolated'
 }
 
 export type Transcript = {
