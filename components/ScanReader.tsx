@@ -893,18 +893,22 @@ export default function ScanReader({
   // a track with no transcript still opens the panel with one line saying why, so a student
   // never reads a blank box as a broken app
   const trNote = transcript || !trSrc ? null : noteFor(page.book, trSrc)
+  // the record's own length, so the bar can say how long the clip is before the audio loads
+  const trEnd = transcript && transcript.segments.length ? transcript.segments[transcript.segments.length - 1].end : 0
   // every clip on the page, named the way the book names it: a page can carry two
   // exercises (a2-kb/84) or one exercise with two stories (a2-kb/87), and the panel
   // must reach each of them without the reader first hunting for its player
   // the card the reader is on names the clips: 11b and 11c queue the same two stories,
   // so the pills must follow the player that was tapped, never always the first one
   const activeSpot = audioSpots.find((a) => a.id === activeSpotId) ?? audioSpots.find((a) => (playing && a.src.includes(playing)) || (trSrc && a.src.includes(trSrc))) ?? audioSpots[0]
-  const trackChoices: { src: string; label: string }[] = []
-  for (const a of [activeSpot, ...audioSpots]) {
-    if (!a) continue
-    a.src.forEach((s, i) => {
+  const trackChoices: { src: string; label: string; spotId: string }[] = []
+  // the pills name the card in hand, nothing else: a page whose two cards queue the same two
+  // recordings (a2-kb/87) would otherwise offer four names for two stories. The other card's
+  // stories are one tap away, because tapping that card is what names its audio.
+  if (activeSpot) {
+    activeSpot.src.forEach((s, i) => {
       if (!trackIdOf(s) || trackChoices.some((c) => c.src === s)) return
-      trackChoices.push({ src: s, label: a.srcLabels?.[i] ?? a.label ?? trackIdOf(s) ?? s })
+      trackChoices.push({ src: s, label: activeSpot.srcLabels?.[i] ?? activeSpot.label ?? trackIdOf(s) ?? s, spotId: activeSpot.id })
     })
   }
   // the segment being heard: segments carry start/end in seconds
@@ -1725,23 +1729,26 @@ export default function ScanReader({
                   )}
                 </span>
                 {trackChoices.length > 1 ? (
-                  <span className="flex min-w-0 items-center gap-1 overflow-x-auto">
+                  <span className="flex min-w-0 flex-wrap items-center justify-end gap-1">
                     {trackChoices.map((c) => (
                       <button
-                        key={c.src}
+                        key={`${c.spotId}:${c.src}`}
                         type="button"
                         onClick={() => {
                           // switching the panel also starts that clip, so the story the reader
                           // picked is the one they hear: a page can queue two clips (2-006,
                           // 2-007) and the player must not stay on the first one
                           setTrTrack(c.src)
-                          const spot = audioSpots.find((a) => a.src.includes(c.src))
+                          // the pill names the card it belongs to: the player then says that
+                          // card, never the first card that happens to queue the same recording
+                          setActiveSpotId(c.spotId)
+                          const spot = audioSpots.find((a) => a.id === c.spotId)
                           if (!spot) return
                           const at = Math.max(0, spot.src.findIndex((s) => s === c.src))
                           play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
                         }}
-                        aria-pressed={trSrc === c.src}
-                        className={`shrink-0 rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
+                        aria-pressed={trSrc === c.src && c.spotId === activeSpot?.id}
+                        className={`max-w-full shrink truncate rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src && c.spotId === activeSpot?.id ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
                       >
                         {c.label}
                       </button>
@@ -1765,9 +1772,10 @@ export default function ScanReader({
                       className="block min-w-0 flex-1 rounded px-1.5 py-1 text-left"
                     >
                       <span dir="ltr" className="mb-0.5 flex items-center gap-1 tabular-nums text-[10px] leading-none text-neutral-500">
-                        {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
-                        {fmt(g.start)}
-                        {loading !== null && trSeek.current === g.start && (
+                        {/* start floors, so two lines inside the same second would print the same
+                            time: only the first of them carries it, one time per moment */}
+                        {i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start) ? fmt(g.start) : '\u00A0'}
+                        {loading !== null && trSeek.current === g.start && (i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start)) && (
                           <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label={t('rowLoading')} />
                         )}
                       </span>
@@ -1825,7 +1833,7 @@ export default function ScanReader({
             </span>
             <span className="flex shrink-0 items-center gap-1.5 tabular-nums text-neutral-400">
               {loading && <span className="block h-3 w-3 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" aria-hidden="true" />}
-              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : '0:00'}
+              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : audio.current?.src ? '0:00' : fmt(trEnd)}
             </span>
           </div>
           <div className="flex items-center gap-2 pb-2 pt-1">
