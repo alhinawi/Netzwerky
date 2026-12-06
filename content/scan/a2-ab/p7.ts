@@ -50,7 +50,6 @@ export const p7: ScanPage = {
     { id: 'b40', x: 216, y: 1179, w: 778, h: 25, text: 'Vielleicht kannst du ja alle im August kennenlernen. Du kommst doch wieder, oder?', ar: 'يمكن تقدر تقابلهم كلهم في أغسطس. إنت راجع تاني، صح؟' },
     { id: 'b41', x: 217, y: 1205, w: 161, h: 20, text: 'Schreib mir bald!', ar: 'ابعتلي بسرعة!' },
     { id: 'b42', x: 216, y: 1244, w: 110, h: 19, text: 'Viele Grüße', ar: 'تحياتي' },
-    { id: 'b43', x: 218, y: 1278, w: 20, h: 19, text: '...', ar: '...' },
     { id: 'b44', x: 205, y: 1368, w: 530, h: 52, text: 'Und was hast du gemacht?', ar: 'وإنت عملت إيه؟' },
     { id: 'b45', x: 139, y: 1426, w: 38, h: 33, text: '3 a', ar: '٣ أ' },
     { id: 'b46', x: 204, y: 1426, w: 954, h: 33, text: 'Ergänzen Sie die Artikel und notieren Sie ein passendes Verb. Die Texte im Kursbuch, Aufgabe 3a helfen.', ar: 'كمّلوا أدوات التعريف واكتبوا فعل مناسب. نصوص الكورسبوخ، تمرين ٣أ هتساعد.' },
