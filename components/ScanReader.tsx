@@ -775,8 +775,11 @@ export default function ScanReader({
       counts.set(h, (counts.get(h) ?? 0) + 1)
     }
     // the smallest height that several boxes share: a page where most boxes wrap to two lines
-    // would otherwise report the two-line height and every box would count as one line
-    for (const h of [...counts.keys()].sort((a, b) => a - b)) if ((counts.get(h) ?? 0) >= 3) return h
+    // would otherwise report the two-line height and every box would count as one line. A band
+    // of heights below half the most common one is a smaller font on the page (a caption, an
+    // exercise number), never a line of the text, so it cannot be the pitch.
+    const floor = Math.max(...counts.values()) / 2
+    for (const h of [...counts.keys()].sort((a, b) => a - b)) if (h >= floor && (counts.get(h) ?? 0) >= 3) return h
     return 28
   })()
 
