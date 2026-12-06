@@ -1772,11 +1772,10 @@ export default function ScanReader({
                       className="block min-w-0 flex-1 rounded px-1.5 py-1 text-left"
                     >
                       <span dir="ltr" className="mb-0.5 flex items-center gap-1 tabular-nums text-[10px] leading-none text-neutral-500">
-                        {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
                         {/* start floors, so two lines inside the same second would print the same
                             time: only the first of them carries it, one time per moment */}
                         {i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start) ? fmt(g.start) : '\u00A0'}
-                        {loading !== null && trSeek.current === g.start && (
+                        {loading !== null && trSeek.current === g.start && (i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start)) && (
                           <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label={t('rowLoading')} />
                         )}
                       </span>
@@ -1834,7 +1833,7 @@ export default function ScanReader({
             </span>
             <span className="flex shrink-0 items-center gap-1.5 tabular-nums text-neutral-400">
               {loading && <span className="block h-3 w-3 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" aria-hidden="true" />}
-              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : fmt(trEnd)}
+              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : audio.current?.src ? '0:00' : fmt(trEnd)}
             </span>
           </div>
           <div className="flex items-center gap-2 pb-2 pt-1">
