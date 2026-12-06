@@ -43,7 +43,7 @@ export const p16: ScanPage = {
     { id: 'b33', x: 74, y: 1293, w: 123, h: 21, text: 'Stadtzentren', ar: '(جمعها: مراكز المدينة)' },
     { id: 'b34', x: 73, y: 1329, w: 279, h: 24, text: 'auf dem Land leben', ar: 'يعيش في الريف' },
     { id: 'b35', x: 73, y: 1366, w: 278, h: 23, text: 'weiter|suchen', ar: 'يدوّر كمان' },
-    { id: 'b36', x: 73, y: 1403, w: 279, h: 22, text: 'zusammen|leben', ar: 'يعيش مع بعض' },
+    { id: 'b36', x: 73, y: 1403, w: 279, h: 22, text: 'zusammen|leben', ar: 'يعيش مع حد' },
     { id: 'b37', x: 75, y: 1478, w: 69, h: 20, text: 'Freizeit', ar: 'وقت الفراغ' },
     { id: 'b38', x: 73, y: 1513, w: 225, h: 28, text: 'vor|schlagen, er schlägt', ar: 'يقترح، هو بيقترح' },
     { id: 'b39', x: 73, y: 1542, w: 279, h: 26, text: 'vor, hat vorgeschlagen', ar: '(اقترح)' },

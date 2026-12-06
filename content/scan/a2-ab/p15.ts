@@ -11,7 +11,7 @@ export const p15: ScanPage = {
     { id: 'b1', x: 202, y: 171, w: 656, h: 26, text: 'Sprechen Sie zu zweit. Was haben die Personen letztes Jahr gemacht?', ar: 'اتكلموا في مجموعات اتنين. الناس دي عملت إيه السنة اللي فاتت؟' },
     { id: 'b2', x: 216, y: 225, w: 155, h: 19, text: 'A Marina Meier', ar: 'أ. مارينا ماير' },
     { id: 'b3', x: 216, y: 252, w: 202, h: 22, text: 'ihr Studium beginnen', ar: 'تبدأ دراستها الجامعية' },
-    { id: 'b4', x: 216, y: 270, w: 173, h: 29, text: 'nach Berlin ziehen', ar: 'تنقل لبرلين' },
+    { id: 'b4', x: 216, y: 270, w: 173, h: 29, text: 'nach Berlin ziehen', ar: 'اتنقل لبرلين' },
     { id: 'b5', x: 216, y: 306, w: 308, h: 22, text: 'mit Freunden in die Berge fahren', ar: 'تسافر للجبال مع صحابها' },
     { id: 'b6', x: 216, y: 324, w: 241, h: 32, text: 'einen Sprachkurs machen', ar: 'تاخد كورس لغة' },
     { id: 'b7', x: 963, y: 216, w: 186, h: 23, text: 'durch Europa reisen', ar: 'تسافر حوالين أوروبا' },
