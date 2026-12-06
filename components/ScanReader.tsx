@@ -900,15 +900,13 @@ export default function ScanReader({
   // so the pills must follow the player that was tapped, never always the first one
   const activeSpot = audioSpots.find((a) => a.id === activeSpotId) ?? audioSpots.find((a) => (playing && a.src.includes(playing)) || (trSrc && a.src.includes(trSrc))) ?? audioSpots[0]
   const trackChoices: { src: string; label: string; spotId: string }[] = []
-  for (const a of [activeSpot, ...audioSpots]) {
-    if (!a) continue
-    a.src.forEach((s, i) => {
-      // 11b and 11c queue the same two recordings under different names: each card's name
-      // is its own entry, so a reader who never pressed play can still pick a story by the
-      // card he is on, and the player then says that card. With one entry per recording the
-      // panel could only ever offer the first card's names (a2-kb/87 read 11b for 11c).
-      if (!trackIdOf(s) || trackChoices.some((c) => c.src === s && c.spotId === a.id)) return
-      trackChoices.push({ src: s, label: a.srcLabels?.[i] ?? a.label ?? trackIdOf(s) ?? s, spotId: a.id })
+  // the pills name the card in hand, nothing else: a page whose two cards queue the same two
+  // recordings (a2-kb/87) would otherwise offer four names for two stories. The other card's
+  // stories are one tap away, because tapping that card is what names its audio.
+  if (activeSpot) {
+    activeSpot.src.forEach((s, i) => {
+      if (!trackIdOf(s) || trackChoices.some((c) => c.src === s)) return
+      trackChoices.push({ src: s, label: activeSpot.srcLabels?.[i] ?? activeSpot.label ?? trackIdOf(s) ?? s, spotId: activeSpot.id })
     })
   }
   // the segment being heard: segments carry start/end in seconds
