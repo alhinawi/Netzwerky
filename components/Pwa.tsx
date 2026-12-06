@@ -11,7 +11,7 @@
  *  dropped: it saved the audio only while the reader stayed put, and the first in-app
  *  navigation then loaded a document anyway, with a React hydration error on top. */
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { tr } from '@/lib/i18n'
 import { useStoredLang } from '@/lib/use-lang'
 
