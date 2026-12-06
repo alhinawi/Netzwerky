@@ -1,220 +1,256 @@
 {
-  "track": "2-004",
-  "book": "a2-kb",
-  "page": 84,
-  "label": "Aufgabe 8b/8c (2.4)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 0.7,
-      "end": 1.8,
-      "de": "Hallo, Maike.",
-      "ar": "أهلا مايكه."
-    },
-    {
-      "start": 1.8,
-      "end": 2.8,
-      "de": "Hallo, Jana.",
-      "ar": "أهلا يانا."
-    },
-    {
-      "start": 2.8,
-      "end": 5.6,
-      "de": "Super, dass du nach München kommst.",
-      "ar": "جامد إنك جاية ميونخ."
-    },
-    {
-      "start": 5.6,
-      "end": 9.2,
-      "de": "Und natürlich kannst du bei mir übernachten.",
-      "ar": "وطبعًا تقدري تنامي عندي."
-    },
-    {
-      "start": 9.2,
-      "end": 11.3,
-      "de": "Dann haben wir mehr Zeit.",
-      "ar": "كده هيبقى عندنا وقت أكتر."
-    },
-    {
-      "start": 11.3,
-      "end": 12.1,
-      "de": "Oh, super.",
-      "ar": "آه، جامد."
-    },
-    {
-      "start": 12.1,
-      "end": 13.3,
-      "de": "Das freut mich.",
-      "ar": "ده يفرحني."
-    },
-    {
-      "start": 13.3,
-      "end": 15.9,
-      "de": "Äh, du kommst mittags an, oder?",
-      "ar": "إمم، إنتي بتوصلي الضهر، صح؟"
-    },
-    {
-      "start": 15.9,
-      "end": 17.1,
-      "de": "Ja, warte kurz.",
-      "ar": "أيوه، استني لحظة."
-    },
-    {
-      "start": 17.1,
-      "end": 19.6,
-      "de": "Der Zug kommt um 11:37 Uhr an.",
-      "ar": "القطر بيوصل الساعة ١١:٣٧."
-    },
-    {
-      "start": 19.6,
-      "end": 20.0,
-      "de": "Okay.",
-      "ar": "تمام."
-    },
-    {
-      "start": 20.0,
-      "end": 22.7,
-      "de": "Da muss ich leider noch arbeiten.",
-      "ar": "للأسف لسه هكون بشتغل وقتها."
-    },
-    {
-      "start": 22.7,
-      "end": 26.3,
-      "de": "Aber du kannst einfach allein zu mir kommen.",
-      "ar": "بس تقدري تيجي عندي لوحدك عادي."
-    },
-    {
-      "start": 26.3,
-      "end": 31.2,
-      "de": "Den Wohnungsschlüssel gebe ich der Nachbarin, Frau Schröter.",
-      "ar": "مفتاح الشقة هديه للجارة مدام شروتر."
-    },
-    {
-      "start": 31.2,
-      "end": 32.6,
-      "de": "Die ist immer da.",
-      "ar": "هي موجودة دايمًا."
-    },
-    {
-      "start": 32.6,
-      "end": 33.9,
-      "de": "Cool, danke dir.",
-      "ar": "جامد، شكرًا ليكي."
-    },
-    {
-      "start": 33.9,
-      "end": 38.4,
-      "de": "Sag mal, wie komme ich noch mal am schnellsten zu dir?",
-      "ar": "قوليلي، أجيب أسرع طريق ليكي إزاي تاني؟"
-    },
-    {
-      "start": 38.4,
-      "end": 42.8,
-      "de": "Letztes Mal sind wir am Bahnhof rechts gegangen, oder?",
-      "ar": "المرة اللي فاتت مشينا من المحطة يمين، صح؟"
-    },
-    {
-      "start": 42.8,
-      "end": 43.6,
-      "de": "Ja, genau.",
-      "ar": "أيوه، بالظبط."
-    },
-    {
-      "start": 43.6,
-      "end": 49.0,
-      "de": "Du gehst einfach aus dem Bahnhof raus und dann am Kaufhaus vorbei.",
-      "ar": "تخرجي من المحطة على طول وبعدين تعدي جنب المتجر الكبير."
-    },
-    {
-      "start": 49.0,
-      "end": 55.5,
-      "de": "Hinter dem Kaufhaus gehst du an der zweiten Straße links und dann bis zum Park.",
-      "ar": "ورا المتجر الكبير تاخدي تاني شارع شمال وبعدين لحد الحديقة."
-    },
-    {
-      "start": 55.5,
-      "end": 60.0,
-      "de": "Du gehst dann einfach durch den Park, immer geradeaus.",
-      "ar": "وبعدين تمشي جوّه الحديقة على طول."
-    },
-    {
-      "start": 60.0,
-      "end": 63.2,
-      "de": "Am Ende vom Park ist schon meine Straße.",
-      "ar": "في آخر الحديقة شارعي."
-    },
-    {
-      "start": 63.2,
-      "end": 66.6,
-      "de": "Die Hausnummer 12 ist gegenüber vom Park.",
-      "ar": "بيت رقم ١٢ قصاد الحديقة."
-    },
-    {
-      "start": 66.6,
-      "end": 68.8,
-      "de": "Okay, wie lange dauert das?",
-      "ar": "تمام، بياخد قد إيه؟"
-    },
-    {
-      "start": 68.8,
-      "end": 72.0,
-      "de": "Zu Fuß brauchst du ungefähr 10 Minuten.",
-      "ar": "مشي هتاخدي حوالي ١٠ دقايق."
-    },
-    {
-      "start": 72.0,
-      "end": 73.7,
-      "de": "Hast du viel Gepäck?",
-      "ar": "معاكي شنط كتير؟"
-    },
-    {
-      "start": 73.7,
-      "end": 75.7,
-      "de": "Nein, nur einen Rucksack.",
-      "ar": "لأ، شنطة ظهر بس."
-    },
-    {
-      "start": 75.7,
-      "end": 77.4,
-      "de": "Das ist kein Problem.",
-      "ar": "ده مش مشكلة."
-    },
-    {
-      "start": 77.4,
-      "end": 79.9,
-      "de": "Und wann kommst du nach Hause?",
-      "ar": "وهتوصلی البيت إمتى؟"
-    },
-    {
-      "start": 79.9,
-      "end": 83.6,
-      "de": "Ich hoffe, dass ich um 1:30 Uhr da sein kann.",
-      "ar": "أتمنى أكون هناك الساعة ١:٣٠."
-    },
-    {
-      "start": 83.6,
-      "end": 87.1,
-      "de": "Dann können wir noch was essen gehen, okay?",
-      "ar": "كده نقدر نخرج ناكل حاجة، تمام؟"
-    },
-    {
-      "start": 87.1,
-      "end": 88.0,
-      "de": "Ja, super.",
-      "ar": "أيوه، جامد."
-    },
-    {
-      "start": 88.0,
-      "end": 89.3,
-      "de": "Bis Montag also.",
-      "ar": "يبقى نشوفك الاتنين."
-    },
-    {
-      "start": 89.3,
-      "end": 90.5,
-      "de": "Ja, bis Montag.",
-      "ar": "أيوه، نشوفك الاتنين."
-    }
-  ]
+ "track": "2-004",
+ "book": "a2-kb",
+ "page": 84,
+ "label": "Aufgabe 8b/8c (2.4)",
+ "status": "reviewed",
+ "timing": "measured",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.02,
+   "de": "Hallo, Maike.",
+   "ar": "أهلا مايكه.",
+   "timing": "measured"
+  },
+  {
+   "start": 2.02,
+   "end": 3.1,
+   "de": "Hallo, Jana.",
+   "ar": "أهلا يانا.",
+   "timing": "measured"
+  },
+  {
+   "start": 3.1,
+   "end": 5.6,
+   "de": "Super, dass du nach München kommst.",
+   "ar": "جامد إنك جاية ميونخ.",
+   "timing": "measured"
+  },
+  {
+   "start": 5.6,
+   "end": 8.68,
+   "de": "Und natürlich kannst du bei mir übernachten.",
+   "ar": "وطبعًا تقدري تنامي عندي.",
+   "timing": "measured"
+  },
+  {
+   "start": 8.68,
+   "end": 10.82,
+   "de": "Dann haben wir mehr Zeit.",
+   "ar": "كده هيبقى عندنا وقت أكتر.",
+   "timing": "measured"
+  },
+  {
+   "start": 10.82,
+   "end": 11.74,
+   "de": "Oh, super.",
+   "ar": "آه، جامد.",
+   "timing": "measured"
+  },
+  {
+   "start": 11.74,
+   "end": 13.38,
+   "de": "Das freut mich.",
+   "ar": "ده يفرحني.",
+   "timing": "measured"
+  },
+  {
+   "start": 13.38,
+   "end": 16.62,
+   "de": "Äh, du kommst mittags an, oder?",
+   "ar": "إمم، إنتي بتوصلي الضهر، صح؟",
+   "timing": "measured"
+  },
+  {
+   "start": 16.62,
+   "end": 19.44,
+   "de": "Ja, warte kurz.",
+   "ar": "أيوه، استني لحظة.",
+   "timing": "measured"
+  },
+  {
+   "start": 19.44,
+   "end": 22.5,
+   "de": "Der Zug kommt um 11:37 Uhr an.",
+   "ar": "القطر بيوصل الساعة ١١:٣٧.",
+   "timing": "measured"
+  },
+  {
+   "start": 22.5,
+   "end": 23.8,
+   "de": "Okay.",
+   "ar": "تمام.",
+   "timing": "measured"
+  },
+  {
+   "start": 23.8,
+   "end": 26.54,
+   "de": "Da muss ich leider noch arbeiten.",
+   "ar": "للأسف لسه هكون بشتغل وقتها.",
+   "timing": "measured"
+  },
+  {
+   "start": 26.54,
+   "end": 28.56,
+   "de": "Aber du kannst einfach allein zu mir kommen.",
+   "ar": "بس تقدري تيجي عندي لوحدك عادي.",
+   "timing": "measured"
+  },
+  {
+   "start": 28.56,
+   "end": 32.74,
+   "de": "Den Wohnungsschlüssel gebe ich der Nachbarin, Frau Schröter.",
+   "ar": "مفتاح الشقة هديه للجارة مدام شروتر.",
+   "timing": "measured"
+  },
+  {
+   "start": 32.74,
+   "end": 34.36,
+   "de": "Die ist immer da.",
+   "ar": "هي موجودة دايمًا.",
+   "timing": "measured"
+  },
+  {
+   "start": 34.36,
+   "end": 36.46,
+   "de": "Cool, danke dir.",
+   "ar": "جامد، شكرًا ليكي.",
+   "timing": "measured"
+  },
+  {
+   "start": 36.46,
+   "end": 40.14,
+   "de": "Sag mal, wie komme ich noch mal am schnellsten zu dir?",
+   "ar": "قوليلي، أجيب أسرع طريق ليكي إزاي تاني؟",
+   "timing": "measured"
+  },
+  {
+   "start": 40.14,
+   "end": 43.7,
+   "de": "Letztes Mal sind wir am Bahnhof rechts gegangen, oder?",
+   "ar": "المرة اللي فاتت مشينا من المحطة يمين، صح؟",
+   "timing": "measured"
+  },
+  {
+   "start": 43.7,
+   "end": 44.92,
+   "de": "Ja, genau.",
+   "ar": "أيوه، بالظبط.",
+   "timing": "measured"
+  },
+  {
+   "start": 44.92,
+   "end": 49.94,
+   "de": "Du gehst einfach aus dem Bahnhof raus und dann am Kaufhaus vorbei.",
+   "ar": "تخرجي من المحطة على طول وبعدين تعدي جنب المتجر الكبير.",
+   "timing": "measured"
+  },
+  {
+   "start": 49.94,
+   "end": 55.5,
+   "de": "Hinter dem Kaufhaus gehst du an der zweiten Straße links und dann bis zum Park.",
+   "ar": "ورا المتجر الكبير تاخدي تاني شارع شمال وبعدين لحد الحديقة.",
+   "timing": "measured"
+  },
+  {
+   "start": 55.5,
+   "end": 60.2,
+   "de": "Du gehst dann einfach durch den Park, immer geradeaus.",
+   "ar": "وبعدين تمشي جوّه الحديقة على طول.",
+   "timing": "measured"
+  },
+  {
+   "start": 60.2,
+   "end": 62.92,
+   "de": "Am Ende vom Park ist schon meine Straße.",
+   "ar": "في آخر الحديقة شارعي.",
+   "timing": "measured"
+  },
+  {
+   "start": 62.92,
+   "end": 66.62,
+   "de": "Die Hausnummer 12 ist gegenüber vom Park.",
+   "ar": "بيت رقم ١٢ قصاد الحديقة.",
+   "timing": "measured"
+  },
+  {
+   "start": 66.62,
+   "end": 69.74,
+   "de": "Okay, wie lange dauert das?",
+   "ar": "تمام، بياخد قد إيه؟",
+   "timing": "measured"
+  },
+  {
+   "start": 69.74,
+   "end": 73.3,
+   "de": "Zu Fuß brauchst du ungefähr 10 Minuten.",
+   "ar": "مشي هتاخدي حوالي ١٠ دقايق.",
+   "timing": "measured"
+  },
+  {
+   "start": 73.3,
+   "end": 74.66,
+   "de": "Hast du viel Gepäck?",
+   "ar": "معاكي شنط كتير؟",
+   "timing": "partial"
+  },
+  {
+   "start": 74.66,
+   "end": 76.4,
+   "de": "Nein, nur einen Rucksack.",
+   "ar": "لأ، شنطة ظهر بس.",
+   "timing": "partial"
+  },
+  {
+   "start": 76.4,
+   "end": 78.66,
+   "de": "Das ist kein Problem.",
+   "ar": "ده مش مشكلة.",
+   "timing": "measured"
+  },
+  {
+   "start": 78.66,
+   "end": 80.76,
+   "de": "Und wann kommst du nach Hause?",
+   "ar": "وهتوصلی البيت إمتى؟",
+   "timing": "measured"
+  },
+  {
+   "start": 80.76,
+   "end": 83.16,
+   "de": "Ich hoffe, dass ich um 1:30 Uhr da sein kann.",
+   "ar": "أتمنى أكون هناك الساعة ١:٣٠.",
+   "timing": "partial"
+  },
+  {
+   "start": 83.16,
+   "end": 86.44,
+   "de": "Dann können wir noch was essen gehen, okay?",
+   "ar": "كده نقدر نخرج ناكل حاجة، تمام؟",
+   "timing": "measured"
+  },
+  {
+   "start": 86.44,
+   "end": 87.34,
+   "de": "Ja, super.",
+   "ar": "أيوه، جامد.",
+   "timing": "measured"
+  },
+  {
+   "start": 87.34,
+   "end": 89.12,
+   "de": "Bis Montag also.",
+   "ar": "يبقى نشوفك الاتنين.",
+   "timing": "measured"
+  },
+  {
+   "start": 89.12,
+   "end": 90.32,
+   "de": "Ja, bis Montag.",
+   "ar": "أيوه، نشوفك الاتنين.",
+   "timing": "measured"
+  }
+ ],
+ "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
 }

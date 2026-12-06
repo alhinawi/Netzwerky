@@ -1,52 +1,60 @@
 {
-  "track": "2-003",
-  "book": "a2-kb",
-  "page": 82,
-  "label": "Aufgabe 4a (2.3)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 1.0,
-      "end": 2.5,
-      "de": "Gut gesagt.",
-      "ar": "كلام مظبوط."
-    },
-    {
-      "start": 2.5,
-      "end": 5.3,
-      "de": "Sie sind ungeduldig.",
-      "ar": "إنتوا مش صابرين."
-    },
-    {
-      "start": 5.3,
-      "end": 11.3,
-      "de": "Jetzt steht der Zug schon eine halbe Stunde.",
-      "ar": "القطر واقف بقاله نص ساعة."
-    },
-    {
-      "start": 11.3,
-      "end": 15.2,
-      "de": "Mensch, wann geht es weiter?",
-      "ar": "يا راجل، هنتحرك إمتى؟"
-    },
-    {
-      "start": 15.2,
-      "end": 20.0,
-      "de": "Wird die blöde Ampel denn nie grün?",
-      "ar": "الإشارة الغبية دي مش هتفتح خضرا أبدًا؟"
-    },
-    {
-      "start": 20.0,
-      "end": 22.1,
-      "de": "Ist das nervig.",
-      "ar": "ده منرفز."
-    },
-    {
-      "start": 22.1,
-      "end": 24.7,
-      "de": "Das dauert ja ewig.",
-      "ar": "ده طوّل جامد."
-    }
-  ]
+ "track": "2-003",
+ "book": "a2-kb",
+ "page": 82,
+ "label": "Aufgabe 4a (2.3)",
+ "status": "reviewed",
+ "timing": "measured",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.66,
+   "de": "Gut gesagt.",
+   "ar": "كلام مظبوط.",
+   "timing": "measured"
+  },
+  {
+   "start": 2.66,
+   "end": 6.76,
+   "de": "Sie sind ungeduldig.",
+   "ar": "إنتوا مش صابرين.",
+   "timing": "measured"
+  },
+  {
+   "start": 6.76,
+   "end": 10.02,
+   "de": "Jetzt steht der Zug schon eine halbe Stunde.",
+   "ar": "القطر واقف بقاله نص ساعة.",
+   "timing": "measured"
+  },
+  {
+   "start": 10.02,
+   "end": 17.54,
+   "de": "Mensch, wann geht es weiter?",
+   "ar": "يا راجل، هنتحرك إمتى؟",
+   "timing": "measured"
+  },
+  {
+   "start": 17.54,
+   "end": 20.5,
+   "de": "Wird die blöde Ampel denn nie grün?",
+   "ar": "الإشارة الغبية دي مش هتفتح خضرا أبدًا؟",
+   "timing": "measured"
+  },
+  {
+   "start": 20.5,
+   "end": 22.36,
+   "de": "Ist das nervig.",
+   "ar": "ده منرفز.",
+   "timing": "measured"
+  },
+  {
+   "start": 22.36,
+   "end": 23.36,
+   "de": "Das dauert ja ewig.",
+   "ar": "ده طوّل جامد.",
+   "timing": "measured"
+  }
+ ],
+ "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
 }

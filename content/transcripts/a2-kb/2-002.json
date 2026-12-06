@@ -1,118 +1,137 @@
 {
-  "track": "2-002",
-  "book": "a2-kb",
-  "page": 81,
-  "label": "Aufgabe 2 (2.2)",
-  "status": "reviewed",
-  "timing": "approximate",
-  "segments": [
-    {
-      "start": 1.1,
-      "end": 2.9,
-      "de": "Da bist du ja endlich.",
-      "ar": "أخيرًا وصلت!"
-    },
-    {
-      "start": 2.9,
-      "end": 4.5,
-      "de": "War so viel Verkehr?",
-      "ar": "كان في زحمة كتير؟"
-    },
-    {
-      "start": 4.5,
-      "end": 5.3,
-      "de": "Ja, total.",
-      "ar": "أيوه، جامد."
-    },
-    {
-      "start": 5.3,
-      "end": 8.4,
-      "de": "Und am Isartor war auch noch ein Stau.",
-      "ar": "وعند بوابة إيزار كان في زحمة كمان."
-    },
-    {
-      "start": 8.4,
-      "end": 10.8,
-      "de": "Und was hast du dann gemacht?",
-      "ar": "وبعدين عملت إيه؟"
-    },
-    {
-      "start": 10.8,
-      "end": 12.5,
-      "de": "Ich habe ja ein Navi.",
-      "ar": "أنا عندي نافي أصلًا."
-    },
-    {
-      "start": 12.5,
-      "end": 15.3,
-      "de": "Das hat einen anderen Weg gefunden.",
-      "ar": "هو لقى طريق تاني."
-    },
-    {
-      "start": 15.3,
-      "end": 18.0,
-      "de": "Und? War der andere Weg schneller?",
-      "ar": "وإيه؟ الطريق التاني كان أسرع؟"
-    },
-    {
-      "start": 18.0,
-      "end": 22.5,
-      "de": "Ja schon, aber dann habe ich keinen Parkplatz gefunden.",
-      "ar": "أيوه، بس بعدين ملقيتش مكان أركن."
-    },
-    {
-      "start": 22.5,
-      "end": 24.7,
-      "de": "Oh, und wo stehst du jetzt?",
-      "ar": "آه، وإنتي واقفة فين دلوقتي؟"
-    },
-    {
-      "start": 24.7,
-      "end": 25.7,
-      "de": "Im Parkhaus.",
-      "ar": "في الجراج."
-    },
-    {
-      "start": 25.7,
-      "end": 28.3,
-      "de": "Und bei dir? Hat alles geklappt?",
-      "ar": "وإنتي؟ كل حاجة مشيت تمام؟"
-    },
-    {
-      "start": 28.3,
-      "end": 34.8,
-      "de": "Ja, keine Verspätung bei der U-Bahn und die Straßenbahn ist auch gleich gekommen.",
-      "ar": "أيوه، المترو مكانش متأخر والترام كمان جه على طول."
-    },
-    {
-      "start": 34.8,
-      "end": 35.5,
-      "de": "Ah, gut.",
-      "ar": "آه، كويس."
-    },
-    {
-      "start": 35.5,
-      "end": 39.5,
-      "de": "Das nächste Mal fahre ich auch nicht mit dem Auto.",
-      "ar": "المرة الجاية أنا كمان مش هاجي بالعربية."
-    },
-    {
-      "start": 39.5,
-      "end": 43.1,
-      "de": "Komm, jetzt müssen wir uns wirklich beeilen.",
-      "ar": "يلا بينا، لازم بجد نستعجل دلوقتي."
-    },
-    {
-      "start": 43.1,
-      "end": 44.8,
-      "de": "Oh ja, du hast recht.",
-      "ar": "أوه أيوه، معاكي حق."
-    },
-    {
-      "start": 44.8,
-      "end": 47.0,
-      "de": "Das Konzert beginnt gleich.",
-      "ar": "الحفلة هتبدأ حالًا."
-    }
-  ]
+ "track": "2-002",
+ "book": "a2-kb",
+ "page": 81,
+ "label": "Aufgabe 2 (2.2)",
+ "status": "reviewed",
+ "timing": "measured",
+ "segments": [
+  {
+   "start": 1.64,
+   "end": 4.36,
+   "de": "Da bist du ja endlich.",
+   "ar": "أخيرًا وصلت!",
+   "timing": "measured"
+  },
+  {
+   "start": 4.36,
+   "end": 6.6,
+   "de": "War so viel Verkehr?",
+   "ar": "كان في زحمة كتير؟",
+   "timing": "measured"
+  },
+  {
+   "start": 6.6,
+   "end": 7.92,
+   "de": "Ja, total.",
+   "ar": "أيوه، جامد.",
+   "timing": "measured"
+  },
+  {
+   "start": 7.92,
+   "end": 9.86,
+   "de": "Und am Isartor war auch noch ein Stau.",
+   "ar": "وعند بوابة إيزار كان في زحمة كمان.",
+   "timing": "measured"
+  },
+  {
+   "start": 9.86,
+   "end": 11.78,
+   "de": "Und was hast du dann gemacht?",
+   "ar": "وبعدين عملت إيه؟",
+   "timing": "measured"
+  },
+  {
+   "start": 11.78,
+   "end": 13.2,
+   "de": "Ich habe ja ein Navi.",
+   "ar": "أنا عندي نافي أصلًا.",
+   "timing": "measured"
+  },
+  {
+   "start": 13.2,
+   "end": 15.2,
+   "de": "Das hat einen anderen Weg gefunden.",
+   "ar": "هو لقى طريق تاني.",
+   "timing": "measured"
+  },
+  {
+   "start": 15.2,
+   "end": 19.18,
+   "de": "Und? War der andere Weg schneller?",
+   "ar": "وإيه؟ الطريق التاني كان أسرع؟",
+   "timing": "measured"
+  },
+  {
+   "start": 19.18,
+   "end": 23.0,
+   "de": "Ja schon, aber dann habe ich keinen Parkplatz gefunden.",
+   "ar": "أيوه، بس بعدين ملقيتش مكان أركن.",
+   "timing": "measured"
+  },
+  {
+   "start": 23.0,
+   "end": 25.66,
+   "de": "Oh, und wo stehst du jetzt?",
+   "ar": "آه، وإنتي واقفة فين دلوقتي؟",
+   "timing": "measured"
+  },
+  {
+   "start": 25.66,
+   "end": 26.86,
+   "de": "Im Parkhaus.",
+   "ar": "في الجراج.",
+   "timing": "measured"
+  },
+  {
+   "start": 26.86,
+   "end": 29.08,
+   "de": "Und bei dir? Hat alles geklappt?",
+   "ar": "وإنتي؟ كل حاجة مشيت تمام؟",
+   "timing": "measured"
+  },
+  {
+   "start": 29.08,
+   "end": 34.82,
+   "de": "Ja, keine Verspätung bei der U-Bahn und die Straßenbahn ist auch gleich gekommen.",
+   "ar": "أيوه، المترو مكانش متأخر والترام كمان جه على طول.",
+   "timing": "measured"
+  },
+  {
+   "start": 34.82,
+   "end": 36.14,
+   "de": "Ah, gut.",
+   "ar": "آه، كويس.",
+   "timing": "measured"
+  },
+  {
+   "start": 36.14,
+   "end": 39.4,
+   "de": "Das nächste Mal fahre ich auch nicht mit dem Auto.",
+   "ar": "المرة الجاية أنا كمان مش هاجي بالعربية.",
+   "timing": "measured"
+  },
+  {
+   "start": 39.4,
+   "end": 42.74,
+   "de": "Komm, jetzt müssen wir uns wirklich beeilen.",
+   "ar": "يلا بينا، لازم بجد نستعجل دلوقتي.",
+   "timing": "measured"
+  },
+  {
+   "start": 42.74,
+   "end": 44.7,
+   "de": "Oh ja, du hast recht.",
+   "ar": "أوه أيوه، معاكي حق.",
+   "timing": "measured"
+  },
+  {
+   "start": 44.7,
+   "end": 45.82,
+   "de": "Das Konzert beginnt gleich.",
+   "ar": "الحفلة هتبدأ حالًا.",
+   "timing": "measured"
+  }
+ ],
+ "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
 }
