@@ -62,6 +62,11 @@ self.addEventListener('install', (event) => {
           /* a shell file that failed to cache is fetched again on first use */
         }
       }
+      // The new worker takes over the moment its shell is in place. A tab left open
+      // across a deploy is then moved onto this build by the page itself (components/
+      // Pwa.tsx reloads on controllerchange, hash and all), instead of sitting on the
+      // old JS while this worker answers with the new files.
+      await self.skipWaiting()
     })(),
   )
 })
