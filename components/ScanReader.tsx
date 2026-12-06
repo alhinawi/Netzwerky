@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
-import { applyGeoDefault, detectLang } from '@/lib/lang-default'
+import { applyGeoDefault, cachedLang, detectLang, rememberLang } from '@/lib/lang-default'
 import { machineTranslate, cachedTranslation, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ, scanSrcSet } from '@/lib/scanVersion'
@@ -109,20 +109,24 @@ export default function ScanReader({
   // interface language of the chrome: the visitor's own choice, else the country the
   // time zone points at, else the device language, else English. Applied to every
   // label and aria-label without a reload.
-  const [lang, setLangState] = useState<Lang>('de')
+  // resolved once per page load and remembered for the rest of it, so a page turn never
+  // paints the default language for a frame before the stored choice arrives
+  const [lang, setLangState] = useState<Lang>(() => (typeof window === 'undefined' ? 'de' : cachedLang() ?? detectLang()))
   // the language a tapped word or sentence is explained in: curated Arabic, or a
   // machine translation into English/German, cached on the device
   const [meaningLang, setMeaningLangState] = useState<MeaningLang>('ar')
   useEffect(() => {
     const first = detectLang()
+    rememberLang(first)
     setLangState(first)
     // the meaning starts in the book's own language, Egyptian Arabic: the machine
     // translation into English or German is only used when the reader picks it
     setMeaningLangState(readMeaningLang() ?? 'ar')
-    void applyGeoDefault((l) => { setLangState(l); setMeaningLangState(readMeaningLang() ?? 'ar') })
+    void applyGeoDefault((l) => { rememberLang(l); setLangState(l); setMeaningLangState(readMeaningLang() ?? 'ar') })
   }, [])
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const setLang = (l: Lang) => {
+    rememberLang(l)
     setLangState(l)
     try { localStorage.setItem(LANG_KEY, l) } catch {}
     // the cookie is what a first paint without JavaScript can read

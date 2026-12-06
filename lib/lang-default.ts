@@ -107,3 +107,12 @@ export async function applyGeoDefault(apply: (l: Lang) => void): Promise<void> {
     apply(languageForCountry(body.country))
   } catch { /* offline, or no endpoint: keep what detectLang chose */ }
 }
+
+// The resolved interface language is remembered for the life of the page. Without this
+// a page turn rebuilt the reader with the default language and painted English labels
+// for a frame before the stored choice was read (reviewer, 2026-12-06).
+let langCache: Lang | null = null
+
+export function rememberLang(l: Lang) { langCache = l }
+
+export function cachedLang(): Lang | null { return langCache }
