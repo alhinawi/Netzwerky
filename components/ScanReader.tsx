@@ -142,6 +142,9 @@ export default function ScanReader({
     try { if (localStorage.getItem('nw-transcript') === '1') { trWantedMem = true; setTrWanted(true) } } catch {}
   }, [])
   const [trTrack, setTrTrack] = useState<string | null>(null)
+  // the player the reader last tapped: 11b and 11c queue the same two stories, so the
+  // transcript pills take their names from the card in hand, not from the first one
+  const [activeSpotId, setActiveSpotId] = useState<string | null>(null)
   const trActiveRef = useRef<HTMLLIElement | null>(null)
   // a tap on a segment's time jumps there: when the clip still has to load, the seek waits for its metadata
   const trSeek = useRef<number | null>(null)
@@ -867,8 +870,12 @@ export default function ScanReader({
   // every clip on the page, named the way the book names it: a page can carry two
   // exercises (a2-kb/84) or one exercise with two stories (a2-kb/87), and the panel
   // must reach each of them without the reader first hunting for its player
+  // the card the reader is on names the clips: 11b and 11c queue the same two stories,
+  // so the pills must follow the player that was tapped, never always the first one
+  const activeSpot = audioSpots.find((a) => a.id === activeSpotId) ?? audioSpots.find((a) => (playing && a.src.includes(playing)) || (trSrc && a.src.includes(trSrc))) ?? audioSpots[0]
   const trackChoices: { src: string; label: string }[] = []
-  for (const a of audioSpots) {
+  for (const a of [activeSpot, ...audioSpots]) {
+    if (!a) continue
     a.src.forEach((s, i) => {
       if (!trackIdOf(s) || trackChoices.some((c) => c.src === s)) return
       trackChoices.push({ src: s, label: a.srcLabels?.[i] ?? a.label ?? trackIdOf(s) ?? s })
@@ -1582,7 +1589,7 @@ export default function ScanReader({
           {audioSpots.map((a) => (
             <button
               key={a.id}
-              onClick={(e) => { e.stopPropagation(); play(a.src, a.label, a.srcLabels) }}
+              onClick={(e) => { e.stopPropagation(); setActiveSpotId(a.id); play(a.src, a.label, a.srcLabels) }}
               className={`absolute flex items-center justify-center font-bold text-white transition ${a.pill ? 'h-[22px] min-w-[46px] rounded-full px-2 text-[11px] tabular-nums' : 'rounded-full text-[11px]'} ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
               style={a.pill ? { left: pct(a.x, W), top: pct(a.y, H) } : boxStyle(a)}
               title={a.label}
