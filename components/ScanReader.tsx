@@ -1,5 +1,8 @@
 'use client'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+
+// useLayoutEffect on the client, useEffect on the server render (where it would warn)
+const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect
 import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
@@ -111,12 +114,16 @@ export default function ScanReader({
   // label and aria-label without a reload.
   // resolved once per page load and remembered for the rest of it, so a page turn never
   // paints the default language for a frame before the stored choice arrives
-  const [lang, setLangState] = useState<Lang>(() => (typeof window === 'undefined' ? 'de' : cachedLang() ?? detectLang()))
+  // the server HTML is always German, so the first client render must be German too:
+  // reading the stored language in the initializer made React throw a hydration text
+  // mismatch (#418) for every ar/en visitor. The stored choice is applied in a layout
+  // effect, before the first paint, so there is no German flash and no mismatch.
+  const [lang, setLangState] = useState<Lang>('de')
   // the language a tapped word or sentence is explained in: curated Arabic, or a
   // machine translation into English/German, cached on the device
   const [meaningLang, setMeaningLangState] = useState<MeaningLang>('ar')
-  useEffect(() => {
-    const first = detectLang()
+  useIsoLayoutEffect(() => {
+    const first = cachedLang() ?? detectLang()
     rememberLang(first)
     setLangState(first)
     // the meaning starts in the book's own language, Egyptian Arabic: the machine
