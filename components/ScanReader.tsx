@@ -1766,7 +1766,7 @@ export default function ScanReader({
                     >
                       <span dir="ltr" className="mb-0.5 flex items-center gap-1 tabular-nums text-[10px] leading-none text-neutral-500">
                         {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
-                        {fmt(g.start)} – {fmt(g.end)}
+                        {fmt(g.start)}
                         {loading !== null && trSeek.current === g.start && (
                           <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label={t('rowLoading')} />
                         )}
