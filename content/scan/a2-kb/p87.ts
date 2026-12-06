@@ -28,8 +28,11 @@ export const p87: ScanPage = {
     { id: 'w18', x: 118, y: 1550, w: 860, h: 36, text: 'e Schreiben Sie Ihre Geschichte. Lesen Sie die Geschichte dann den anderen Gruppen vor.', ar: 'ه اكتبوا قصتكم. اقراوها بعدين للمجموعات التانية.' },
   ],
   audio: [
-    { id: 'a2_6', x: 74, y: 888, w: 34, h: 40, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-006.mp3'], label: 'Aufgabe 11b (2.6)' },
-    { id: 'a2_7', x: 79, y: 956, w: 34, h: 40, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-007.mp3'], label: 'Aufgabe 11c (2.7)' },
+    // 11b and 11c hear the same two stories, "Eins" and "Zwei": 11b orders them against the
+    // photos, 11c hears them again and fills the sentences. Each spot names the story that is
+    // playing, so the player says which one he is hearing.
+    { id: 'a2_6', x: 74, y: 888, w: 34, h: 40, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-006.mp3', '/site-audio/a2/kb/NWn_A2_KB_Audio_2-007.mp3'], label: 'Aufgabe 11b (2.6, 2.7)', srcLabels: ['Aufgabe 11b · Geschichte 1 (2.6)', 'Aufgabe 11b · Geschichte 2 (2.7)'] },
+    { id: 'a2_7', x: 79, y: 956, w: 34, h: 40, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-006.mp3', '/site-audio/a2/kb/NWn_A2_KB_Audio_2-007.mp3'], label: 'Aufgabe 11c (2.6, 2.7)', srcLabels: ['Aufgabe 11c · Geschichte 1 (2.6)', 'Aufgabe 11c · Geschichte 2 (2.7)'] },
   ],
   fields: [
     { id: 'f1', group: '13b', x: 197, y: 508, w: 40, h: 26, answer: '2', label: '13b Foto A' },

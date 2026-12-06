@@ -5,6 +5,9 @@ export type ScanAudio = Box & {
   id: string
   src: string[]
   label: string
+  /** one name per entry in `src`, for a spot that lists several recordings: the player
+      shows the name of the clip that is playing, so a student can tell the stories apart */
+  srcLabels?: string[]
   /** draw the button as a pill with the label inside it (track names on a listening
       exercise), instead of the bare round play glyph */
   pill?: boolean
