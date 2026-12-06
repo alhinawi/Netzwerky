@@ -763,8 +763,8 @@ export default function ScanReader({
     startPron(urls, text, say)
   }
 
-  /** one printed line of this page, in book px: the height the page's own word boxes most
-   *  often have. A fixed pitch is wrong wherever a scan is not 28 to the line, and it is
+  /** one printed line of this page, in book px: the smallest height the page's own word boxes
+   *  repeatedly have. A fixed pitch is wrong wherever a scan is not 28 to the line, and it is
    *  wrong by a whole line in the upper half of a tall box: on a2-kb/80 the 68 box is two
    *  lines and not three, the 95 box is three and not four. */
   const linePitch = (() => {
@@ -774,10 +774,10 @@ export default function ScanReader({
       if (h < 10 || h > 60) continue
       counts.set(h, (counts.get(h) ?? 0) + 1)
     }
-    let pitch = 0
-    let most = 0
-    for (const [h, n] of counts) if (n > most || (n === most && h < pitch)) { pitch = h; most = n }
-    return pitch || 28
+    // the smallest height that several boxes share: a page where most boxes wrap to two lines
+    // would otherwise report the two-line height and every box would count as one line
+    for (const h of [...counts.keys()].sort((a, b) => a - b)) if ((counts.get(h) ?? 0) >= 3) return h
+    return 28
   })()
 
   /** which sentence of a multi-sentence box a tap belongs to.
