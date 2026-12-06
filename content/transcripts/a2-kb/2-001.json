@@ -10,169 +10,197 @@
    "start": 5.04,
    "end": 9.0,
    "de": "Ah, super, die U-Bahn kommt gleich.",
-   "ar": "آه، تمام، المترو جاي على طول."
+   "ar": "آه، تمام، المترو جاي على طول.",
+   "timing": "measured"
   },
   {
    "start": 9.0,
    "end": 21.24,
    "de": "Am Max-Weber-Platz steige ich dann in die Tram.",
-   "ar": "عند ميدان ماكس فيبر هنزل أركب الترام."
+   "ar": "عند ميدان ماكس فيبر هنزل أركب الترام.",
+   "timing": "partial"
   },
   {
    "start": 21.24,
    "end": 23.86,
    "de": "Und jetzt noch zum Verkehr.",
-   "ar": "ودلوقتي نشوف المرور."
+   "ar": "ودلوقتي نشوف المرور.",
+   "timing": "measured"
   },
   {
    "start": 23.86,
    "end": 25.74,
    "de": "Es ist immer noch viel los auf den Straßen.",
-   "ar": "لسه في زحمة كتير على الطرق."
+   "ar": "لسه في زحمة كتير على الطرق.",
+   "timing": "measured"
   },
   {
    "start": 25.74,
    "end": 30.68,
    "de": "Am Isartor nach einem Unfall Stau in alle Richtungen.",
-   "ar": "عند بوابة إيزار بعد حادثة زحمة في كل الاتجاهات."
+   "ar": "عند بوابة إيزار بعد حادثة زحمة في كل الاتجاهات.",
+   "timing": "measured"
   },
   {
    "start": 30.68,
    "end": 32.8,
    "de": "Auf dem Mittleren Ring.",
-   "ar": "على الطريق الدائري الوسطاني."
+   "ar": "على الطريق الدائري الوسطاني.",
+   "timing": "measured"
   },
   {
    "start": 32.8,
    "end": 34.3,
    "de": "So ein Mist.",
-   "ar": "يا خيبة!"
+   "ar": "يا خيبة!",
+   "timing": "measured"
   },
   {
    "start": 34.3,
    "end": 36.48,
    "de": "Wo fahr ich denn jetzt am besten?",
-   "ar": "أروح منين دلوقتي أحسن؟"
+   "ar": "أروح منين دلوقتي أحسن؟",
+   "timing": "measured"
   },
   {
    "start": 36.48,
    "end": 40.42,
    "de": "Komm, Navi, sag mir mal schnell einen besseren Weg.",
-   "ar": "يلا يا نافي، قوللي بسرعة طريق أحسن."
+   "ar": "يلا يا نافي، قوللي بسرعة طريق أحسن.",
+   "timing": "measured"
   },
   {
    "start": 40.42,
    "end": 42.54,
    "de": "Jetzt rechts abbiegen.",
-   "ar": "دلوقتي خد يمين."
+   "ar": "دلوقتي خد يمين.",
+   "timing": "measured"
   },
   {
    "start": 42.54,
    "end": 46.54,
    "de": "Danach in 50 m links abbiegen.",
-   "ar": "وبعدين بعد ٥٠ متر خد شمال."
+   "ar": "وبعدين بعد ٥٠ متر خد شمال.",
+   "timing": "measured"
   },
   {
    "start": 46.54,
    "end": 60.86,
    "de": "Na, hoffentlich geht das dann schneller.",
-   "ar": "يا رب يبقى أسرع كده."
+   "ar": "يا رب يبقى أسرع كده.",
+   "timing": "measured"
   },
   {
    "start": 60.86,
    "end": 73.08,
    "de": "Nächster Halt, Am Gasteig.",
-   "ar": "المحطة الجاية، أم جاستايج."
+   "ar": "المحطة الجاية، أم جاستايج.",
+   "timing": "partial"
   },
   {
    "start": 73.08,
    "end": 74.84,
    "de": "Wie immer.",
-   "ar": "زي كل مرة."
+   "ar": "زي كل مرة.",
+   "timing": "measured"
   },
   {
    "start": 74.84,
    "end": 76.98,
    "de": "Leon ist echt nie pünktlich.",
-   "ar": "ليون عمره ما بيجي في المعاد."
+   "ar": "ليون عمره ما بيجي في المعاد.",
+   "timing": "measured"
   },
   {
    "start": 76.98,
    "end": 79.78,
    "de": "Ich rufe ihn jetzt mal an.",
-   "ar": "هكلمه دلوقتي."
+   "ar": "هكلمه دلوقتي.",
+   "timing": "measured"
   },
   {
    "start": 79.78,
    "end": 84.32,
    "de": "Das Konzert geht ja gleich los.",
-   "ar": "الحفلة هتبدأ حالًا."
+   "ar": "الحفلة هتبدأ حالًا.",
+   "timing": "measured"
   },
   {
    "start": 84.32,
    "end": 93.34,
    "de": "Die Nummer ist vorübergehend nicht erreichbar.",
-   "ar": "الرقم مش متاح مؤقتًا."
+   "ar": "الرقم مش متاح مؤقتًا.",
+   "timing": "measured"
   },
   {
    "start": 93.34,
    "end": 95.7,
    "de": "Geht es hier nie weiter?",
-   "ar": "هو إحنا مش هنتحرك هنا؟"
+   "ar": "هو إحنا مش هنتحرك هنا؟",
+   "timing": "measured"
   },
   {
    "start": 95.7,
    "end": 98.0,
    "de": "Warum fahren die nicht?",
-   "ar": "ليه مش بيمشوا؟"
+   "ar": "ليه مش بيمشوا؟",
+   "timing": "measured"
   },
   {
    "start": 98.0,
    "end": 100.1,
    "de": "Ist das nervig.",
-   "ar": "ده منرفز."
+   "ar": "ده منرفز.",
+   "timing": "measured"
   },
   {
    "start": 100.1,
    "end": 104.3,
    "de": "Immer ist so viel Verkehr und immer stehe ich im Stau, wenn ich es eilig habe.",
-   "ar": "دايمًا زحمة ودايمًا واقف في الزحمة لما أكون مستعجل."
+   "ar": "دايمًا زحمة ودايمًا واقف في الزحمة لما أكون مستعجل.",
+   "timing": "measured"
   },
   {
    "start": 104.3,
    "end": 107.62,
    "de": "Jetzt fahrt doch mal, Mensch.",
-   "ar": "يلا اتحركوا بقى يا ناس."
+   "ar": "يلا اتحركوا بقى يا ناس.",
+   "timing": "measured"
   },
   {
    "start": 107.62,
    "end": 109.58,
    "de": "Das gibt es doch nicht.",
-   "ar": "ده مش معقول."
+   "ar": "ده مش معقول.",
+   "timing": "measured"
   },
   {
    "start": 109.58,
    "end": 117.46,
    "de": "Hallo?",
-   "ar": "ألو؟"
+   "ar": "ألو؟",
+   "timing": "measured"
   },
   {
    "start": 117.46,
    "end": 119.86,
    "de": "Jetzt aber schnell.",
-   "ar": "دلوقتي بسرعة."
+   "ar": "دلوقتي بسرعة.",
+   "timing": "measured"
   },
   {
    "start": 119.86,
    "end": 122.08,
    "de": "Hoffentlich schaffe ich es noch.",
-   "ar": "يا رب ألحق."
+   "ar": "يا رب ألحق.",
+   "timing": "measured"
   },
   {
    "start": 122.08,
    "end": 123.88,
    "de": "Tamara ist bestimmt sauer.",
-   "ar": "تامارا أكيد متضايقة."
+   "ar": "تامارا أكيد متضايقة.",
+   "timing": "measured"
   }
  ],
  "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
