@@ -206,7 +206,7 @@ export function OfflineBookSummary({ book, lang, className = '' }: { book: strin
   return (
     <div className={`flex items-center justify-between gap-2 rounded-lg bg-nw/5 px-2 py-1.5 text-[11px] text-neutral-600 ${className}`}>
       <span className="min-w-0 truncate">
-        {tr(active, 'offlineHeld', { n: state.count })} · {mb(state.bytes)} {tr(active, 'offlineMb')}
+        {state.count === 1 ? tr(active, 'offlineHeldOne') : tr(active, 'offlineHeld', { n: state.count })} · {mb(state.bytes)} {tr(active, 'offlineMb')}
       </span>
       <button
         type="button"
