@@ -1692,7 +1692,16 @@ export default function ScanReader({
                       <button
                         key={c.src}
                         type="button"
-                        onClick={() => setTrTrack(c.src)}
+                        onClick={() => {
+                          // switching the panel also starts that clip, so the story the reader
+                          // picked is the one they hear: a page can queue two clips (2-006,
+                          // 2-007) and the player must not stay on the first one
+                          setTrTrack(c.src)
+                          const spot = audioSpots.find((a) => a.src.includes(c.src))
+                          if (!spot) return
+                          const at = Math.max(0, spot.src.findIndex((s) => s === c.src))
+                          play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
+                        }}
                         aria-pressed={trSrc === c.src}
                         className={`shrink-0 rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
                       >
