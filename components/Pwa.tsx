@@ -1,33 +1,65 @@
 'use client'
 
-/** Registers the service worker and keeps the device on the current build:
- *  when a deploy is waiting, a small bar offers the refresh instead of leaving
- *  the reader on a stale copy. It also offers the install prompt when Chrome
- *  makes one available, and the Home-Screen hint on iOS. */
+/** Registers the service worker and keeps the device on the current build without
+ *  ever asking: when a deploy is waiting, the page takes it at a quiet moment, as
+ *  soon as the reader has not touched it for a few seconds or the moment he comes
+ *  back to the app, and reloads onto the same URL with its hash. No bar, no
+ *  button, nothing to dismiss.
+ *
+ *  The reload is not optional: the worker drops the old shell when it activates,
+ *  so a page left running on the old build would ask for JS chunks this deploy no
+ *  longer has. A track that is playing holds the reload off. */
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { tr } from '@/lib/i18n'
 import { useStoredLang } from '@/lib/use-lang'
 
-export default function PwaManager() {
-  const [waiting, setWaiting] = useState<ServiceWorker | null>(null)
-  const [dismissed, setDismissed] = useState(false)
-  const reloading = useRef(false)
-  const lang = useStoredLang()
+const QUIET_MS = 15000
+const TICK_MS = 2000
 
+export default function PwaManager() {
   useEffect(() => {
     if (process.env.NODE_ENV !== 'production') return
     if (!('serviceWorker' in navigator)) return
 
     let registration: ServiceWorkerRegistration | null = null
     let checkTimer: ReturnType<typeof setInterval> | null = null
+    let quietTimer: ReturnType<typeof setInterval> | null = null
+    let reloading = false
+    let quietSince = Date.now()
+    let pending: ServiceWorker | null = null
 
-    const show = (worker: ServiceWorker | null) => {
-      if (worker && navigator.serviceWorker.controller) setWaiting(worker)
+    const noteTouch = () => {
+      quietSince = Date.now()
+    }
+
+    const audioPlaying = () => {
+      for (const track of Array.from(document.querySelectorAll('audio'))) {
+        if (!track.paused && !track.ended) return true
+      }
+      return false
+    }
+
+    const take = () => {
+      if (!pending || reloading) return
+      reloading = true
+      pending.postMessage({ type: 'SKIP_WAITING' })
+      // the new worker claims the page; if that is slow, reload anyway
+      setTimeout(() => {
+        if (reloading) window.location.reload()
+      }, 2500)
+    }
+
+    const maybeTake = () => {
+      if (!pending || reloading) return
+      if (document.visibilityState !== 'visible') return
+      if (audioPlaying()) return
+      if (Date.now() - quietSince < QUIET_MS) return
+      take()
     }
 
     const onControllerChange = () => {
-      if (reloading.current) window.location.reload()
+      if (reloading) window.location.reload()
     }
 
     navigator.serviceWorker.addEventListener('controllerchange', onControllerChange)
@@ -36,12 +68,16 @@ export default function PwaManager() {
       .register('/sw.js', { scope: '/' })
       .then((reg) => {
         registration = reg
-        show(reg.waiting)
+        const watch = (worker: ServiceWorker | null) => {
+          // only a worker replacing one already in charge is an update
+          if (worker && navigator.serviceWorker.controller) pending = worker
+        }
+        watch(reg.waiting)
         reg.addEventListener('updatefound', () => {
           const fresh = reg.installing
           if (!fresh) return
           fresh.addEventListener('statechange', () => {
-            if (fresh.state === 'installed') show(reg.waiting)
+            if (fresh.state === 'installed') watch(reg.waiting)
           })
         })
         // a phone that stays open for days still gets the new build
@@ -53,39 +89,27 @@ export default function PwaManager() {
 
     const onVisible = () => {
       if (document.visibilityState !== 'visible' || !registration) return
+      // he has just come back to the app: take the new build now, not later mid-read
+      quietSince = 0
       void registration.update().catch(() => {})
+      maybeTake()
     }
+
+    const touches = ['pointerdown', 'keydown', 'wheel', 'touchstart', 'scroll'] as const
+    for (const name of touches) window.addEventListener(name, noteTouch, { passive: true })
     document.addEventListener('visibilitychange', onVisible)
+    quietTimer = setInterval(maybeTake, TICK_MS)
 
     return () => {
       navigator.serviceWorker.removeEventListener('controllerchange', onControllerChange)
       document.removeEventListener('visibilitychange', onVisible)
+      for (const name of touches) window.removeEventListener(name, noteTouch)
       if (checkTimer) clearInterval(checkTimer)
+      if (quietTimer) clearInterval(quietTimer)
     }
   }, [])
 
-  if (!waiting || dismissed) return null
-
-  const apply = () => {
-    reloading.current = true
-    waiting.postMessage({ type: 'SKIP_WAITING' })
-    // the new worker claims the page; if controllerchange is slow, reload anyway
-    setTimeout(() => {
-      if (reloading.current) window.location.reload()
-    }, 2500)
-  }
-
-  return (
-    <div className="fixed inset-x-2 top-2 z-50 mx-auto flex max-w-md items-center gap-2 rounded-xl border border-neutral-200 bg-white/95 px-3 py-2 shadow-lg backdrop-blur">
-      <span className="min-w-0 flex-1 text-[13px] font-medium text-neutral-800">{tr(lang, 'updateReady')}</span>
-      <button type="button" onClick={apply} className="shrink-0 rounded-md bg-nw px-3 py-1.5 text-[12.5px] font-semibold text-white">
-        {tr(lang, 'updateNow')}
-      </button>
-      <button type="button" onClick={() => setDismissed(true)} className="shrink-0 rounded-md border border-neutral-300 px-2.5 py-1.5 text-[12.5px] text-neutral-600">
-        {tr(lang, 'updateLater')}
-      </button>
-    </div>
-  )
+  return null
 }
 
 type PromptEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> }
