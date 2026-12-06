@@ -239,7 +239,7 @@ export function OfflineBookSummary({ book, lang, className = '' }: { book: strin
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mb-2 flex items-center justify-between">
-              <span className="text-[14px] font-semibold text-neutral-800">{tr(active, 'freeTitle')}</span>
+              <span className="text-[14px] font-semibold text-neutral-800">{tr(active, 'offlineFree')}</span>
               <button type="button" onClick={() => setOpen(false)} aria-label={tr(active, 'close')} className="rounded-md px-2 py-1 text-[13px] text-neutral-400">
                 ✕
               </button>
