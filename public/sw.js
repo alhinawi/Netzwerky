@@ -129,7 +129,7 @@ self.addEventListener('fetch', (event) => {
   if (sameOrigin && url.pathname.startsWith('/api/')) return
 
   if (request.mode === 'navigate') {
-    event.respondWith(navigate(request))
+    event.respondWith(navigate(request, event))
     return
   }
   // the client router asks for <route>/index.txt?_rsc=<hash>: the hash changes with
@@ -151,20 +151,31 @@ const NAV_TIMEOUT_MS = 9000
  *  win and hand over the new build, and then the copy on the device answers. */
 const NAV_TIMEOUT_CACHED_MS = 1750
 
-async function navigate(request) {
+async function navigate(request, event) {
   const cached = await caches.match(request)
   // no connection: do not wait for a fetch that cannot answer, the copy on the device
   // (or the offline page) answers at once
   if (self.navigator.onLine === false) return cached || offlinePage()
   // a page we cannot show yet may take its time; one we already have may not
   const budget = cached ? NAV_TIMEOUT_CACHED_MS : NAV_TIMEOUT_MS
+  const network = fetch(request)
   try {
     const response = await Promise.race([
-      fetch(request),
+      network,
       new Promise((resolve) => setTimeout(() => resolve(null), budget)),
     ])
-    // too slow to be an answer: the copy on the device serves the page
-    if (!response) return cached || offlinePage()
+    // too slow to be an answer: the copy on the device serves the page, and the answer that
+    // lost the race is stored behind the reader when it lands, so the next navigation is
+    // current. It never touches this response: a late answer may not delay or fail the page.
+    if (!response) {
+      if (cached) {
+        const late = network
+          .then((after) => { if (after && after.ok && !after.redirected) remember(request, after.clone()) })
+          .catch(() => {})
+        if (event && typeof event.waitUntil === 'function') event.waitUntil(late)
+      }
+      return cached || offlinePage()
+    }
     if (response.ok) {
       remember(request, response.clone())
       return response
