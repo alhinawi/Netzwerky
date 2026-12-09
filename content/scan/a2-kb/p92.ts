@@ -54,6 +54,7 @@ export const p92: ScanPage = {
     { id: 'q2', x: 216, y: 1619, w: 188, h: 28, text: 'Wie fühlen Sie sich?', ar: 'حاسس بإيه؟' },
   ],
   audio: [
+    { id: 'a2_13', x: 790, y: 1353, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-013.mp3'], label: 'Gut gesagt (2.13)' },
   ],
   fields: [
     { id: 'f1', group: '3a', x: 208, y: 275, w: 56, h: 26, answer: 'C', label: '3a 1' },
