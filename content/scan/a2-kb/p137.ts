@@ -55,6 +55,7 @@ export const p137: ScanPage = {
     { id: 't45', x: 182, y: 1631, w: 852, h: 30, text: 'Ich war letztes Jahr in Wien und da habe ich das Schloss Schönbrunn besucht. Es ist …', ar: 'السنة اللي فاتت كنت في فيينا وزرت قصر شونبرون. هو …' },
   ],
   audio: [
+    { id: 'a2_47_48_49_50_51', x: 22, y: 1384, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-047.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-048.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-049.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-050.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-051.mp3'], label: 'Hörtext (2.47-51)', srcLabels: ['Hörtext · Teil 1 (2.47)', 'Hörtext · Teil 2 (2.48)', 'Hörtext · Teil 3 (2.49)', 'Hörtext · Teil 4 (2.50)', 'Hörtext · Teil 5 (2.51)'] },
   ],
   fields: [
     { id: 'fD', group: '1a', x: 568, y: 405, w: 30, h: 30, answer: '3', label: 'Bild D' },
