@@ -28,11 +28,11 @@ export const p87: ScanPage = {
     { id: 'w18', x: 118, y: 1550, w: 860, h: 36, text: 'e Schreiben Sie Ihre Geschichte. Lesen Sie die Geschichte dann den anderen Gruppen vor.', ar: 'ه اكتبوا قصتكم. اقراوها بعدين للمجموعات التانية.' },
   ],
   audio: [
-    // 11b and 11c hear the same two stories, "Eins" and "Zwei": 11b orders them against the
-    // photos, 11c hears them again and fills the sentences. Each spot names the story that is
-    // playing, so the player says which one he is hearing.
-    { id: 'a2_6', x: 74, y: 888, w: 34, h: 40, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-006.mp3', '/site-audio/a2/kb/NWn_A2_KB_Audio_2-007.mp3'], label: 'Aufgabe 11b (2.6, 2.7)', srcLabels: ['Aufgabe 11b · Geschichte 1 (2.6)', 'Aufgabe 11b · Geschichte 2 (2.7)'] },
-    { id: 'a2_7', x: 79, y: 956, w: 34, h: 40, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-006.mp3', '/site-audio/a2/kb/NWn_A2_KB_Audio_2-007.mp3'], label: 'Aufgabe 11c (2.6, 2.7)', srcLabels: ['Aufgabe 11c · Geschichte 1 (2.6)', 'Aufgabe 11c · Geschichte 2 (2.7)'] },
+    // Exercise 13b and 13c both use the four Zug-Geschichten the icon marks "2.6-9": b orders
+    // them against photos A-D, c hears them again and fills the sentences. One spot on the icon
+    // with all four, so the player names the story that is playing. Tracks 1 and 2 open with the
+    // spoken "Eins."/"Zwei."; 3 and 4 follow that numbering.
+    { id: 'a2_6_7_8_9', x: 10, y: 592, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-006.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-007.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-008.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-009.mp3'], label: 'Aufgabe 13b/c (2.6-9)', srcLabels: ['Aufgabe 13b · Geschichte 1 (2.6)', 'Aufgabe 13b · Geschichte 2 (2.7)', 'Aufgabe 13b · Geschichte 3 (2.8)', 'Aufgabe 13b · Geschichte 4 (2.9)'] },
   ],
   fields: [
     { id: 'f1', group: '13b', x: 197, y: 508, w: 40, h: 26, answer: '2', label: '13b Foto A' },
