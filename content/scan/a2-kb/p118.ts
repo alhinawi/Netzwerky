@@ -69,6 +69,7 @@ export const p118: ScanPage = {
     { id: 'p2B', x: 1005, y: 1699, w: 32, h: 28, text: '2B', ar: '٢ب' },
   ],
   audio: [
+    { id: 'a2_35_36', x: 68, y: 272, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-035.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-036.mp3'], label: 'Hörtext (2.35-36)', srcLabels: ['Hörtext · Teil 1 (2.35)', 'Hörtext · Teil 2 (2.36)'] },
   ],
   fields: [
     { id: 'c0r', group: '3c', x: 977, y: 634, w: 25, h: 24, answer: 'x', label: '3c 1 richtig', kind: 'check' },

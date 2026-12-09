@@ -32,6 +32,7 @@ export const p126: ScanPage = {
     { id: 'w21', x: 510, y: 1650, w: 415, h: 30, text: 'Als Michael Klein 10 Jahre alt war, hat er …', ar: 'لما مايكل كلاين كان عنده ١٠ سنين، كان …' },
   ],
   audio: [
+    { id: 'a2_42', x: 86, y: 1313, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-042.mp3'], label: 'Hörtext (2.42)' },
   ],
   fields: [
     { id: 'f1', group: '1b', x: 362, y: 1387, w: 845, h: 32, answer: 'der Mutter bei der Arbeit im Kiosk helfen, mit Freunden draußen sein und spielen', label: '1b Mit 10 Jahren' },
