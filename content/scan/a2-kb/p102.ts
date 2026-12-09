@@ -40,6 +40,8 @@ export const p102: ScanPage = {
     { id: 'w30', x: 170, y: 1428, w: 920, h: 170, text: 'Ihre Lieblingsband gibt ein Konzert in Ihrer Stadt. | Das Konzert von Ihrer Lieblingsband fällt aus, der Sänger ist krank. | Ihre Lieblingsschauspielerin spielt vielleicht bald in Ihrer Lieblingsserie mit. | Sie haben eine Reise nach Berlin gewonnen. | Sie wollen mit Freunden eine Radtour machen. Ihr Fahrrad ist kaputt. | Sie wollen mit Freunden klettern, aber es regnet. Der Wetterbericht ist aber gut. | Ihr Lieblingsverein hat ein wichtiges Spiel verloren. | Sie haben Ihr Handy verloren. Sie suchen es zusammen mit einem Freund.', ar: 'الفريق الموسيقي المفضل بتاعك بيعمل حفلة في مدينتك. | حفلة فريقك المفضل اتلغت، المغني عيان. | ممثلتك المفضلة ممكن تمثل قريب في مسلسلك المفضل. | كسبت رحلة لبرلين. | عايز تعمل رحلة عجل مع صحابك، بس عجلتك خربانة. | عايز تتسلق مع صحابك بس الدنيا بتمطر، بس النشرة الجوية كويسة. | فريقك المفضل خسر ماتش مهم. | موبايلك ضاع وبتدور عليه مع صاحبك.' },
   ],
   audio: [
+    { id: 'a2_20_21_22', x: 81, y: 890, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-020.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-021.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-022.mp3'], label: 'Aufgabe 3c (2.20-22)', srcLabels: ['Aufgabe 3c · Teil 1 (2.20)', 'Aufgabe 3c · Teil 2 (2.21)', 'Aufgabe 3c · Teil 3 (2.22)'] },
+    { id: 'a2_23', x: 813, y: 873, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-023.mp3'], label: 'Gut gesagt (2.23)' },
   ],
   fields: [
     { id: 'f1', group: '3c', x: 256, y: 763, w: 40, h: 34, kind: 'text', answer: '3', label: '3c Foto A' },
