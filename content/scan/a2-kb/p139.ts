@@ -97,6 +97,8 @@ export const p139: ScanPage = {
     { id: 'ex32', x: 432, y: 1665, w: 251, h: 28, text: 'In dem Lied geht es um …', ar: 'الأغنية بتتكلم عن …' },
   ],
   audio: [
+    { id: 'a2_53', x: 701, y: 556, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-053.mp3'], label: 'Gut gesagt (2.53)' },
+    { id: 'a2_54', x: 24, y: 816, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-054.mp3'], label: 'Aufgabe 5a (2.54)' },
   ],
   fields: [
     { id: 'cb1a', group: '4c', x: 583, y: 310, w: 20, h: 20, answer: '', label: '4c 1 Sachen', kind: 'check' },
