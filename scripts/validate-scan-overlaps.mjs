@@ -3,11 +3,13 @@
 //     page's words list. The later box wins the tap at that point, so the
 //     covered box shows the neighbour's popup (reviewer class "wrong popup":
 //     a2-kb/61 '8'->'a', b1-kb/24 'b'->'Sehen', a2-kb/10 'Julia'->'habe').
-//  2. Any pair of OVERLAPPING boxes where the earlier box's center clears the
-//     later box by less than 4 page-px: at phone scale a page-px is ~0.3 CSS
-//     px, so subpixel rounding lands the center tap inside the neighbour
-//     (a2-kb/54 'der Pass'->'Beamtin'). Fix by separating the boxes onto
-//     their printed lines.
+//  2. Any pair where the earlier box's center falls inside the LATER box's GROWN
+//     rect, grown by the reader's own rule (half the gap to the neighbour, capped
+//     at MAX_GAP/2 = 13, full 13 whenever two boxes overlap), plus a MARGIN of 10
+//     content units. The drawn rects are the wrong object: ScanReader pads the hit
+//     area, so a box whose center clears its neighbour's drawn rect can still lose
+//     the tap. The old 4 page-px test passed the whole 4-to-13 band, which is how
+//     five a1-ab pairs and all 28 on glossar-a2 p11 read as clean while failing.
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -35,20 +37,48 @@ for (const dir of roots) {
     const boxes = []
     let m
     while ((m = re.exec(wm))) boxes.push({ id: m[1], x: +m[2], y: +m[3], w: +m[4], h: +m[5], text: m[6] })
+    // The reader grows every box's hit area toward its neighbours by half the gap
+    // to that neighbour, capped at MAX_GAP/2, and falls back to the full MAX_GAP/2
+    // on every side whenever two boxes overlap at all. A box's centre is therefore
+    // lost to a LATER box whenever that later box's GROWN rect reaches the centre,
+    // which is a much wider set than the drawn rects suggest. Measure the grown
+    // rect, not the drawn one: that is the object a finger meets.
+    const MAX_GAP = 26
+    // repair target: a box's centre must clear a neighbour's grown rect by this much
+    const MARGIN = 10
+    const pads = (r) => {
+      let up = MAX_GAP, down = MAX_GAP, left = MAX_GAP, right = MAX_GAP
+      for (const o of boxes) {
+        if (o === r) continue
+        const vOverlap = Math.min(r.x + r.w, o.x + o.w) - Math.max(r.x, o.x)
+        const hOverlap = Math.min(r.y + r.h, o.y + o.h) - Math.max(r.y, o.y)
+        if (vOverlap > 0) {
+          if (o.y + o.h <= r.y + 0.5) up = Math.min(up, r.y - (o.y + o.h))
+          else if (o.y >= r.y + r.h - 0.5) down = Math.min(down, o.y - (r.y + r.h))
+        }
+        if (hOverlap > 0) {
+          if (o.x + o.w <= r.x + 0.5) left = Math.min(left, r.x - (o.x + o.w))
+          else if (o.x >= r.x + r.w - 0.5) right = Math.min(right, o.x - (r.x + r.w))
+        }
+      }
+      return { t: Math.max(0, up) / 2, b: Math.max(0, down) / 2, l: Math.max(0, left) / 2, r: Math.max(0, right) / 2 }
+    }
+    const grownRects = boxes.map((r) => {
+      const p = pads(r)
+      return { x: r.x - p.l, y: r.y - p.t, w: r.w + p.l + p.r, h: r.h + p.t + p.b }
+    })
     boxes.forEach((small, i) => {
       const cx = small.x + small.w / 2
       const cy = small.y + small.h / 2
       for (let j = i + 1; j < boxes.length; j++) {
         const big = boxes[j]
-        if (cx >= big.x && cx <= big.x + big.w && cy >= big.y && cy <= big.y + big.h) {
+        const inside = (r) => cx >= r.x - MARGIN && cx <= r.x + r.w + MARGIN && cy >= r.y - MARGIN && cy <= r.y + r.h + MARGIN
+        if (inside(big)) {
           violations.push({ page: path.join(dir, f), marker: small, coveredBy: big, kind: 'center-covered' })
           continue
         }
-        const overlap = small.x < big.x + big.w && big.x < small.x + small.w && small.y < big.y + big.h && big.y < small.y + small.h
-        if (overlap) {
-          const dx = Math.max(big.x - cx, 0, cx - (big.x + big.w))
-          const dy = Math.max(big.y - cy, 0, cy - (big.y + big.h))
-          if (Math.hypot(dx, dy) < 4) violations.push({ page: path.join(dir, f), marker: small, coveredBy: big, kind: 'near-touch' })
+        if (inside(grownRects[j])) {
+          violations.push({ page: path.join(dir, f), marker: small, coveredBy: big, kind: 'center-in-pad' })
         }
       }
     })
