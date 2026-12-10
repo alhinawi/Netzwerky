@@ -43,6 +43,15 @@ for (const dir of roots) {
     // lost to a LATER box whenever that later box's GROWN rect reaches the centre,
     // which is a much wider set than the drawn rects suggest. Measure the grown
     // rect, not the drawn one: that is the object a finger meets.
+    // Known over-flag of the model above, measured on the live build at 1400 and 390:
+    // a2-kb p132 b56/b58/b60/b62/b67/b70/b71 and a2-kb p56 b67 really do lose their
+    // centre (the later box's hit area crosses the centre by about 7 image units), but
+    // a1-ab p55 b12, b13 and b14 do not. There the drawn rects already overlap, the
+    // neighbour's drawn rect stops about 10 CSS px above the centre at 1400, and its
+    // real pad covers only half that gap, so it never reaches the centre. The full
+    // MAX_GAP/2 overlap fallback is what flags those three: a band-0 flag on
+    // overlapping rects is a lead to check, not a defect to repair, and it must never
+    // be "fixed" by shrinking a box's height.
     const MAX_GAP = 26
     // repair target: a box's centre must clear a neighbour's grown rect by this much
     const MARGIN = 10
@@ -55,10 +64,14 @@ for (const dir of roots) {
         if (vOverlap > 0) {
           if (o.y + o.h <= r.y + 0.5) up = Math.min(up, r.y - (o.y + o.h))
           else if (o.y >= r.y + r.h - 0.5) down = Math.min(down, o.y - (r.y + r.h))
+          else if (o.y + o.h <= r.y + r.h / 2) up = 0
+          else if (o.y >= r.y + r.h / 2) down = 0
         }
         if (hOverlap > 0) {
           if (o.x + o.w <= r.x + 0.5) left = Math.min(left, r.x - (o.x + o.w))
           else if (o.x >= r.x + r.w - 0.5) right = Math.min(right, o.x - (r.x + r.w))
+          else if (o.x + o.w <= r.x + r.w / 2) left = 0
+          else if (o.x >= r.x + r.w / 2) right = 0
         }
       }
       return { t: Math.max(0, up) / 2, b: Math.max(0, down) / 2, l: Math.max(0, left) / 2, r: Math.max(0, right) / 2 }
