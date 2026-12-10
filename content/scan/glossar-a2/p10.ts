@@ -51,7 +51,7 @@ export const p10: ScanPage = {
     { id: 'w41', x: 222, y: 1361, w: 94, h: 28, text: "schlimm", ar: "سيء ، رديء" },
     { id: 'w42', x: 225, y: 1388, w: 130, h: 28, text: "der Tango, -s", ar: "التانجو ، رقصة التانجو" },
     { id: 'w43', x: 225, y: 1418, w: 167, h: 28, text: "die Tango-Musik (Sg.)", ar: "موسيقى التانجو" },
-    { id: 'w44', x: 225, y: 1441, w: 133, h: 28, text: "unterrichten", ar: "يُدرّس ، يُعلّم" },
+    { id: 'w44', x: 225, y: 1441, w: 133, h: 28, text: "unterrichten", ar: "يُدرِّس ، يُعلّم" },
     { id: 'w45', x: 225, y: 1470, w: 124, h: 28, text: "der Verkehr (Sg.)", ar: "المرور ، حركة المرور ، حركة السير" },
     { id: 'w46', x: 225, y: 1497, w: 174, h: 30, text: "die Währung, -en", ar: "العملة النقدية" },
     { id: 'w47', x: 224, y: 1523, w: 123, h: 27, text: "wohl|fühlen (sich)", ar: "يشعر بارتياح" },
