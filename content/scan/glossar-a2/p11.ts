@@ -9,9 +9,9 @@ export const p11: ScanPage = {
   height: 1754,
   words: [
     { id: 'w1', x: 225, y: 162, w: 119, h: 29, text: "die Zeile, -n", ar: "السطر ؛ الصف" },
-    // الملاحظة: الشكل غير محسوم على السكان — shape unresolved on the scan (the mark is about 3 px at native resolution), damma (U+064F) chosen because the indicative of this verb ends in -u, do not change without a better scan
+    // الملاحظة: الحلقة الصغيرة فوق النون الأخيرة قُرِئت سكوناً وأُبقيت كما فى المطبوع — small ring read as a sukun and kept as printed; hollow ring, the damma in this book is a solid blob; unusual on a word-final nun, do not remove it later
 
-    { id: 'w2', x: 222, y: 186, w: 136, h: 28, text: "strukturieren", ar: "يهيكل ، يبنى ، يكوّنُ" },
+    { id: 'w2', x: 222, y: 186, w: 136, h: 28, text: "strukturieren", ar: "يهيكل ، يبنى ، يكوّنْ" },
     { id: 'w3', x: 225, y: 215, w: 172, h: 30, text: "das Gegenteil, -e", ar: "العكس ، النقيض" },
     { id: 'w4', x: 225, y: 264, w: 129, h: 28, text: "unordentlich", ar: "غير مرتب ، غير منظم" },
     { id: 'w5', x: 225, y: 291, w: 153, h: 28, text: "unsympathisch", ar: "غير جذاب ، سمح" },
