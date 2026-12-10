@@ -1,15 +1,20 @@
 'use client'
 
 /** Registers the service worker and keeps the device on the current build without
- *  ever asking: the worker skips waiting as soon as its shell is installed, so a
- *  deploy takes control on its own, and the page reloads onto the same URL with its
- *  hash the moment that happens. No bar, no button, nothing to dismiss.
+ *  ever asking: a deploy's worker installs and then waits, the page takes it at the
+ *  next moment that is safe and reloads onto the same URL with its hash. No bar, no
+ *  button, nothing to dismiss.
  *
- *  The reload is not optional and it is not deferred: the worker drops the old shell
- *  when it activates, so a page left running on the old build would ask for JS chunks
- *  this deploy no longer has. Holding the reload while a track played was tried and
- *  dropped: it saved the audio only while the reader stayed put, and the first in-app
- *  navigation then loaded a document anyway, with a React hydration error on top. */
+ *  The waiting half is what makes the reader safe. The worker drops the old shell when
+ *  it activates, so a page left running on the old build would ask for JS chunks this
+ *  deploy no longer has; activating mid-lesson would therefore force exactly the reload
+ *  this component may not make. So the worker waits, the old build keeps its shell, and
+ *  the page only asks for the switch where a reload costs nothing: an open app, a
+ *  foreground return, or a page that is not a lesson.
+ *
+ *  A lesson page holds an open exercise, typed answers and a playing track, so the
+ *  deploy waits there and is taken the first time the app is opened, or left, at a page
+ *  that is not a lesson. */
 
 import { useEffect, useState } from 'react'
 import { tr } from '@/lib/i18n'
@@ -17,14 +22,23 @@ import { useStoredLang } from '@/lib/use-lang'
 
 const RELOAD_KEY = 'nw-sw-reload'
 const RELOAD_GUARD_MS = 5000
+/** The lesson view (/read/<book>/<page>/): an open exercise, typed answers, a track
+ *  that is playing. A reload here costs the reader his place, so it never happens. */
+const LESSON = /^\/read\/[^/]+\/[^/]+\/?$/
+/** How often an already installed deploy gets another chance to be taken. Local only:
+ *  it reads the registration, it does not ask the network. */
+const TICK_MS = 4000
 
 export default function PwaManager() {
   useEffect(() => {
     if (process.env.NODE_ENV !== 'production') return
     if (!('serviceWorker' in navigator)) return
 
+    let registration: ServiceWorkerRegistration | null = null
     let checkTimer: ReturnType<typeof setInterval> | null = null
+    let tickTimer: ReturnType<typeof setInterval> | null = null
     let reloading = false
+    let taking = false
     // the worker that answered this load is not a build to move away from
     let controlled = !!navigator.serviceWorker.controller
 
@@ -60,21 +74,88 @@ export default function PwaManager() {
 
     navigator.serviceWorker.addEventListener('controllerchange', onControllerChange)
 
-    let registration: ServiceWorkerRegistration | null = null
+    /** The reader is somewhere a reload is free. A lesson page is not. */
+    const safeNow = () => !LESSON.test(window.location.pathname)
+
+    /** Take the waiting deploy if this page can afford the reload. Asking the worker to
+     *  skip waiting is the only thing that moves it; the reload follows on
+     *  controllerchange, so a worker that never activates never reloads the page. */
+    const take = () => {
+      if (reloading || taking || !registration || !safeNow()) return
+      const waiting = registration.waiting
+      if (!waiting) return
+      taking = true
+      waiting.postMessage({ type: 'SKIP_WAITING' })
+      // A waiting worker that has been started once already can ignore skipWaiting, and
+      // then nothing would ever move it. Force the switch the other way instead: with the
+      // registration gone the page is uncontrolled, so a reload fetches this build from
+      // the host and the fresh registration installs on top of it. Only ever at a point
+      // where a reload costs nothing.
+      window.setTimeout(() => {
+        void force()
+      }, 1500)
+    }
+
+    const force = async () => {
+      // he may have opened a lesson in the second since take() was called
+      if (reloading || !safeNow()) {
+        taking = false
+        return
+      }
+      try {
+        const reg = await navigator.serviceWorker.getRegistration()
+        // it took the message after all, or there is nothing left to take
+        if (!reg || !reg.waiting) return
+        await reg.unregister()
+      } catch (e) {
+        // nothing was changed: the next launch tries again
+        taking = false
+        return
+      }
+      reload()
+    }
+
+    /** A worker that reaches 'installed' while another one still answers this page is
+     *  this deploy, waiting on us. */
+    const watch = (worker: ServiceWorker | null) => {
+      if (!worker) return
+      worker.addEventListener('statechange', () => {
+        if (worker.state === 'installed' && navigator.serviceWorker.controller) take()
+      })
+    }
+
+    /** Ask the host whether there is a newer build, then take it if it is here and the
+     *  page is somewhere a reload costs nothing. update() is a real check, not the
+     *  browser's throttled navigation-time one, which is why an app opened after a
+     *  deploy does not have to wait for the next launch. */
+    const check = () => {
+      if (!registration) return
+      void registration
+        .update()
+        .then(() => take())
+        .catch(() => {})
+    }
+
     navigator.serviceWorker
       .register('/sw.js', { scope: '/' })
       .then((reg) => {
         registration = reg
+        watch(reg.installing || reg.waiting)
+        reg.addEventListener('updatefound', () => watch(reg.installing))
+        // a deploy that installed before this page opened is already waiting
+        take()
+        check()
         // a phone that stays open for days still gets the new build
-        checkTimer = setInterval(() => {
-          void reg.update().catch(() => {})
-        }, 30 * 60 * 1000)
+        checkTimer = setInterval(check, 30 * 60 * 1000)
+        // the reader left the lesson: the deploy he could not be given there
+        tickTimer = setInterval(take, TICK_MS)
       })
       .catch(() => {})
 
     const onVisible = () => {
-      if (document.visibilityState !== 'visible' || !registration) return
-      void registration.update().catch(() => {})
+      if (document.visibilityState !== 'visible') return
+      take()
+      check()
     }
 
     document.addEventListener('visibilitychange', onVisible)
@@ -83,6 +164,7 @@ export default function PwaManager() {
       navigator.serviceWorker.removeEventListener('controllerchange', onControllerChange)
       document.removeEventListener('visibilitychange', onVisible)
       if (checkTimer) clearInterval(checkTimer)
+      if (tickTimer) clearInterval(tickTimer)
     }
   }, [])
 
