@@ -1017,6 +1017,25 @@ export default function ScanReader({
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
   })
+  // A printed play mark is small, and on a phone its scan-space rect can work out to
+  // 9-13px: smaller than the 14px play triangle inside it, so the triangle spilled out
+  // of the circle and the button read as broken rather than small. Below 16px the
+  // button is grown about its own centre, which leaves the icon a margin and takes the
+  // tap area to 30px. It keeps sitting on the printed speaker glyph (it can only gain
+  // coverage, never lose it). Above 16px nothing changes, so desktop is untouched.
+  const spotStyle = (a: { x: number; y: number; w: number; h: number }) => {
+    const sc = sheetW / W
+    if (!sc) return boxStyle(a)
+    const w = a.w * sc
+    const h = a.h * sc
+    const MIN = 16
+    if (w >= MIN && h >= MIN) return boxStyle(a)
+    const w2 = Math.max(w, MIN)
+    const h2 = Math.max(h, MIN)
+    const cx = (a.x + a.w / 2) * sc
+    const cy = (a.y + a.h / 2) * sc
+    return { left: `${cx - w2 / 2}px`, top: `${cy - h2 / 2}px`, width: `${w2}px`, height: `${h2}px` }
+  }
   // Text inputs get a 22px floor for tap-ability, but on dense stacked rows
   // (a1-kb/130 f-an*, p118 f2..f7b, p140 7c, a2-kb/13/16/108/117/128/133/134)
   // the pitch between blanks is only ~10-14 rendered px, so any floor taller
@@ -1671,7 +1690,7 @@ export default function ScanReader({
               key={a.id}
               onClick={(e) => { e.stopPropagation(); setActiveSpotId(a.id); play(a.src, a.label, a.srcLabels) }}
               className={`absolute flex items-center justify-center font-bold text-white transition ${a.pill ? 'h-[22px] min-w-[46px] rounded-full px-2 text-[11px] tabular-nums' : 'rounded-full text-[11px]'} ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
-              style={a.pill ? { left: pct(a.x, W), top: pct(a.y, H) } : boxStyle(a)}
+              style={a.pill ? { left: pct(a.x, W), top: pct(a.y, H) } : spotStyle(a)}
               title={a.label}
               aria-label={a.label}
             >
