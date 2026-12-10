@@ -158,8 +158,32 @@ const NAV_TIMEOUT_MS = 9000
  *  win and hand over the new build, and then the copy on the device answers. */
 const NAV_TIMEOUT_CACHED_MS = 1750
 
+/** Look a request up in this build first, then in what a downloaded lesson needs, then
+ *  anywhere else. A bare caches.match() answers from the oldest cache on the origin, and
+ *  after a deploy that is the previous build's shell: on a slow or missing connection the
+ *  page then comes back as that older build, with the chunks it names. This build's own
+ *  caches are asked first, so a shared URL is always this deploy's file; a lesson keeps
+ *  its own files and the shell of the build it was taken from, which are asked next. */
+async function lookup(request) {
+  const mine = await caches.match(request, { cacheName: SHELL })
+  if (mine) return mine
+  const run = await caches.match(request, { cacheName: RUNTIME })
+  if (run) return run
+  const rest = (await caches.keys()).filter((name) => name !== SHELL && name !== RUNTIME)
+  const order = [
+    ...rest.filter((name) => name.startsWith(LESSON)),
+    ...rest.filter((name) => name.startsWith('nw-shell-')),
+    ...rest.filter((name) => !name.startsWith(LESSON) && !name.startsWith('nw-shell-')),
+  ]
+  for (const name of order) {
+    const hit = await caches.match(request, { cacheName: name })
+    if (hit) return hit
+  }
+  return undefined
+}
+
 async function navigate(request, event) {
-  const cached = await caches.match(request)
+  const cached = await lookup(request)
   // no connection: do not wait for a fetch that cannot answer, the copy on the device
   // (or the offline page) answers at once
   if (self.navigator.onLine === false) return cached || offlinePage()
@@ -198,7 +222,7 @@ async function navigate(request, event) {
 /** A page that is not on the device must never end as the browser's own error page. */
 async function offlinePage() {
   try {
-    const cached = await caches.match(key(OFFLINE))
+    const cached = await lookup(key(OFFLINE))
     if (cached) return cached
   } catch (e) {
     /* fall through to the built-in page */
@@ -215,7 +239,7 @@ async function offlinePage() {
 
 async function rsc(request, url) {
   const clean = url.origin + url.pathname
-  const cached = await caches.match(key(clean))
+  const cached = await lookup(key(clean))
   const offline = () => new Response('', { status: 503, statusText: 'offline' })
   if (self.navigator.onLine === false) return cached || offline()
   try {
@@ -281,7 +305,7 @@ async function sameBody(a, b) {
  *  downloaded lesson's included, so the copy kept for offline use is the recording the
  *  host serves now and not a second stale one. Nothing is written when the bytes match. */
 async function replaceStored(request, response) {
-  const stored = await caches.match(request)
+  const stored = await lookup(request)
   if (stored && (await sameBody(stored.clone(), response.clone()))) return
   let inRuntime = false
   for (const name of await caches.keys()) {
@@ -294,7 +318,7 @@ async function replaceStored(request, response) {
       await cache.put(request, response.clone())
     }
   }
-  if (inRuntime || !(await caches.match(request))) await remember(request, response.clone(), new URL(request.url))
+  if (inRuntime || !(await lookup(request))) await remember(request, response.clone(), new URL(request.url))
 }
 
 /** Ask the host for the track and keep the answer if it really is audio. The audio host
@@ -323,7 +347,7 @@ async function fetchTrack(request) {
  *  recording has changed. A track that is not stored, or whose stored body is the wrong
  *  kind, goes to the network first: there the cache has nothing worth the wait. */
 async function audioAsset(request, url, event) {
-  const hit = await caches.match(request)
+  const hit = await lookup(request)
   if (hit) {
     if (kindCheck('audio', hit) === 'poison') {
       await purge(request)
@@ -338,7 +362,7 @@ async function audioAsset(request, url, event) {
 async function asset(request, url, event) {
   const kind = kindOf(url)
   if (kind === 'audio') return audioAsset(request, url, event)
-  const hit = await caches.match(request)
+  const hit = await lookup(request)
   if (hit) {
     if (kindCheck(kind, hit) !== 'poison') return hit
     await purge(request)
