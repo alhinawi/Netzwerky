@@ -37,8 +37,8 @@ export const p56: ScanPage = {
     { id: 'b63', x: 1050, y: 1560, w: 74, h: 30, text: 'Um …', ar: 'الساعة …' },
   ],
   audio: [
-    { id: 'a4a', x: 76, y: 261, w: 72, h: 36, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-068.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-069.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-070.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-071.mp3'], label: '4a' },
-    { id: 'a5b', x: 76, y: 1318, w: 72, h: 36, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-072.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-073.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-074.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-075.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-076.mp3'], label: '5b' },
+    { id: 'a4a', x: 70, y: 228, w: 72, h: 60, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-068.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-069.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-070.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-071.mp3'], label: '4a' },
+    { id: 'a5b', x: 70, y: 1289, w: 72, h: 59, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-072.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-073.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-074.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-075.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-076.mp3'], label: '5b' },
   ],
   fields: [
     { id: 'f4a-A', group: 'g4a', x: 110, y: 523, w: 30, h: 28, label: 'Bild A', kind: 'text' },

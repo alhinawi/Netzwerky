@@ -41,7 +41,7 @@ export const p141: ScanPage = {
     { id: 'i10c', x: 165, y: 1548, w: 805, h: 30, text: 'c · Schreiben Sie zu zweit Sätze wie in 10b. Arbeiten Sie mit der Wortliste im Anhang.', ar: 'ج · اكتبوا في ثنائي جمل زي ١٠ب. اشتغلوا بقايمة الكلمات في الملحق.' },
   ],
   audio: [
-    { id: 'a10a', x: 83, y: 1131, w: 72, h: 69, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-060.mp3'], label: '10a' },
+    { id: 'a10a', x: 69, y: 1114, w: 72, h: 69, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-060.mp3'], label: '10a' },
     { id: 'a10b', x: 83, y: 1355, w: 72, h: 69, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-061.mp3'], label: '10b' },
   ],
   fields: [

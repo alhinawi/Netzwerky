@@ -35,8 +35,8 @@ export const p60: ScanPage = {
     { id: 'd4', x: 775, y: 1547, w: 289, h: 36, text: 'Ja, das geht. Vielen Dank. / Ja, danke.', ar: '● أيوه، ينفع. شكرًا جزيلًا. / أيوه، شكرًا.' },
   ],
   audio: [
-    { id: 'a13a', x: 76, y: 259, w: 58, h: 33, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-080.mp3'], label: '13a' },
-    { id: 'a13b', x: 655, y: 652, w: 52, h: 33, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-081.mp3'], label: '13b' },
+    { id: 'a13a', x: 74, y: 224, w: 58, h: 60, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-080.mp3'], label: '13a' },
+    { id: 'a13b', x: 641, y: 625, w: 52, h: 63, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-081.mp3'], label: '13b' },
   ],
   fields: [
     { id: 'f13a-2', group: 'g13a', x: 681, y: 355, w: 44, h: 27, label: '2 → Antwort', kind: 'text' },

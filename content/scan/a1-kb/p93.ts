@@ -30,7 +30,7 @@ export const p93: ScanPage = {
   ],
   audio: [
     { id: 'a5a', x: 73, y: 226, w: 50, h: 55, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-015.mp3'], label: '5a' },
-    { id: 'a7a', x: 73, y: 1434, w: 50, h: 55, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-016.mp3'], label: '7a' },
+    { id: 'a7a', x: 61, y: 1416, w: 50, h: 59, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-016.mp3'], label: '7a' },
     { id: 'a7b', x: 73, y: 1589, w: 50, h: 55, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-017.mp3'], label: '7b' },
   ],
   fields: [

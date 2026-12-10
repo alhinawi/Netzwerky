@@ -35,8 +35,8 @@ export const p54: ScanPage = {
     { id: 'wb12', x: 861, y: 1548, w: 242, h: 52, text: 'am Computer arbeiten', ar: 'يشتغل على الكمبيوتر' },
   ],
   audio: [
-    { id: 'a1b', x: 76, y: 1293, w: 72, h: 39, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-060.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-061.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-062.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-063.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-064.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-065.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-066.mp3'], label: '1b' },
-    { id: 'a2a', x: 76, y: 1381, w: 58, h: 39, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-067.mp3'], label: '2a' },
+    { id: 'a1b', x: 69, y: 1249, w: 72, h: 59, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-060.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-061.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-062.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-063.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-064.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-065.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-066.mp3'], label: '1b' },
+    { id: 'a2a', x: 71, y: 1346, w: 58, h: 57, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-067.mp3'], label: '2a' },
   ],
   fields: [
     { id: 'f1a-1', group: 'g1a', x: 468, y: 1062, w: 39, h: 25, label: 'Satz 1 → Foto', kind: 'text' },

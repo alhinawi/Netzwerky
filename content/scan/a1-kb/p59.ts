@@ -24,7 +24,7 @@ export const p59: ScanPage = {
     { id: 'var2', x: 681, y: 1448, w: 351, h: 105, text: 'Wir können … ins Café gehen · Yoga machen · tanzen gehen · Tennis spielen · Fahrrad fahren · …', ar: 'نقدر احنا … نروح قهوة · نعمل يوجا · نروح نرقص · نلعب تنس · نركب عجلة · …' },
   ],
   audio: [
-    { id: 'a12', x: 76, y: 1318, w: 58, h: 33, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-079.mp3'], label: '12' },
+    { id: 'a12', x: 69, y: 1283, w: 58, h: 59, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-079.mp3'], label: '12' },
   ],
   fields: [
     { id: 'f11c-2', group: 'g11c', x: 465, y: 923, w: 80, h: 27, label: '(2)', kind: 'text' },
