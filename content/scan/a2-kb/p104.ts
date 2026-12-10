@@ -32,6 +32,8 @@ export const p104: ScanPage = {
     { id: 'w23', x: 1030, y: 378, w: 95, h: 34, text: 'Selina', ar: 'سيلينا' },
   ],
   audio: [
+    { id: 'a2_26', x: 54, y: 183, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-026.mp3'], label: 'Aufgabe 8a (2.26)' },
+    { id: 'a2_27', x: 66, y: 460, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-027.mp3'], label: 'Aufgabe 8b (2.27)' },
   ],
   fields: [
     { id: 'f1', group: '8a', x: 365, y: 258, w: 26, h: 24, kind: 'check', answer: 'x', label: '8a 1 Amelie' },

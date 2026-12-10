@@ -93,6 +93,8 @@ export const p103: ScanPage = {
     { id: 'n6b', x: 960, y: 1629, w: 200, h: 32, text: '6. Danie__ B__üh__', ar: 'اسم ناقص حروف r / l (كمّله)' },
   ],
   audio: [
+    { id: 'a2_24', x: 20, y: 1431, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-024.mp3'], label: 'Aufgabe 7a (2.24)' },
+    { id: 'a2_25', x: 22, y: 1561, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-025.mp3'], label: 'Aufgabe 7b (2.25)' },
   ],
   fields: [
     { id: 'f1', group: '5b', x: 296, y: 822, w: 55, h: 28, answer: 'E', label: '5b 1' },

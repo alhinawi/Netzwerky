@@ -42,7 +42,9 @@ export default function PremiumCover() {
   }
   const open = () => {
     try { localStorage.setItem(STORE_KEY, book.id) } catch {}
-    router.push(`/read/${book.id}/${book.firstPage ?? 1}/`)
+    // the bare book link: it reopens the page last read in this book, and the first
+    // page only for a book that has never been opened
+    router.push(`/read/${book.id}/`)
   }
 
   return (

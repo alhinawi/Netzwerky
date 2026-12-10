@@ -1,10 +1,13 @@
 'use client'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+
+// useLayoutEffect on the client, useEffect on the server render (where it would warn)
+const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect
 import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
-import { applyGeoDefault, detectLang } from '@/lib/lang-default'
+import { applyGeoDefault, cachedLang, detectLang, rememberLang } from '@/lib/lang-default'
 import { machineTranslate, cachedTranslation, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ, scanSrcSet } from '@/lib/scanVersion'
@@ -19,6 +22,7 @@ import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { noteFor, trackIdOf, transcriptFor } from '@/content/transcripts'
 import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
+import { rememberLastPage } from '@/lib/lastPage'
 
 type LibBook = {
   id: string
@@ -104,22 +108,33 @@ export default function ScanReader({
   const [showWords, setShowWords] = useState(true)
   const [paused, setPaused] = useState(false)
   const [audioLabel, setAudioLabel] = useState<string | null>(null)
+  /** a spot can list several recordings: the name each one goes by while it plays */
+  const clipLabels = useRef<Map<string, string>>(new Map())
   // interface language of the chrome: the visitor's own choice, else the country the
   // time zone points at, else the device language, else English. Applied to every
   // label and aria-label without a reload.
+  // resolved once per page load and remembered for the rest of it, so a page turn never
+  // paints the default language for a frame before the stored choice arrives
+  // the server HTML is always German, so the first client render must be German too:
+  // reading the stored language in the initializer made React throw a hydration text
+  // mismatch (#418) for every ar/en visitor. The stored choice is applied in a layout
+  // effect, before the first paint, so there is no German flash and no mismatch.
   const [lang, setLangState] = useState<Lang>('de')
   // the language a tapped word or sentence is explained in: curated Arabic, or a
   // machine translation into English/German, cached on the device
   const [meaningLang, setMeaningLangState] = useState<MeaningLang>('ar')
-  useEffect(() => {
-    const first = detectLang()
+  useIsoLayoutEffect(() => {
+    const first = cachedLang() ?? detectLang()
+    rememberLang(first)
     setLangState(first)
-    setMeaningLangState(readMeaningLang() ?? first)
-    // a visitor who has not picked yet follows their country; nothing is saved
-    void applyGeoDefault((l) => { setLangState(l); setMeaningLangState(readMeaningLang() ?? l) })
+    // the meaning starts in the book's own language, Egyptian Arabic: the machine
+    // translation into English or German is only used when the reader picks it
+    setMeaningLangState(readMeaningLang() ?? 'ar')
+    void applyGeoDefault((l) => { rememberLang(l); setLangState(l); setMeaningLangState(readMeaningLang() ?? 'ar') })
   }, [])
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const setLang = (l: Lang) => {
+    rememberLang(l)
     setLangState(l)
     try { localStorage.setItem(LANG_KEY, l) } catch {}
     // the cookie is what a first paint without JavaScript can read
@@ -130,7 +145,13 @@ export default function ScanReader({
     setMeaningLangState(l)
     try { localStorage.setItem(MEANING_KEY, l) } catch {}
   }
-  useEffect(() => { try { localStorage.setItem('nw-last', `/read/${page.book}/${page.printed}/`) } catch {} }, [page.book, page.printed])
+  // two memories: the last page read anywhere (the guide's back link), and the last
+  // page of this book (what a bare /read/<book>/ link reopens). Written on every page
+  // change, before anything can navigate away.
+  useEffect(() => {
+    try { localStorage.setItem('nw-last', `/read/${page.book}/${page.printed}/`) } catch {}
+    rememberLastPage(page.book, page.printed)
+  }, [page.book, page.printed])
   const lc = lang === 'ar' ? 'ar' : '' // Arabic text gets the Arabic font; the layout stays left-to-right
   // listening transcript: follows the track that was last played, collapsed by default
   // the panel belongs to the page it was opened on: the key below closes it on any page change
@@ -139,6 +160,9 @@ export default function ScanReader({
     try { if (localStorage.getItem('nw-transcript') === '1') { trWantedMem = true; setTrWanted(true) } } catch {}
   }, [])
   const [trTrack, setTrTrack] = useState<string | null>(null)
+  // the player the reader last tapped: 11b and 11c queue the same two stories, so the
+  // transcript pills take their names from the card in hand, not from the first one
+  const [activeSpotId, setActiveSpotId] = useState<string | null>(null)
   const trActiveRef = useRef<HTMLLIElement | null>(null)
   // a tap on a segment's time jumps there: when the clip still has to load, the seek waits for its metadata
   const trSeek = useRef<number | null>(null)
@@ -191,6 +215,8 @@ export default function ScanReader({
   const [chapterMenu, setChapterMenu] = useState(false)
   const [gloss, setGloss] = useState<Record<string, string> | null>(null)
   const [wordHit, setWordHit] = useState<{ text: string; ar: string } | null>(null)
+  // the single sentence under the finger, when the box holds several
+  const [sentenceHit, setSentenceHit] = useState<{ text: string; ar: string } | null>(null)
   // per-popup sentence fallback: shows the box's sentence view without flipping
   // the user's global كلمة/جملة mode (setTab would poison every later tap)
   const [forceSent, setForceSent] = useState(false)
@@ -365,13 +391,14 @@ export default function ScanReader({
     setTrWanted(next)
   }
 
-  const play = (src: string[], label?: string) => {
+  const play = (src: string[], label?: string, srcLabels?: string[]) => {
+    clipLabels.current = new Map(src.map((s, i) => [s, srcLabels?.[i] ?? label ?? '']))
     queue.current = [...src]
     const first = queue.current.shift()
     if (!first) return
     lastTrack.current = first
     if (loopRef.current && trackIdOf(first) !== loopRef.current.track) clearLoop() // another track ends the loop
-    setAudioLabel(label ?? null)
+    setAudioLabel(clipLabels.current.get(first) || label || null)
     setPaused(false)
     pausedRef.current = false
     setPlaying(first)
@@ -423,6 +450,8 @@ export default function ScanReader({
       lastTrack.current = nxt
       setPlaying(nxt)
       setTrTrack(nxt) // a spot can list several clips: the panel follows the clip that is playing
+      const nxtLabel = clipLabels.current.get(nxt)
+      if (nxtLabel) setAudioLabel(nxtLabel) // and says which of them is playing
       setLoading(nxt)
       const tok = ++loadTok.current
       const el = audio.current
@@ -458,7 +487,7 @@ export default function ScanReader({
       return
     }
     trSeek.current = t
-    play(spot.src.slice(at), spot.label)
+    play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
   }
 
   /** repeat one sentence: starting another moves the loop, tapping the same one turns it off */
@@ -741,6 +770,50 @@ export default function ScanReader({
     startPron(urls, text, say)
   }
 
+  /** one printed line of this page, in book px: the smallest height the page's own word boxes
+   *  repeatedly have. A fixed pitch is wrong wherever a scan is not 28 to the line, and it is
+   *  wrong by a whole line in the upper half of a tall box: on a2-kb/80 the 68 box is two
+   *  lines and not three, the 95 box is three and not four. */
+  const linePitch = (() => {
+    const counts = new Map<number, number>()
+    for (const w of page.words ?? []) {
+      const h = Math.round(w.h ?? 0)
+      if (h < 10 || h > 60) continue
+      counts.set(h, (counts.get(h) ?? 0) + 1)
+    }
+    // the smallest height that several boxes share: a page where most boxes wrap to two lines
+    // would otherwise report the two-line height and every box would count as one line. A band
+    // of heights below half the most common one is a smaller font on the page (a caption, an
+    // exercise number), never a line of the text, so it cannot be the pitch.
+    let mode = 0
+    let most = 0
+    for (const [h, n] of counts) if (n > most) { mode = h; most = n }
+    const floor = mode / 2
+    for (const h of [...counts.keys()].sort((a, b) => a - b)) if (h >= floor && (counts.get(h) ?? 0) >= 3) return h
+    return 28
+  })()
+
+  /** which sentence of a multi-sentence box a tap belongs to.
+   *  Both axes: a chunk wraps over several printed lines, and a left-edge tap on the
+   *  last line was returning the first sentence (reviewer, a2-kb/80). The tap's place
+   *  in the box is measured down the box and across the line, then read against each
+   *  sentence's share of the text. */
+  const partAt = (w: { text: string; h?: number; parts?: { text: string; ar: string }[] }, xFrac: number, yFrac: number) => {
+    const parts = w.parts
+    if (!parts || parts.length < 2) return null
+    const lines = Math.max(1, Math.round((w.h ?? linePitch) / linePitch))
+    const line = Math.min(lines - 1, Math.floor(Math.min(0.999, Math.max(0, yFrac)) * lines))
+    const at = (line + Math.min(0.999, Math.max(0, xFrac))) / lines
+    const lens = parts.map((p) => p.text.length)
+    const total = lens.reduce((a, b) => a + b, 0) || 1
+    let acc = 0
+    for (let i = 0; i < parts.length; i++) {
+      acc += lens[i] / total
+      if (at < acc - 1e-9) return parts[i]
+    }
+    return parts[parts.length - 1]
+  }
+
   /** which word of a line box a tap landed on, proportional to character count */
   const tokenAt = (text: string, frac: number) => {
     const tokens = text.split(/\s+/).filter(Boolean)
@@ -858,9 +931,30 @@ export default function ScanReader({
   // a track with no transcript still opens the panel with one line saying why, so a student
   // never reads a blank box as a broken app
   const trNote = transcript || !trSrc ? null : noteFor(page.book, trSrc)
+  // the record's own length, so the bar can say how long the clip is before the audio loads
+  const trEnd = transcript && transcript.segments.length ? transcript.segments[transcript.segments.length - 1].end : 0
+  // every clip on the page, named the way the book names it: a page can carry two
+  // exercises (a2-kb/84) or one exercise with two stories (a2-kb/87), and the panel
+  // must reach each of them without the reader first hunting for its player
+  // the card the reader is on names the clips: 11b and 11c queue the same two stories,
+  // so the pills must follow the player that was tapped, never always the first one
+  const activeSpot = audioSpots.find((a) => a.id === activeSpotId) ?? audioSpots.find((a) => (playing && a.src.includes(playing)) || (trSrc && a.src.includes(trSrc))) ?? audioSpots[0]
+  const trackChoices: { src: string; label: string; spotId: string }[] = []
+  // the pills name the card in hand, nothing else: a page whose two cards queue the same two
+  // recordings (a2-kb/87) would otherwise offer four names for two stories. The other card's
+  // stories are one tap away, because tapping that card is what names its audio.
+  if (activeSpot) {
+    activeSpot.src.forEach((s, i) => {
+      if (!trackIdOf(s) || trackChoices.some((c) => c.src === s)) return
+      trackChoices.push({ src: s, label: activeSpot.srcLabels?.[i] ?? activeSpot.label ?? trackIdOf(s) ?? s, spotId: activeSpot.id })
+    })
+  }
   // the segment being heard: segments carry start/end in seconds
   const trNow = duration > 0 ? progress * duration : 0
-  const trActive = transcript ? transcript.segments.findIndex((g) => g.start <= trNow && trNow < g.end) : -1
+  // a line whose times were interpolated is never the line being heard: no highlight for it
+  const trActive = transcript
+    ? transcript.segments.findIndex((g) => g.timing !== 'interpolated' && g.start <= trNow && trNow < g.end)
+    : -1
   const looping = (g: { start: number; end: number }) =>
     !!loop && !!transcript && loop.track === transcript.track && loop.start === g.start && loop.end === g.end
   // follow the audio inside the panel without moving the page
@@ -1000,14 +1094,15 @@ export default function ScanReader({
         ? { id: `box-${word.id}`, text: word.text, ar: word.ar, words: [word.id] }
         : undefined)
     : undefined
-  const showSentence = Boolean(sentence)
+  const shownSentence = sentenceHit ?? sentence
+  const showSentence = Boolean(shownSentence)
   /** a box whose text is a whole sentence (Redemittel block) is a sentence, not a word */
-  const boxIsSentence = Boolean(sentence && word && norm(sentence.text) === norm(word.text))
+  const boxIsSentence = Boolean(shownSentence && word && norm(shownSentence.text) === norm(word.text))
   const effectiveTab: 'word' | 'sentence' =
-    forceSent && sentence ? 'sentence' : tab === 'sentence' && !sentence ? 'word' : tab === 'word' && !wordHit && sentence ? 'sentence' : tab
+    forceSent && shownSentence ? 'sentence' : tab === 'sentence' && !shownSentence ? 'word' : tab === 'word' && !wordHit && shownSentence ? 'sentence' : tab
   // the popup shows and speaks the sentence itself: a printed label or item number
   // ("A", "1.", "8a") stays in the book, never in the popup text or the TTS input
-  const sentenceView = effectiveTab === 'sentence' && sentence ? stripSentenceLabels(sentence.text, sentence.ar) : null
+  const sentenceView = effectiveTab === 'sentence' && shownSentence ? stripSentenceLabels(shownSentence.text, shownSentence.ar) : null
   const popupText = sentenceView
     ? sentenceView.text
     : (wordHit?.text ?? word?.text ?? '')
@@ -1100,16 +1195,12 @@ export default function ScanReader({
       style.top = `${Math.max(w.y * sc - popupH - 6, 4)}px`
       return style
     }
-    // neither side fits: use the roomier side and let the content scroll inside
-    if (spaceBelow >= spaceAbove) {
-      style.maxHeight = `${Math.max(spaceBelow, 96)}px`
-      style.overflowY = 'auto'
-    } else {
-      const h = Math.min(popupH, Math.max(spaceAbove, 96))
-      style.top = `${Math.max(w.y * sc - h - 6, 4)}px`
-      style.maxHeight = `${h}px`
-      style.overflowY = 'auto'
-    }
+    // neither side fits: take the whole visible band, from the top of the scroll window to the
+    // bottom bar, and only then scroll inside. Clamping to one side gave a 215px card on a long
+    // paragraph, so the meaning sat under the fold (K7 reviewer, a2-kb/85).
+    style.top = `${Math.max(visibleTop - sheetRect.top + 4, 4)}px`
+    style.maxHeight = `${Math.max(visibleBot - visibleTop - 8, 96)}px`
+    style.overflowY = 'auto'
     return style
   }
 
@@ -1393,9 +1484,8 @@ export default function ScanReader({
               onClick={(e) => {
                 e.stopPropagation()
                 if (ap && sound) unlockPron()
-                // one translation popup at a time: while one is open, taps on other
-                // words do nothing until it is closed (x, or a tap outside / same word)
-                if (activeWord && activeWord !== w.id) return
+                // one popup at a time: a tap on another box closes the open one and
+                // opens the new one in its place, never two at once
                 // boxes holding only separators (a bare hyphen, pipe, dashes) open
                 // nothing — unless the box itself carries a real gloss to show
                 if (!/[a-zäöüßA-ZÄÖÜ0-9]/.test(w.text)) {
@@ -1413,6 +1503,7 @@ export default function ScanReader({
                 }
                 const rect = e.currentTarget.getBoundingClientRect()
                 const frac = rect.width ? (e.clientX - rect.left) / rect.width : 0.5
+                const yfrac = rect.height ? (e.clientY - rect.top) / rect.height : 0.5
                 const res = tokenAt(w.text, frac)
                 // an article in front of a noun is not a tap target: use the noun after it
                 let tok = res?.tok ?? w.text
@@ -1426,9 +1517,14 @@ export default function ScanReader({
                 // a suffix token of a noun entry ("Festspiel, das, -e") opens no popup at all
                 if (res && /^[-–—]/.test(res.tok)) { setWordHit(null); return }
                 if (res && /^(der|die|das)$/i.test(res.tok) && res.idx < res.tokens.length - 1) tok = res.tokens[res.idx + 1]
+                // the Word tab prints the word itself, never the punctuation the
+                // sentence wrapped around it ("Büro." reads "Büro", a2-kb/85)
+                tok = tok.replace(/^[^\p{L}\p{N}]+/u, '').replace(/[^\p{L}\p{N}]+$/u, '') || tok
                 speakWord(tok, w.text)
                 const hasSentence = (page.sentences ?? []).some((s) => (s.words ?? []).includes(w.id) || s.text.includes(w.text))
                 const open = (gg: Record<string, string> | null) => {
+                  // a box that carries sentence parts opens on the sentence that was tapped
+                  setSentenceHit(partAt(w, frac, yfrac))
                   // the clicked word's own entry first, then the box meaning, then a stemmed guess
                   const boxAr = w.ar && !/^[ـ\-—–\s]+$/.test(w.ar.trim()) && w.ar.trim().toLowerCase() !== w.text.trim().toLowerCase() ? w.ar.trim() : ''
                   // the box meaning counts as a word gloss only when it is short
@@ -1481,13 +1577,19 @@ export default function ScanReader({
                     // contain the same "(4)" gap marker (a2-kb/132 reviewer)
                     const parenNum = /^[([]\s*[0-9]+\s*[)\]]$/.test(tok)
                     if (parenNum && boxAr) { setWordHit({ text: tok, ar: boxAr }); setForceSent(false); return true }
-                    // no word-level gloss: open the box as a labeled sentence, never the word popup
-                    setWordHit(null)
+                    // no dictionary entry for this token: the box opens as its sentence, but the
+                    // Word tab stays, saying there is no entry. A popup with one pill made a
+                    // reader hunt for a tab that was never there (K7 reviewer, a2-kb/85).
+                    setWordHit({ text: tok, ar: '' })
                     if (boxAr || hasSentence) { setForceSent(true); return true } // labeled sentence view, global mode untouched
+                    setWordHit(null)
                     return false // no gloss and no sentence: show nothing
                   }
                   setWordHit({ text: tok, ar })
-                  setForceSent(false)
+                  // a word tapped inside a sentence box opens on the sentence itself:
+                  // the box's meaning is the sentence, and the Word tab stays one tap
+                  // away for the single word under the finger
+                  setForceSent(hasSentence && (w.text.trim().split(/\s+/).length > 2 || (!!boxAr && boxAr.length > 25)))
                   return true
                 }
                 const toggle = () => setActiveWord((prev) => (prev === w.id ? null : w.id))
@@ -1510,9 +1612,9 @@ export default function ScanReader({
               onClick={(e) => e.stopPropagation()}
             >
               <div className="mb-1 flex items-center gap-1 text-[12px]">
-                {wordHit && (
+                {(wordHit || showSentence) && (
                   <button
-                    onClick={() => setTab('word')}
+                    onClick={() => { setForceSent(false); setTab('word') }}
                     className={`rounded px-2 py-0.5 ${effectiveTab === 'word' ? 'bg-white/20 font-semibold' : 'text-white/60'}`}
                   >
                     {t('modeWord')}
@@ -1528,10 +1630,23 @@ export default function ScanReader({
                 )}
                 <button onClick={() => { setActiveWord(null); setForceSent(false) }} aria-label={t('close')} className="ml-auto rounded px-1.5 text-white/60 hover:text-white">×</button>
               </div>
-              <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
-              <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
-                {shownMeaning || <span className="opacity-60">…</span>}
-              </div>
+              {sentenceView ? (
+                <>
+                  {/* the meaning leads: on a long paragraph the German would fill the card and
+                      the Arabic would sit under the fold, which is the thing he opened it for */}
+                  <div className={`text-[13px] font-semibold leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
+                    {shownMeaning || <span className="opacity-60">…</span>}
+                  </div>
+                  <div className="mt-1 text-[13px] leading-snug text-white/70">{popupText}</div>
+                </>
+              ) : (
+                <>
+                  <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
+                  <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
+                    {wordHit && !wordHit.ar ? <span className="opacity-70">{t('noGloss')}</span> : shownMeaning || <span className="opacity-60">…</span>}
+                  </div>
+                </>
+              )}
               {/* the English and German glosses come from machine translation, not the book */}
               {meaningLang !== 'ar' && !meaningIsFallback && (
                 <div className={`mt-0.5 text-[11px] leading-snug text-white/55 ${lc}`}>{t('machineTranslation')}</div>
@@ -1554,7 +1669,7 @@ export default function ScanReader({
           {audioSpots.map((a) => (
             <button
               key={a.id}
-              onClick={(e) => { e.stopPropagation(); play(a.src, a.label) }}
+              onClick={(e) => { e.stopPropagation(); setActiveSpotId(a.id); play(a.src, a.label, a.srcLabels) }}
               className={`absolute flex items-center justify-center font-bold text-white transition ${a.pill ? 'h-[22px] min-w-[46px] rounded-full px-2 text-[11px] tabular-nums' : 'rounded-full text-[11px]'} ${playing ? 'bg-emerald-600' : 'bg-nw hover:bg-nw-dark'}`}
               style={a.pill ? { left: pct(a.x, W), top: pct(a.y, H) } : boxStyle(a)}
               title={a.label}
@@ -1658,7 +1773,35 @@ export default function ScanReader({
                   </button>
                   )}
                 </span>
-                {transcript && <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>}
+                {trackChoices.length > 1 ? (
+                  <span className="flex min-w-0 flex-wrap items-center justify-end gap-1">
+                    {trackChoices.map((c) => (
+                      <button
+                        key={`${c.spotId}:${c.src}`}
+                        type="button"
+                        onClick={() => {
+                          // switching the panel also starts that clip, so the story the reader
+                          // picked is the one they hear: a page can queue two clips (2-006,
+                          // 2-007) and the player must not stay on the first one
+                          setTrTrack(c.src)
+                          // the pill names the card it belongs to: the player then says that
+                          // card, never the first card that happens to queue the same recording
+                          setActiveSpotId(c.spotId)
+                          const spot = audioSpots.find((a) => a.id === c.spotId)
+                          if (!spot) return
+                          const at = Math.max(0, spot.src.findIndex((s) => s === c.src))
+                          play(spot.src.slice(at), spot.label, spot.srcLabels?.slice(at))
+                        }}
+                        aria-pressed={trSrc === c.src && c.spotId === activeSpot?.id}
+                        className={`max-w-full shrink truncate rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trSrc === c.src && c.spotId === activeSpot?.id ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
+                      >
+                        {c.label}
+                      </button>
+                    ))}
+                  </span>
+                ) : transcript ? (
+                  <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>
+                ) : null}
                 <button onClick={toggleTr} aria-label={t('transcriptClose')} className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-neutral-400 hover:bg-neutral-200">
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2"><path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /></svg>
                 </button>
@@ -1674,9 +1817,10 @@ export default function ScanReader({
                       className="block min-w-0 flex-1 rounded px-1.5 py-1 text-left"
                     >
                       <span dir="ltr" className="mb-0.5 flex items-center gap-1 tabular-nums text-[10px] leading-none text-neutral-500">
-                        {/* start floors, end rounds up: a 35.2-35.9 segment reads 0:35 - 0:36, never 0:35 - 0:35 */}
-                        {fmt(g.start)} – {fmt(Math.ceil(g.end))}
-                        {loading !== null && trSeek.current === g.start && (
+                        {/* start floors, so two lines inside the same second would print the same
+                            time: only the first of them carries it, one time per moment */}
+                        {i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start) ? fmt(g.start) : '\u00A0'}
+                        {loading !== null && trSeek.current === g.start && (i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start)) && (
                           <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label={t('rowLoading')} />
                         )}
                       </span>
@@ -1734,7 +1878,7 @@ export default function ScanReader({
             </span>
             <span className="flex shrink-0 items-center gap-1.5 tabular-nums text-neutral-400">
               {loading && <span className="block h-3 w-3 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" aria-hidden="true" />}
-              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : '0:00'}
+              {loading ? '–:–' : fmt(audio.current?.currentTime ?? 0)} / {duration ? fmt(duration) : loading ? '–:–' : audio.current?.src ? '0:00' : fmt(trEnd)}
             </span>
           </div>
           <div className="flex items-center gap-2 pb-2 pt-1">
@@ -1751,7 +1895,7 @@ export default function ScanReader({
                   pausedRef.current = true
                   return
                 }
-                if (!el || !playing) { const first = audioSpots[0]; if (first) play(first.src, first.label); return }
+                if (!el || !playing) { const first = audioSpots[0]; if (first) play(first.src, first.label, first.srcLabels); return }
                 if (el.paused) { void el.play().catch(() => {}); setPaused(false); pausedRef.current = false } else { el.pause(); setPaused(true); pausedRef.current = true }
               }}
               aria-label={loading ? t('loadingCancel') : paused ? t('play') : t('pause')}
@@ -1847,7 +1991,8 @@ export default function ScanReader({
                   return (
                     <button
                       key={b.id}
-                      onClick={() => { const first = b.start ?? b.chapters[0]?.first; if (first && !active) { setNavOpen(false); router.push(`/read/${b.id}/${first}/`) } }}
+                      // the bare book link, so switching books also returns to the page last read in that one
+                      onClick={() => { const first = b.start ?? b.chapters[0]?.first; if (first && !active) { setNavOpen(false); router.push(`/read/${b.id}/`) } }}
                       className={`flex items-center gap-2 rounded-xl border px-2 py-2 text-left ${active ? 'border-nw bg-nw/5' : b.chapters.length ? 'border-neutral-200' : 'border-neutral-200 opacity-50'}`}
                     >
                       {b.cover ? (

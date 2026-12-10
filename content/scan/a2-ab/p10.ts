@@ -29,7 +29,7 @@ export const p10: ScanPage = {
     { id: 'b19', x: 193, y: 1121, w: 383, h: 23, text: "Ich weiß es nicht. Sie (3) ________", ar: 'أنا مش عارف. هي (٣) ________' },
     { id: 'b20', x: 216, y: 1162, w: 258, h: 21, text: "mir nichts von ihren Plänen", ar: 'مش بتقولي حاجة عن خططها' },
     { id: 'b21', x: 215, y: 1217, w: 225, h: 20, text: "________.", ar: '________.' },
-    { id: 'b22', x: 681, y: 796, w: 460, h: 23, text: "Letztes Jahr (4) ________ ich am Marathon", ar: 'السنة اللي فاتت (٤) ________ جريت الماراثون' },
+    { id: 'b22', x: 681, y: 796, w: 460, h: 23, text: "Letztes Jahr (4) ________ ich am Marathon", ar: 'السنة اللي فاتت (٤) ________ في الماراثون' },
     { id: 'b23', x: 703, y: 839, w: 414, h: 21, text: "________. Vielleicht mache ich", ar: '________. يمكن أعملها' },
     { id: 'b24', x: 703, y: 879, w: 216, h: 21, text: "das dieses Jahr wieder.", ar: 'السنة دي كمان.' },
     { id: 'b25', x: 681, y: 919, w: 340, h: 22, text: "Echt? Vielleicht mache ich mit. Ich", ar: 'بجد؟ يمكن أشارك. أنا' },

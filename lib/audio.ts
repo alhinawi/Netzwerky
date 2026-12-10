@@ -13,6 +13,9 @@ const baseFor = (path: string) => (/^\/audio\/(a1|a2)\//.test(path) ? BOOK_AUDIO
  *  Accepts '/audio/a1/kb/x.mp3', 'a1/kb/x.mp3' or a bare 'x.mp3' (relative to `dir`). */
 export function audioUrl(path: string, dir?: string): string {
   if (/^https?:\/\//.test(path)) return path
+  // a track the site itself carries (the A2 Kursbuch CD2 set, added Dec 6 because the
+  // audio host could not take them): same origin, never rewritten to a Pages host
+  if (path.startsWith('/site-audio/')) return path
   if (path.startsWith('/audio/')) return baseFor(path) + path
   const base = dir ? (dir.startsWith('/audio/') ? dir : `/audio/${dir}`) : '/audio'
   const full = `${base}/${path}`

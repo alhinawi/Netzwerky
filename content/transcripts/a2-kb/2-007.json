@@ -1,0 +1,144 @@
+{
+ "track": "2-007",
+ "book": "a2-kb",
+ "page": 87,
+ "label": "Aufgabe 13b/c · Geschichte 2 (2.7)",
+ "status": "reviewed",
+ "timing": "measured",
+ "segments": [
+  {
+   "start": 2.8,
+   "end": 3.0999999999999996,
+   "de": "Zwei.",
+   "ar": "اتنين.",
+   "timing": "interpolated"
+  },
+  {
+   "start": 3.0999999999999996,
+   "end": 5.84,
+   "de": "Eine Zuggeschichte von mir.",
+   "ar": "حكاية قطر مني أنا.",
+   "timing": "measured"
+  },
+  {
+   "start": 5.84,
+   "end": 9.6,
+   "de": "Ach ja, ich fahre viel mit dem Zug.",
+   "ar": "آه، أنا بركب القطر كتير.",
+   "timing": "measured"
+  },
+  {
+   "start": 9.6,
+   "end": 13.22,
+   "de": "Ich pendle jeden Morgen nach Frankfurt zur Arbeit.",
+   "ar": "أنا بروح فرانكفورت الشغل كل صباح.",
+   "timing": "measured"
+  },
+  {
+   "start": 13.22,
+   "end": 15.9,
+   "de": "Einmal war ich morgens sehr spät dran.",
+   "ar": "مرة كنت متأخر أوي الصبح.",
+   "timing": "measured"
+  },
+  {
+   "start": 15.9,
+   "end": 20.9,
+   "de": "Ich hatte es eilig und der Zug war schon am Gleis und sollte gleich losfahren.",
+   "ar": "كنت مستعجل والقطر كان واقف على الرصيف وعلى وشك يتحرك.",
+   "timing": "measured"
+  },
+  {
+   "start": 20.9,
+   "end": 25.84,
+   "de": "Ich bin so schnell ich konnte zum Zug gelaufen und hineingesprungen.",
+   "ar": "جريت على القطر بأقصى سرعتي ونطيت جوّه.",
+   "timing": "measured"
+  },
+  {
+   "start": 25.84,
+   "end": 27.42,
+   "de": "Geschafft.",
+   "ar": "لحقت.",
+   "timing": "measured"
+  },
+  {
+   "start": 27.42,
+   "end": 32.18,
+   "de": "Direkt hinter mir sind die Türen zugegangen und der Zug ist losgefahren.",
+   "ar": "ورايا على طول الأبواب قفلت والقطر اتحرك.",
+   "timing": "measured"
+  },
+  {
+   "start": 32.18,
+   "end": 36.26,
+   "de": "Ich habe mich auf einen Platz gesetzt und ein Buch gelesen.",
+   "ar": "قعدت على كرسي وقرأت كتاب.",
+   "timing": "measured"
+  },
+  {
+   "start": 36.26,
+   "end": 40.94,
+   "de": "An der dritten oder vierten Haltestelle habe ich aus dem Fenster gesehen.",
+   "ar": "عند تالت أو رابع محطة بصيت من الشباك.",
+   "timing": "measured"
+  },
+  {
+   "start": 40.94,
+   "end": 42.96,
+   "de": "Wo war ich?",
+   "ar": "أنا فين؟",
+   "timing": "measured"
+  },
+  {
+   "start": 42.96,
+   "end": 46.28,
+   "de": "Ich habe den Bahnhof noch nie gesehen.",
+   "ar": "المحطة دي عمري ما شوفتها.",
+   "timing": "measured"
+  },
+  {
+   "start": 46.28,
+   "end": 48.88,
+   "de": "Ich habe meinen Nachbarn gefragt.",
+   "ar": "سألت اللي قاعد جنبي.",
+   "timing": "measured"
+  },
+  {
+   "start": 48.88,
+   "end": 52.36,
+   "de": "Entschuldigung, ist das der Zug nach Frankfurt?",
+   "ar": "لو سمحت، ده القطر اللي رايح فرانكفورت؟",
+   "timing": "measured"
+  },
+  {
+   "start": 52.36,
+   "end": 53.64,
+   "de": "Frankfurt?",
+   "ar": "فرانكفورت؟",
+   "timing": "measured"
+  },
+  {
+   "start": 53.64,
+   "end": 57.24,
+   "de": "Nein, der Zug fährt nach Hamburg.",
+   "ar": "لأ، القطر ده رايح هامبورج.",
+   "timing": "measured"
+  },
+  {
+   "start": 57.24,
+   "end": 60.24,
+   "de": "Ich bin in den falschen Zug gestiegen.",
+   "ar": "أنا ركبت قطر غلط.",
+   "timing": "measured"
+  },
+  {
+   "start": 60.24,
+   "end": 63.48,
+   "de": "An dem Tag bin ich zwei Stunden zu spät zur Arbeit gekommen.",
+   "ar": "اليوم ده وصلت الشغل متأخر ساعتين.",
+   "timing": "measured"
+  }
+ ],
+ "timingSource": "local forced alignment (faster-whisper small, word timestamps) against the published track"
+}

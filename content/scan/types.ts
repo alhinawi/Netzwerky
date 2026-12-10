@@ -1,10 +1,20 @@
 export type Box = { x: number; y: number; w: number; h: number }
 
-export type ScanWord = Box & { id: string; text: string; ar: string }
+export type ScanWord = Box & {
+  id: string
+  text: string
+  ar: string
+  /** a box holding several sentences: each one with its own Arabic, so a tap opens the
+      sentence under the finger and never the whole chunk */
+  parts?: { text: string; ar: string }[]
+}
 export type ScanAudio = Box & {
   id: string
   src: string[]
   label: string
+  /** one name per entry in `src`, for a spot that lists several recordings: the player
+      shows the name of the clip that is playing, so a student can tell the stories apart */
+  srcLabels?: string[]
   /** draw the button as a pill with the label inside it (track names on a listening
       exercise), instead of the bare round play glyph */
   pill?: boolean

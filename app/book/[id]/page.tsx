@@ -11,5 +11,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   // a book link must open that book: the library card, the reader's title button
   // and its back arrow all come here, and landing on the home screen showed the
   // wrong book (A1 Kursbuch) instead of the one that was clicked.
-  return <GoBook href={book && book.ready ? `/read/${book.id}/${book.firstPage ?? 1}/` : '/'} />
+  // The bare book link (not a numbered page) is what reopens the page last read in
+  // this book; a numbered link would always land on the first page.
+  return <GoBook href={book && book.ready ? `/read/${book.id}/` : '/'} />
 }

@@ -49,6 +49,7 @@ export const p142: ScanPage = {
     { id: 'r5', x: 832, y: 1604, w: 358, h: 27, text: '… ist eine witzige/verrückte/… Idee.', ar: '… فكرة مضحكة/مجنونة/…' },
   ],
   audio: [
+    { id: 'a2_55', x: 36, y: 258, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-055.mp3'], label: 'Hörtext (2.55)' },
   ],
   fields: [
     { id: 'cb1', group: '10b', x: 185, y: 316, w: 21, h: 21, answer: '', label: '10b 1', kind: 'check' },
