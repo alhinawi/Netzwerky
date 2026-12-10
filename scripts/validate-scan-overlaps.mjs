@@ -43,6 +43,15 @@ for (const dir of roots) {
     // lost to a LATER box whenever that later box's GROWN rect reaches the centre,
     // which is a much wider set than the drawn rects suggest. Measure the grown
     // rect, not the drawn one: that is the object a finger meets.
+    // Known over-flag of the model above, measured on the live build at 1400 and 390:
+    // a2-kb p132 b56/b58/b60/b62/b67/b70/b71 and a2-kb p56 b67 really do lose their
+    // centre (the later box's hit area crosses the centre by about 7 image units), but
+    // a1-ab p55 b12, b13 and b14 do not. There the drawn rects already overlap, the
+    // neighbour's drawn rect stops about 10 CSS px above the centre at 1400, and its
+    // real pad covers only half that gap, so it never reaches the centre. The full
+    // MAX_GAP/2 overlap fallback is what flags those three: a band-0 flag on
+    // overlapping rects is a lead to check, not a defect to repair, and it must never
+    // be "fixed" by shrinking a box's height.
     const MAX_GAP = 26
     // repair target: a box's centre must clear a neighbour's grown rect by this much
     const MARGIN = 10
