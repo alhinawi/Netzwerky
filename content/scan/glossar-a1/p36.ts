@@ -10,7 +10,7 @@ export const p36: ScanPage = {
   words: [
     { id: 'w1', x: 238, y: 162, w: 81, h: 29, text: "das Ohr", ar: "ألذن" },
     { id: 'w2', x: 238, y: 192, w: 94, h: 30, text: "der Zahn", ar: "سن / ضرس" },
-    { id: 'w3', x: 222, y: 221, w: 322, h: 28, text: "riechen, er riecht, hat gerochen", ar: "يفوح برائحة ، يشم" },
+    { id: 'w3', x: 222, y: 228, w: 322, h: 21, text: "riechen, er riecht, hat gerochen", ar: "يفوح برائحة ، يشم" },
     { id: 'w4', x: 239, y: 317, w: 118, h: 30, text: "bekommen", ar: "ياخد" },
     { id: 'w5', x: 238, y: 348, w: 113, h: 29, text: "der Doktor", ar: "الدكتور؛ الطبيب" },
     { id: 'w6', x: 238, y: 379, w: 128, h: 29, text: "die Doktorin", ar: "الطبيبة، الدكتورة" },
