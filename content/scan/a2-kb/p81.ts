@@ -39,7 +39,7 @@ export const p81: ScanPage = {
     { id: 'au', x: 53, y: 987, w: 30, h: 22, text: '🔊', ar: 'صوت' },
   ],
   audio: [
-    { id: 'a2_2', x: 44, y: 976, w: 46, h: 44, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-002.mp3'], label: 'Aufgabe 2 (2.2)' },
+    { id: 'a2_2', x: 40, y: 972, w: 53, h: 51, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-002.mp3'], label: 'Aufgabe 2 (2.2)' },
   ],
   fields: [
     { id: 'f1cC', group: '1c', x: 719, y: 546, w: 22, h: 22, answer: '2', label: '1c Foto C' },

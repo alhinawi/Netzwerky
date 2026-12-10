@@ -64,7 +64,7 @@ export const p96: ScanPage = {
     { id: 'au', x: 95, y: 1240, w: 50, h: 32, text: '🔊', ar: 'صوت' },
   ],
   audio: [
-    { id: 'a2_17', x: 84, y: 1234, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-017.mp3'], label: 'Aufgabe 9c (2.17)' },
+    { id: 'a2_17', x: 80, y: 1230, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-017.mp3'], label: 'Aufgabe 9c (2.17)' },
   ],
   fields: [],
   matchings: [],

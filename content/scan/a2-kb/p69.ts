@@ -73,8 +73,8 @@ export const p69: ScanPage = {
     { id: 'w62', x: 162, y: 1636, w: 795, h: 30, text: '4. Seinen schönen Lastwagen möchte er nicht mehr gegen den alten Job tauschen.', ar: '٤. مش عايز يبدّل شاحنته الحلوة بالوظيفة القديمة تاني.' },
   ],
   audio: [
-    { id: 'a1_56_28', x: 28, y: 1405, w: 45, h: 62, src: ['NWn_A2_KB_Audio_1-056.mp3'], label: 'Aufgabe 10a (1.56)' },
-    { id: 'a1_57_28', x: 28, y: 1496, w: 45, h: 65, src: ['NWn_A2_KB_Audio_1-057.mp3'], label: 'Aufgabe 10b (1.57)' },
+    { id: 'a1_56_28', x: 24, y: 1400, w: 52, h: 72, src: ['NWn_A2_KB_Audio_1-056.mp3'], label: 'Aufgabe 10a (1.56)' },
+    { id: 'a1_57_28', x: 24, y: 1491, w: 52, h: 75, src: ['NWn_A2_KB_Audio_1-057.mp3'], label: 'Aufgabe 10b (1.57)' },
   ],
   fields: [
     { id: 'f1', group: '8a', x: 468, y: 438, w: 148, h: 28, answer: 'werde', label: '8a Ich ... 45 Jahre alt' },

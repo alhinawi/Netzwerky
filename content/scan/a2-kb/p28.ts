@@ -44,7 +44,7 @@ export const p28: ScanPage = {
     { id: 'w34', x: 821, y: 1703, w: 86, h: 26, text: 'Sven: …', ar: 'سفين: …' },
   ],
   audio: [
-    { id: 'a1_18_97', x: 97, y: 1660, w: 32, h: 30, src: ['NWn_A2_KB_Audio_1-018.mp3'], label: 'Aufgabe 2a (1.18)' },
+    { id: 'a1_18_97', x: 94, y: 1658, w: 37, h: 35, src: ['NWn_A2_KB_Audio_1-018.mp3'], label: 'Aufgabe 2a (1.18)' },
   ],
   fields: [
     { id: 'f1', group: '1b', x: 227, y: 1525, w: 24, h: 24, answer: '', label: '1b', kind: 'check' },

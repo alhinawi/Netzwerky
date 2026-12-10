@@ -81,8 +81,8 @@ export const p70: ScanPage = {
     { id: 'w70', x: 750, y: 1602, w: 435, h: 36, text: 'ist … | Ich gebe Ihnen die Nummer von …', ar: 'هو … | هديكم رقم …' },
   ],
   audio: [
-    { id: 'a1_58_59_88', x: 88, y: 775, w: 60, h: 70, src: ['NWn_A2_KB_Audio_1-058.mp3','NWn_A2_KB_Audio_1-059.mp3'], label: 'Aufgabe 12a (1.58-59)' },
-    { id: 'a1_60_880', x: 880, y: 1083, w: 50, h: 68, src: ['NWn_A2_KB_Audio_1-060.mp3'], label: 'Gut gesagt (1.60)' },
+    { id: 'a1_58_59_88', x: 84, y: 770, w: 69, h: 81, src: ['NWn_A2_KB_Audio_1-058.mp3','NWn_A2_KB_Audio_1-059.mp3'], label: 'Aufgabe 12a (1.58-59)' },
+    { id: 'a1_60_880', x: 876, y: 1078, w: 58, h: 79, src: ['NWn_A2_KB_Audio_1-060.mp3'], label: 'Gut gesagt (1.60)' },
   ],
   fields: [
     { id: 'f1', group: '12a', x: 552, y: 877, w: 333, h: 38, label: '12a Gespräch 2 (offene Notizen)' },

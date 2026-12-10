@@ -76,8 +76,8 @@ export const p59: ScanPage = {
     { id: 'w66', x: 139, y: 1557, w: 189, h: 25, text: 'Sie sehr höfliche Bitten.', ar: 'طلبات مؤدبة جدًا.' },
   ],
   audio: [
-    { id: 'a1048', x: 12, y: 1172, w: 36, h: 36, src: ['NWn_A2_KB_Audio_1-048.mp3'], label: 'Aufgabe 7a (1.48)' },
-    { id: 'a1049', x: 12, y: 1361, w: 36, h: 36, src: ['NWn_A2_KB_Audio_1-049.mp3'], label: 'Aufgabe 7b (1.49)' },
+    { id: 'a1048', x: 9, y: 1169, w: 42, h: 42, src: ['NWn_A2_KB_Audio_1-048.mp3'], label: 'Aufgabe 7a (1.48)' },
+    { id: 'a1049', x: 9, y: 1358, w: 42, h: 42, src: ['NWn_A2_KB_Audio_1-049.mp3'], label: 'Aufgabe 7b (1.49)' },
   ],
   fields: [
     { id: 'f1', group: '7a', x: 142, y: 1235, w: 24, h: 27, kind: 'select', options: ['×'], answer: '×', label: '7a 1' },

@@ -86,7 +86,7 @@ export const p32: ScanPage = {
     { id: 'w76', x: 1059, y: 1610, w: 146, h: 35, text: 'Sie auf Details.', ar: 'على التفاصيل.' },
   ],
   audio: [
-    { id: 'a1_24_75', x: 75, y: 196, w: 30, h: 28, src: ['NWn_A2_KB_Audio_1-024.mp3'], label: 'Aufgabe 8a (1.24)' },
+    { id: 'a1_24_75', x: 72, y: 194, w: 35, h: 32, src: ['NWn_A2_KB_Audio_1-024.mp3'], label: 'Aufgabe 8a (1.24)' },
   ],
   fields: [],
   matchings: [],

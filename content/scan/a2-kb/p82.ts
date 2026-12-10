@@ -55,7 +55,7 @@ export const p82: ScanPage = {
     { id: 'w44', x: 735, y: 1566, w: 255, h: 36, text: 'Das weiß ich leider nicht.', ar: 'للأسف مش عارف.' },
   ],
   audio: [
-    { id: 'a2_3', x: 794, y: 128, w: 46, h: 46, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-003.mp3'], label: 'Aufgabe 4a (2.3)' },
+    { id: 'a2_3', x: 790, y: 124, w: 53, h: 53, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-003.mp3'], label: 'Aufgabe 4a (2.3)' },
   ],
   fields: [
     { id: 'f1', group: '4b', x: 555, y: 855, w: 615, h: 34, answer: '', label: '4b Satz 1' },

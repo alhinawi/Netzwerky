@@ -91,7 +91,7 @@ export const p31: ScanPage = {
     { id: 'w81', x: 688, y: 1629, w: 444, h: 29, text: '6. Wer wohnt am nächsten zur Sprachschule?', ar: '٦. مين ساكن أقرب لمدرسة اللغة؟' },
   ],
   audio: [
-    { id: 'a1_23_831', x: 831, y: 1287, w: 30, h: 28, src: ['NWn_A2_KB_Audio_1-023.mp3'], label: 'Gut gesagt (1.23)' },
+    { id: 'a1_23_831', x: 828, y: 1285, w: 35, h: 32, src: ['NWn_A2_KB_Audio_1-023.mp3'], label: 'Gut gesagt (1.23)' },
   ],
   fields: [],
   matchings: [],

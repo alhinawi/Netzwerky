@@ -23,7 +23,7 @@ export const p100: ScanPage = {
     { id: 'w13', x: 735, y: 1628, w: 460, h: 32, text: '6. … lernt seine/ihre Grenzen besser kennen.', ar: '٦. … بيتعرف على حدوده أحسن.' },
   ],
   audio: [
-    { id: 'a2_19', x: 84, y: 1444, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-019.mp3'], label: 'Aufgabe 1b (2.19)' },
+    { id: 'a2_19', x: 80, y: 1440, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-019.mp3'], label: 'Aufgabe 1b (2.19)' },
   ],
   fields: [
     { id: 'f1', group: '1b', x: 551, y: 1481, w: 24, h: 24, kind: 'check', label: '1b 1 Alina' },

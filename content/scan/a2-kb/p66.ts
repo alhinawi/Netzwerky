@@ -64,8 +64,8 @@ export const p66: ScanPage = {
     { id: 'w53', x: 728, y: 1665, w: 299, h: 40, text: '… Euro. / Das macht … Euro.', ar: '… يورو. / ده بيطلع … يورو.' },
   ],
   audio: [
-    { id: 'a1_53_55', x: 55, y: 205, w: 45, h: 65, src: ['NWn_A2_KB_Audio_1-053.mp3'], label: 'Aufgabe 3a (1.53)' },
-    { id: 'a1_54_70', x: 70, y: 558, w: 45, h: 60, src: ['NWn_A2_KB_Audio_1-054.mp3'], label: 'Aufgabe 3c (1.54)' },
+    { id: 'a1_53_55', x: 52, y: 200, w: 52, h: 75, src: ['NWn_A2_KB_Audio_1-053.mp3'], label: 'Aufgabe 3a (1.53)' },
+    { id: 'a1_54_70', x: 66, y: 554, w: 52, h: 69, src: ['NWn_A2_KB_Audio_1-054.mp3'], label: 'Aufgabe 3c (1.54)' },
   ],
   fields: [
     { id: 'f1', group: '3b', x: 400, y: 383, w: 205, h: 24, answer: 'heute Abend', label: '3b (1)' },

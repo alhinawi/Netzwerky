@@ -95,7 +95,7 @@ export const p22: ScanPage = {
     { id: 'b8', x: 1037, y: 1570, w: 97, h: 28, text: 'Freundin.', ar: 'صاحبته.' },
   ],
   audio: [
-    { id: 'a1_16_82', x: 82, y: 797, w: 28, h: 26, src: ['NWn_A2_KB_Audio_1-016.mp3'], label: 'Aufgabe 7b (1.16)' },
+    { id: 'a1_16_82', x: 80, y: 795, w: 32, h: 30, src: ['NWn_A2_KB_Audio_1-016.mp3'], label: 'Aufgabe 7b (1.16)' },
   ],
   fields: [
     { id: 'f1', group: '7a', x: 240, y: 508, w: 125, h: 26, answer: 'Sara', label: '7b Name A', kind: 'text' },

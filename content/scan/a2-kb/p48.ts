@@ -73,7 +73,7 @@ export const p48: ScanPage = {
     { id: 'w62', x: 243, y: 1637, w: 262, h: 33, text: 'Schön, dass ihr da wart!', ar: 'حلو إنكم كنتوا هنا!' },
   ],
   audio: [
-    { id: 'a1_32_78', x: 78, y: 582, w: 30, h: 28, src: ['NWn_A2_KB_Audio_1-032.mp3'], label: 'Aufgabe 5b (1.32)' },
+    { id: 'a1_32_78', x: 76, y: 580, w: 35, h: 32, src: ['NWn_A2_KB_Audio_1-032.mp3'], label: 'Aufgabe 5b (1.32)' },
   ],
   fields: [
     { id: 'f1', group: '5c', x: 218, y: 757, w: 60, h: 24, answer: 'A', label: '5c 1' },

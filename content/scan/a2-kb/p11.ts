@@ -94,9 +94,9 @@ export const p11: ScanPage = {
     { id: 'b84', x: 846, y: 1570, w: 284, h: 28, text: 'Konsonanten → ch wie in ich', ar: 'الحروف الساكنة → ch زي في ich' },
   ],
   audio: [
-    { id: 'a1_3_6', x: 6, y: 1245, w: 30, h: 32, src: ['NWn_A2_KB_Audio_1-003.mp3'], label: 'Aufgabe 5a (1.3)' },
-    { id: 'a1_4_6', x: 6, y: 1412, w: 30, h: 32, src: ['NWn_A2_KB_Audio_1-004.mp3'], label: 'Aufgabe 5b (1.4)' },
-    { id: 'a1_2_6', x: 6, y: 752, w: 30, h: 32, src: ['NWn_A2_KB_Audio_1-002.mp3'], label: 'Aufgabe 4c (1.2)' },
+    { id: 'a1_3_6', x: 4, y: 1242, w: 35, h: 37, src: ['NWn_A2_KB_Audio_1-003.mp3'], label: 'Aufgabe 5a (1.3)' },
+    { id: 'a1_4_6', x: 4, y: 1410, w: 35, h: 37, src: ['NWn_A2_KB_Audio_1-004.mp3'], label: 'Aufgabe 5b (1.4)' },
+    { id: 'a1_2_6', x: 4, y: 750, w: 35, h: 37, src: ['NWn_A2_KB_Audio_1-002.mp3'], label: 'Aufgabe 4c (1.2)' },
   ],
   fields: [
     { id: 'f1', group: '4a', x: 318, y: 325, w: 165, h: 125, answer: 'weitersuchen – hat weitergesucht, kennenlernen – hat kennengelernt', label: 'regelmäßig trennbar', kind: 'text' },

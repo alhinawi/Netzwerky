@@ -74,7 +74,7 @@ export const p97: ScanPage = {
     { id: 'au', x: 18, y: 198, w: 48, h: 36, text: '🔊', ar: 'صوت' },
   ],
   audio: [
-    { id: 'a2_18', x: 0, y: 191, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-018.mp3'], label: 'Aufgabe 10a (2.18)' },
+    { id: 'a2_18', x: 0, y: 188, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-018.mp3'], label: 'Aufgabe 10a (2.18)' },
   ],
   fields: [
     { id: 'f1', group: '10a', x: 811, y: 289, w: 26, h: 24, answer: '', label: '10a 1 richtig', kind: 'check' },

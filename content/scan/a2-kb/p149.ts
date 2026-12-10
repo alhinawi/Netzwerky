@@ -52,8 +52,8 @@ export const p149: ScanPage = {
     { id: 'ic6b', x: 48, y: 1500, w: 30, h: 30, text: '🔊', ar: 'صوت' },
   ],
   audio: [
-    { id: 'a2_56', x: 37, y: 1360, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-056.mp3'], label: 'Aufgabe 6 A (2.56)' },
-    { id: 'a2_57', x: 39, y: 1489, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-057.mp3'], label: 'Aufgabe 6 B (2.57)' },
+    { id: 'a2_56', x: 34, y: 1356, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-056.mp3'], label: 'Aufgabe 6 A (2.56)' },
+    { id: 'a2_57', x: 36, y: 1486, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-057.mp3'], label: 'Aufgabe 6 B (2.57)' },
   ],
   fields: [],
   matchings: [],

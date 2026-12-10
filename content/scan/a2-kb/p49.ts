@@ -68,11 +68,11 @@ export const p49: ScanPage = {
     { id: 'w57', x: 158, y: 1637, w: 257, h: 32, text: 'Ich suche ein Geschenk.', ar: 'أنا بدوّر على هدية.' },
   ],
   audio: [
-    { id: 'a1_33_34_28', x: 28, y: 405, w: 30, h: 28, src: ['NWn_A2_KB_Audio_1-033.mp3','NWn_A2_KB_Audio_1-034.mp3'], label: 'Aufgabe 8a (1.33-34)' },
-    { id: 'a1_35_850', x: 850, y: 1012, w: 30, h: 28, src: ['NWn_A2_KB_Audio_1-035.mp3'], label: 'Gut gesagt (1.35)' },
-    { id: 'a1_36_30', x: 30, y: 1268, w: 28, h: 26, src: ['NWn_A2_KB_Audio_1-036.mp3'], label: 'Aufgabe 9a (1.36)' },
-    { id: 'a1_37_30', x: 30, y: 1366, w: 28, h: 26, src: ['NWn_A2_KB_Audio_1-037.mp3'], label: 'Aufgabe 9b (1.37)' },
-    { id: 'a1_38_30', x: 30, y: 1468, w: 28, h: 26, src: ['NWn_A2_KB_Audio_1-038.mp3'], label: 'Aufgabe 9c (1.38)' },
+    { id: 'a1_33_34_28', x: 26, y: 403, w: 35, h: 32, src: ['NWn_A2_KB_Audio_1-033.mp3','NWn_A2_KB_Audio_1-034.mp3'], label: 'Aufgabe 8a (1.33-34)' },
+    { id: 'a1_35_850', x: 848, y: 1010, w: 35, h: 32, src: ['NWn_A2_KB_Audio_1-035.mp3'], label: 'Gut gesagt (1.35)' },
+    { id: 'a1_36_30', x: 28, y: 1266, w: 32, h: 30, src: ['NWn_A2_KB_Audio_1-036.mp3'], label: 'Aufgabe 9a (1.36)' },
+    { id: 'a1_37_30', x: 28, y: 1364, w: 32, h: 30, src: ['NWn_A2_KB_Audio_1-037.mp3'], label: 'Aufgabe 9b (1.37)' },
+    { id: 'a1_38_30', x: 28, y: 1466, w: 32, h: 30, src: ['NWn_A2_KB_Audio_1-038.mp3'], label: 'Aufgabe 9c (1.38)' },
   ],
   fields: [
     { id: 'f1', group: '8b', x: 400, y: 652, w: 52, h: 24, answer: 'B', label: '8b Das gibt’s doch nicht!' },

@@ -26,7 +26,7 @@ export const p55: ScanPage = {
     { id: 'n5', x: 1086, y: 133, w: 84, h: 112, text: '5', ar: '٥' },
   ],
   audio: [
-    { id: 'a1040', x: 30, y: 1225, w: 36, h: 36, src: ['NWn_A2_KB_Audio_1-040.mp3', 'NWn_A2_KB_Audio_1-041.mp3', 'NWn_A2_KB_Audio_1-042.mp3'], label: 'Aufgabe 1c (1.40-42)' },
+    { id: 'a1040', x: 27, y: 1222, w: 42, h: 42, src: ['NWn_A2_KB_Audio_1-040.mp3', 'NWn_A2_KB_Audio_1-041.mp3', 'NWn_A2_KB_Audio_1-042.mp3'], label: 'Aufgabe 1c (1.40-42)' },
   ],
   fields: [
     { id: 'f1', group: '1c', x: 249, y: 1262, w: 915, h: 36, answer: 'arbeitet im Krankenhaus als Krankenpfleger: unterschiedliche Arbeitszeiten, Spät- und Nachtdienste; anstrengend, aber auch toll; kann Menschen helfen, wichtiger Beruf', label: 'Person 1' },
