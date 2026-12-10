@@ -38,7 +38,7 @@ export const p10: ScanPage = {
     { id: 'w28', x: 222, y: 992, w: 113, h: 28, text: "aufregend", ar: "مُثير ، مُهيج" },
     { id: 'w29', x: 225, y: 1017, w: 111, h: 28, text: "dabei sein", ar: "يشارك ، موجود ، مشارك" },
     { id: 'w30', x: 226, y: 1045, w: 80, h: 28, text: "Europa", ar: "أوروبا" },
-    { id: 'w31', x: 224, y: 1071, w: 68, h: 28, text: "fremd", ar: "غريب ، أجنبي" },
+    { id: 'w31', x: 224, y: 1071, w: 68, h: 28, text: "fremd", ar: "أجنبي ، غريب" },
     { id: 'w32', x: 225, y: 1099, w: 161, h: 30, text: "das Frühjahr, -e", ar: "فصل الربيع" },
     { id: 'w33', x: 225, y: 1126, w: 111, h: 30, text: "gewöhnen (sich) (an + A.)", ar: "يتعود على" },
     { id: 'w34', x: 222, y: 1152, w: 109, h: 28, text: "hilfsbereit", ar: "مستعد للمساعدة ، متعاون ، خدوم" },
