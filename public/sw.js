@@ -62,11 +62,12 @@ self.addEventListener('install', (event) => {
           /* a shell file that failed to cache is fetched again on first use */
         }
       }
-      // The new worker takes over the moment its shell is in place. A tab left open
-      // across a deploy is then moved onto this build by the page itself (components/
-      // Pwa.tsx reloads on controllerchange, hash and all), instead of sitting on the
-      // old JS while this worker answers with the new files.
-      await self.skipWaiting()
+      // The new worker waits here instead of taking over. It has its shell cached, so
+      // the switch is instant once the page asks for it; until then the old worker keeps
+      // answering and the old shell stays where it is, which is what lets a reader sit in
+      // an open lesson across a deploy without losing the page under him. The page asks
+      // for the switch (message SKIP_WAITING) the next time a reload costs nothing, and
+      // components/Pwa.tsx reloads on controllerchange, hash and all.
     })(),
   )
 })
@@ -103,6 +104,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('message', (event) => {
   const data = event.data || {}
   if (data.type === 'SKIP_WAITING') {
+    // the page has found a moment where the reload costs nothing
     self.skipWaiting()
     return
   }
