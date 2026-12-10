@@ -46,7 +46,7 @@ export const p10: ScanPage = {
     { id: 'w36', x: 224, y: 1203, w: 80, h: 28, text: "jeweils", ar: "لكل شخص" },
     { id: 'w37', x: 225, y: 1229, w: 96, h: 28, text: "niemand", ar: "لا أحد" },
     { id: 'w38', x: 222, y: 1256, w: 99, h: 28, text: "nirgends", ar: "ولا فى أى مكان" },
-    { id: 'w39', x: 222, y: 1282, w: 111, h: 28, text: "ordentlich", ar: "منظم ، مُرتب" },
+    { id: 'w39', x: 222, y: 1282, w: 111, h: 28, text: "ordentlich", ar: "مُنَظّم ، مُرتب" },
     { id: 'w40', x: 224, y: 1314, w: 275, h: 54, text: "sauer, saurer, am sauersten (Simon kommt zu spät. Ich bin echt sauer!)", ar: "منزعج ، متضايق ، غضبان (سيمون يأتى دائماً متأخر جداً. أنا حقاً متضايق منه!)" },
     { id: 'w41', x: 222, y: 1361, w: 94, h: 28, text: "schlimm", ar: "سيء ، رديء" },
     { id: 'w42', x: 225, y: 1388, w: 130, h: 28, text: "der Tango, -s", ar: "التانجو ، رقصة التانجو" },
