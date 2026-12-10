@@ -8,7 +8,7 @@ export const p44: ScanPage = {
   width: 1241,
   height: 1754,
   words: [
-    { id: 'w1', x: 238, y: 162, w: 155, h: 29, text: "die Nachrichten", ar: "الأخبار ؛ نشرة أخبار يقرأ الأخبار على" },
+    { id: 'w1', x: 238, y: 162, w: 155, h: 29, text: "die Nachrichten", ar: "الأخبار ؛ نشرة الأخبار (يقرأ الأخبار على شبكة الإنترنت)" },
     { id: 'w2', x: 239, y: 224, w: 70, h: 30, text: "normal", ar: "عادي، معتاد" },
     { id: 'w3', x: 238, y: 255, w: 165, h: 29, text: "der Spaziergang", ar: "الفسحة، التجول ؛ الجولة، التنزة" },
     { id: 'w4', x: 238, y: 287, w: 155, h: 29, text: "der Tennisplatz", ar: "ملعب التنس ساحة لعب التنس" },

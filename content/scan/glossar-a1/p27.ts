@@ -25,7 +25,7 @@ export const p27: ScanPage = {
     { id: 'w15', x: 238, y: 784, w: 120, h: 30, text: "der Ausflug", ar: "الفُسْحة، النزهة" },
     { id: 'w16', x: 238, y: 815, w: 112, h: 30, text: "der Betreff", ar: "الموضوع / الشأن" },
     { id: 'w17', x: 237, y: 846, w: 128, h: 29, text: "einsammeln", ar: "يجمع" },
-    { id: 'w18', x: 238, y: 877, w: 142, h: 30, text: "das Geschenk", ar: "الهدية يا حبذا على أمل ليت" },
+    { id: 'w18', x: 238, y: 877, w: 142, h: 30, text: "das Geschenk", ar: "الهدية" },
     { id: 'w19', x: 239, y: 909, w: 108, h: 30, text: "hoffentlich", ar: "يا ريت" },
     { id: 'w20', x: 239, y: 940, w: 123, h: 30, text: "mitbringen", ar: "يُحضر معه، يجلب معه" },
     { id: 'w21', x: 239, y: 990, w: 134, h: 30, text: "mitkommen", ar: "يأتي مع" },

@@ -11,7 +11,7 @@ export const p23: ScanPage = {
     { id: 'w1', x: 239, y: 162, w: 48, h: 29, text: "nach", ar: "بعد / عن" },
     { id: 'w2', x: 238, y: 224, w: 72, h: 30, text: "offiziell", ar: "رسمي" },
     { id: 'w3', x: 238, y: 256, w: 45, h: 29, text: "spät", ar: "متآخر" },
-    { id: 'w4', x: 237, y: 286, w: 40, h: 29, text: "Uhr", ar: "الساعة أنا أعمل من السادسة صباحا حتى" },
+    { id: 'w4', x: 237, y: 286, w: 40, h: 29, text: "Uhr", ar: "الساعة (كم الساعة؟)" },
     { id: 'w5', x: 238, y: 317, w: 111, h: 29, text: "das Viertel", ar: "الربع إنها الساعة السادسة والربع" },
     { id: 'w6', x: 238, y: 410, w: 172, h: 30, text: "der Englisch-Test", ar: "اختبار فى اللغة إلنجليزية" },
     { id: 'w7', x: 238, y: 442, w: 155, h: 29, text: "der Geburtstag", ar: "يوم الميلاد عيد الميلاد" },

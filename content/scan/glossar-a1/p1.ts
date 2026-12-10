@@ -37,7 +37,7 @@ export const p1: ScanPage = {
     { id: 'w27', x: 238, y: 1220, w: 150, h: 29, text: "der/die Kranke", ar: "المريض، المريضة" },
     { id: 'w28', x: 238, y: 1252, w: 100, h: 29, text: "die Nudel", ar: "الشعرية، المكرونة" },
     { id: 'w29', x: 238, y: 1284, w: 150, h: 29, text: "das Würstchen", ar: "النقانق" },
-    { id: 'w30', x: 238, y: 1314, w: 120, h: 30, text: "das Würstel", ar: "النقانق النمساوية على النقانق في" },
+    { id: 'w30', x: 238, y: 1314, w: 120, h: 30, text: "das Würstel", ar: "النقانق النمساوية" },
     { id: 'w31', x: 237, y: 1345, w: 36, h: 29, text: "auf", ar: "على (فوق)" },
     { id: 'w32', x: 239, y: 1407, w: 75, h: 30, text: "heißen", ar: "يُدعى" },
     { id: 'w33', x: 237, y: 1484, w: 35, h: 29, text: "Ihr", ar: "إنتو" },

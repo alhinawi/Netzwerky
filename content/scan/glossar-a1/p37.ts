@@ -41,7 +41,7 @@ export const p37: ScanPage = {
     { id: 'w31', x: 238, y: 1383, w: 88, h: 30, text: "glücklich", ar: "سعيد، مسرور، محظوظ" },
     { id: 'w32', x: 238, y: 1414, w: 101, h: 29, text: "das Labor", ar: "المختبر، المعمل" },
     { id: 'w33', x: 238, y: 1445, w: 132, h: 29, text: "der Laborant", ar: "المختبر سيدة فنية تعمل فى" },
-    { id: 'w34', x: 238, y: 1477, w: 147, h: 30, text: "die Laborantin", ar: "المختبر طبيب الطوارئ طبيب الإسعاف" },
+    { id: 'w34', x: 238, y: 1477, w: 147, h: 30, text: "die Laborantin", ar: "سيدة فنية تعمل في المختبر" },
     { id: 'w35', x: 238, y: 1508, w: 117, h: 29, text: "der Notarzt", ar: "طبيب إلسعاف، طبيب الطوارئ" },
     { id: 'w36', x: 238, y: 1539, w: 133, h: 29, text: "die Notärztin", ar: "طبيبة إلسعاف، طبيبة الطوارئ" },
     { id: 'w37', x: 238, y: 1570, w: 202, h: 29, text: "der Physiotherapeut", ar: "معالج طبيعى، أخصائى العالج الطبيعى" },
