@@ -40,8 +40,8 @@ export const p57: ScanPage = {
     { id: 'regel', x: 202, y: 1588, w: 482, h: 28, text: 'Regel: „r“ oder „er“ am Wortende spricht man:', ar: 'القاعدة: „r“ أو „er“ في آخر الكلمة بينطق:' },
   ],
   audio: [
-    { id: 'a7b', x: 76, y: 809, w: 58, h: 33, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-077.mp3'], label: '7b' },
-    { id: 'a9', x: 76, y: 1494, w: 58, h: 33, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-078.mp3'], label: '9' },
+    { id: 'a7b', x: 69, y: 780, w: 58, h: 60, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-077.mp3'], label: '7b' },
+    { id: 'a9', x: 75, y: 1450, w: 58, h: 58, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-078.mp3'], label: '9' },
   ],
   fields: [
     { id: 'f7a-1', group: 'g7a', x: 282, y: 567, w: 39, h: 25, label: '1. Hannes ist …', kind: 'text' },

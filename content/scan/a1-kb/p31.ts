@@ -50,8 +50,8 @@ export const p31: ScanPage = {
     { id: 't5b', x: 204, y: 1572, w: 895, h: 22, text: 'Hören Sie noch einmal. Langer Vokal: Kreisen Sie die Arme. Kurzer Vokal: Klopfen Sie auf den Tisch.', ar: 'اسمع تاني. حرف طويل: لفّ إيديك. حرف قصير: اخبط على الترابيزة.' },
   ],
   audio: [
-    { id: 'a5a', x: 85, y: 1351, w: 40, h: 36, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-028.mp3'], label: 'Aufgabe 5a (1.28)' },
-    { id: 'a5b', x: 85, y: 1570, w: 40, h: 36, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-029.mp3'], label: 'Aufgabe 5b (1.29)' },
+    { id: 'a5a', x: 64, y: 1337, w: 40, h: 57, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-028.mp3'], label: 'Aufgabe 5a (1.28)' },
+    { id: 'a5b', x: 61, y: 1554, w: 40, h: 58, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-029.mp3'], label: 'Aufgabe 5b (1.29)' },
   ],
   fields: [
     { id: 'g1', group: '4a', kind: 'text', x: 846, y: 409, w: 80, h: 24 },

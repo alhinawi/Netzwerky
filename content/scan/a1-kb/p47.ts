@@ -27,7 +27,7 @@ export const p47: ScanPage = {
     { id: 't6c', x: 142, y: 1144, w: 598, h: 18, text: 'Recherchieren Sie die Preise für drei bis fünf Lebensmittel in D-A-CH und berichten Sie.', ar: 'دوّروا على أسعار من ٣ لـ ٥ منتجات غذائية في ألمانيا–النمسا–سويسرا وقولوا النتايج.' },
   ],
   audio: [
-    { id: 'a6a', x: 55, y: 192, w: 44, h: 26, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-048.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-049.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-050.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-051.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-052.mp3'], label: '6a' },
+    { id: 'a6a', x: 47, y: 165, w: 44, h: 42, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-048.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-049.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-050.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-051.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-052.mp3'], label: '6a' },
   ],
   fields: [],
   matchings: [],

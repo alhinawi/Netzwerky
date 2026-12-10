@@ -37,7 +37,7 @@ export const p138: ScanPage = {
   ],
   audio: [
     { id: 'a3b', x: 80, y: 424, w: 72, h: 91, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-058.mp3'], label: '3b' },
-    { id: 'a4a', x: 83, y: 1342, w: 72, h: 76, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-059.mp3'], label: '4a' },
+    { id: 'a4a', x: 65, y: 1330, w: 72, h: 76, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-059.mp3'], label: '4a' },
   ],
   fields: [
     { id: 'fc1', group: 'g3b', x: 206, y: 809, w: 316, h: 30, kind: 'check', answer: 'x', label: 'in der Altstadt spazieren gehen' },

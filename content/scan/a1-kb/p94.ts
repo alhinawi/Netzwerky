@@ -41,7 +41,7 @@ export const p94: ScanPage = {
   ],
   audio: [
     { id: 'a8b', x: 85, y: 626, w: 44, h: 55, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-018.mp3'], label: '8b' },
-    { id: 'ags', x: 871, y: 952, w: 39, h: 50, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-019.mp3'], label: 'GG' },
+    { id: 'ags', x: 867, y: 923, w: 39, h: 54, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-019.mp3'], label: 'GG' },
   ],
   fields: [
     { id: 'f8a-A', group: 'g8a', x: 252, y: 454, w: 28, h: 25, kind: 'text' },

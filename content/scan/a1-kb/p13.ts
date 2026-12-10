@@ -24,7 +24,7 @@ export const p13: ScanPage = {
     { id: 'a6b', x: 66, y: 598, w: 44, h: 42, src: ['NWn_A1_KB_Audio_1-009.mp3', 'NWn_A1_KB_Audio_1-010.mp3'], label: 'Aufgabe 6b hören' },
     { id: 'a7a', x: 66, y: 858, w: 44, h: 42, src: ['NWn_A1_KB_Audio_1-011.mp3'], label: 'Aufgabe 7a hören' },
     { id: 'a7b', x: 66, y: 1178, w: 44, h: 40, src: ['NWn_A1_KB_Audio_1-012.mp3'], label: 'Aufgabe 7b hören' },
-    { id: 'a113', x: 826, y: 1492, w: 42, h: 40, src: ['NWn_A1_KB_Audio_1-013.mp3'], label: 'Aufgabe 1.13 hören' },
+    { id: 'a113', x: 818, y: 1466, w: 42, h: 58, src: ['NWn_A1_KB_Audio_1-013.mp3'], label: 'Aufgabe 1.13 hören' },
   ],
   fields: [],
   matchings: [],

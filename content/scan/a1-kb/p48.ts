@@ -32,9 +32,9 @@ export const p48: ScanPage = {
     { id: 'ibn', x: 600, y: 1050, w: 190, h: 92, text: 'Nein, nicht so gern. Ich esse/trinke nicht gern …', ar: '☹ لأ، مش قوي. · مش بياكل/بشرب … بحب.' },
   ],
   audio: [
-    { id: 'a7a', x: 55, y: 194, w: 52, h: 26, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-053.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-054.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-055.mp3'], label: '7a' },
+    { id: 'a7a', x: 56, y: 164, w: 52, h: 43, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-053.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-054.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-055.mp3'], label: '7a' },
     { id: 'agsg', x: 586, y: 582, w: 30, h: 20, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-056.mp3'], label: 'Gut gesagt' },
-    { id: 'a8a', x: 55, y: 836, w: 52, h: 28, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-057.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-058.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-059.mp3'], label: '8a' },
+    { id: 'a8a', x: 53, y: 812, w: 52, h: 45, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-057.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-058.mp3', '/audio/a1/kb/NWn_A1_KB_Audio_1-059.mp3'], label: '8a' },
   ],
   fields: [
     { id: 'f8a1', group: 'g8a', x: 318, y: 848, w: 250, h: 20, label: '1. Der Mann möchte ein …', kind: 'text' },
