@@ -87,8 +87,8 @@ export const p56: ScanPage = {
     { id: 'w77', x: 375, y: 1652, w: 211, h: 23, text: 'die Bezahlung okay.', ar: 'إن المرتب كويس.' },
   ],
   audio: [
-    { id: 'a1043', x: 80, y: 1265, w: 36, h: 36, src: ['NWn_A2_KB_Audio_1-043.mp3'], label: 'Aufgabe 3b (1.43)' },
-    { id: 'a1044', x: 825, y: 1315, w: 36, h: 36, src: ['NWn_A2_KB_Audio_1-044.mp3'], label: 'Gut gesagt (1.44)' },
+    { id: 'a1043', x: 77, y: 1262, w: 42, h: 42, src: ['NWn_A2_KB_Audio_1-043.mp3'], label: 'Aufgabe 3b (1.43)' },
+    { id: 'a1044', x: 822, y: 1312, w: 42, h: 42, src: ['NWn_A2_KB_Audio_1-044.mp3'], label: 'Gut gesagt (1.44)' },
   ],
   fields: [
     { id: 'f1', group: '3c', x: 892, y: 1537, w: 27, h: 30, kind: 'select', options: ['×'], answer: '', label: '3c 1 richtig' },

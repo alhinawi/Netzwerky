@@ -61,7 +61,7 @@ export const p58: ScanPage = {
     { id: 'w51', x: 516, y: 1646, w: 361, h: 26, text: 'Visum war nicht mehr gültig und …', ar: 'بتاعتي مكانتش لسه شغالة و …' },
   ],
   audio: [
-    { id: 'a1045', x: 82, y: 880, w: 36, h: 36, src: ['NWn_A2_KB_Audio_1-045.mp3', 'NWn_A2_KB_Audio_1-046.mp3', 'NWn_A2_KB_Audio_1-047.mp3'], label: 'Aufgabe 5b (1.45-47)' },
+    { id: 'a1045', x: 79, y: 877, w: 42, h: 42, src: ['NWn_A2_KB_Audio_1-045.mp3', 'NWn_A2_KB_Audio_1-046.mp3', 'NWn_A2_KB_Audio_1-047.mp3'], label: 'Aufgabe 5b (1.45-47)' },
   ],
   fields: [
     { id: 'f1', group: '5c', x: 242, y: 1004, w: 24, h: 27, kind: 'select', options: ['×'], answer: '', label: '5c 1' },

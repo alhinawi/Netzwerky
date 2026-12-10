@@ -75,7 +75,7 @@ export const p138: ScanPage = {
     { id: 'mE3', x: 810, y: 1575, w: 338, h: 24, text: 'deinen Freunden etwas schenken?', ar: 'لأصحابك هدية؟' },
   ],
   audio: [
-    { id: 'a2_52', x: 69, y: 812, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-052.mp3'], label: 'Hörtext (2.52)' },
+    { id: 'a2_52', x: 66, y: 808, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-052.mp3'], label: 'Hörtext (2.52)' },
   ],
   fields: [
     { id: 'f1', group: '3a', x: 178, y: 587, w: 257, h: 30, answer: 'Metal und Hardrock', label: '3a Wacken Musik' },

@@ -65,7 +65,7 @@ export const p14: ScanPage = {
     { id: 'b55', x: 221, y: 1630, w: 74, h: 28, text: 'Kurs vor.', ar: 'الفصل.' },
   ],
   audio: [
-    { id: 'a1_7_62', x: 62, y: 203, w: 36, h: 32, src: ['NWn_A2_KB_Audio_1-007.mp3'], label: 'Aufgabe 9a (1.7)' },
+    { id: 'a1_7_62', x: 59, y: 200, w: 42, h: 37, src: ['NWn_A2_KB_Audio_1-007.mp3'], label: 'Aufgabe 9a (1.7)' },
   ],
   fields: [
     { id: 'f1', group: '9a', x: 203, y: 255, w: 25, h: 24, answer: 'x', label: '9a Satz 1', kind: 'check' },

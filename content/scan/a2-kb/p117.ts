@@ -55,7 +55,7 @@ export const p117: ScanPage = {
     { id: 'j2', x: 410, y: 1683, w: 459, h: 31, text: 'Ich möchte in einem Haus am Strand wohnen.', ar: 'أنا عايز أسكن في بيت على البحر.' },
   ],
   audio: [
-    { id: 'a2_30_31_32_33_34', x: 28, y: 1295, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-030.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-031.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-032.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-033.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-034.mp3'], label: 'Aufgabe 2a (2.30-34)', srcLabels: ['Aufgabe 2a · Teil 1 (2.30)', 'Aufgabe 2a · Teil 2 (2.31)', 'Aufgabe 2a · Teil 3 (2.32)', 'Aufgabe 2a · Teil 4 (2.33)', 'Aufgabe 2a · Teil 5 (2.34)'] },
+    { id: 'a2_30_31_32_33_34', x: 24, y: 1292, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-030.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-031.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-032.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-033.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-034.mp3'], label: 'Aufgabe 2a (2.30-34)', srcLabels: ['Aufgabe 2a · Teil 1 (2.30)', 'Aufgabe 2a · Teil 2 (2.31)', 'Aufgabe 2a · Teil 3 (2.32)', 'Aufgabe 2a · Teil 4 (2.33)', 'Aufgabe 2a · Teil 5 (2.34)'] },
   ],
   fields: [
     { id: 'f0', group: '2a', x: 545, y: 1392, w: 300, h: 40, answer: 'oft einsam, wohnen zu zweit, interessante Vögel', label: '2a 1 Wie ist das Leben dort?' },

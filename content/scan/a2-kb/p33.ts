@@ -102,8 +102,8 @@ export const p33: ScanPage = {
     { id: 'w93', x: 165, y: 1615, w: 650, h: 40, text: 'Tafel. Ist es richtig geschrieben? Danach beginnt eine neue Runde.', ar: 'السبورة. هل مكتوبة صح؟ وبعدها تبدأ جولة جديدة.' },
   ],
   audio: [
-    { id: 'a1_25_40', x: 40, y: 1233, w: 32, h: 28, src: ['NWn_A2_KB_Audio_1-025.mp3'], label: 'Aufgabe 11a (1.25)' },
-    { id: 'a1_26_40', x: 40, y: 1405, w: 32, h: 28, src: ['NWn_A2_KB_Audio_1-026.mp3'], label: 'Aufgabe 11b (1.26)' },
+    { id: 'a1_25_40', x: 38, y: 1231, w: 37, h: 32, src: ['NWn_A2_KB_Audio_1-025.mp3'], label: 'Aufgabe 11a (1.25)' },
+    { id: 'a1_26_40', x: 38, y: 1403, w: 37, h: 32, src: ['NWn_A2_KB_Audio_1-026.mp3'], label: 'Aufgabe 11b (1.26)' },
   ],
   fields: [
     { id: 'f1', group: '9b', x: 500, y: 402, w: 92, h: 26, answer: 'dass', label: '9b dass Ich finde', kind: 'text' },

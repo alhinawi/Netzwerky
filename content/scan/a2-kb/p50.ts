@@ -61,7 +61,7 @@ export const p50: ScanPage = {
     { id: 'w50', x: 637, y: 1660, w: 598, h: 45, text: 'Das Fest / Die Veranstaltung ist kostenlos. / Ein Ticket kostet …', ar: 'الحفلة / الفعالية مجانية. / التذكرة بتكلّف …' },
   ],
   audio: [
-    { id: 'a1_39_80', x: 80, y: 1106, w: 30, h: 28, src: ['NWn_A2_KB_Audio_1-039.mp3'], label: 'Aufgabe 10b (1.39)' },
+    { id: 'a1_39_80', x: 78, y: 1104, w: 35, h: 32, src: ['NWn_A2_KB_Audio_1-039.mp3'], label: 'Aufgabe 10b (1.39)' },
   ],
   fields: [
     { id: 'f1', group: '10a', x: 350, y: 478, w: 50, h: 24, answer: 'B', label: '10a Kieler Woche Segelregatta' },

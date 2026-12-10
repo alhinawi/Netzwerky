@@ -113,7 +113,7 @@ export const p13: ScanPage = {
     { id: 'b103', x: 759, y: 1624, w: 441, h: 28, text: 'gemeinsam lernen | eine Party machen | …', ar: 'نذاكر سوا | نعمل حفلة | …' },
   ],
   audio: [
-    { id: 'a1_6_30', x: 30, y: 1046, w: 32, h: 30, src: ['NWn_A2_KB_Audio_1-006.mp3'], label: 'Aufgabe 8a (1.6)' },
+    { id: 'a1_6_30', x: 28, y: 1044, w: 37, h: 35, src: ['NWn_A2_KB_Audio_1-006.mp3'], label: 'Aufgabe 8a (1.6)' },
   ],
   fields: [
     { id: 'f1', group: '7b', x: 550, y: 478, w: 68, h: 24, answer: 'weil', label: '7b Lea Konjunktion' },

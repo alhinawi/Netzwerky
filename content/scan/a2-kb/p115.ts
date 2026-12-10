@@ -53,7 +53,7 @@ export const p115: ScanPage = {
     { id: 't42', x: 902, y: 1568, w: 232, h: 15, text: '… kann man … sehen.', ar: '… تقدر تشوف …' },
   ],
   audio: [
-    { id: 'a2_29', x: 8, y: 928, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-029.mp3'], label: 'Hörtext (2.29)' },
+    { id: 'a2_29', x: 4, y: 924, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-029.mp3'], label: 'Hörtext (2.29)' },
   ],
   fields: [
     { id: 'b1a', group: 'b', x: 551, y: 979, w: 22, h: 22, answer: '', label: '1a', kind: 'check' },

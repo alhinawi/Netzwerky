@@ -52,7 +52,7 @@ export const p9: ScanPage = {
     { id: 'b42', x: 458, y: 1622, w: 327, h: 28, text: 'und habe einen Sohn. Er heißt …', ar: 'وعندي ابن. اسمه …' },
   ],
   audio: [
-    { id: 'a1_1_36', x: 36, y: 1196, w: 30, h: 32, src: ['NWn_A2_KB_Audio_1-001.mp3'], label: 'Aufgabe 2a (1.1)' },
+    { id: 'a1_1_36', x: 34, y: 1194, w: 35, h: 37, src: ['NWn_A2_KB_Audio_1-001.mp3'], label: 'Aufgabe 2a (1.1)' },
   ],
   fields: [
     { id: 'f1', group: '2a', x: 272, y: 1266, w: 906, h: 26, answer: 'ziemlich groß, 3 Schwestern und ein Bruder', label: 'Familie' },

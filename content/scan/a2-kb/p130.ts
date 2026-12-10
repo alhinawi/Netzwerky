@@ -100,7 +100,7 @@ export const p130: ScanPage = {
     { id: 'w89', x: 232, y: 1595, w: 147, h: 30, text: 'Gespräch in 8a.', ar: 'محادثة ٨أ.' },
   ],
   audio: [
-    { id: 'a2_44', x: 62, y: 185, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-044.mp3'], label: 'Aufgabe 7a (2.44)' },
+    { id: 'a2_44', x: 58, y: 182, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-044.mp3'], label: 'Aufgabe 7a (2.44)' },
   ],
   fields: [
     { id: 'f1', group: '7a', x: 479, y: 295, w: 28, h: 28, answer: 'x', label: '7a 1 Thilo', kind: 'check' },

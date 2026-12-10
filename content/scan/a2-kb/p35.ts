@@ -70,7 +70,7 @@ export const p35: ScanPage = {
     { id: 'w60', x: 164, y: 1598, w: 562, h: 39, text: 'ansehen. Beschreiben Sie den Film kurz in Ihrer Sprache.', ar: 'صفوا الفيلم باختصار بلغتكم.' },
   ],
   audio: [
-    { id: 'a1_27_28', x: 28, y: 545, w: 32, h: 28, src: ['NWn_A2_KB_Audio_1-027.mp3'], label: 'Aufgabe 13a (1.27)' },
+    { id: 'a1_27_28', x: 26, y: 543, w: 37, h: 32, src: ['NWn_A2_KB_Audio_1-027.mp3'], label: 'Aufgabe 13a (1.27)' },
   ],
   fields: [
     { id: 'f1', group: '13b', x: 692, y: 703, w: 24, h: 24, answer: 'x', label: '13b 1 positiv', kind: 'check' },

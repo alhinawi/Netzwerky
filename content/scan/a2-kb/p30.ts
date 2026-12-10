@@ -68,8 +68,8 @@ export const p30: ScanPage = {
     { id: 'q4', x: 690, y: 1496, w: 324, h: 42, text: 'und sprechen Sie dann zu zweit.', ar: 'وبعدين اتكلموا مع بعض.' },
   ],
   audio: [
-    { id: 'a1_19_21_80', x: 80, y: 552, w: 28, h: 28, src: ['NWn_A2_KB_Audio_1-019.mp3','NWn_A2_KB_Audio_1-020.mp3','NWn_A2_KB_Audio_1-021.mp3'], label: 'Aufgabe 4b (1.19-21)' },
-    { id: 'a1_22_80', x: 80, y: 623, w: 28, h: 28, src: ['NWn_A2_KB_Audio_1-022.mp3'], label: 'Aufgabe 4c (1.22)' },
+    { id: 'a1_19_21_80', x: 78, y: 550, w: 32, h: 32, src: ['NWn_A2_KB_Audio_1-019.mp3','NWn_A2_KB_Audio_1-020.mp3','NWn_A2_KB_Audio_1-021.mp3'], label: 'Aufgabe 4b (1.19-21)' },
+    { id: 'a1_22_80', x: 78, y: 621, w: 32, h: 32, src: ['NWn_A2_KB_Audio_1-022.mp3'], label: 'Aufgabe 4c (1.22)' },
   ],
   fields: [
     { id: 'f1', group: '4b', x: 238, y: 419, w: 35, h: 35, answer: '3', label: '4b' },

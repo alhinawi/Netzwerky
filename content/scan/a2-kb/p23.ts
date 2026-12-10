@@ -93,7 +93,7 @@ export const p23: ScanPage = {
     { id: 'bct2', x: 174, y: 1592, w: 480, h: 36, text: 'eine Freundin in Ihrer Sprache oder auf Deutsch.', ar: 'صاحبة بلغتكم أو بالألمانية.' },
   ],
   audio: [
-    { id: 'a1_17_3', x: 3, y: 262, w: 30, h: 28, src: ['NWn_A2_KB_Audio_1-017.mp3'], label: 'Aufgabe 8b (1.17)' },
+    { id: 'a1_17_3', x: 0, y: 260, w: 35, h: 32, src: ['NWn_A2_KB_Audio_1-017.mp3'], label: 'Aufgabe 8b (1.17)' },
   ],
   fields: [
     { id: 'f1', group: '8c', x: 178, y: 663, w: 26, h: 24, answer: 'x', label: '8c Ich finde ... gut/schlecht/toll', kind: 'check' },

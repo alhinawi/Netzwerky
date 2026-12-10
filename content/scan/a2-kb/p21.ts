@@ -109,9 +109,9 @@ export const p21: ScanPage = {
     { id: 'z3', x: 157, y: 1568, w: 426, h: 32, text: '3. Ich musste auch am Wochenende lernen.', ar: '٣. كان لازم أذاكر كمان في عطلة الأسبوع.' },
   ],
   audio: [
-    { id: 'a1_13_892', x: 892, y: 588, w: 28, h: 26, src: ['NWn_A2_KB_Audio_1-013.mp3'], label: 'Gut gesagt (1.13)' },
-    { id: 'a1_14_26', x: 26, y: 1270, w: 28, h: 28, src: ['NWn_A2_KB_Audio_1-014.mp3'], label: 'Aufgabe 6a (1.14)' },
-    { id: 'a1_15_26', x: 26, y: 1470, w: 28, h: 28, src: ['NWn_A2_KB_Audio_1-015.mp3'], label: 'Aufgabe 6b (1.15)' },
+    { id: 'a1_13_892', x: 890, y: 586, w: 32, h: 30, src: ['NWn_A2_KB_Audio_1-013.mp3'], label: 'Gut gesagt (1.13)' },
+    { id: 'a1_14_26', x: 24, y: 1268, w: 32, h: 32, src: ['NWn_A2_KB_Audio_1-014.mp3'], label: 'Aufgabe 6a (1.14)' },
+    { id: 'a1_15_26', x: 24, y: 1468, w: 32, h: 32, src: ['NWn_A2_KB_Audio_1-015.mp3'], label: 'Aufgabe 6b (1.15)' },
   ],
   fields: [
     { id: 'f1', group: '6a', x: 283, y: 1312, w: 22, h: 24, label: '6a 1 e wie See', kind: 'check' },

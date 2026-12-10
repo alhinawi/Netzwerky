@@ -33,7 +33,7 @@ export const p65: ScanPage = {
     { id: 'w22', x: 675, y: 1585, w: 189, h: 30, text: '– Mails schreiben', ar: '– يكتب إيميلات' },
   ],
   audio: [
-    { id: 'a1_52_22', x: 22, y: 1150, w: 48, h: 70, src: ['NWn_A2_KB_Audio_1-052.mp3'], label: 'Aufgabe 2a (1.52)' },
+    { id: 'a1_52_22', x: 18, y: 1144, w: 55, h: 81, src: ['NWn_A2_KB_Audio_1-052.mp3'], label: 'Aufgabe 2a (1.52)' },
   ],
   fields: [
     { id: 'f1', group: '2a', x: 157, y: 1300, w: 50, h: 24, answer: 'E', label: '2a 2' },

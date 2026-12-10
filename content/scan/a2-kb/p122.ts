@@ -104,8 +104,8 @@ export const p122: ScanPage = {
     { id: 'rc2', x: 247, y: 1656, w: 747, h: 45, text: 'Informationen in 11b. Präsentieren Sie drei interessante Ergebnisse im Kurs.', ar: 'المعلومات في 11b. قدّم تلات نتايج مثيرة في الكورس.' },
   ],
   audio: [
-    { id: 'a2_40', x: 70, y: 183, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-040.mp3'], label: 'Aufgabe 10a (2.40)' },
-    { id: 'a2_41', x: 881, y: 659, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-041.mp3'], label: 'Gut gesagt (2.41)' },
+    { id: 'a2_40', x: 66, y: 180, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-040.mp3'], label: 'Aufgabe 10a (2.40)' },
+    { id: 'a2_41', x: 878, y: 656, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-041.mp3'], label: 'Gut gesagt (2.41)' },
   ],
   fields: [
     { id: 'ba', group: '10b', x: 300, y: 300, w: 580, h: 30, answer: 'viel unterwegs, Kätzchen wäre zu viel allein', label: '10b Anne' },

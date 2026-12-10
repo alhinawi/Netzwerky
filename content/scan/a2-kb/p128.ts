@@ -101,7 +101,7 @@ export const p128: ScanPage = {
     { id: 'w90', x: 745, y: 1594, w: 365, h: 36, text: 'immer gern: Ich hätte gern mehr Zeit.', ar: 'gern: Ich hätte gern mehr Zeit.' },
   ],
   audio: [
-    { id: 'a2_43', x: 69, y: 182, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-043.mp3'], label: 'Aufgabe 3a (2.43)' },
+    { id: 'a2_43', x: 66, y: 178, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-043.mp3'], label: 'Aufgabe 3a (2.43)' },
   ],
   fields: [
     { id: 'f1', group: '3b', x: 245, y: 619, w: 115, h: 30, answer: 'S. Lorenz', label: '3b 1' },

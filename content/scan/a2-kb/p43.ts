@@ -47,7 +47,7 @@ export const p43: ScanPage = {
     { id: 'v6', x: 708, y: 1557, w: 279, h: 30, text: 'Filme spielen in der Schweiz.', ar: 'بتدور في سويسرا.' },
   ],
   audio: [
-    { id: 'a1_28_14', x: 14, y: 154, w: 30, h: 30, src: ['NWn_A2_KB_Audio_1-028.mp3'], label: 'Aufgabe 8b (1.28)' },
+    { id: 'a1_28_14', x: 12, y: 152, w: 35, h: 35, src: ['NWn_A2_KB_Audio_1-028.mp3'], label: 'Aufgabe 8b (1.28)' },
   ],
   fields: [
     { id: 'f1', group: '8c', x: 875, y: 427, w: 52, h: 24, answer: 'C', label: '8c Text 3', kind: 'text' },

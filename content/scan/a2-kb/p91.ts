@@ -36,7 +36,7 @@ export const p91: ScanPage = {
     { id: 'b3', x: 158, y: 1640, w: 452, h: 34, text: '- Was möchten Sie gern noch lernen? Warum?', ar: '- إيه اللي عايز تتعلمه كمان؟ ليه؟' },
   ],
   audio: [
-    { id: 'a2_10_11_12', x: 25, y: 1396, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-010.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-011.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-012.mp3'], label: 'Aufgabe 1c (2.10-12)', srcLabels: ['Aufgabe 1c · Teil 1 (2.10)', 'Aufgabe 1c · Teil 2 (2.11)', 'Aufgabe 1c · Teil 3 (2.12)'] },
+    { id: 'a2_10_11_12', x: 22, y: 1392, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-010.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-011.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-012.mp3'], label: 'Aufgabe 1c (2.10-12)', srcLabels: ['Aufgabe 1c · Teil 1 (2.10)', 'Aufgabe 1c · Teil 2 (2.11)', 'Aufgabe 1c · Teil 3 (2.12)'] },
   ],
   fields: [
     { id: 'f1', group: '1', x: 445, y: 302, w: 32, h: 33, answer: '', label: '1 Foto C' },

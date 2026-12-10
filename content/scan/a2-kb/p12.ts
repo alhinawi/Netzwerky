@@ -74,7 +74,7 @@ export const p12: ScanPage = {
     { id: 'b64', x: 690, y: 1628, w: 376, h: 48, text: 'E weil er Ben lang nicht gesehen hat.', ar: 'E لأنه ماشافش بن من زمان.' },
   ],
   audio: [
-    { id: 'a1_5_810', x: 810, y: 790, w: 30, h: 32, src: ['NWn_A2_KB_Audio_1-005.mp3'], label: 'Aufgabe 6b (1.5)' },
+    { id: 'a1_5_810', x: 808, y: 788, w: 35, h: 37, src: ['NWn_A2_KB_Audio_1-005.mp3'], label: 'Aufgabe 6b (1.5)' },
   ],
   fields: [
     { id: 'f1', group: '6b', x: 182, y: 1195, w: 290, h: 85, label: 'Antwort A', kind: 'text' },

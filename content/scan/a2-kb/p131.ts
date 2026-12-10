@@ -85,8 +85,8 @@ export const p131: ScanPage = {
     { id: 'w76', x: 165, y: 1670, w: 633, h: 30, text: 'Information. Der/Die andere sagt, welche Information wichtig ist.', ar: 'والتاني يقول أنهي معلومة مهمة.' },
   ],
   audio: [
-    { id: 'a2_45', x: 810, y: 456, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-045.mp3'], label: 'Gut gesagt (2.45)' },
-    { id: 'a2_46', x: 22, y: 1291, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-046.mp3'], label: 'Aufgabe 10a (2.46)' },
+    { id: 'a2_45', x: 806, y: 452, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-045.mp3'], label: 'Gut gesagt (2.45)' },
+    { id: 'a2_46', x: 18, y: 1288, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-046.mp3'], label: 'Aufgabe 10a (2.46)' },
   ],
   fields: [
     { id: 'f1', group: '9b', x: 838, y: 755, w: 320, h: 28, answer: 'Dingen und Ereignissen', label: '9b Frage nach (wo(r)+Präposition)' },

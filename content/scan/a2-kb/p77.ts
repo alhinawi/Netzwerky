@@ -72,7 +72,7 @@ export const p77: ScanPage = {
     { id: 'w61', x: 180, y: 1609, w: 506, h: 34, text: 'und schreiben Sie ein kurzes Porträt über Namika.', ar: 'واكتبوا بورتريه قصير عن Namika.' },
   ],
   audio: [
-    { id: 'a1_61_15', x: 15, y: 200, w: 45, h: 62, src: ['NWn_A2_KB_Audio_1-061.mp3'], label: 'Aufgabe 5a (1.61)' },
+    { id: 'a1_61_15', x: 12, y: 195, w: 52, h: 72, src: ['NWn_A2_KB_Audio_1-061.mp3'], label: 'Aufgabe 5a (1.61)' },
   ],
   fields: [
     { id: 'f1', group: '5a', x: 148, y: 247, w: 24, h: 24, answer: 'x', label: '5a Aussage 1', kind: 'check' },

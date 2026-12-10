@@ -108,7 +108,7 @@ export const p67: ScanPage = {
     { id: 'w97', x: 842, y: 1631, w: 247, h: 30, text: 'das Café ∣ das Kino ∣ …', ar: 'الكافيه ∣ السينما ∣ …' },
   ],
   audio: [
-    { id: 'a1_55_22', x: 22, y: 893, w: 40, h: 55, src: ['NWn_A2_KB_Audio_1-055.mp3'], label: 'Aufgabe 5b (1.55)' },
+    { id: 'a1_55_22', x: 19, y: 888, w: 46, h: 64, src: ['NWn_A2_KB_Audio_1-055.mp3'], label: 'Aufgabe 5b (1.55)' },
   ],
   fields: [
     { id: 'f1', group: '5a', x: 328, y: 243, w: 52, h: 24, answer: 'B', label: '5a Essen und Trinken' },

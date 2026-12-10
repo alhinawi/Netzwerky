@@ -20,7 +20,7 @@ export const p106: ScanPage = {
     { id: 'w10', x: 245, y: 1473, w: 400, h: 85, text: 'a 700 Personen. | b 4.000 Personen. | c 17.000 Personen.', ar: 'أ ٧٠٠ شخص. | ب ٤٬٠٠٠ شخص. | ج ١٧٬٠٠٠ شخص.' },
   ],
   audio: [
-    { id: 'a2_28', x: 87, y: 1342, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-028.mp3'], label: 'Aufgabe 13a (2.28)' },
+    { id: 'a2_28', x: 84, y: 1338, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-028.mp3'], label: 'Aufgabe 13a (2.28)' },
   ],
   fields: [
     { id: 'f1', group: '13a', x: 218, y: 1476, w: 24, h: 24, kind: 'check', label: '13a 1a' },

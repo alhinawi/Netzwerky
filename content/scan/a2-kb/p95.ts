@@ -82,9 +82,9 @@ export const p95: ScanPage = {
     { id: 'w72', x: 751, y: 1626, w: 407, h: 24, text: '4. Gib mir bitte mehr Zeit für den Auftrag.', ar: '٤. إدّيني وقت أكتر للمهمة لو سمحت.' },
   ],
   audio: [
-    { id: 'a2_14', x: 11, y: 118, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-014.mp3'], label: 'Aufgabe 7a (2.14)' },
-    { id: 'a2_15', x: 20, y: 1159, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-015.mp3'], label: 'Aufgabe 8a (2.15)' },
-    { id: 'a2_16', x: 19, y: 1547, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-016.mp3'], label: 'Aufgabe 8c (2.16)' },
+    { id: 'a2_14', x: 8, y: 114, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-014.mp3'], label: 'Aufgabe 7a (2.14)' },
+    { id: 'a2_15', x: 16, y: 1156, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-015.mp3'], label: 'Aufgabe 8a (2.15)' },
+    { id: 'a2_16', x: 16, y: 1544, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-016.mp3'], label: 'Aufgabe 8c (2.16)' },
   ],
   fields: [
     { id: 'f1', group: '7a', x: 660, y: 177, w: 56, h: 26, answer: 'B', label: '7a 1' },

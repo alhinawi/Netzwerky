@@ -105,9 +105,9 @@ export const p121: ScanPage = {
     { id: 'c9', x: 144, y: 1648, w: 690, h: 20, text: 'Lesen Sie die Sätze in 9a und b laut und achten Sie auf die Betonung.', ar: 'اقرا الجمل في 9a و b بصوت عالي وانتبه للنبرة.' },
   ],
   audio: [
-    { id: 'a2_37', x: 7, y: 772, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-037.mp3'], label: 'Hörtext (2.37)' },
-    { id: 'a2_38', x: 14, y: 1316, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-038.mp3'], label: 'Aufgabe 9a (2.38)' },
-    { id: 'a2_39', x: 16, y: 1443, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-039.mp3'], label: 'Aufgabe 9b (2.39)' },
+    { id: 'a2_37', x: 4, y: 768, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-037.mp3'], label: 'Hörtext (2.37)' },
+    { id: 'a2_38', x: 10, y: 1312, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-038.mp3'], label: 'Aufgabe 9a (2.38)' },
+    { id: 'a2_39', x: 12, y: 1440, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-039.mp3'], label: 'Aufgabe 9b (2.39)' },
   ],
   fields: [
     { id: 'd1f', group: '6d', x: 545, y: 195, w: 45, h: 28, answer: 'D', label: '6d 1' },

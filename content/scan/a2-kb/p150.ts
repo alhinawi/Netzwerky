@@ -38,7 +38,7 @@ export const p150: ScanPage = {
     { id: 'ic7a', x: 60, y: 200, w: 38, h: 32, text: '🔊', ar: 'صوت' },
   ],
   audio: [
-    { id: 'a2_58_59', x: 56, y: 194, w: 46, h: 46, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-058.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-059.mp3'], label: 'Aufgabe 7a (2.58-59)', srcLabels: ['Aufgabe 7a · Teil 1 (2.58)', 'Aufgabe 7a · Teil 2 (2.59)'] },
+    { id: 'a2_58_59', x: 52, y: 190, w: 53, h: 53, src: ['/audio/a2/kb/NWn_A2_KB_Audio_2-058.mp3', '/audio/a2/kb/NWn_A2_KB_Audio_2-059.mp3'], label: 'Aufgabe 7a (2.58-59)', srcLabels: ['Aufgabe 7a · Teil 1 (2.58)', 'Aufgabe 7a · Teil 2 (2.59)'] },
   ],
   fields: [],
   matchings: [],
