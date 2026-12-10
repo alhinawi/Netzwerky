@@ -22,6 +22,7 @@ import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { noteFor, trackIdOf, transcriptFor } from '@/content/transcripts'
 import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
+import { rememberLastPage } from '@/lib/lastPage'
 
 type LibBook = {
   id: string
@@ -144,7 +145,13 @@ export default function ScanReader({
     setMeaningLangState(l)
     try { localStorage.setItem(MEANING_KEY, l) } catch {}
   }
-  useEffect(() => { try { localStorage.setItem('nw-last', `/read/${page.book}/${page.printed}/`) } catch {} }, [page.book, page.printed])
+  // two memories: the last page read anywhere (the guide's back link), and the last
+  // page of this book (what a bare /read/<book>/ link reopens). Written on every page
+  // change, before anything can navigate away.
+  useEffect(() => {
+    try { localStorage.setItem('nw-last', `/read/${page.book}/${page.printed}/`) } catch {}
+    rememberLastPage(page.book, page.printed)
+  }, [page.book, page.printed])
   const lc = lang === 'ar' ? 'ar' : '' // Arabic text gets the Arabic font; the layout stays left-to-right
   // listening transcript: follows the track that was last played, collapsed by default
   // the panel belongs to the page it was opened on: the key below closes it on any page change
@@ -1978,7 +1985,8 @@ export default function ScanReader({
                   return (
                     <button
                       key={b.id}
-                      onClick={() => { const first = b.start ?? b.chapters[0]?.first; if (first && !active) { setNavOpen(false); router.push(`/read/${b.id}/${first}/`) } }}
+                      // the bare book link, so switching books also returns to the page last read in that one
+                      onClick={() => { const first = b.start ?? b.chapters[0]?.first; if (first && !active) { setNavOpen(false); router.push(`/read/${b.id}/`) } }}
                       className={`flex items-center gap-2 rounded-xl border px-2 py-2 text-left ${active ? 'border-nw bg-nw/5' : b.chapters.length ? 'border-neutral-200' : 'border-neutral-200 opacity-50'}`}
                     >
                       {b.cover ? (
