@@ -984,7 +984,9 @@ export default function ScanReader({
   // Printed word and sentence boxes are only a few rendered px tall on a phone. Each one
   // grows an invisible tap area to the midpoint of the gap to its nearest neighbour on
   // every side, so neighbours meet exactly and never overlap. A side with no neighbour
-  // grows by a small fixed amount.
+  // grows by a small fixed amount. A neighbour that OVERLAPS this box counts as a gap of
+  // zero, not as no neighbour: growing the full fixed amount toward a box that is already
+  // there put the tap area over the neighbour's centre, which stole its popup.
   const tapPad = useMemo(() => {
     const rects = (page.words ?? []).map((w) => ({ id: w.id, x: w.x, y: w.y, w: w.w, h: w.h }))
     const out = new Map<string, { t: number; b: number; l: number; r: number }>()
@@ -998,10 +1000,14 @@ export default function ScanReader({
         if (vOverlap > 0) {
           if (o.y + o.h <= r.y + 0.5) up = Math.min(up, r.y - (o.y + o.h))
           else if (o.y >= r.y + r.h - 0.5) down = Math.min(down, o.y - (r.y + r.h))
+          else if (o.y + o.h <= r.y + r.h / 2) up = 0
+          else if (o.y >= r.y + r.h / 2) down = 0
         }
         if (hOverlap > 0) {
           if (o.x + o.w <= r.x + 0.5) left = Math.min(left, r.x - (o.x + o.w))
           else if (o.x >= r.x + r.w - 0.5) right = Math.min(right, o.x - (r.x + r.w))
+          else if (o.x + o.w <= r.x + r.w / 2) left = 0
+          else if (o.x >= r.x + r.w / 2) right = 0
         }
       }
       out.set(r.id, {

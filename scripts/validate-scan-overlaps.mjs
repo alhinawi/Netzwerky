@@ -55,10 +55,14 @@ for (const dir of roots) {
         if (vOverlap > 0) {
           if (o.y + o.h <= r.y + 0.5) up = Math.min(up, r.y - (o.y + o.h))
           else if (o.y >= r.y + r.h - 0.5) down = Math.min(down, o.y - (r.y + r.h))
+          else if (o.y + o.h <= r.y + r.h / 2) up = 0
+          else if (o.y >= r.y + r.h / 2) down = 0
         }
         if (hOverlap > 0) {
           if (o.x + o.w <= r.x + 0.5) left = Math.min(left, r.x - (o.x + o.w))
           else if (o.x >= r.x + r.w - 0.5) right = Math.min(right, o.x - (r.x + r.w))
+          else if (o.x + o.w <= r.x + r.w / 2) left = 0
+          else if (o.x >= r.x + r.w / 2) right = 0
         }
       }
       return { t: Math.max(0, up) / 2, b: Math.max(0, down) / 2, l: Math.max(0, left) / 2, r: Math.max(0, right) / 2 }
