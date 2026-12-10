@@ -9,7 +9,7 @@ export const p8: ScanPage = {
   height: 1754,
   words: [
     { id: 'b1', x: 12, y: 12, w: 119, h: 90, text: '1', ar: '١' },
-    { id: 'b2', x: 208, y: 139, w: 488, h: 20, text: 'grüßen, sich und andere vorstellen, nach dem Befinden fragen', ar: 'التحية والتعريف بالنفس وبالناس التانية والسؤال عن الحال' },
+    { id: 'b2', x: 208, y: 55, w: 570, h: 24, text: 'grüßen, sich und andere vorstellen, nach dem Befinden fragen', ar: 'التحية والتعريف بالنفس وبالناس التانية والسؤال عن الحال' },
     { id: 'b3', x: 166, y: 136, w: 14, h: 19, text: 'b', ar: 'ب' },
     { id: 'b4', x: 208, y: 139, w: 488, h: 20, text: 'Hören Sie und ordnen Sie die Dialoge den Bildern zu.', ar: 'اسمعوا ورتّبوا الحوارات على الصور.' },
     { id: 'b5', x: 196, y: 356, w: 31, h: 30, text: 'A', ar: 'أ' },

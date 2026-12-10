@@ -12,7 +12,7 @@ export const p9: ScanPage = {
     { id: 'b2', x: 758, y: 62, w: 253, h: 19, text: 'über sich und andere sprechen', ar: 'الكلام عن نفسك وعن ناس تانية' },
     { id: 'b3', x: 212, y: 142, w: 387, h: 33, text: 'Woher kommen Sie?', ar: 'إنت منين؟' },
     { id: 'b4', x: 214, y: 201, w: 8, h: 15, text: '4', ar: '٤' },
-    { id: 'b5', x: 234, y: 204, w: 29, h: 15, text: 'a', ar: 'أ' },
+    { id: 'b5', x: 168, y: 197, w: 20, h: 22, text: 'a', ar: 'أ' },
     { id: 'b6', x: 242, y: 197, w: 321, h: 22, text: 'Fragen und Antworten. Ordnen Sie zu.', ar: 'أسئلة وإجابات. وصّلوا.' },
     { id: 'b7', x: 239, y: 232, w: 192, h: 24, text: '1. Wie heißen Sie?', ar: '١. اسم حضرتك إيه؟' },
     { id: 'b8', x: 239, y: 279, w: 233, h: 17, text: '2. Woher kommen Sie?', ar: '٢. حضرتك منين؟' },

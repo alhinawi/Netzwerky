@@ -40,7 +40,7 @@ export const p18: ScanPage = {
     { id: 'b30', x: 867, y: 1141, w: 107, h: 21, text: 'c Sie singt gern.', ar: 'ج. هي بتحب تغني.' },
     { id: 'b31', x: 220, y: 1138, w: 20, h: 21, text: '2', ar: '٢' },
     { id: 'b32', x: 252, y: 1140, w: 24, h: 15, text: 'a', ar: 'أ' },
-    { id: 'b33', x: 284, y: 1137, w: 740, h: 25, text: 'Was machen Sie gern? Ergänzen Sie die Verben.', ar: 'إنت بتحب تعمل إيه؟ كمّلوا الأفعال.' },
+    { id: 'b33', x: 196, y: 1190, w: 444, h: 26, text: 'Was machen Sie gern? Ergänzen Sie die Verben.', ar: 'إنت بتحب تعمل إيه؟ كمّلوا الأفعال.' },
     { id: 'b34', x: 196, y: 1228, w: 199, h: 28, text: '1. Joggen Sie gern?', ar: '١. حضرتك بتحب تجري؟' },
     { id: 'b35', x: 196, y: 1272, w: 248, h: 23, text: '2. Schwimmen Sie gern?', ar: '٢. حضرتك بتحب تعوم؟' },
     { id: 'b36', x: 196, y: 1315, w: 199, h: 20, text: '3. Tanzen Sie gern?', ar: '٣. حضرتك بتحب ترقص؟' },
