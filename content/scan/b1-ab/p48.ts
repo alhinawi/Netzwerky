@@ -30,7 +30,7 @@ export const p48: ScanPage = {
     { id: 'b20', x: 206, y: 776, w: 797, h: 28, text: '3. Unsere Präsentation war super. Wir haben uns gut auf sie / darauf vorbereitet.', ar: '٣. العرض بتاعنا كان جامد. جهزنا نفسنا كويس auf sie / darauf.' },
     { id: 'b21', x: 205, y: 804, w: 834, h: 27, text: '4. Wir hatten auch schwierige Kunden. Mit ihnen / Damit haben wir lange diskutiert.', ar: '٤. كان عندنا عملاء صعبين كمان. Mit ihnen / Damit ناقشنا معاهم كتير.' },
     { id: 'b22', x: 206, y: 832, w: 892, h: 27, text: '5. Die Kundengespräche laufen immer gut, wenn meine Chefin an ihnen / daran teilnimmt.', ar: '٥. كلام العملاء دايماً بيمشي كويس لما مديرتي an ihnen / daran بتشارك.' },
-    { id: 'b23', x: 206, y: 858, w: 870, h: 24, text: '6. Geschäftsreisen finde ich super. Ich möchte auf keinen Fall auf sie / darauf verzichten.', ar: '٦. أنا بحب رحلات الشغل جداً. عمري ما أستغنى عنها auf sie / darauf.' },
+    { id: 'b23', x: 206, y: 859, w: 870, h: 23, text: '6. Geschäftsreisen finde ich super. Ich möchte auf keinen Fall auf sie / darauf verzichten.', ar: '٦. أنا بحب رحلات الشغل جداً. عمري ما أستغنى عنها auf sie / darauf.' },
     { id: 'b24', x: 168, y: 917, w: 12, h: 14, text: 'c', ar: 'ج' },
     { id: 'b25', x: 206, y: 915, w: 286, h: 16, text: 'Lesen Sie die Mail. Wählen Sie.', ar: 'اقرأوا الإيميل. اختاروا.' },
     { id: 'b26', x: 205, y: 957, w: 477, h: 20, text: 'A Ergänzen Sie eine Präposition mit Pronomen oder', ar: 'أ أضيفوا حرف جر مع ضمير أو' },
