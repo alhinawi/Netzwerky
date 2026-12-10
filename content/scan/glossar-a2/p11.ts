@@ -43,7 +43,7 @@ export const p11: ScanPage = {
     { id: 'w31', x: 225, y: 1086, w: 183, h: 23, text: "die Operation, -en", ar: "العملية ؛ العملية الجراحية" },
     { id: 'w32', x: 225, y: 1113, w: 130, h: 23, text: "die Ordnung (Sg.) (Ordnung machen)", ar: "النظام ، التنظيم (يقوم بالتنظيم)" },
     { id: 'w33', x: 222, y: 1139, w: 84, h: 22, text: "pflegen", ar: "يعتنى بـ ، يهتم بـ ، يرعى" },
-    { id: 'w33b', x: 225, y: 1166, w: 62, h: 26, text: "prüfen", ar: "يفحص ، يختبر" },
+    { id: 'w33b', x: 230, y: 1166, w: 65, h: 26, text: "prüfen", ar: "يفحص ، يختبر" },
     { id: 'w34', x: 225, y: 1194, w: 96, h: 22, text: "servieren", ar: "يخدم ، يقدم خدمة" },
     { id: 'w35', x: 225, y: 1216, w: 145, h: 28, text: "die Sicherheit (Sg.)", ar: "الأمن ، الأمان ، السلامة" },
     { id: 'w36', x: 224, y: 1245, w: 151, h: 21, text: "transportieren", ar: "ينقل ، يحمل" },
