@@ -1020,9 +1020,12 @@ export default function ScanReader({
   // A printed play mark is small, and on a phone its scan-space rect can work out to
   // 9-13px: smaller than the 14px play triangle inside it, so the triangle spilled out
   // of the circle and the button read as broken rather than small. Below 16px the
-  // button is grown about its own centre, which leaves the icon a margin and takes the
-  // tap area to 30px. It keeps sitting on the printed speaker glyph (it can only gain
-  // coverage, never lose it). Above 16px nothing changes, so desktop is untouched.
+  // button grows to 16px and takes the tap area to 30px. It grows upward and sideways
+  // from a fixed bottom edge, because the track number the book prints under the mark
+  // ("1.54", "1.26") sits just below it: growing about the centre covered that number,
+  // and printed text is not ours to cover. The printed speaker glyph is always inside
+  // the grown circle, since the new box contains the old one. Above 16px nothing
+  // changes, so desktop is untouched.
   const spotStyle = (a: { x: number; y: number; w: number; h: number }) => {
     const sc = sheetW / W
     if (!sc) return boxStyle(a)
@@ -1033,8 +1036,8 @@ export default function ScanReader({
     const w2 = Math.max(w, MIN)
     const h2 = Math.max(h, MIN)
     const cx = (a.x + a.w / 2) * sc
-    const cy = (a.y + a.h / 2) * sc
-    return { left: `${cx - w2 / 2}px`, top: `${cy - h2 / 2}px`, width: `${w2}px`, height: `${h2}px` }
+    const bottom = (a.y + a.h) * sc
+    return { left: `${cx - w2 / 2}px`, top: `${bottom - h2}px`, width: `${w2}px`, height: `${h2}px` }
   }
   // Text inputs get a 22px floor for tap-ability, but on dense stacked rows
   // (a1-kb/130 f-an*, p118 f2..f7b, p140 7c, a2-kb/13/16/108/117/128/133/134)
