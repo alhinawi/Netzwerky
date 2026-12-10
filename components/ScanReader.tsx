@@ -1130,7 +1130,10 @@ export default function ScanReader({
   // in the Glossar books the printed line is the authority: the box's own Arabic wins
   // over the tap glossary. Every other book keeps glossary-first precedence.
   const glossarBook = page.book === 'glossar-a1' || page.book === 'glossar-a2'
-  const boxGloss = word && word.ar.trim() && (glossarBook ? boxWordCount <= 3 : word.ar.trim().length <= 25 && boxWordCount <= 2) ? word.ar.trim() : ''
+  /** a box's own printed Arabic, unless the box carries only separators or just repeats its German */
+  const printedAr = (w: { text: string; ar: string }) =>
+    w.ar.trim() && !/^[ـ\-—–\s]+$/.test(w.ar.trim()) && w.ar.trim().toLowerCase() !== w.text.trim().toLowerCase() ? w.ar.trim() : ''
+  const boxGloss = glossarBook ? (word ? printedAr(word) : '') : word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar.trim() : ''
   const popupAr = sentenceView
     ? sentenceView.ar
     : glossarBook
@@ -1546,6 +1549,11 @@ export default function ScanReader({
                   setSentenceHit(partAt(w, frac, yfrac))
                   // the clicked word's own entry first, then the box meaning, then a stemmed guess
                   const boxAr = w.ar && !/^[ـ\-—–\s]+$/.test(w.ar.trim()) && w.ar.trim().toLowerCase() !== w.text.trim().toLowerCase() ? w.ar.trim() : ''
+                  // in the Glossar books the printed cell is the authority: a tap shows that box's
+                  // own headword and printed Arabic, in full, and the tap glossary never replaces
+                  // it (a reader who taps unbestimmt must get the book's gloss, not a word entry)
+                  const printed = glossarBook && !hasSentence ? printedAr(w) : ''
+                  if (printed) { setWordHit({ text: w.text, ar: printed }); setForceSent(false); return true }
                   // the box meaning counts as a word gloss only when it is short
                   // (about 25 chars or less); longer ones are sentence translations
                   // ...and only from a short box (one or two words); a longer
