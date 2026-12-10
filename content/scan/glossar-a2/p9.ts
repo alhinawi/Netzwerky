@@ -19,7 +19,7 @@ export const p9: ScanPage = {
     { id: 'w9', x: 226, y: 432, w: 81, h: 28, text: "genervt", ar: "منزعج ، متضايق" },
     { id: 'w10', x: 222, y: 457, w: 80, h: 28, text: "traurig", ar: "حزين" },
     { id: 'w11', x: 222, y: 484, w: 126, h: 28, text: "unglücklich", ar: "غير سعيد" },
-    { id: 'w12', x: 225, y: 513, w: 152, h: 56, text: "dann (Wenn meine Freundin wegfährt, dann bin ich traurig.)", ar: "بعد ذلك ، ثُمَّ ؛ إذاً (عندما تسافر صديقتى ، أشعر بعد ذلك بالحزن.)" },
+    { id: 'w12', x: 225, y: 513, w: 152, h: 56, text: "dann (Wenn meine Freundin wegfährt, dann bin ich traurig.)", ar: "بعد ذلك ، ثُمَّ ؛ إذا (عندما تسافر صديقتى ، أشعر بعد ذلك بالحزن.)" },
     { id: 'w13', x: 225, y: 565, w: 174, h: 29, text: "der Horrorfilm, -e", ar: "فيلم رعب" },
     { id: 'w14', x: 224, y: 592, w: 419, h: 30, text: "weg|fahren, er fährt weg, ist weggefahren", ar: "يبتعد ، يسافر" },
     { id: 'w15', x: 224, y: 616, w: 63, h: 28, text: "wenn", ar: "عندما ، إذا ، إن" },
