@@ -1108,9 +1108,15 @@ export default function ScanReader({
     : (wordHit?.text ?? word?.text ?? '')
   // the word tab shows word-level glosses only; a sentence-length box ar is
   // never a word gloss (it belongs to the sentence tab)
+  // in the Glossar books the printed line is the authority: the box's own Arabic wins
+  // over the tap glossary. Every other book keeps glossary-first precedence.
+  const glossarBook = page.book === 'glossar-a1' || page.book === 'glossar-a2'
+  const boxGloss = word && word.ar.trim() && (glossarBook ? boxWordCount <= 3 : word.ar.trim().length <= 25 && boxWordCount <= 2) ? word.ar.trim() : ''
   const popupAr = sentenceView
     ? sentenceView.ar
-    : (wordHit?.ar ?? (word && word.ar.trim().length <= 25 && boxWordCount <= 2 ? word.ar : '') ?? '')
+    : glossarBook
+      ? (boxGloss || wordHit?.ar || '')
+      : (wordHit?.ar ?? boxGloss ?? '')
   // the explanation under a tapped word or sentence: the curated Arabic gloss, or a
   // machine translation of the German into English / of the Arabic gloss into German
   // The explanation is keyed to the popup it belongs to, so a translation can never
