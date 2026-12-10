@@ -24,7 +24,7 @@ export const p80: ScanPage = {
     { id: 'w14', x: 170, y: 1480, w: 550, h: 48, text: 'c Hören Sie die Szenen und ordnen Sie sie den Fotos zu.', ar: 'ج اسمعوا المشاهد ووصّلوها بالصور.' },
   ],
   audio: [
-    { id: 'a2_1', x: 118, y: 1468, w: 42, h: 54, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-001.mp3'], label: 'Aufgabe 1c (2.1)' },
+    { id: 'a2_1', x: 78, y: 1469, w: 46, h: 46, src: ['/site-audio/a2/kb/NWn_A2_KB_Audio_2-001.mp3'], label: 'Aufgabe 1c (2.1)' },
   ],
   fields: [
     { id: 'f1aA', group: '1a', x: 255, y: 1065, w: 31, h: 26, answer: '4', label: '1a A' },
