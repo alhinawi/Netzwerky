@@ -33,7 +33,7 @@ export const p1: ScanPage = {
     { id: 'w23', x: 225, y: 1082, w: 170, h: 28, text: "die Hochzeit, -en", ar: "الزفاف ، العُرس ، الفرح" },
     { id: 'w24', x: 225, y: 1107, w: 132, h: 28, text: "Mathematik (Sg. ohne Artikel)", ar: "الرياضيات ، علم الرياضيات، مادة الرياضيات" },
     { id: 'w25', x: 222, y: 1131, w: 81, h: 28, text: "mieten", ar: "يستأجر" },
-    { id: 'w26', x: 225, y: 1161, w: 118, h: 28, text: "die Note, -n", ar: "التقدير ، الدرجة" },
+    { id: 'w26', x: 225, y: 1161, w: 118, h: 28, text: "die Note, -n", ar: "الدرجة ، التقدير" },
     { id: 'w27', x: 225, y: 1184, w: 133, h: 28, text: "organisieren", ar: "ينظم ، يرتب" },
     { id: 'w28', x: 225, y: 1211, w: 120, h: 28, text: "romantisch", ar: "رومانسي" },
     { id: 'w29', x: 225, y: 1238, w: 107, h: 28, text: "spannend", ar: "مشوّق ، مثير" },
