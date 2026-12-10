@@ -83,7 +83,7 @@ export const p54: ScanPage = {
     { id: 'b73', x: 591, y: 1442, w: 318, h: 20, text: 'messen – verringern – haben', ar: 'يقيس – يقلّل – عنده' },
     { id: 'b74', x: 590, y: 1469, w: 319, h: 16, text: 'erforschen – bekämpfen – tun', ar: 'يبحث – يحارب – يعمل' },
     { id: 'b75', x: 590, y: 1496, w: 319, h: 16, text: 'sparen – vernichten – zerstören', ar: 'يوفّر – يبيد – يدمّر' },
-    { id: 'b76', x: 205, y: 1551, w: 19, h: 16, text: 'c', ar: 'ج' },
+    { id: 'b76', x: 205, y: 1551, w: 18, h: 16, text: 'c', ar: 'ج' },
     { id: 'b77', x: 223, y: 1551, w: 572, h: 20, text: 'Wählen Sie vier Begriffe aus 2b und schreiben Sie je einen Satz.', ar: 'اختاروا أربع كلمات من 2b واكتبوا جملة لكل واحدة.' },
   ],
   audio: [],

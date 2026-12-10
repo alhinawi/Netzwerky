@@ -73,7 +73,7 @@ export const p55: ScanPage = {
     { id: 'b63', x: 808, y: 1517, w: 74, h: 19, text: '(Geräte).', ar: '(الأجهزة).' },
     { id: 'b64', x: 174, y: 1485, w: 11, h: 14, text: 'c', ar: 'ج' },
     { id: 'b65', x: 211, y: 1475, w: 572, h: 27, text: 'Schreiben Sie je vier Vergleiche mit (genau)so ... wie', ar: 'اكتب أربع مقارنات بـ (genau)so … wie' },
-    { id: 'b66', x: 211, y: 1501, w: 572, h: 28, text: 'und mit Komparativ + als.', ar: 'وبـ Komparativ + als.' },
+    { id: 'b66', x: 211, y: 1502, w: 572, h: 27, text: 'und mit Komparativ + als.', ar: 'وبـ Komparativ + als.' },
     { id: 'b67', x: 212, y: 1536, w: 586, h: 36, text: 'Ich finde E-Books genauso gut wie Bücher.', ar: 'أنا شايف إن الكتب الإلكترونية حلوة زي الكتب بالظبط.' },
   ],
   audio: [],
