@@ -49,7 +49,7 @@ export const p10: ScanPage = {
     { id: 'w39', x: 222, y: 1285, w: 111, h: 25, text: "ordentlich", ar: "مُنَظّم ، مُرتب" },
     { id: 'w40', x: 224, y: 1314, w: 275, h: 54, text: "sauer, saurer, am sauersten (Simon kommt zu spät. Ich bin echt sauer!)", ar: "منزعج ، متضايق ، غضبان (سيمون يأتى دائماً متأخر جداً. أنا حقاً متضايق منه!)" },
     { id: 'w41', x: 222, y: 1361, w: 94, h: 28, text: "schlimm", ar: "سئ ، ردئ" },
-    { id: 'w42', x: 225, y: 1388, w: 130, h: 28, text: "der Tango, -s", ar: "التانجو ، رقصة التانجو" },
+    { id: 'w42', x: 225, y: 1391, w: 130, h: 25, text: "der Tango, -s", ar: "التانجو ، رقصة التانجو" },
     { id: 'w43', x: 225, y: 1418, w: 167, h: 25, text: "die Tango-Musik (Sg.)", ar: "موسيقى التانجو" },
     { id: 'w44', x: 225, y: 1443, w: 133, h: 26, text: "unterrichten", ar: "يُدرِّس ، يُعلّم" },
     { id: 'w45', x: 225, y: 1470, w: 124, h: 25, text: "der Verkehr (Sg.)", ar: "المرور ، حركة المرور ، حركة السير" },
