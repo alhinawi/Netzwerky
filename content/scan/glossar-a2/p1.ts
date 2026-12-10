@@ -16,6 +16,7 @@ export const p1: ScanPage = {
     { id: 'w6', x: 225, y: 465, w: 89, h: 28, text: "geboren", ar: "يُولد" },
     { id: 'w7', x: 225, y: 491, w: 120, h: 28, text: "geschieden", ar: "مُطلّق ، مُطلّقة" },
     { id: 'w8', x: 225, y: 520, w: 80, h: 30, text: "das Land (Sg.)", ar: "الريف\" عند الارتباط بحرف الجر (والداى يسكنان فى الريف)." },
+    { id: 'w8b', x: 225, y: 576, w: 90, h: 28, text: "liegen, er liegt, hat gelegen (Er liegt am Wochenende gern auf dem Sofa.)", ar: "يستلقى ، يضطجع ، يرقـد (يحب أن يستلقى على الأريكة فى عطلة نهاية الأسبوع.)" },
     { id: 'w9', x: 225, y: 625, w: 128, h: 29, text: "das Pferd, -e", ar: "الحصان ، الجواد ، الخيل" },
     { id: 'w10', x: 225, y: 653, w: 271, h: 28, text: "reiten, er reitet, ist geritten", ar: "يركب (الخيل ، الجمل ...إلخ)" },
     { id: 'w11', x: 225, y: 676, w: 115, h: 28, text: "renovieren", ar: "يجدد ، يُصلِّح ، يرمم (المبنى)" },
