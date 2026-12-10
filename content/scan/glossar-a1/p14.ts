@@ -35,7 +35,7 @@ export const p14: ScanPage = {
     { id: 'w25', x: 239, y: 1022, w: 62, h: 29, text: "bilden", ar: "يكوّن" },
     { id: 'w26', x: 238, y: 1054, w: 115, h: 29, text: "die Gruppe", ar: "المجموعة" },
     { id: 'w27', x: 239, y: 1084, w: 82, h: 30, text: "passend", ar: "مناسب" },
-    { id: 'w28', x: 222, y: 1115, w: 139, h: 28, text: "unbestimmt (der unbestimmte Artikel)", ar: "غير مُحدَّد ، غير مُعرَّف ، نكرة (أداة النكرة)" },
+    { id: 'w28', x: 222, y: 1115, w: 139, h: 28, text: "unbestimmt (der unbestimmte Artikel)", ar: "غير مُحدَّد ، غير مُعرَّف ، نكرة (أداة النكرة) (أداة النكرة أو التنكير)." },
     { id: 'w29', x: 238, y: 1177, w: 96, h: 29, text: "das Haus", ar: "المنزل، البيت ؛ المبنى، الدار" },
     { id: 'w30', x: 238, y: 1208, w: 88, h: 29, text: "der Satz", ar: "الجُمْلة" },
     { id: 'w31', x: 238, y: 1239, w: 78, h: 30, text: "doppelt", ar: "مزدوج / مضاعف" },
