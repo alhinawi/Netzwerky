@@ -10,7 +10,7 @@ export const p71: ScanPage = {
   words: [
     { id: 'b1', x: 1083, y: 26, w: 145, h: 71, text: '6', ar: '٦' },
     { id: 'b2', x: 827, y: 61, w: 201, h: 17, text: 'über Freizeit sprechen', ar: 'نتكلم عن وقت الفراغ' },
-    { id: 'b3', x: 204, y: 141, w: 23, h: 14, text: 'c', ar: 'ج' },
+    { id: 'b3', x: 164, y: 141, w: 15, h: 16, text: 'c', ar: 'ج' },
     { id: 'b4', x: 212, y: 140, w: 367, h: 19, text: 'Was machen Sie (nicht) gern? Wählen Sie.', ar: 'إيه اللي بتحبوا تعملوه (وما بتحبوش تعملوه)؟ اختاروا.' },
     { id: 'b5', x: 204, y: 180, w: 336, h: 17, text: 'A Schreiben Sie einen Text wie in 1a.', ar: 'أ اكتبوا نص زي اللي في ١a.' },
     { id: 'b6', x: 229, y: 207, w: 146, h: 16, text: 'Die Wörter unten helfen.', ar: 'الكلمات اللي تحت بتساعد.' },

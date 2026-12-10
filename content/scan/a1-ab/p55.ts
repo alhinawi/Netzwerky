@@ -28,7 +28,7 @@ export const p55: ScanPage = {
     { id: 'b18', x: 992, y: 409, w: 23, h: 15, text: 'KB', ar: 'KB' },
     { id: 'b19', x: 1087, y: 406, w: 24, h: 18, text: 'ÜB', ar: 'ÜB' },
     { id: 'b20', x: 991, y: 436, w: 31, h: 18, text: '2, 6', ar: '2, 6' },
-    { id: 'b21', x: 991, y: 436, w: 145, h: 19, text: '6c, 6e', ar: '6c, 6e' },
+    { id: 'b21', x: 1085, y: 435, w: 52, h: 20, text: '6c, 6e', ar: '6c, 6e' },
     { id: 'b22', x: 145, y: 543, w: 32, h: 21, text: 'R2', ar: 'R2' },
     { id: 'b23', x: 204, y: 545, w: 248, h: 17, text: 'Beim Essen. Ordnen Sie zu.', ar: 'وقت الأكل. رتّبوا.' },
     { id: 'b24', x: 203, y: 586, w: 153, h: 19, text: '1. Guten Appetit!', ar: '١. بالهنا والشفا!' },
