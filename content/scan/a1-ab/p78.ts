@@ -40,7 +40,7 @@ export const p78: ScanPage = {
     { id: 'b30', x: 138, y: 1044, w: 30, h: 14, text: '15', ar: '15' },
     { id: 'b31', x: 197, y: 1044, w: 836, h: 23, text: 'Lesen Sie die Anzeigen und die Sätze. Welche Anzeige ist interessant für Sie? Notieren Sie.', ar: 'اقرأ الإعلانات والجمل. أنهي إعلان يهمك؟ اكتب.' },
     { id: 'b32', x: 195, y: 1084, w: 444, h: 20, text: '1. Sie möchten ein Rock-Konzert besuchen.', ar: '١. عايز تحضر حفلة روك.' },
-    { id: 'b34', x: 258, y: 1159, w: 326, h: 23, text: 'Musik-Hansa im Zentrum', ar: 'محل مزيكا في وسط البلد' },
+    { id: 'b34', x: 258, y: 1146, w: 326, h: 18, text: 'Musik-Hansa im Zentrum', ar: 'محل مزيكا في وسط البلد' },
     { id: 'b35', x: 212, y: 1182, w: 422, h: 17, text: 'Von Rock bis Klassik, von Pop bis House, wir haben alles!', ar: 'من الروك للكلاسيك، من البوب للهاوس، عندنا كل حاجة!' },
     { id: 'b36', x: 254, y: 1211, w: 314, h: 18, text: 'Alle CDs reduziert! Schon ab 2 Euro!', ar: 'كل السي ديهات مخفضة! من ٢ يورو!' },
     { id: 'b37', x: 241, y: 1252, w: 364, h: 19, text: 'Musik-Hansa · Goethestr. 5 · 10117 Berlin', ar: 'مزيكا-هانزا · جيته شتراسه ٥ · ١٠١١٧ برلين' },
