@@ -51,9 +51,9 @@ export const p72: ScanPage = {
   audio: [],
   fields: [
     { id: 'f16b-1', group: 'g16b', x: 204, y: 616, w: 25, h: 25, kind: 'check' },
-    { id: 'f16b-2', group: 'g16b', x: 204, y: 647, w: 25, h: 25, kind: 'check' },
-    { id: 'f16b-3', group: 'g16b', x: 204, y: 677, w: 25, h: 25, kind: 'check' },
-    { id: 'f16b-4', group: 'g16b', x: 647, y: 616, w: 25, h: 25, kind: 'check' },
+    { id: 'f16b-2', group: 'g16b', x: 204, y: 647, w: 25, h: 25, kind: 'check', answer: 'x' },
+    { id: 'f16b-3', group: 'g16b', x: 204, y: 677, w: 25, h: 25, kind: 'check', answer: 'x' },
+    { id: 'f16b-4', group: 'g16b', x: 647, y: 616, w: 25, h: 25, kind: 'check', answer: 'x' },
     { id: 'f16b-5', group: 'g16b', x: 647, y: 647, w: 25, h: 25, kind: 'check' },
     { id: 'f16b-6', group: 'g16b', x: 647, y: 677, w: 25, h: 25, kind: 'check' },
     { id: 'f18a-1', group: 'g18a', x: 358, y: 1164, w: 44, h: 22, kind: 'text' },
