@@ -54,7 +54,7 @@ export const p155: ScanPage = {
     { id: 'w44', x: 83, y: 1076, w: 692, h: 33, text: 'Der Mann, der in der Sendung eingeschlafen ist, ist bekannt.', ar: 'الراجل اللي نام في البرنامج مشهور.' },
     { id: 'w45', x: 83, y: 1120, w: 719, h: 30, text: 'Der Mann ist Radiosprecher. Viele Menschen kennen ihn.', ar: 'الراجل مذيع. ناس كتير بتعرفه.' },
     { id: 'w46', x: 83, y: 1173, w: 719, h: 33, text: 'Der Mann, den viele Menschen kennen, ist Radiosprecher.', ar: 'الراجل اللي ناس كتير بتعرفه مذيع.' },
-    { id: 'w47', x: 75, y: 1236, w: 996, h: 58, text: 'Der Relativsatz steht meistens direkt hinter dem Bezugswort und kann auch mitten im Satz stehen.', ar: 'الجملة الموصولة غالباً بتيجي بعد الكلمة اللي بتوصفها على طول، وممكن تيجي في نص الجملة.' },
+    { id: 'w47', x: 75, y: 1233, w: 996, h: 35, text: 'Der Relativsatz steht meistens direkt hinter dem Bezugswort und kann auch mitten im Satz stehen.', ar: 'الجملة الموصولة غالباً بتيجي بعد الكلمة اللي بتوصفها على طول، وممكن تيجي في نص الجملة.' },
     { id: 'w48', x: 75, y: 1261, w: 996, h: 30, text: 'Manchmal ist der Relativsatz nur nahe beim Bezugswort: Ich habe das Bild gekauft, das hier steht.', ar: 'أحياناً الجملة الموصولة بتبقى قريبة بس من الكلمة: اشتريت الصورة اللي هنا.' },
     { id: 'w49', x: 75, y: 1342, w: 152, h: 50, text: 'Verb', ar: 'الفعل' },
     { id: 'w50', x: 75, y: 1405, w: 332, h: 28, text: 'Präsens: Konjugation', ar: 'المضارع: التصريف' },

@@ -1347,6 +1347,32 @@ export default function ScanReader({
           onAnimationEnd={(e) => { if (e.animationName === 'fade') setEntered(true) }}
           style={{ width: `${zoom * 100}%`, aspectRatio: `${W} / ${H}` }}
           onClick={() => setActiveWord(null)}
+          onPointerDownCapture={(e) => {
+            // A blank owns only taps inside its own printed rect. Its rendered box is
+            // floored in px for touch, so it can be taller than the printed blank and
+            // sit over the line above or below (a2-kb/103: f6 over t61's centre). A tap
+            // outside the printed blank belongs to the printed page, so hand it to the
+            // word box under the point instead of letting the input take focus.
+            const t = e.target as HTMLElement | null
+            if (!t || !t.closest('input,select,textarea')) return
+            const host = sheetRef.current
+            if (!host) return
+            const containerRect = host.getBoundingClientRect()
+            const scan = pageImg.current
+            const scanRect = scan?.complete && scan.naturalWidth > 0 ? scan.getBoundingClientRect() : null
+            const hr = tapRect(containerRect, scanRect)
+            if (!(hr.width > 0 && hr.height > 0)) return
+            const { px, py } = pagePoint(e.clientX, e.clientY, hr, W, H)
+            const inBlank = (page.fields ?? []).some((f) => px >= f.x && px <= f.x + f.w && py >= f.y && py <= f.y + f.h)
+            if (inBlank) return
+            const win = tapWinner(tapTargets, px, py)
+            const w = win ? page.words.find((x) => x.id === win) : null
+            if (!w || px < w.x || px > w.x + w.w || py < w.y || py > w.y + w.h) return
+            e.preventDefault()
+            e.stopPropagation()
+            const el = host.querySelector(`[data-word-id="${CSS.escape(w.id)}"]`) as HTMLElement | null
+            if (el) el.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: e.clientX, clientY: e.clientY, detail: 1 }))
+          }}
           onTouchStart={(e) => { const t = e.touches[0]; touch.current = { x: t.clientX, y: t.clientY } }}
           onTouchEnd={(e) => {
             const start = touch.current

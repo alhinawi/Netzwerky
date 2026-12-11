@@ -59,7 +59,7 @@ export const p162: ScanPage = {
     { id: 'w49', x: 822, y: 1168, w: 140, h: 28, text: 'Akkusativ', ar: 'حالة المفعول' },
     { id: 'w50', x: 176, y: 1196, w: 1034, h: 22, text: 'der Das ist der Mann, der das Bild gekauft hat. den ich kenne.', ar: 'ده الراجل اللي اشترى الصورة. / اللي أنا أعرفه.' },
     { id: 'w51', x: 176, y: 1225, w: 1034, h: 25, text: 'das Das ist das Bild, das billig war. das ich beschreibe.', ar: 'دي الصورة اللي كانت رخيصة. / اللي أنا بوصفها.' },
-    { id: 'w52', x: 176, y: 1254, w: 1034, h: 57, text: 'die Das ist die Sängerin, die nicht singen konnte. die wir gesehen haben.', ar: 'دي المغنية اللي ماقدرتش تغني. / اللي شفناها.' },
+    { id: 'w52', x: 176, y: 1249, w: 1034, h: 35, text: 'die Das ist die Sängerin, die nicht singen konnte. die wir gesehen haben.', ar: 'دي المغنية اللي ماقدرتش تغني. / اللي شفناها.' },
     { id: 'w53', x: 176, y: 1281, w: 1034, h: 39, text: 'die Das sind die Bands, die sehr bekannt sind. die wir treffen wollen.', ar: 'دي الفرق اللي مشهورة أوي. / اللي عايزين نقابلها.' },
     { id: 'w54', x: 168, y: 1339, w: 1034, h: 31, text: 'Die Relativpronomen haben die gleichen Formen wie die bestimmten Artikel: der/den, das, die, die', ar: 'الضمائر الموصولة ليها نفس أشكال أدوات التعريف: der/den، das، die، die' },
     { id: 'w55', x: 165, y: 1428, w: 363, h: 56, text: 'Präpositionen', ar: 'حروف الجر' },

@@ -81,7 +81,7 @@ export const p131: ScanPage = {
     { id: 'w72', x: 602, y: 1545, w: 489, h: 30, text: '2. Das Wetter war bei ihrem Ausflug wirklich schön.', ar: '٢. الجو كان حلو فعلاً في رحلتهم.' },
     { id: 'w73', x: 160, y: 1590, w: 603, h: 30, text: '3. Mereth schmeckt der Apfelkuchen von Linda besonders gut.', ar: '٣. ميريت بتحب كيكة التفاح بتاعة ليندا أوي.' },
     { id: 'w74', x: 125, y: 1642, w: 16, h: 30, text: 'c', ar: 'ج' },
-    { id: 'w75', x: 163, y: 1635, w: 793, h: 70, text: 'Arbeiten Sie zu zweit. Sagen Sie drei Sätze über sich und betonen Sie die wichtige', ar: 'اشتغلوا اتنين اتنين. قولوا تلات جمل عن نفسكم وشدّدوا على المعلومة المهمة.' },
+    { id: 'w75', x: 163, y: 1652, w: 793, h: 34, text: 'Arbeiten Sie zu zweit. Sagen Sie drei Sätze über sich und betonen Sie die wichtige', ar: 'اشتغلوا اتنين اتنين. قولوا تلات جمل عن نفسكم وشدّدوا على المعلومة المهمة.' },
     { id: 'w76', x: 165, y: 1670, w: 633, h: 30, text: 'Information. Der/Die andere sagt, welche Information wichtig ist.', ar: 'والتاني يقول أنهي معلومة مهمة.' },
   ],
   audio: [

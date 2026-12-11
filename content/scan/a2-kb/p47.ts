@@ -63,7 +63,7 @@ export const p47: ScanPage = {
     { id: 'c0', x: 160, y: 1472, w: 900, h: 40, text: 'Ihre Familie hat Karte A bekommen. Erzählen Sie in Ihrer Sprache: Was steht auf der Karte?', ar: 'عيلتكم استلمت الكارت A. احكوا بلغتكم: إيه المكتوب على الكارت؟' },
     { id: 'dd', x: 117, y: 1548, w: 21, h: 30, text: 'd', ar: 'د' },
     { id: 'd0', x: 160, y: 1543, w: 645, h: 39, text: 'Wählen Sie eine Situation und schreiben Sie eine Karte oder Mail.', ar: 'اختاروا موقف واكتبوا كارت أو إيميل.' },
-    { id: 'd1', x: 160, y: 1578, w: 825, h: 72, text: '1. Sie schreiben einem Freund / einer Freundin zum Geburtstag und gratulieren ihm/ihr.', ar: '١. بتكتبوا لصاحب/صاحبة في عيد ميلاده/ها وبتهنّوه/ها.' },
+    { id: 'd1', x: 160, y: 1596, w: 825, h: 26, text: '1. Sie schreiben einem Freund / einer Freundin zum Geburtstag und gratulieren ihm/ihr.', ar: '١. بتكتبوا لصاحب/صاحبة في عيد ميلاده/ها وبتهنّوه/ها.' },
     { id: 'd2', x: 160, y: 1610, w: 1002, h: 33, text: '2. Ein Freund / Eine Freundin hat Sie zu einer Geburtstagsparty eingeladen, aber Sie können nicht kommen.', ar: '٢. صاحب/صاحبة عزمكم على حفلة عيد ميلاد، بس مش هتقدروا تيجوا.' },
     { id: 'd3', x: 160, y: 1638, w: 870, h: 35, text: '3. Sie hatten Geburtstag und möchten sich bei Ihren Freunden für die Geschenke bedanken.', ar: '٣. كان عيد ميلادكم وعايزين تشكروا أصحابكم على الهدايا.' },
   ],

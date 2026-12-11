@@ -16,7 +16,7 @@ export const p134: ScanPage = {
     { id: 'w5', x: 197, y: 192, w: 923, h: 30, text: 'Träume. Sehen Sie Szene 29. Was machen Bea, Luca und Max? Was würden sie gern machen?', ar: 'أحلام. شوفوا المشهد 29. بيعملوا إيه بيا ولوكا وماكس؟ كانوا هيحبوا يعملوا إيه؟' },
     { id: 'w6', x: 197, y: 225, w: 221, h: 30, text: 'Sprechen Sie zu zweit.', ar: 'اتكلموا اتنين اتنين.' },
     { id: 'w7', x: 197, y: 256, w: 908, h: 34, text: 'die Wohnung putzen | seine Freundin treffen | draußen sein | schlafen | ein Buch lesen |', ar: 'ينضّف الشقة | يقابل صاحبته | يكون بره | ينام | يقرأ كتاب |' },
-    { id: 'w8', x: 197, y: 255, w: 861, h: 56, text: 'Koffer und Kisten packen | spazieren gehen | für die Uni lernen | am Handy spielen |', ar: 'يحزّم الشنط والصناديق | يتمشى | يذاكر للجامعة | يلعب على الموبايل |' },
+    { id: 'w8', x: 197, y: 286, w: 861, h: 30, text: 'Koffer und Kisten packen | spazieren gehen | für die Uni lernen | am Handy spielen |', ar: 'يحزّم الشنط والصناديق | يتمشى | يذاكر للجامعة | يلعب على الموبايل |' },
     { id: 'w9', x: 197, y: 313, w: 495, h: 34, text: 'Pizza essen | Zeitung lesen | auf dem Bett liegen', ar: 'ياكل بيتزا | يقرأ جرنال | يرقد على السرير' },
     { id: 'w10', x: 212, y: 569, w: 30, h: 28, text: 'A', ar: 'أ' },
     { id: 'w11', x: 533, y: 567, w: 30, h: 28, text: 'B', ar: 'ب' },

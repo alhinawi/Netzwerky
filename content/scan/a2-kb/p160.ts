@@ -25,7 +25,7 @@ export const p160: ScanPage = {
     { id: 'w15', x: 652, y: 449, w: 112, h: 28, text: 'feminin', ar: 'مؤنث' },
     { id: 'w16', x: 861, y: 441, w: 98, h: 28, text: 'Plural', ar: 'جمع' },
     { id: 'w17', x: 159, y: 482, w: 906, h: 31, text: 'ich mein Sohn mein Kind meine Tochter meine Eltern', ar: 'أنا: ابني / طفلي / بنتي / والديا' },
-    { id: 'w18', x: 159, y: 483, w: 906, h: 55, text: 'du dein Sohn dein Kind deine Tochter deine Eltern', ar: 'إنت: ابنك / طفلك / بنتك / والديك' },
+    { id: 'w18', x: 159, y: 506, w: 906, h: 35, text: 'du dein Sohn dein Kind deine Tochter deine Eltern', ar: 'إنت: ابنك / طفلك / بنتك / والديك' },
     { id: 'w19', x: 159, y: 540, w: 906, h: 28, text: 'er sein Sohn sein Kind seine Tochter seine Eltern', ar: 'هو: ابنه / طفله / بنته / والديه' },
     { id: 'w20', x: 159, y: 571, w: 906, h: 26, text: 'es sein Sohn sein Kind seine Tochter seine Eltern', ar: 'هو (محايد): ابنه / طفله / بنته / والديه' },
     { id: 'w21', x: 159, y: 602, w: 906, h: 31, text: 'sie ihr Sohn ihr Kind ihre Tochter ihre Eltern', ar: 'هي: ابنها / طفلها / بنتها / والديها' },

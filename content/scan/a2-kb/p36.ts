@@ -42,7 +42,7 @@ export const p36: ScanPage = {
     { id: 'w32', x: 217, y: 1315, w: 473, h: 25, text: 'Sehen Sie die Szene noch einmal. Warum gefällt', ar: 'شوفوا المشهد تاني. ليه مش عاجبة' },
     { id: 'w33', x: 216, y: 1336, w: 438, h: 33, text: 'Anna das Foto nicht? Was soll Bea machen?', ar: 'أنّا الصورة؟ بيا المفروض تعمل إيه؟' },
     { id: 'w34', x: 177, y: 1416, w: 16, h: 19, text: 'c', ar: 'ج' },
-    { id: 'w35', x: 218, y: 1415, w: 506, h: 53, text: 'Lesen Sie die Nachricht. Schreiben Sie zu zweit eine', ar: 'اقروا الرسالة. اكتبوا مع بعض' },
+    { id: 'w35', x: 218, y: 1403, w: 506, h: 24, text: 'Lesen Sie die Nachricht. Schreiben Sie zu zweit eine', ar: 'اقروا الرسالة. اكتبوا مع بعض' },
     { id: 'w36', x: 217, y: 1437, w: 468, h: 35, text: 'Antwort von Max und vergleichen Sie im Kurs.', ar: 'رد من ماكس وقارنوا في الكورس.' },
     { id: 'w37', x: 173, y: 1510, w: 20, h: 25, text: 'd', ar: 'د' },
     { id: 'w38', x: 217, y: 1512, w: 359, h: 24, text: 'Was machen Sie gern mit Freunden?', ar: 'بتحبوا تعملوا إيه مع أصحابكم؟' },

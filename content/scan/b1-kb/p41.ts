@@ -37,7 +37,7 @@ export const p41: ScanPage = {
     { id: 'b27', x: 735, y: 742, w: 286, h: 23, text: 'eine Landschaft ... (mit Artikel)', ar: 'منظر طبيعي ... (بأداة التعريف)' },
     { id: 'b28', x: 658, y: 764, w: 490, h: 28, text: '3. Zeile: Drei Wörter: Wo und wie ist der Gegenstand /', ar: 'السطر ٣: تلات كلمات: فين وإزاي الحاجة /' },
     { id: 'b29', x: 736, y: 796, w: 326, h: 23, text: 'die Landschaft? Was tut die Person?', ar: 'أو المنظر؟ الشخص بيعمل إيه؟' },
-    { id: 'b30', x: 659, y: 822, w: 516, h: 53, text: '4. Zeile: Vier Wörter: Schreiben Sie etwas über sich selbst.', ar: 'السطر ٤: أربع كلمات: اكتبوا حاجة عن نفسكم.' },
+    { id: 'b30', x: 659, y: 816, w: 516, h: 34, text: '4. Zeile: Vier Wörter: Schreiben Sie etwas über sich selbst.', ar: 'السطر ٤: أربع كلمات: اكتبوا حاجة عن نفسكم.' },
     { id: 'b31', x: 661, y: 842, w: 514, h: 31, text: '5. Zeile: Ein Wort: als Abschluss oder Zusammenfassung.', ar: 'السطر ٥: كلمة واحدة: كخاتمة أو تلخيص.' },
     { id: 'b32', x: 189, y: 985, w: 291, h: 45, text: 'Sprachmittlung', ar: 'وساطة لغوية' },
     { id: 'b33', x: 82, y: 1040, w: 30, h: 26, text: '5', ar: '٥' },

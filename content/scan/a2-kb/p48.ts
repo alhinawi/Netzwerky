@@ -65,7 +65,7 @@ export const p48: ScanPage = {
     { id: 'w54', x: 915, y: 1517, w: 298, h: 28, text: 'Vielen Dank für die Einladung.', ar: 'شكراً أوي على الدعوة.' },
     { id: 'w55', x: 218, y: 1435, w: 337, h: 22, text: 'Schön, dass ihr alle da seid. …', ar: 'حلو إنكم كلكم هنا. …' },
     { id: 'w56', x: 243, y: 1467, w: 337, h: 41, text: 'Vielen Dank für die Einladung.', ar: 'شكراً أوي على الدعوة.' },
-    { id: 'w57', x: 218, y: 1492, w: 437, h: 78, text: 'Rehan hat abgesagt. Er ist krank und …', ar: 'ريحان اعتذر. هو عيان و …' },
+    { id: 'w57', x: 218, y: 1492, w: 437, h: 24, text: 'Rehan hat abgesagt. Er ist krank und …', ar: 'ريحان اعتذر. هو عيان و …' },
     { id: 'w58', x: 243, y: 1531, w: 557, h: 26, text: 'Oh, schade! Hoffentlich wird er schnell gesund, dann …', ar: 'يا خسارة! أتمنى يخف بسرعة، وبعدين …' },
     { id: 'w59', x: 218, y: 1561, w: 757, h: 26, text: 'Kommst du auch zur Party von Tim? Ich … gut an seine Party letztes Jahr.', ar: 'هتيجي كمان لحفلة تيم؟ أنا … كويس حفلته السنة اللي فاتت.' },
     { id: 'w60', x: 243, y: 1591, w: 732, h: 26, text: 'Keine Ahnung. Meine Schwester feiert auch. Wohin soll ich gehen? …', ar: 'معرفش. أختي كمان بتعمل حفلة. أروح فين؟ …' },

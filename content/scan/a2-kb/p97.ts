@@ -36,7 +36,7 @@ export const p97: ScanPage = {
     { id: 'w26', x: 568, y: 731, w: 209, h: 18, text: 'euch … vorstellen: …', ar: 'على …: …' },
     { id: 'w27', x: 534, y: 760, w: 234, h: 18, text: '12. Gibt es noch Fragen?', ar: '١٢. في أسئلة تانية؟' },
     { id: 'w28', x: 218, y: 870, w: 191, h: 22, text: 'Phase 1: Einleitung', ar: 'المرحلة ١: المقدّمة' },
-    { id: 'w29', x: 167, y: 896, w: 300, h: 56, text: 'Was präsentieren Sie? Warum', ar: 'إيه اللي بتقدّمه؟ ليه' },
+    { id: 'w29', x: 167, y: 897, w: 300, h: 32, text: 'Was präsentieren Sie? Warum', ar: 'إيه اللي بتقدّمه؟ ليه' },
     { id: 'w30', x: 163, y: 924, w: 317, h: 26, text: 'haben Sie das Thema gewählt?', ar: 'اخترت الموضوع ده؟' },
     { id: 'w31', x: 197, y: 954, w: 236, h: 26, text: 'Wie ist Ihre Gliederung?', ar: 'إيه هيكل العرض بتاعك؟' },
     { id: 'w32', x: 559, y: 838, w: 177, h: 25, text: 'Phase 2: Hauptteil', ar: 'المرحلة ٢: الجزء الرئيسي' },

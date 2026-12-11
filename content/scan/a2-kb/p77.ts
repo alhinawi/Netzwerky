@@ -30,7 +30,7 @@ export const p77: ScanPage = {
     { id: 'w18', x: 910, y: 751, w: 38, h: 30, text: 'Jahr', ar: 'سنة' },
     { id: 'w20', x: 168, y: 852, w: 250, h: 30, text: 'Man gibt mir 81 Jahre hier,', ar: 'بيدوني ٨١ سنة هنا،' },
     { id: 'w21', x: 168, y: 883, w: 344, h: 30, text: 'Fünfzig-Stunden-Wochen, Arbeitstier¹,', ar: 'أسابيع ٥٠ ساعة، شغّيل¹،' },
-    { id: 'w22', x: 168, y: 882, w: 372, h: 51, text: 'ich lächle so dreizehn Minuten pro Tag.', ar: 'بتبسم تلاتاشر دقيقة في اليوم.' },
+    { id: 'w22', x: 168, y: 907, w: 372, h: 30, text: 'ich lächle so dreizehn Minuten pro Tag.', ar: 'بتبسم تلاتاشر دقيقة في اليوم.' },
     { id: 'w23', x: 168, y: 935, w: 399, h: 25, text: 'Nehm\' jeden zweiten Sommer Urlaub mit,', ar: 'باخد إجازة كل صيف تاني،' },
     { id: 'w24', x: 168, y: 967, w: 277, h: 25, text: 'krieg\' 1,5 Kinder im Schnitt²', ar: 'وعندي ١٫٥ طفل في المتوسط²' },
     { id: 'w25', x: 168, y: 989, w: 405, h: 30, text: 'und fünfundvierzig-tausend brutto im Jahr.', ar: 'وخمسة وأربعين ألف إجمالي في السنة.' },
