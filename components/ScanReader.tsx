@@ -1660,8 +1660,12 @@ export default function ScanReader({
                     // reader hunt for a tab that was never there (K7 reviewer, a2-kb/85).
                     setWordHit({ text: tok, ar: '' })
                     if (boxAr || hasSentence) { setForceSent(true); return true } // labeled sentence view, global mode untouched
+                    // a box that holds a real word still answers the tap: the card shows the
+                    // word and says there is no entry, instead of the tap dying on a name
+                    // whose gloss is the name itself ("LeoB." / "Mike07", a2-kb/103)
+                    if (/[\p{L}\p{N}]/u.test(tok)) return true
                     setWordHit(null)
-                    return false // no gloss and no sentence: show nothing
+                    return false // no word, no gloss and no sentence: show nothing
                   }
                   setWordHit({ text: tok, ar })
                   // a word tapped inside a sentence box opens on the sentence itself:
