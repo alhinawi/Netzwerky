@@ -31,7 +31,7 @@ export const p11: ScanPage = {
     { id: 'b22', x: 180, y: 540, w: 930, h: 26, text: 'Was denken Sie? Für welchen Urlaub entscheiden sich Anna und Paula? Hören Sie dann das Ende vom', ar: 'إيه رأيكم؟ أنهي أجازة هيختاروها آنا وباولا؟ اسمعوا نهاية' },
     { id: 'b24', x: 180, y: 571, w: 360, h: 24, text: 'Gespräch. War Ihre Vermutung richtig?', ar: 'المحادثة. كان توقعكم صح؟' },
     { id: 'b25', x: 135, y: 620, w: 22, h: 26, text: 'd', ar: 'د' },
-    { id: 'b26', x: 180, y: 618, w: 930, h: 30, text: 'Bilden Sie Gruppen. Jede Gruppe wählt ein Reiseziel aus 6a. Recherchieren Sie Informationen (Lage,', ar: 'اعملوا مجموعات. كل مجموعة تختار مكان سفر من 6a. دوّروا على معلومات (المكان،' },
+    { id: 'b26', x: 180, y: 621, w: 930, h: 24, text: 'Bilden Sie Gruppen. Jede Gruppe wählt ein Reiseziel aus 6a. Recherchieren Sie Informationen (Lage,', ar: 'اعملوا مجموعات. كل مجموعة تختار مكان سفر من 6a. دوّروا على معلومات (المكان،' },
     { id: 'b27', x: 181, y: 645, w: 925, h: 29, text: 'Aktivitäten, Sehenswürdigkeiten) und machen Sie ein Plakat. Präsentieren Sie Ihr Reiseziel im Kurs.', ar: 'الأنشطة، المعالم) واعملوا بوستر. اعرضوا مكان سفركم في المجموعة.' },
     { id: 'b28', x: 140, y: 699, w: 978, h: 28, text: '7 Im Reisebüro. Arbeiten Sie zu zweit. Wählen Sie Situation A und planen Sie das Gespräch. Spielen Sie', ar: 'في مكتب السفر. اشتغلوا اتنين اتنين. اختاروا الموقف A وخططوا المحادثة. اعملوا' },
     { id: 'b29', x: 181, y: 729, w: 710, h: 27, text: 'dann Ihr Gespräch. Tauschen Sie dann die Rollen und spielen Sie Situation B.', ar: 'المحادثة بتاعتكم. وبعدين بدّلوا الأدوار واعملوا الموقف B.' },

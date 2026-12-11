@@ -60,7 +60,7 @@ export const p25: ScanPage = {
     { id: 'b51', x: 652, y: 639, w: 22, h: 22, text: '20', ar: '٢٠' },
     { id: 'b52', x: 686, y: 642, w: 430, h: 22, text: 'schon …?“. Ebenfalls typisch für Werbesprache', ar: 'شوفتوا ...؟". وكمان من خصائص لغة الإعلان' },
     { id: 'b53', x: 686, y: 669, w: 429, h: 23, text: 'ist, dass sie meist einfach und kurz ist. Manche', ar: 'إنها غالبًا بسيطة وقصيرة. بعض' },
-    { id: 'b54', x: 686, y: 696, w: 428, h: 24, text: 'Sprüche oder kurze Sätze verbindet man dann', ar: 'العبارات أو الجمل القصيرة بيرتبطوا' },
+    { id: 'b54', x: 686, y: 699, w: 428, h: 16, text: 'Sprüche oder kurze Sätze verbindet man dann', ar: 'العبارات أو الجمل القصيرة بيرتبطوا' },
     { id: 'b55', x: 686, y: 719, w: 429, h: 31, text: 'automatisch mit diesem Produkt oder Unterneh-', ar: 'تلقائيًا بالمنتج أو الشركة' },
     { id: 'b56', x: 687, y: 758, w: 43, h: 12, text: 'men.', ar: 'دي.' },
     { id: 'b57', x: 652, y: 839, w: 22, h: 23, text: '25', ar: '٢٥' },

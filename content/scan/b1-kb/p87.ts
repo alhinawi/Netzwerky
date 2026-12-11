@@ -62,7 +62,7 @@ export const p87: ScanPage = {
     { id: 'i13c1', x: 195, y: 1471, w: 464, h: 26, text: 'Arbeiten Sie zu zweit. Lesen Sie die zweite Fabel.', ar: 'اشتغلوا في ثنائي. اقرأوا الحكاية التانية.' },
     { id: 'i13c2', x: 195, y: 1499, w: 407, h: 26, text: 'Üben Sie so lange zusammen, bis die Fabel', ar: 'اتمرنوا مع بعض لحد ما الحكاية' },
     { id: 'i13c3', x: 195, y: 1528, w: 151, h: 26, text: 'lebendig klingt.', ar: 'تبان حيّة.' },
-    { id: 'k0', x: 713, y: 1344, w: 171, h: 26, text: 'Texte gut betonen', ar: 'إزاي تشدّد على النصوص كويس' },
+    { id: 'k0', x: 713, y: 1351, w: 171, h: 18, text: 'Texte gut betonen', ar: 'إزاي تشدّد على النصوص كويس' },
     { id: 'k1', x: 713, y: 1369, w: 419, h: 26, text: 'Machen Sie den Text beim Vorlesen lebendig:', ar: 'خلّوا النص حي وانتم بتقرأوه:' },
     { id: 'k2', x: 738, y: 1396, w: 404, h: 26, text: 'Markieren Sie Wörter und Informationen im', ar: 'علّموا على كلمات ومعلومات في' },
     { id: 'k3', x: 738, y: 1425, w: 286, h: 26, text: 'Text, die Sie betonen möchten.', ar: 'النص عايزين تشدّدوا عليها.' },

@@ -41,7 +41,7 @@ export const p17: ScanPage = {
     { id: 'b31', x: 668, y: 643, w: 365, h: 21, text: '... ist aktuell / im Moment sehr günstig.', ar: '... رخيص جدًا حاليًا / دلوقتي.' },
     { id: 'b32', x: 113, y: 679, w: 176, h: 21, text: 'Wo liegt das Hotel?', ar: 'الفندق فين؟' },
     { id: 'b33', x: 644, y: 665, w: 416, h: 24, text: 'Das Hotel liegt zentral / direkt am Strand / ...', ar: 'الفندق في وسط البلد / على الشط مباشرة / ...' },
-    { id: 'b34', x: 113, y: 705, w: 348, h: 22, text: 'Wie lange dauert die Fahrt / der Flug?', ar: 'الرحلة / الطيارة بتاخد قد إيه؟' },
+    { id: 'b34', x: 113, y: 705, w: 348, h: 19, text: 'Wie lange dauert die Fahrt / der Flug?', ar: 'الرحلة / الطيارة بتاخد قد إيه؟' },
     { id: 'b35', x: 644, y: 693, w: 433, h: 24, text: 'Die Fahrt / Der Flug dauert ... / Man braucht ...', ar: 'الرحلة / الطيران بياخد ... / محتاجين ...' },
     { id: 'b36', x: 114, y: 724, w: 458, h: 27, text: 'Was kostet die Reise? Was ist im Angebot enthalten?', ar: 'السفرية بكام؟ إيه اللي موجود في العرض؟' },
     { id: 'b37', x: 644, y: 730, w: 422, h: 24, text: 'Der Preis ist inklusive Frühstück/Halbpension/', ar: 'السعر شامل الفطار/نص إقامة/' },

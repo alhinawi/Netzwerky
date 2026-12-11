@@ -21,7 +21,7 @@ export const p30: ScanPage = {
     { id: 'b11', x: 227, y: 540, w: 374, h: 21, text: 'Einleitung passen? Erzählen Sie im Kurs.', ar: 'المقدمة؟ احكوا في المجموعة.' },
     { id: 'b12', x: 224, y: 598, w: 926, h: 39, text: 'Alles anders | Raus aus dem gewohnten Alltag und ein neues Leben beginnen. Weshalb', ar: 'كل حاجة اتغيّرت | اخرج من الروتين المعتاد وابدأ حياة جديدة. ليه' },
     { id: 'b13', x: 224, y: 638, w: 926, h: 28, text: 'entscheiden sich Menschen nach Jahren für einen ganz anderen Beruf? Ein Unfall oder eine Krankheit,', ar: 'بيقرر ناس بعد سنين يشتغلوا شغلانة مختلفة تمامًا؟ حادثة أو مرض،' },
-    { id: 'b14', x: 224, y: 666, w: 926, h: 27, text: 'eine Trennung oder ein Todesfall - oft sind solche Krisensituationen auch Wendepunkte im Leben.', ar: 'فراق أو وفاة - في الغالب المواقف الصعبة دي بتكون نقاط تحول في الحياة.' },
+    { id: 'b14', x: 224, y: 667, w: 926, h: 19, text: 'eine Trennung oder ein Todesfall - oft sind solche Krisensituationen auch Wendepunkte im Leben.', ar: 'فراق أو وفاة - في الغالب المواقف الصعبة دي بتكون نقاط تحول في الحياة.' },
     { id: 'b15', x: 223, y: 692, w: 563, h: 23, text: 'Welche Prozesse können zu einem neuen Lebensweg führen?', ar: 'إيه العمليات اللي ممكن توصل لطريق جديد في الحياة؟' },
     { id: 'b16', x: 224, y: 720, w: 720, h: 25, text: 'Lesen Sie die Lebensgeschichten von zwei Menschen, die ihr Leben geändert haben.', ar: 'اقرأوا قصص حياة شخصين غيّروا حياتهم.' },
     { id: 'b17', x: 183, y: 781, w: 25, h: 30, text: 'c', ar: 'ج' },

@@ -39,7 +39,7 @@ export const p105: ScanPage = {
     { id: 'b29', x: 983, y: 656, w: 150, h: 24, text: 'lang____ Partys', ar: 'حفلات طويلة ___' },
     { id: 'b30', x: 210, y: 703, w: 42, h: 16, text: 'Akk.', ar: 'الـ Akkusativ' },
     { id: 'b31', x: 317, y: 689, w: 145, h: 28, text: 'den Fernseher', ar: 'التلفزيون' },
-    { id: 'b32', x: 577, y: 689, w: 102, h: 27, text: 'das Projekt', ar: 'المشروع' },
+    { id: 'b32', x: 577, y: 700, w: 102, h: 16, text: 'das Projekt', ar: 'المشروع' },
     { id: 'b33', x: 814, y: 689, w: 96, h: 22, text: 'die Lampe', ar: 'اللمبة' },
     { id: 'b34', x: 1010, y: 689, w: 124, h: 22, text: 'die Farbstifte', ar: 'أقلام الألوان' },
     { id: 'b35', x: 292, y: 729, w: 170, h: 17, text: 'alt___ Fernseher', ar: 'تلفزيون قديم ___' },

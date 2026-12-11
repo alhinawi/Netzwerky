@@ -55,7 +55,7 @@ export const p106: ScanPage = {
     { id: 'b45', x: 938, y: 1359, w: 240, h: 22, text: 'müssen sich entscheiden.', ar: 'تختاروا.' },
     { id: 'b46', x: 170, y: 1347, w: 670, h: 26, text: 'b Tauschen Sie die Wörter mit einer anderen Gruppe. Schreiben Sie dann', ar: 'ب تبادلوا الكلمات مع مجموعة تانية. وبعدين اكتبوا' },
     { id: 'b47', x: 212, y: 1376, w: 620, h: 24, text: 'in Ihrer Gruppe eine Geschichte mit allen Wörtern auf dem Zettel.', ar: 'في مجموعتكم قصة بكل الكلمات اللي على الورقة.' },
-    { id: 'b48', x: 173, y: 1430, w: 975, h: 27, text: 'c Jede Gruppe liest ihre Geschichte der Gruppe vor, von der sie die Wörter bekommen hat. Wie finden Sie', ar: 'ج كل مجموعة تقرا قصتها للمجموعة اللي خدت منها الكلمات. القصة عاجبتكم' },
+    { id: 'b48', x: 173, y: 1433, w: 975, h: 23, text: 'c Jede Gruppe liest ihre Geschichte der Gruppe vor, von der sie die Wörter bekommen hat. Wie finden Sie', ar: 'ج كل مجموعة تقرا قصتها للمجموعة اللي خدت منها الكلمات. القصة عاجبتكم' },
     { id: 'b49', x: 211, y: 1456, w: 740, h: 26, text: 'die Geschichte (lustig, spannend ...)? Haben Sie so eine Geschichte erwartet?', ar: 'إزاي (مضحكة، مشوقة ...)؟ كنتوا متوقعين قصة كده؟' },
     { id: 'b50', x: 169, y: 1509, w: 855, h: 28, text: 'd Wie fanden Sie die Aufgabe? Was war einfach, was war schwer? Sprechen Sie im Kurs.', ar: 'د المهمة كانت إزاي؟ إيه اللي كان سهل وإيه اللي كان صعب؟ اتكلموا في الكورس.' },
   ],

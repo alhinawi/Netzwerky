@@ -33,7 +33,7 @@ export const p131: ScanPage = {
     { id: 'b23', x: 203, y: 643, w: 110, h: 16, text: 'für Verkehr', ar: 'للمرور' },
     { id: 'b24', x: 211, y: 674, w: 190, h: 12, text: '– Parkhaus im', ar: '– جراج في' },
     { id: 'b25', x: 225, y: 698, w: 170, h: 16, text: 'Zentrum (5 Mio.)', ar: 'وسط البلد (٥ مليون)' },
-    { id: 'b26', x: 210, y: 724, w: 200, h: 17, text: '– neue Linie für die', ar: '– خط جديد للترام' },
+    { id: 'b26', x: 210, y: 724, w: 200, h: 16, text: '– neue Linie für die', ar: '– خط جديد للترام' },
     { id: 'b27', x: 224, y: 740, w: 130, h: 27, text: 'Straßenbahn', ar: '(الترام)' },
     { id: 'b28', x: 223, y: 779, w: 90, h: 16, text: '(11 Mio.)', ar: '(١١ مليون)' },
     { id: 'b29', x: 449, y: 615, w: 190, h: 19, text: 'Experte/Expertin', ar: 'خبير / خبيرة' },

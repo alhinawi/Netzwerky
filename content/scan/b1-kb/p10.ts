@@ -68,7 +68,7 @@ export const p10: ScanPage = {
     { id: 'b58', x: 239, y: 1218, w: 237, h: 25, text: 'Adjektiv + sein/finden', ar: 'صفة + يكون/يلاقي' },
     { id: 'b59', x: 238, y: 1263, w: 220, h: 24, text: 'Nomen + haben/machen', ar: 'اسم + عنده/يعمل' },
     { id: 'b60', x: 162, y: 1331, w: 630, h: 40, text: '5 a Vorlieben. Schreiben Sie sechs Fragen mit Infinitiv mit zu.', ar: 'التفضيلات. اكتبوا ست أسئلة بالمصدر مع zu.' },
-    { id: 'b61', x: 226, y: 1373, w: 576, h: 28, text: 'im Urlaub faulenzen | viel lesen | Sport machen | shoppen |', ar: 'تسترخي في الأجازة | تقرا كتير | تعمل رياضة | تشتري حاجات |' },
+    { id: 'b61', x: 226, y: 1374, w: 576, h: 19, text: 'im Urlaub faulenzen | viel lesen | Sport machen | shoppen |', ar: 'تسترخي في الأجازة | تقرا كتير | تعمل رياضة | تشتري حاجات |' },
     { id: 'b62', x: 226, y: 1400, w: 543, h: 23, text: 'mit der Familie zusammen sein | Party feiern | eine Stadt', ar: 'تقعد مع العيلة | تعمل حفلة | تزور مدينة' },
     { id: 'b63', x: 226, y: 1423, w: 527, h: 32, text: 'besichtigen | surfen | am Strand liegen | ausschlafen |', ar: 'تتفرج عليها | تتصفح النت | تقعد على الشاط | تصحى متأخر |' },
     { id: 'b64', x: 224, y: 1455, w: 284, h: 20, text: 'jeden Tag etwas Neues erleben', ar: 'تعيش حاجة جديدة كل يوم' },

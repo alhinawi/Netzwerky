@@ -30,7 +30,7 @@ export const p152: ScanPage = {
     { id: 'b20', x: 166, y: 396, w: 90, h: 22, text: 'Position 1', ar: 'الخانة ١' },
     { id: 'b21', x: 361, y: 399, w: 92, h: 22, text: 'Position 2', ar: 'الخانة ٢' },
     { id: 'b22', x: 691, y: 403, w: 86, h: 22, text: 'Satzende', ar: 'آخر الجملة' },
-    { id: 'b23', x: 151, y: 444, w: 927, h: 36, text: 'Im Aussagesatz steht das konjugierte Verb auf Position 2. Am Satzende stehen Infinitiv, Partizip II oder', ar: 'في الجملة الخبرية الفعل المتصرّف بيبقى في الخانة ٢. وفي آخر الجملة بييجي المصدر أو التصريف الثالث أو' },
+    { id: 'b23', x: 151, y: 450, w: 927, h: 23, text: 'Im Aussagesatz steht das konjugierte Verb auf Position 2. Am Satzende stehen Infinitiv, Partizip II oder', ar: 'في الجملة الخبرية الفعل المتصرّف بيبقى في الخانة ٢. وفي آخر الجملة بييجي المصدر أو التصريف الثالث أو' },
     { id: 'b24', x: 151, y: 471, w: 559, h: 31, text: 'Präfix. Das Subjekt steht vor oder nach dem konjugierten Verb.', ar: 'البادئة. والفاعل بيبقى قبل الفعل المتصرّف أو بعده.' },
     { id: 'b25', x: 149, y: 529, w: 91, h: 26, text: 'W-Fragen', ar: 'أسئلة الاستفهام' },
     { id: 'b26', x: 818, y: 540, w: 302, h: 24, text: 'A1 K1, K5, K6, K10, K12 A2 K11 B1 K2', ar: 'A١ الفصول ١ و٥ و٦ و١٠ و١٢ A٢ الفصل ١١ B١ الفصل ٢' },

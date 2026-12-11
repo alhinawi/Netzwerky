@@ -46,7 +46,7 @@ export const p34: ScanPage = {
     { id: 'b37', x: 222, y: 1230, w: 400, h: 16, text: 'Lesen Sie den Text noch einmal.', ar: 'اقرأوا النص مرة تانية.' },
     { id: 'b38', x: 222, y: 1256, w: 380, h: 24, text: 'Markieren Sie nützliche Ausdrücke', ar: 'علّموا على التعبيرات المفيدة' },
     { id: 'b39', x: 220, y: 1283, w: 280, h: 24, text: 'für eine eigene Geschichte.', ar: 'عشان قصة من كتابتكم.' },
-    { id: 'b40', x: 635, y: 1266, w: 392, h: 19, text: 'eigene Texte nach einem Muster schreiben', ar: 'اكتبوا نصوص لوحدكم على نفس الموديل' },
+    { id: 'b40', x: 635, y: 1267, w: 392, h: 18, text: 'eigene Texte nach einem Muster schreiben', ar: 'اكتبوا نصوص لوحدكم على نفس الموديل' },
     { id: 'b41', x: 602, y: 1283, w: 560, h: 24, text: '- Markieren Sie nützliche Ausdrücke als Bausteine für Ihren Text.', ar: '- علّموا على تعبيرات مفيدة كطوب للنص بتاعكم.' },
     { id: 'b42', x: 602, y: 1321, w: 425, h: 23, text: '- Beachten Sie die Struktur (Anfang, Schluss).', ar: '- خدوا بالكم من الترتيب (البداية والنهاية).' },
     { id: 'b43', x: 602, y: 1348, w: 388, h: 23, text: '- Verwenden Sie die gleiche Tempusform.', ar: '- استخدموا نفس زمن الأفعال.' },

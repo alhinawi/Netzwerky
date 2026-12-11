@@ -47,7 +47,7 @@ export const p83: ScanPage = {
     { id: 'sE', x: 245, y: 1023, w: 792, h: 26, text: 'E Nachdem Matilda ihr Studium abgeschlossen hatte, fand sie eine Stelle in Freiburg.', ar: 'E بعد ما ماتيلدا خلصت دراستها، لقت وظيفة في فرايبورج.' },
     { id: 'i5a', x: 190, y: 1071, w: 756, h: 26, text: 'Lesen Sie die Regel. Welche Sätze aus 4c passen zu den Beispielen? Notieren Sie.', ar: 'اقرأوا القاعدة. أنهي جمل من ٤ج بتناسب الأمثلة؟ اكتبوا.' },
     { id: 'nt', x: 215, y: 1164, w: 237, h: 26, text: 'Nebensätze mit nachdem', ar: 'جمل فرعية بـ nachdem' },
-    { id: 'zu', x: 215, y: 1193, w: 61, h: 26, text: 'zuerst', ar: 'الأول' },
+    { id: 'zu', x: 215, y: 1200, w: 61, h: 16, text: 'zuerst', ar: 'الأول' },
     { id: 'da', x: 642, y: 1186, w: 70, h: 26, text: 'danach', ar: 'بعدين' },
     { id: 'n1', x: 215, y: 1218, w: 226, h: 26, text: 'Nachdem sie in Freiburg', ar: 'بعد ما هي في فرايبورج' },
     { id: 'n2', x: 459, y: 1215, w: 177, h: 26, text: 'angekommen war,', ar: 'وصلت،' },
