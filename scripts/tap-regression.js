@@ -29,8 +29,9 @@ const SPECS = {
     ['sollte', 0.5, 'كان المفروض'],
     ['durfte', 0.5, 'كان مسموح'],
   ],
-  // haben as a real Arabic gloss (K4 reviewer round 3)
-  '/read/a1-kb/118/': [['haben', 0.5, 'عندك / عندكم']],
+  // haben as a real Arabic gloss (K4 reviewer round 3); the card now carries both
+  // senses, possession and the Perfekt auxiliary (QA: "Sie haben verloren")
+  '/read/a1-kb/118/': [['haben', 0.5, 'عنده / معاه، وفعل مساعد في الماضي التام']],
   // wählen = choose, not vote (K4 reviewer round 3)
   '/read/a1-kb/174/': [['wählen', 0.5, 'يختار']],
   // a bare hyphen box opens nothing in any mode (reviewer OK-fixes)
