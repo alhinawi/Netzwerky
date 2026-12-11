@@ -9,7 +9,7 @@ export const p141: ScanPage = {
   height: 1753,
   words: [
     { id: 'b1', x: 531, y: 54, w: 574, h: 33, text: 'Personen, Dinge und Situationen genauer beschreiben', ar: 'وصف الأشخاص والأشياء والمواقف بشكل أدق' },
-    { id: 'b2', x: 149, y: 120, w: 1052, h: 41, text: '8 a Lesen Sie die Regel und schreiben Sie wie im Beispiel.', ar: '٨ أ: اقرأوا القاعدة واكتبوا زي المثال.' },
+    { id: 'b2', x: 149, y: 120, w: 756, h: 41, text: '8 a Lesen Sie die Regel und schreiben Sie wie im Beispiel.', ar: '٨ أ: اقرأوا القاعدة واكتبوا زي المثال.' },
     { id: 'b3', x: 199, y: 160, w: 683, h: 44, text: '1. sinkende Preise: Preise, die sinken', ar: '١. أسعار بتنزل: أسعار، اللي بتنزل' },
     { id: 'b4', x: 199, y: 214, w: 681, h: 39, text: '2. der zunehmende Austausch:', ar: '٢. التبادل المتزايد:' },
     { id: 'b5', x: 200, y: 254, w: 680, h: 76, text: '3. wegen der produzierenden Fabriken:', ar: '٣. بسبب المصانع المنتِجة:' },

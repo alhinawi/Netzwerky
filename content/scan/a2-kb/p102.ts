@@ -16,7 +16,7 @@ export const p102: ScanPage = {
     { id: 'w6', x: 165, y: 540, w: 625, h: 40, text: 'b Sehen Sie die Fotos an und beschreiben Sie die Situationen.', ar: 'ب شوفوا الصور واوصفوا المواقف.' },
     { id: 'w7', x: 315, y: 820, w: 450, h: 42, text: 'Zwei Fußballfans sind unterwegs. Sie gehen …', ar: 'اتنين مشجعين كورة في الطريق. هم رايحين …' },
     { id: 'w8', x: 60, y: 895, w: 1010, h: 55, text: 'c Hören Sie die Szenen. Ordnen Sie sie den Fotos zu.', ar: 'ج اسمعوا المشاهد. طابقوها مع الصور.' },
-    { id: 'w9', x: 60, y: 965, w: 1050, h: 65, text: 'd Hören Sie noch einmal. Welche Ausdrücke hören Sie? Kreuzen Sie an.', ar: 'د اسمعوا مرة كمان. إيه التعبيرات اللي سمعتوها؟ علّموا.' },
+    { id: 'w9', x: 60, y: 1008, w: 680, h: 24, text: 'd Hören Sie noch einmal. Welche Ausdrücke hören Sie? Kreuzen Sie an.', ar: 'د اسمعوا مرة كمان. إيه التعبيرات اللي سمعتوها؟ علّموا.' },
     { id: 'w10', x: 875, y: 878, w: 315, h: 175, text: 'Gut gesagt: Aussagen verstärken | Das ist super toll! Das war wahnsinnig gut! Das finde ich so blöd! Das Spiel war mega schlecht!', ar: 'قالها صح: تقوية الكلام | ده تحفة أوي! ده كان رائع جداً! أنا شايف ده وحش جداً! الماتش كان وحش أوي!' },
     { id: 'w11', x: 235, y: 1092, w: 120, h: 34, text: 'Begeisterung', ar: 'حماس' },
     { id: 'w12', x: 270, y: 1126, w: 275, h: 16, text: 'So toll!', ar: 'جميل جداً!' },

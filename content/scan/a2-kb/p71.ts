@@ -70,7 +70,7 @@ export const p71: ScanPage = {
     { id: 'w59', x: 670, y: 1217, w: 458, h: 20, text: 'zeiten und Kindergärten sind wichtig, weil dann', ar: 'وحضانات مهمة، لأن كده' },
     { id: 'w60', x: 670, y: 1239, w: 390, h: 32, text: 'auch Eltern problemlos arbeiten können.', ar: 'الأهالي كمان يقدروا يشتغلوا بسهولة.' },
     { id: 'w61', x: 125, y: 1579, w: 12, h: 32, text: 'c', ar: 'ج' },
-    { id: 'w62', x: 155, y: 1570, w: 997, h: 70, text: 'Arbeiten Sie zu dritt. Jede/r wählt zwei Abschnitte. Lesen Sie diese Abschnitte noch einmal und notieren', ar: 'اشتغلوا في تلاتة. كل واحد يختار قسمين. اقرأوا الأقسام دي تاني وسجلوا' },
+    { id: 'w62', x: 155, y: 1567, w: 997, h: 30, text: 'Arbeiten Sie zu dritt. Jede/r wählt zwei Abschnitte. Lesen Sie diese Abschnitte noch einmal und notieren', ar: 'اشتغلوا في تلاتة. كل واحد يختار قسمين. اقرأوا الأقسام دي تاني وسجلوا' },
     { id: 'w63', x: 155, y: 1595, w: 987, h: 44, text: 'Sie Schlüsselwörter und wichtige Informationen. Machen Sie dann das Buch zu und tauschen Sie sich', ar: 'كلمات مفتاحية ومعلومات مهمة. بعدين اقفلوا الكتاب وتبادلوا' },
     { id: 'w64', x: 155, y: 1624, w: 717, h: 44, text: 'über die Texte auf Deutsch oder in Ihrer Sprache aus. Ihre Notizen helfen.', ar: 'الكلام عن النصوص بالألماني أو بلغتكم. ملاحظاتكم هتساعد.' },
   ],

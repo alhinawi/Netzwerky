@@ -16,7 +16,7 @@ export const p9: ScanPage = {
     { id: 'b6', x: 130, y: 482, w: 352, h: 30, text: 'Ich habe also zwei Muttersprachen', ar: 'يعني عندي لغتين أم' },
     { id: 'b7', x: 128, y: 512, w: 367, h: 29, text: 'und spreche Italienisch und Deutsch', ar: 'وبتكلم إيطالي وألماني' },
     { id: 'b8', x: 127, y: 539, w: 365, h: 31, text: 'fließend. Ich habe auch Englisch und', ar: 'بطلاقة. وتعلمت كمان إنجليزي و' },
-    { id: 'b9', x: 127, y: 539, w: 370, h: 56, text: 'Französisch gelernt, aber Französisch', ar: 'فرنساوي، بس الفرنساوي' },
+    { id: 'b9', x: 127, y: 565, w: 370, h: 33, text: 'Französisch gelernt, aber Französisch', ar: 'فرنساوي، بس الفرنساوي' },
     { id: 'b10', x: 130, y: 595, w: 285, h: 30, text: 'spreche ich nur ein bisschen.', ar: 'بتكلمه شوية بس.' },
     { id: 'b11', x: 580, y: 494, w: 30, h: 32, text: 'D', ar: 'د' },
     { id: 'b12', x: 577, y: 531, w: 47, h: 24, text: 'Jonas', ar: 'يوناس' },

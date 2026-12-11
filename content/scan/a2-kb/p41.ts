@@ -65,7 +65,7 @@ export const p41: ScanPage = {
     { id: 'x5', x: 955, y: 1439, w: 250, h: 21, text: 'Deutsch? Überlegen Sie:', ar: 'فكّروا:' },
     { id: 'x6', x: 955, y: 1464, w: 222, h: 30, text: 'Was ist für Sie besser?', ar: 'إيه الأحسن بالنسبة لكم؟' },
     { id: 'B', x: 163, y: 1543, w: 19, h: 30, text: 'B', ar: 'ب' },
-    { id: 'B1', x: 188, y: 1537, w: 986, h: 63, text: 'Ein Freund / Eine Freundin aus D-A-CH fragt: „Welche Person ist in deinem Land besonders bekannt?“', ar: 'صديق / صديقة من ألمانيا والنمسا وسويسرا بيسأل: «مين الشخص المشهور جدًا في بلدك؟»' },
+    { id: 'B1', x: 188, y: 1535, w: 986, h: 33, text: 'Ein Freund / Eine Freundin aus D-A-CH fragt: „Welche Person ist in deinem Land besonders bekannt?“', ar: 'صديق / صديقة من ألمانيا والنمسا وسويسرا بيسأل: «مين الشخص المشهور جدًا في بلدك؟»' },
     { id: 'B2', x: 188, y: 1565, w: 959, h: 30, text: 'Recherchieren Sie in Ihrer Sprache fünf Informationen zu einer Person (Schauspieler/in, Sportler/in,', ar: 'ابحثوا بلغتكم عن خمس معلومات عن شخص (ممثل/ة، رياضي/ة،' },
     { id: 'B3', x: 188, y: 1592, w: 876, h: 30, text: 'Journalist/in …), machen Sie Notizen und geben Sie die Informationen auf Deutsch wieder.', ar: 'صحفي/ة …)، واكتبوا ملاحظات وقولوا المعلومات بالألماني.' },
     { id: 'E3', x: 103, y: 1637, w: 789, h: 40, text: 'Hast du schon mal von … gehört? Sie hat gerade … gewonnen. Sie kommt aus …', ar: 'سمعت قبل كده عن …؟ هي لسه كسبت …. هي من …' },

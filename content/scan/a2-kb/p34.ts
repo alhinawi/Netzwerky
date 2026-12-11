@@ -47,7 +47,7 @@ export const p34: ScanPage = {
     { id: 'w37', x: 490, y: 1420, w: 298, h: 40, text: 'hat als ihr Freund. Sie findet ihr', ar: 'غير أحلام صاحبها. شايفة' },
     { id: 'w38', x: 491, y: 1456, w: 302, h: 24, text: 'Leben langweilig und dann wird', ar: 'حياتها مملة وبعدين' },
     { id: 'w39', x: 490, y: 1484, w: 301, h: 24, text: 'auch noch ihre Oma krank. Sie', ar: 'جدتها كمان بتعيى. هي' },
-    { id: 'w40', x: 490, y: 1511, w: 312, h: 67, text: 'weiß nicht, was sie tun soll – und', ar: 'مش عارفة تعمل إيه – وفجأة' },
+    { id: 'w40', x: 490, y: 1510, w: 312, h: 32, text: 'weiß nicht, was sie tun soll – und', ar: 'مش عارفة تعمل إيه – وفجأة' },
     { id: 'w41', x: 490, y: 1537, w: 332, h: 40, text: 'plötzlich macht sie eine Reise nach', ar: 'بتعمل رحلة إلى' },
     { id: 'w42', x: 489, y: 1565, w: 134, h: 25, text: 'Tschechien …', ar: 'التشيك …' },
     { id: 'w43', x: 892, y: 1326, w: 319, h: 23, text: 'Hape (Hans-Peter) Kerkeling ist', ar: 'هابه (هانز-بيتر) كيركلينج' },

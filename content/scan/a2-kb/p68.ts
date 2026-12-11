@@ -18,7 +18,7 @@ export const p68: ScanPage = {
     { id: 'w7', x: 215, y: 306, w: 980, h: 50, text: 'Einen Jobwechsel nach einigen Jahren in einer Firma kennt fast jeder. Aber einige entscheiden sich', ar: 'كل الناس تقريباً تعرف تغيير الوظيفة بعد سنين في شركة. بس البعض بيقرر' },
     { id: 'w8', x: 215, y: 335, w: 960, h: 50, text: 'für einen kompletten Neuanfang. Zu Beginn unserer Serie „Neuer Job, neues Glück?“ stellen wir', ar: 'بداية جديدة بالكامل. في أول سلسلتنا „وظيفة جديدة، حظ جديد؟“ بنعرض' },
     { id: 'w9', x: 215, y: 381, w: 280, h: 50, text: 'Ihnen heute zwei Beispiele vor.', ar: 'عليكم النهارده مثالين.' },
-    { id: 'w10', x: 228, y: 721, w: 287, h: 49, text: 'Vom Büro zum eigenen Laden', ar: 'من المكتب لمحل خاص' },
+    { id: 'w10', x: 228, y: 716, w: 287, h: 30, text: 'Vom Büro zum eigenen Laden', ar: 'من المكتب لمحل خاص' },
     { id: 'w11', x: 230, y: 743, w: 470, h: 27, text: 'Nach ihrem Englisch-Studium hat Marlies Haun-', ar: 'بعد دراستها للإنجليزي اشتغلت مارليس هاون-' },
     { id: 'w12', x: 230, y: 770, w: 465, h: 30, text: 'stein fast 20 Jahre lang als Übersetzerin bei einer', ar: 'شتاين حوالي ٢٠ سنة كمترجمة في' },
     { id: 'w13', x: 230, y: 806, w: 465, h: 20, text: 'Firma gearbeitet. Dann wurde sie arbeitslos und', ar: 'شركة. بعدين بقت عاطلة و' },

@@ -31,7 +31,7 @@ export const p46: ScanPage = {
     { id: 'b21', x: 199, y: 1213, w: 165, h: 15, text: '4. TKRAMREPUS', ar: '—' },
     { id: 'b22', x: 832, y: 1102, w: 125, h: 15, text: 'Wörter lernen', ar: 'كلمات نتعلمها' },
     { id: 'b23', x: 832, y: 1127, w: 337, h: 22, text: 'Was gibt es an einem Ort? Sammeln S', ar: 'إيه الموجود في مكان؟ اجمعوا' },
-    { id: 'b24', x: 832, y: 1155, w: 337, h: 82, text: 'die Wörter und lernen Sie sie zusamm', ar: 'الكلمات وتعلّموها مع بعض' },
+    { id: 'b24', x: 832, y: 1154, w: 337, h: 22, text: 'die Wörter und lernen Sie sie zusamm', ar: 'الكلمات وتعلّموها مع بعض' },
     { id: 'b25', x: 832, y: 1171, w: 337, h: 34, text: 'die Bäckerei: das Brot, die Brötchen ...', ar: 'المخبز: العيش، الخبز الصغير ...' },
     { id: 'b26', x: 200, y: 1292, w: 219, h: 30, text: 'Kommt ihr?', ar: 'جايين؟' },
     { id: 'b27', x: 135, y: 1342, w: 37, h: 20, text: '3 a', ar: '٣ a' },

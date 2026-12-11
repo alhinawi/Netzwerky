@@ -57,7 +57,7 @@ export const p143: ScanPage = {
     { id: 'ex1', x: 158, y: 1344, w: 609, h: 30, text: 'Das Bild heißt „Bahnhof Davos“ und ist von Ernst Ludwig', ar: 'الصورة اسمها «محطة دافوس» وهي لإرنست لودفيغ' },
     { id: 'ex2', x: 160, y: 1389, w: 370, h: 27, text: 'Kirchner. In der Mitte sieht man …', ar: 'كيرشنر. في النص بنشوف …' },
     { id: 'nc', x: 123, y: 1466, w: 16, h: 28, text: 'c', ar: 'ج' },
-    { id: 'tc1', x: 160, y: 1455, w: 597, h: 62, text: 'Vergleichen Sie Ihre Beschreibungen. Was ist besonders gut?', ar: 'قارنوا أوصافكم. إيه الحلو بشكل خاص؟' },
+    { id: 'tc1', x: 160, y: 1452, w: 597, h: 37, text: 'Vergleichen Sie Ihre Beschreibungen. Was ist besonders gut?', ar: 'قارنوا أوصافكم. إيه الحلو بشكل خاص؟' },
     { id: 'tc2', x: 160, y: 1479, w: 592, h: 40, text: 'Was fehlt? Formulieren Sie dann gemeinsam eine „perfekte“', ar: 'إيه الناقص؟ بعدين صيغوا سوا' },
     { id: 'tc3', x: 160, y: 1526, w: 177, h: 22, text: 'Bildbeschreibung.', ar: 'وصف صورة «مثالي».' },
     { id: 'eb', x: 888, y: 1377, w: 197, h: 16, text: 'Ein Bild beschreiben', ar: 'وصف صورة' },

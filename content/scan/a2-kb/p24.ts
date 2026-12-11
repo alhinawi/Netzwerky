@@ -21,7 +21,7 @@ export const p24: ScanPage = {
     { id: 's8', x: 82, y: 682, w: 550, h: 30, text: 'Vielleicht mache ich später noch das Abitur und studiere.', ar: 'يمكن بعدين أعمل الأبيتور وأدرس في الجامعة.' },
     { id: 'v1', x: 686, y: 424, w: 162, h: 21, text: 'Vanessa Freytag', ar: 'فانيسا فرايتاج' },
     { id: 'v2', x: 686, y: 426, w: 544, h: 49, text: 'Ich war fünf Jahre in der Hauptschule. Wir hatten nicht', ar: 'كنت خمس سنين في المدرسة الأساسية (Hauptschule). ماكنش عندنا' },
-    { id: 'v3', x: 686, y: 477, w: 554, h: 55, text: 'so viele Fächer, zum Beispiel nur eine Fremdsprache –', ar: 'مواد كتير، مثلًا لغة أجنبية واحدة بس –' },
+    { id: 'v3', x: 686, y: 474, w: 554, h: 32, text: 'so viele Fächer, zum Beispiel nur eine Fremdsprache –', ar: 'مواد كتير، مثلًا لغة أجنبية واحدة بس –' },
     { id: 'v4', x: 686, y: 497, w: 554, h: 35, text: 'das ist schade. Deutsch, Mathe und die Vorbereitung auf', ar: 'ده للأسف. الألماني والرياضة والتحضير' },
     { id: 'v5', x: 686, y: 527, w: 554, h: 35, text: 'die Arbeitswelt waren besonders wichtig. Wir haben oft', ar: 'لعالم الشغل كانوا مهمين جدًا. عملنا كتير' },
     { id: 'v6', x: 686, y: 560, w: 334, h: 30, text: 'Projekte gemacht, das war super.', ar: 'مشاريع، وكان ده رائع.' },

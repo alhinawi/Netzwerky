@@ -51,7 +51,7 @@ export const p58: ScanPage = {
     { id: 'w41', x: 431, y: 1385, w: 193, h: 28, text: '→ zur Polizei fahren', ar: '← أروح الشرطة' },
     { id: 'w42', x: 767, y: 1352, w: 153, h: 26, text: 'Präpositionen', ar: 'حروف الجر' },
     { id: 'w43', x: 767, y: 1382, w: 305, h: 26, text: 'ohne + Akkusativ, mit + Dativ', ar: 'ohne + مفعول به، mit + جر' },
-    { id: 'w44', x: 768, y: 1413, w: 416, h: 58, text: 'Ohne Ihren Pass können Sie nicht reisen.', ar: 'من غير جوازك مينفعش تسافر.' },
+    { id: 'w44', x: 768, y: 1413, w: 416, h: 29, text: 'Ohne Ihren Pass können Sie nicht reisen.', ar: 'من غير جوازك مينفعش تسافر.' },
     { id: 'w45', x: 769, y: 1442, w: 463, h: 33, text: 'Mit einem Pass dürfen Sie über die Grenze fahren.', ar: 'بجواز سفر تقدر تعدّي الحدود.' },
     { id: 'w46', x: 178, y: 1524, w: 20, h: 18, text: 'e', ar: 'هـ' },
     { id: 'w47', x: 219, y: 1522, w: 476, h: 51, text: 'Wann waren Sie bei einer Behörde, einer Bank oder', ar: 'إمتى كنتوا في مصلحة حكومية أو بنك أو' },

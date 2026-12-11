@@ -12,7 +12,7 @@ export const p124: ScanPage = {
     { id: 'b2', x: 80, y: 28, w: 70, h: 55, text: '10', ar: '١٠' },
     { id: 'b3', x: 229, y: 127, w: 830, h: 42, text: 'Interkulturelles Dolmetschen - Was ist das?', ar: 'الترجمة الشفوية بين الثقافات - إيه هي؟' },
     { id: 'b4', x: 148, y: 174, w: 58, h: 23, text: '13 a', ar: '١٣ أ' },
-    { id: 'b5', x: 228, y: 185, w: 907, h: 48, text: 'In welchen Situationen kann ein Dolmetscher / eine Dolmetscherin helfen? Sammeln Sie im Kurs.', ar: 'في أنهي مواقف المترجم الشفوي / المترجمة الشفوية يقدر يساعد؟ اجمعوا أفكاركم في الكورس.' },
+    { id: 'b5', x: 228, y: 181, w: 907, h: 32, text: 'In welchen Situationen kann ein Dolmetscher / eine Dolmetscherin helfen? Sammeln Sie im Kurs.', ar: 'في أنهي مواقف المترجم الشفوي / المترجمة الشفوية يقدر يساعد؟ اجمعوا أفكاركم في الكورس.' },
     { id: 'b6', x: 228, y: 206, w: 633, h: 29, text: 'Überlegen Sie dann: Was könnte interkulturelles Dolmetschen sein?', ar: 'فكّروا بعد كده: ممكن تكون إيه الترجمة الشفوية بين الثقافات؟' },
     { id: 'b7', x: 232, y: 249, w: 434, h: 21, text: 'Ich finde Dolmetscher in offiziellen Situationen', ar: 'أنا شايف المترجمين الشفويين في المواقف الرسمية' },
     { id: 'b8', x: 741, y: 260, w: 373, h: 16, text: 'Ja, oder wenn ich etwas zum ersten Mal', ar: 'أيوه، أو لما أعمل حاجة لأول مرة' },

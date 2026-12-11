@@ -47,7 +47,7 @@ export const p23: ScanPage = {
     { id: 'n4', x: 772, y: 742, w: 248, h: 25, text: 'Ich denke, das geht nicht.', ar: 'أنا شايف إن ده مش هينفع.' },
     { id: 'a9', x: 90, y: 843, w: 19, h: 29, text: '9', ar: '٩' },
     { id: 'a9a', x: 113, y: 845, w: 18, h: 27, text: 'a', ar: 'أ' },
-    { id: 't91', x: 158, y: 833, w: 1002, h: 60, text: 'Nach dem Abschluss. Arbeiten Sie zu dritt. Spielen Sie ein Gespräch wie in 8b. Wählen Sie eine Person', ar: 'بعد التخرج. اشتغلوا في مجموعات من ٣. مثّلوا حوار زي ٨ب. اختاروا شخص' },
+    { id: 't91', x: 158, y: 830, w: 1002, h: 37, text: 'Nach dem Abschluss. Arbeiten Sie zu dritt. Spielen Sie ein Gespräch wie in 8b. Wählen Sie eine Person', ar: 'بعد التخرج. اشتغلوا في مجموعات من ٣. مثّلوا حوار زي ٨ب. اختاروا شخص' },
     { id: 't92', x: 158, y: 862, w: 844, h: 36, text: '(A, B oder C) und bereiten Sie das Gespräch vor. Sie können weitere Punkte ergänzen.', ar: '(أ أو ب أو ج) وجهّزوا الحوار. ممكن تضيفوا نقط تانية.' },
     { id: 'ca', x: 176, y: 930, w: 15, h: 23, text: 'A', ar: 'أ' },
     { id: 'ca1', x: 200, y: 928, w: 256, h: 26, text: 'einen Sprachkurs machen', ar: 'يعمل كورس لغة' },

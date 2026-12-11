@@ -72,7 +72,7 @@ export const p154: ScanPage = {
     { id: 'w62', x: 175, y: 1411, w: 181, h: 28, text: 'als/wenn Subjekt', ar: 'als/wenn + الفاعل' },
     { id: 'w63', x: 557, y: 1417, w: 139, h: 56, text: 'Satzende: Verb', ar: 'آخر الجملة: الفعل' },
     { id: 'w64', x: 682, y: 1333, w: 139, h: 28, text: 'Hauptsatz', ar: 'الجملة الرئيسية' },
-    { id: 'w65', x: 682, y: 1371, w: 459, h: 54, text: 'hat sie die Schule gewechselt.', ar: 'غيّرت هي المدرسة.' },
+    { id: 'w65', x: 682, y: 1371, w: 459, h: 34, text: 'hat sie die Schule gewechselt.', ar: 'غيّرت هي المدرسة.' },
     { id: 'w66', x: 682, y: 1392, w: 473, h: 31, text: 'hat sie französische Musik gehört.', ar: 'سمعت هي موسيقى فرنسية.' },
     { id: 'w67', x: 682, y: 1422, w: 84, h: 28, text: 'Verb', ar: 'الفعل' },
     { id: 'w68', x: 159, y: 1492, w: 1030, h: 31, text: 'Nebensätze mit als gibt es nur in der Vergangenheit. Man verwendet sie für einmalige Ereignisse. Die', ar: 'الجمل الفرعية بـ als موجودة في الماضي بس. بنستخدمها للأحداث اللي حصلت مرة واحدة. المدة' },

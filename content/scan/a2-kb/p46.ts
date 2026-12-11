@@ -66,9 +66,9 @@ export const p46: ScanPage = {
     { id: 'k1', x: 228, y: 1590, w: 272, h: 26, text: '1. Ich bin glücklich, wenn …', ar: '١. أنا سعيد لما …' },
     { id: 'k2', x: 228, y: 1616, w: 370, h: 30, text: '2. Wenn ich Geburtstag habe, dann …', ar: '٢. لما يكون عيد ميلادي، يبقى …' },
     { id: 'k3', x: 228, y: 1647, w: 264, h: 27, text: '3. Ich bin genervt, wenn …', ar: '٣. أنا متضايق لما …' },
-    { id: 'k4', x: 822, y: 1615, w: 343, h: 37, text: '4. Wenn das Wetter schön ist, …', ar: '٤. لما الجو يكون حلو، …' },
-    { id: 'k5', x: 825, y: 1655, w: 275, h: 57, text: '5. Ich bin traurig, wenn …', ar: '٥. أنا حزين لما …' },
-    { id: 'k6', x: 825, y: 1678, w: 303, h: 40, text: '6. Wenn …, muss ich lachen.', ar: '٦. لما …، لازم أضحك.' },
+    { id: 'k4', x: 822, y: 1608, w: 343, h: 22, text: '4. Wenn das Wetter schön ist, …', ar: '٤. لما الجو يكون حلو، …' },
+    { id: 'k5', x: 825, y: 1633, w: 275, h: 22, text: '5. Ich bin traurig, wenn …', ar: '٥. أنا حزين لما …' },
+    { id: 'k6', x: 825, y: 1658, w: 303, h: 22, text: '6. Wenn …, muss ich lachen.', ar: '٦. لما …، لازم أضحك.' },
   ],
   audio: [
   ],

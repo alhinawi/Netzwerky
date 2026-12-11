@@ -97,9 +97,9 @@ export const p33: ScanPage = {
     { id: 'w88', x: 668, y: 1480, w: 300, h: 22, text: '5. Wo bist du am Wochenende?', ar: '٥. إنت فين في الويكند؟' },
     { id: 'w89', x: 668, y: 1508, w: 495, h: 22, text: '6. Warum hat Ben die Nachricht nicht beantwortet?', ar: '٦. ليه بن ما ردش على الرسالة؟' },
     { id: 'w90', x: 125, y: 1581, w: 16, h: 19, text: 'c', ar: 'ج' },
-    { id: 'w91', x: 166, y: 1568, w: 968, h: 58, text: 'Spielen Sie „Stille Post". Flüstern Sie Ihrem Nachbarn / Ihrer Nachbarin ein Wort mit dem Anfangs-', ar: 'العبوا «التليفون المكسور». اهمسوا لجاركم/جارتكم بكلمة بحرف أول' },
-    { id: 'w92', x: 166, y: 1568, w: 981, h: 58, text: 'buchstaben b oder w ins Ohr. Er/Sie flüstert das Wort weiter. Der/Die Letzte schreibt das Wort an die', ar: 'b أو w في ودنه. هو/هي يهمس بالكلمة لقدام. الأخير/الأخيرة يكتب الكلمة على' },
-    { id: 'w93', x: 165, y: 1615, w: 650, h: 40, text: 'Tafel. Ist es richtig geschrieben? Danach beginnt eine neue Runde.', ar: 'السبورة. هل مكتوبة صح؟ وبعدها تبدأ جولة جديدة.' },
+    { id: 'w91', x: 166, y: 1571, w: 968, h: 25, text: 'Spielen Sie „Stille Post". Flüstern Sie Ihrem Nachbarn / Ihrer Nachbarin ein Wort mit dem Anfangs-', ar: 'العبوا «التليفون المكسور». اهمسوا لجاركم/جارتكم بكلمة بحرف أول' },
+    { id: 'w92', x: 166, y: 1604, w: 981, h: 25, text: 'buchstaben b oder w ins Ohr. Er/Sie flüstert das Wort weiter. Der/Die Letzte schreibt das Wort an die', ar: 'b أو w في ودنه. هو/هي يهمس بالكلمة لقدام. الأخير/الأخيرة يكتب الكلمة على' },
+    { id: 'w93', x: 165, y: 1634, w: 650, h: 24, text: 'Tafel. Ist es richtig geschrieben? Danach beginnt eine neue Runde.', ar: 'السبورة. هل مكتوبة صح؟ وبعدها تبدأ جولة جديدة.' },
   ],
   audio: [
     { id: 'a1_25_40', x: 38, y: 1231, w: 37, h: 32, src: ['NWn_A2_KB_Audio_1-025.mp3'], label: 'Aufgabe 11a (1.25)' },

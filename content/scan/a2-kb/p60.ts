@@ -19,7 +19,7 @@ export const p60: ScanPage = {
     { id: 'w9', x: 373, y: 772, w: 158, h: 23, text: 'und der Technik.', ar: 'والتقنية.' },
     { id: 'w10', x: 774, y: 175, w: 328, h: 30, text: 'An der Ringstraße gibt es nicht', ar: 'في شارع الرينج مفيش' },
     { id: 'w11', x: 774, y: 202, w: 340, h: 37, text: 'nur Kunst und Kultur, hier macht', ar: 'فن وثقافة بس، هنا كمان بيعملوا' },
-    { id: 'w12', x: 775, y: 207, w: 316, h: 59, text: 'man auch Politik. Das Rathaus', ar: 'سياسة. مبنى البلدية' },
+    { id: 'w12', x: 775, y: 233, w: 316, h: 34, text: 'man auch Politik. Das Rathaus', ar: 'سياسة. مبنى البلدية' },
     { id: 'w13', x: 774, y: 270, w: 297, h: 27, text: 'von Wien steht direkt neben', ar: 'بتاع فيينا واقف جنب' },
     { id: 'w14', x: 774, y: 301, w: 307, h: 26, text: 'dem Parlament. Hier machen', ar: 'البرلمان. هنا بيعمل' },
     { id: 'w15', x: 774, y: 329, w: 330, h: 29, text: 'die Politiker neue Gesetze. Das', ar: 'السياسيين قوانين جديدة. مبنى' },

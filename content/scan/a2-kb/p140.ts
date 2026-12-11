@@ -79,7 +79,7 @@ export const p140: ScanPage = {
     { id: 'hw', x: 230, y: 1632, w: 592, h: 46, text: '1. Peter Veit hat eine Tochter, die nicht schlafen konnte.', ar: '1. بيتر فايت عنده بنت، اللي ماقدرتش تنام.' },
     { id: 'G', x: 713, y: 1278, w: 48, h: 52, text: 'G', ar: 'جي' },
     { id: 'gt', x: 713, y: 1338, w: 250, h: 26, text: 'Relativsätze im Nominativ', ar: 'الجمل الموصولة في حالة الفاعل' },
-    { id: 'g1', x: 713, y: 1368, w: 300, h: 58, text: 'Peter Veit ist ein Radiosprecher.', ar: 'بيتر فايت مذيع راديو.' },
+    { id: 'g1', x: 713, y: 1368, w: 300, h: 29, text: 'Peter Veit ist ein Radiosprecher.', ar: 'بيتر فايت مذيع راديو.' },
     { id: 'g2', x: 713, y: 1389, w: 352, h: 37, text: 'Der Radiosprecher ist eingeschlafen.', ar: 'المذيع نام.' },
     { id: 'g3', x: 713, y: 1454, w: 502, h: 29, text: 'Peter Veit ist ein Radiosprecher, der eingeschlafen ist.', ar: 'بيتر فايت مذيع راديو، اللي نام.' },
     { id: 'g41', x: 713, y: 1509, w: 502, h: 25, text: 'Die Relativpronomen im Nominativ haben die gleichen', ar: 'ضمائر الوصل في الـ Nominativ ليها نفس' },

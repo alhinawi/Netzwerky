@@ -15,7 +15,7 @@ export const p148: ScanPage = {
     { id: 'b5', x: 205, y: 236, w: 809, h: 28, text: 'einen Text zum Thema. Verwenden Sie in jedem Satz mindestens ein gefundenes Wort.', ar: 'نص عن الموضوع. استخدموا في كل جملة كلمة واحدة على الأقل من اللي لقيتوها.' },
     { id: 'b6', x: 211, y: 306, w: 714, h: 69, text: 'INNSBRUCK', ar: 'إنسبروك' },
     { id: 'b7', x: 204, y: 396, w: 597, h: 32, text: 'Gefundene Wörter: in, Nick, bis, Bus, Kinn, bin, Kurs, Uni', ar: 'كلمات لقيناها: in, Nick, bis, Bus, Kinn, bin, Kurs, Uni' },
-    { id: 'b8', x: 205, y: 441, w: 127, h: 54, text: 'Lieber Nick,', ar: 'يا نيك العزيز،' },
+    { id: 'b8', x: 205, y: 442, w: 127, h: 26, text: 'Lieber Nick,', ar: 'يا نيك العزيز،' },
     { id: 'b9', x: 205, y: 465, w: 789, h: 30, text: 'ich bin seit einer Woche in Innsbruck. Da mache ich einen Kurs an der Uni. …', ar: 'أنا في إنسبروك من أسبوع. بعمل كورس في الجامعة هناك. …' },
     { id: 'b10', x: 211, y: 516, w: 714, h: 69, text: 'FEUERWEHR', ar: 'الإطفاء' },
     { id: 'b11', x: 211, y: 600, w: 714, h: 69, text: 'STADTTEIL', ar: 'الحي' },
