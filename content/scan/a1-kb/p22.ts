@@ -47,7 +47,7 @@ export const p22: ScanPage = {
     { id: 'z2', x: 212, y: 1493, w: 145, h: 26, text: 'vierundzwanzig', ar: '٢٤' },
     { id: 'z3', x: 212, y: 1519, w: 150, h: 26, text: 'sechsundvierzig', ar: '٤٦' },
     { id: 'z4', x: 212, y: 1544, w: 130, h: 26, text: '(ein)hundert', ar: '١٠٠' },
-    { id: 'z6', x: 490, y: 1468, w: 150, h: 26, text: 'neunhundertzwanzig', ar: '٩٢٠' },
+    { id: 'z6', x: 490, y: 1464, w: 150, h: 15, text: 'neunhundertzwanzig', ar: '٩٢٠' },
     { id: 'z7', x: 490, y: 1493, w: 235, h: 26, text: '(ein)tausendzweihundertfünfzig', ar: '١٢٥٠' },
     { id: 'z8', x: 490, y: 1519, w: 180, h: 26, text: 'fünfundzwanzigtausend', ar: '٢٥٠٠٠' },
     { id: 'z9', x: 490, y: 1544, w: 165, h: 26, text: 'achtundsechzigtausend', ar: '٦٨٠٠٠' },

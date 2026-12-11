@@ -42,7 +42,7 @@ export const p99: ScanPage = {
     { id: 'ev4', x: 406, y: 853, w: 241, h: 28, text: 'Er/Sie darf nicht …', ar: 'هو/هي ممنوع لهم …' },
     { id: 'ev5', x: 406, y: 881, w: 316, h: 16, text: 'Sie dürfen mit Fieber nicht baden.', ar: 'ممنوع لهم يستحموا وعندهم سخونية.' },
     { id: 'ev6', x: 406, y: 908, w: 310, h: 28, text: 'Du darfst nicht zur Arbeit gehen.', ar: 'ممنوع تروح الشغل.' },
-    { id: 'ev7', x: 777, y: 853, w: 193, h: 28, text: 'Er/Sie muss …', ar: 'هو/هي لازم …' },
+    { id: 'ev7', x: 777, y: 851, w: 193, h: 19, text: 'Er/Sie muss …', ar: 'هو/هي لازم …' },
     { id: 'ev8', x: 777, y: 880, w: 261, h: 17, text: 'Sie müssen im Bett bleiben.', ar: 'لازم يفضلوا في السرير.' },
     { id: 'ev9', x: 777, y: 908, w: 261, h: 28, text: 'Du musst zu Hause bleiben.', ar: 'لازم تقعد في البيت.' },
     { id: 'h5', x: 131, y: 1007, w: 289, h: 28, text: 'Imperativ mit du, ihr, Sie', ar: 'صيغة الأمر مع du, ihr, Sie' },
