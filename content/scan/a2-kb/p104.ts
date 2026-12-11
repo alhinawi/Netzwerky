@@ -12,7 +12,7 @@ export const p104: ScanPage = {
     { id: 'w2', x: 185, y: 132, w: 300, h: 50, text: 'Auf zum Sport!', ar: 'يلا نلعب رياضة!' },
     { id: 'w3', x: 120, y: 172, w: 780, h: 48, text: '8a Hören Sie das Gespräch. Was passt zu wem? Kreuzen Sie an.', ar: '٨ا اسمعوا الحوار. إيه اللي يناسب مين؟ علّموا.' },
     { id: 'w4', x: 335, y: 230, w: 150, h: 30, text: 'Amelie Selina', ar: 'أميلي | سيلينا' },
-    { id: 'w5', x: 455, y: 256, w: 390, h: 40, text: '1. … macht viel Sport.', ar: '١. … بيلعب رياضة كتير.' },
+    { id: 'w5', x: 455, y: 256, w: 390, h: 70, text: '1. … macht viel Sport.', ar: '١. … بيلعب رياضة كتير.' },
     { id: 'w6', x: 455, y: 284, w: 390, h: 40, text: '2. … musste letzte Woche viel arbeiten.', ar: '٢. … كان لازم يشتغل كتير الأسبوع اللي فات.' },
     { id: 'w7', x: 455, y: 311, w: 390, h: 40, text: '3. … will seit einem Jahr Sport machen.', ar: '٣. … عايز يلعب رياضة من سنة.' },
     { id: 'w8', x: 455, y: 339, w: 390, h: 40, text: '4. … will mit ihrer Cousine zusammen Sport machen.', ar: '٤. … عايزة تلعب رياضة مع قريبتها.' },

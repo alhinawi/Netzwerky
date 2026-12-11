@@ -10,7 +10,7 @@ export const p144: ScanPage = {
   words: [
     { id: 'n12', x: 50, y: 30, w: 72, h: 52, text: '12', ar: '١٢' },
     { id: 'hd', x: 203, y: 59, w: 162, h: 22, text: 'hören und sehen', ar: 'نسمع ونشوف' },
-    { id: 'ti', x: 203, y: 150, w: 357, h: 42, text: 'Die Netzwerk-WG', ar: 'شقة شبكة (Netzwerk) المشتركة' },
+    { id: 'ti', x: 203, y: 152, w: 357, h: 34, text: 'Die Netzwerk-WG', ar: 'شقة شبكة (Netzwerk) المشتركة' },
     { id: 'n12a', x: 120, y: 204, w: 62, h: 28, text: '12 a', ar: '١٢ أ' },
     { id: 'ta1', x: 205, y: 184, w: 960, h: 45, text: 'Anna malt. Sehen Sie die Fotos an. Was macht Anna, was machen die anderen? Warum geht Anna', ar: 'آنا بترسم. بصّوا على الصور. آنا بتعمل إيه، والتانيين بيعملوا إيه؟ ليه آنا بتمشي' },
     { id: 'ta2', x: 205, y: 242, w: 195, h: 22, text: 'weg? Vermuten Sie.', ar: '؟ خمّنوا.' },

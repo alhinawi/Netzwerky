@@ -10,7 +10,7 @@ export const p82: ScanPage = {
   words: [
     { id: 'w1', x: 192, y: 45, w: 225, h: 30, text: 'Informationen erfragen', ar: 'نسأل ونعرف معلومات' },
     { id: 'au', x: 803, y: 139, w: 30, h: 27, text: '🔊', ar: 'صوت' },
-    { id: 'w2', x: 193, y: 135, w: 215, h: 52, text: 'Unterwegs', ar: 'في الطريق' },
+    { id: 'w2', x: 193, y: 141, w: 215, h: 39, text: 'Unterwegs', ar: 'في الطريق' },
     { id: 'w3', x: 868, y: 128, w: 300, h: 34, text: 'Gut gesagt: Sie sind ungeduldig.', ar: 'كلام مظبوط: إنتوا مش صابرين.' },
     { id: 'w4', x: 868, y: 160, w: 305, h: 30, text: 'Mensch, wann geht es weiter?', ar: 'أوه، إمتى هنكمّل؟' },
     { id: 'w5', x: 869, y: 193, w: 140, h: 25, text: 'Ist das nervig!', ar: 'ده بيعصّب!' },
@@ -25,7 +25,7 @@ export const p82: ScanPage = {
     { id: 'w14', x: 163, y: 600, w: 490, h: 62, text: 'b Was sagt die Frau am Handy? Ergänzen Sie die Sätze.', ar: 'ب الست بتقول إيه في الموبايل؟ كمّلوا الجمل.' },
     { id: 'w15', x: 170, y: 686, w: 305, h: 138, text: 'Der Zug steht schon eine halbe Stunde. Alle sind genervt. Ein Mann fragt, warum der Zug nicht weiterfährt. Eine Frau will wissen, ...', ar: 'القطر واقف بقاله نص ساعة. الكل متنرفز. راجل بيسأل ليه القطر مش بيتحرك. وست عايزة تعرف ...' },
     { id: 'w16', x: 638, y: 628, w: 372, h: 32, text: 'indirekte Fragesätze: Redewiedergabe', ar: 'أسئلة غير مباشرة: نقل الكلام' },
-    { id: 'w17', x: 838, y: 683, w: 90, h: 28, text: 'W-Frage', ar: 'سؤال بأداة استفهام' },
+    { id: 'w17', x: 838, y: 670, w: 90, h: 20, text: 'W-Frage', ar: 'سؤال بأداة استفهام' },
     { id: 'w18', x: 838, y: 710, w: 330, h: 32, text: '„Warum fährt der Zug nicht weiter?“', ar: '"ليه القطر مش بيتحرك؟"' },
     { id: 'w19', x: 640, y: 738, w: 140, h: 32, text: 'Der Mann fragt,', ar: 'الراجل بيسأل،' },
     { id: 'w20', x: 838, y: 740, w: 310, h: 34, text: 'warum der Zug nicht weiterfährt.', ar: 'ليه القطر مش بيتحرك.' },

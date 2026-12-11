@@ -48,7 +48,7 @@ export const p46: ScanPage = {
     { id: 'r3', x: 250, y: 1252, w: 185, h: 29, text: 'Ich habe Angst,', ar: 'عندي خوف،' },
     { id: 'rv', x: 326, y: 1282, w: 44, h: 24, text: 'Verb', ar: 'الفعل' },
     { id: 's1', x: 722, y: 1205, w: 438, h: 33, text: 'wenn ich eine Prüfung habe.', ar: 'لما يكون عندي امتحان.' },
-    { id: 's2', x: 722, y: 1238, w: 493, h: 30, text: 'wenn ich mit Freunden feiern kann.', ar: 'لما أقدر أحتفل مع أصحابي.' },
+    { id: 's2', x: 722, y: 1240, w: 493, h: 22, text: 'wenn ich mit Freunden feiern kann.', ar: 'لما أقدر أحتفل مع أصحابي.' },
     { id: 's3', x: 722, y: 1265, w: 438, h: 33, text: 'wenn ich einen Horrorfilm sehe.', ar: 'لما أشوف فيلم رعب.' },
     { id: 's4', x: 722, y: 1295, w: 162, h: 28, text: 'wenn Subjekt', ar: 'wenn فاعل' },
     { id: 's5', x: 1100, y: 1302, w: 138, h: 30, text: 'Satzende: Verb', ar: 'نهاية الجملة: الفعل' },
@@ -67,7 +67,7 @@ export const p46: ScanPage = {
     { id: 'k2', x: 228, y: 1616, w: 370, h: 30, text: '2. Wenn ich Geburtstag habe, dann …', ar: '٢. لما يكون عيد ميلادي، يبقى …' },
     { id: 'k3', x: 228, y: 1647, w: 264, h: 27, text: '3. Ich bin genervt, wenn …', ar: '٣. أنا متضايق لما …' },
     { id: 'k4', x: 822, y: 1615, w: 343, h: 37, text: '4. Wenn das Wetter schön ist, …', ar: '٤. لما الجو يكون حلو، …' },
-    { id: 'k5', x: 825, y: 1650, w: 275, h: 32, text: '5. Ich bin traurig, wenn …', ar: '٥. أنا حزين لما …' },
+    { id: 'k5', x: 825, y: 1655, w: 275, h: 57, text: '5. Ich bin traurig, wenn …', ar: '٥. أنا حزين لما …' },
     { id: 'k6', x: 825, y: 1678, w: 303, h: 40, text: '6. Wenn …, muss ich lachen.', ar: '٦. لما …، لازم أضحك.' },
   ],
   audio: [

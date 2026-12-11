@@ -10,7 +10,7 @@ export const p45: ScanPage = {
   words: [
     { id: 'n4', x: 1085, y: 140, w: 90, h: 110, text: '4', ar: '٤' },
     { id: 'D', x: 242, y: 262, w: 31, h: 30, text: 'D', ar: 'د' },
-    { id: 'd1', x: 318, y: 280, w: 350, h: 30, text: 'das Baby | die Babykleidung | süß', ar: 'الطفل الرضيع | ملابس الأطفال | لطيف' },
+    { id: 'd1', x: 318, y: 284, w: 350, h: 21, text: 'das Baby | die Babykleidung | süß', ar: 'الطفل الرضيع | ملابس الأطفال | لطيف' },
     { id: 'd2', x: 300, y: 308, w: 386, h: 32, text: 'gratulieren | der Storch | schmücken', ar: 'يهنّئ | اللقلق | يزيّن' },
     { id: 'E', x: 33, y: 1125, w: 30, h: 28, text: 'E', ar: 'هـ' },
     { id: 'e1', x: 68, y: 1148, w: 424, h: 34, text: 'die Medaille | die Siegerin | der Marathon', ar: 'الميدالية | الفائزة | الماراثون' },

@@ -93,7 +93,7 @@ export const p27: ScanPage = {
     { id: 'F45', x: 974, y: 1119, w: 64, h: 26, text: 'sollten', ar: 'كان المفروض عليهم' },
     { id: 'gh', x: 95, y: 1173, w: 719, h: 34, text: 'bestimmter und unbestimmter Artikel, Negationsartikel, Possessivartikel', ar: 'bestimmter و unbestimmter Artikel وNegationsartikel وPossessivartikel' },
     { id: 'N0', x: 165, y: 1219, w: 103, h: 26, text: 'Nominativ', ar: 'حالة الفاعل' },
-    { id: 'A0', x: 476, y: 1211, w: 95, h: 26, text: 'Akkusativ', ar: 'حالة المفعول به' },
+    { id: 'A0', x: 476, y: 1214, w: 95, h: 17, text: 'Akkusativ', ar: 'حالة المفعول به' },
     { id: 'D0', x: 790, y: 1207, w: 49, h: 26, text: 'Dativ', ar: 'حالة الداتيف' },
     { id: 'G0', x: 108, y: 1249, w: 34, h: 26, text: 'der', ar: 'المذكر' },
     { id: 'G1', x: 108, y: 1277, w: 34, h: 26, text: 'das', ar: 'المحايد' },

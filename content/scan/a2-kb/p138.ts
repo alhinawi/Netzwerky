@@ -49,7 +49,7 @@ export const p138: ScanPage = {
     { id: 'k2', x: 214, y: 1112, w: 219, h: 27, text: 'Verpflegung | Gepäck', ar: 'أكل وشرب | الشنط' },
     { id: 'e11', x: 347, y: 1152, w: 256, h: 25, text: 'Man muss eine Unterkunft', ar: 'لازم الواحد' },
     { id: 'e12', x: 420, y: 1179, w: 110, h: 23, text: 'reservieren.', ar: 'يحجز سكن.' },
-    { id: 'e21', x: 660, y: 1159, w: 445, h: 32, text: 'Genau, einen Campingplatz oder eine andere', ar: 'بالظبط، مكان تخييم أو' },
+    { id: 'e21', x: 660, y: 1162, w: 445, h: 19, text: 'Genau, einen Campingplatz oder eine andere', ar: 'بالظبط، مكان تخييم أو' },
     { id: 'e22', x: 693, y: 1187, w: 382, h: 26, text: 'Unterkunft, zum Beispiel bei Freunden.', ar: 'سكن تاني، مثلًا عند أصحاب.' },
     { id: 'nb2', x: 172, y: 1258, w: 28, h: 30, text: 'b', ar: 'ب' },
     { id: 'tb2b', x: 215, y: 1264, w: 820, h: 33, text: 'Lesen Sie die Nachrichten von Lina und Marek. Zu welchem Thema in 4a passen sie?', ar: 'اقروا رسايل لينا وماريك. دي بتناسب أنهي موضوع في 4أ؟' },

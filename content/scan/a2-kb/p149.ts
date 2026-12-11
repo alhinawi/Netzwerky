@@ -37,7 +37,7 @@ export const p149: ScanPage = {
     { id: 'w26', x: 265, y: 1085, w: 139, h: 31, text: 'Ja, genau.', ar: 'أيوه، بالظبط.' },
     { id: 'w27', x: 159, y: 1282, w: 321, h: 47, text: 'Sprachmittlung', ar: 'الوساطة اللغوية (نقل المعنى من لغة للغة)' },
     { id: 'w28', x: 120, y: 1341, w: 42, h: 33, text: '6', ar: '٦' },
-    { id: 'w29', x: 162, y: 1341, w: 139, h: 31, text: 'Wählen Sie.', ar: 'اختاروا.' },
+    { id: 'w29', x: 162, y: 1348, w: 139, h: 18, text: 'Wählen Sie.', ar: 'اختاروا.' },
     { id: 'w30', x: 162, y: 1369, w: 655, h: 31, text: 'A Hören Sie die Informationen zu zwei Musikveranstaltungen im', ar: 'اسمعوا المعلومات عن حفلتين موسيقيتين في الراديو.' },
     { id: 'w31', x: 187, y: 1400, w: 655, h: 31, text: 'Radio. Sie wollen mit einem Freund / einer Freundin aus Ihrem Land', ar: 'عايزين تروحوا مع صاحب/صاحبة من بلدكم.' },
     { id: 'w32', x: 187, y: 1430, w: 627, h: 31, text: 'hingehen. Schreiben Sie ihm/ihr eine Mail mit den wichtigsten', ar: 'اكتبوا له/لها إيميل بأهم' },

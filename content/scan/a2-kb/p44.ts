@@ -22,7 +22,7 @@ export const p44: ScanPage = {
     { id: 'a1', x: 205, y: 1198, w: 315, h: 32, text: 'die Ringe | das Fest | das Paar', ar: 'الخواتم | الحفلة | الزوج' },
     { id: 'a2', x: 190, y: 1230, w: 342, h: 34, text: 'das Brautkleid | glücklich | lieben', ar: 'فستان الزفاف | سعيد | يحب' },
     { id: 'C', x: 750, y: 1200, w: 32, h: 28, text: 'C', ar: 'ج' },
-    { id: 'c1', x: 833, y: 1222, w: 349, h: 32, text: 'die Schultüte | die Überraschung', ar: 'مخروط هدايا أول يوم مدرسة | المفاجأة' },
+    { id: 'c1', x: 833, y: 1224, w: 349, h: 20, text: 'die Schultüte | die Überraschung', ar: 'مخروط هدايا أول يوم مدرسة | المفاجأة' },
     { id: 'c2', x: 775, y: 1250, w: 466, h: 32, text: 'der Schulranzen | aufgeregt sein | beginnen', ar: 'حقيبة المدرسة | يكون متحمّس | يبدأ' },
     { id: 'n1', x: 148, y: 1338, w: 48, h: 30, text: '1 a', ar: '١ أ' },
     { id: 'i1', x: 218, y: 1342, w: 1020, h: 50, text: 'Arbeiten Sie in Gruppen. Jede/r wählt ein Foto und beschreibt es. Die anderen raten:', ar: 'اشتغلوا في مجموعات. كل واحد يختار صورة ويوصفها. والباقيين يخمّنوا:' },

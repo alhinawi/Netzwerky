@@ -40,7 +40,7 @@ export const p40: ScanPage = {
     { id: 'a3', x: 176, y: 1192, w: 22, h: 28, text: '3', ar: '٣' },
     { id: 'i3', x: 222, y: 1195, w: 862, h: 29, text: 'Warum? Sprechen Sie zu zweit. Person A stellt eine Warum-Frage. Person B antwortet.', ar: 'ليه؟ اتكلموا مع بعض. الشخص A بيسأل سؤال بـ ليه. الشخص B بيجاوب.' },
     { id: 'i4', x: 222, y: 1226, w: 192, h: 26, text: 'Dann wechseln Sie.', ar: 'بعدين بدّلوا.' },
-    { id: 'w0', x: 240, y: 1282, w: 95, h: 28, text: 'Warum?', ar: 'ليه؟' },
+    { id: 'w0', x: 240, y: 1284, w: 95, h: 19, text: 'Warum?', ar: 'ليه؟' },
     { id: 'wl0', x: 240, y: 1309, w: 158, h: 28, text: 'zu spät kommen', ar: 'يتأخر' },
     { id: 'wl1', x: 240, y: 1338, w: 100, h: 28, text: 'müde sein', ar: 'يكون تعبان' },
     { id: 'wl2', x: 240, y: 1367, w: 213, h: 28, text: 'Kopfschmerzen haben', ar: 'عنده صداع' },
