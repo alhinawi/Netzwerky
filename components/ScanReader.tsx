@@ -1014,6 +1014,32 @@ export default function ScanReader({
     return out
   }, [page.words])
 
+  // Tap resolution, independent of DOM order. A point can sit inside more than one
+  // grown tap area. If a box's own printed rect contains the point, that box is what
+  // the finger is on, and among those the shorter line wins; only when no rect
+  // contains it do the grown areas decide, smallest first. Ties keep the later box in
+  // document order, which is what paint order used to give.
+  const tapTargets = useMemo(() => (page.words ?? []).map((w) => {
+    const p = tapPad.get(w.id) ?? { t: 0, b: 0, l: 0, r: 0 }
+    const x0 = w.x - p.l * w.w, y0 = w.y - p.t * w.h
+    const x1 = w.x + w.w + p.r * w.w, y1 = w.y + w.h + p.b * w.h
+    return { id: w.id, x: w.x, y: w.y, rw: w.w, rh: w.h, x0, y0, x1, y1, area: (x1 - x0) * (y1 - y0) }
+  }), [page.words, tapPad])
+
+  const tapWinner = (px: number, py: number): string | null => {
+    let own: (typeof tapTargets)[number] | null = null
+    let padded: (typeof tapTargets)[number] | null = null
+    for (const t of tapTargets) {
+      if (px >= t.x && px <= t.x + t.rw && py >= t.y && py <= t.y + t.rh) {
+        if (!own || t.rh < own.rh || (t.rh === own.rh && t.area <= own.area)) own = t
+      }
+      if (px >= t.x0 && px <= t.x1 && py >= t.y0 && py <= t.y1) {
+        if (!padded || t.area <= padded.area) padded = t
+      }
+    }
+    return (own ?? padded)?.id ?? null
+  }
+
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
   })
@@ -1503,14 +1529,29 @@ export default function ScanReader({
             )
           })}
 
-          {/* smallest box wins the point: the finger is on the small word, so it is
-              painted last and its tap area sits above a taller box that also covers
-              the point. DOM order is the hit order for the grown tap areas. */}
-          {showWords && [...page.words].sort((a, b) => b.w * b.h - a.w * a.h).map((w) => (
+          {/* Document order: the tap targets stay in the page's own order so Tab and a
+              screen reader follow the text. Hit priority is resolved per tap below, not
+              by paint order. */}
+          {showWords && page.words.map((w) => (
             <button
               key={w.id}
               onClick={(e) => {
                 e.stopPropagation()
+                // the tap belongs to the box under the finger, not to whichever element
+                // happened to receive the event: resolve the point and hand it over
+                if (e.detail !== 0 && e.currentTarget.offsetParent) {
+                  const host = e.currentTarget.offsetParent as HTMLElement
+                  const hr = host.getBoundingClientRect()
+                  if (hr.width > 0 && hr.height > 0) {
+                    const px = ((e.clientX - hr.left) / hr.width) * W
+                    const py = ((e.clientY - hr.top) / hr.height) * H
+                    const win = tapWinner(px, py)
+                    if (win && win !== w.id) {
+                      const el = host.querySelector(`[data-word-id="${CSS.escape(win)}"]`) as HTMLElement | null
+                      if (el) { el.click(); return }
+                    }
+                  }
+                }
                 if (ap && sound) unlockPron()
                 // one popup at a time: a tap on another box closes the open one and
                 // opens the new one in its place, never two at once
@@ -1631,6 +1672,7 @@ export default function ScanReader({
                 else ensureGloss().then((gg) => { if (open(gg)) toggle() })
                 playTap()
               }}
+              data-word-id={w.id}
               className={`tap-grow absolute rounded-sm transition ${activeWord === w.id ? 'bg-amber-200/60 ring-2 ring-amber-400' : 'hover:bg-amber-100/50'}`}
               style={{ ...boxStyle(w), '--tap-t': `${(tapPad.get(w.id)?.t ?? 0) * 100}%`, '--tap-b': `${(tapPad.get(w.id)?.b ?? 0) * 100}%`, '--tap-l': `${(tapPad.get(w.id)?.l ?? 0) * 100}%`, '--tap-r': `${(tapPad.get(w.id)?.r ?? 0) * 100}%` } as React.CSSProperties}
               aria-label={t('meaning', { w: w.text })}
