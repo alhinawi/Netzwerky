@@ -21,10 +21,16 @@ const de = {
   listen: 'Anhören',
   meaning: '{w} — Bedeutung',
   modeWord: 'Wort',
+  // the card's header names what it holds: a name card is not a word card
+  modeName: 'Name',
   modeSentence: 'Satz',
   modeWordAria: 'Wortmodus, tippen für Satzmodus',
   modeSentenceAria: 'Satzmodus, tippen für Wortmodus',
   noGloss: 'Zu diesem Wort steht kein Eintrag im Wörterbuch.',
+  // a printed name or a screen name is not a missing entry: the card says what it
+  // is instead (a2-kb/103, Mike07 / Tor3000 / LeoB.)
+  nameGloss: 'Das ist ein Name, kein Wörterbucheintrag.',
+  handleGloss: 'Das ist ein Benutzername, kein Wörterbucheintrag.',
   transcript: 'Transkript',
   noteNoPrint: 'Zu dieser Aufnahme druckt das Buch keinen Text ab.',
   noteSoundScene: 'Hörszene ohne gesprochenen Text.',
@@ -152,12 +158,17 @@ const en: Dict = {
   listen: 'Listen',
   meaning: '{w} — meaning',
   modeWord: 'Word',
+  modeName: 'Name',
   modeSentence: 'Sentence',
   modeWordAria: 'Word mode, tap for sentence mode',
   modeSentenceAria: 'Sentence mode, tap for word mode',
   // the meaning slot is Arabic content in every language: an English sentence here read
   // as a defect in the middle of an Arabic book (QA, a2-kb/103)
   noGloss: 'مفيش معنى للكلمة دي في القاموس.',
+  // a name is not a missing entry: the card says so, so a student does not read it
+  // as the dictionary failing on a word (a2-kb/103, Mike07 / Tor3000 / LeoB.)
+  nameGloss: 'ده اسم شخص، مش كلمة في القاموس.',
+  handleGloss: 'ده اسم مستخدم، مش كلمة في القاموس.',
   transcript: 'Transcript',
   noteNoPrint: 'The book prints no script for this recording.',
   noteSoundScene: 'Sound scene with no spoken text.',
@@ -281,10 +292,13 @@ const ar: Dict = {
   listen: 'استماع',
   meaning: '{w} — المعنى',
   modeWord: 'كلمة',
+  modeName: 'اسم',
   modeSentence: 'جملة',
   modeWordAria: 'وضع الكلمة، اضغط للجملة',
   modeSentenceAria: 'وضع الجملة، اضغط للكلمة',
   noGloss: 'مفيش معنى للكلمة دي في القاموس.',
+  nameGloss: 'ده اسم شخص، مش كلمة في القاموس.',
+  handleGloss: 'ده اسم مستخدم، مش كلمة في القاموس.',
   transcript: 'النص',
   noteNoPrint: 'الكتاب ما فيهوش نص مطبوع للتسجيل ده.',
   noteSoundScene: 'مشهد صوتي من غير كلام.',

@@ -23,6 +23,7 @@ import { noteFor, trackIdOf, transcriptFor } from '@/content/transcripts'
 import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
 import { pagePoint } from '@/lib/tapPoint'
+import { tapName, type NameKind } from '@/lib/names'
 import { rememberLastPage } from '@/lib/lastPage'
 
 type LibBook = {
@@ -215,7 +216,9 @@ export default function ScanReader({
   const [pagesOpen, setPagesOpen] = useState(false)
   const [chapterMenu, setChapterMenu] = useState(false)
   const [gloss, setGloss] = useState<Record<string, string> | null>(null)
-  const [wordHit, setWordHit] = useState<{ text: string; ar: string } | null>(null)
+  // name: the tap landed on a printed name or a screen name, not on a word the
+  // glossary could carry (a2-kb/103, Mike07 / Tor3000 / LeoB.)
+  const [wordHit, setWordHit] = useState<{ text: string; ar: string; name?: NameKind } | null>(null)
   // the single sentence under the finger, when the box holds several
   const [sentenceHit, setSentenceHit] = useState<{ text: string; ar: string } | null>(null)
   // per-popup sentence fallback: shows the box's sentence view without flipping
@@ -1178,7 +1181,8 @@ export default function ScanReader({
   // The explanation is keyed to the popup it belongs to, so a translation can never
   // flash on top of a different word, and a translation already on the device shows on
   // the first frame: nothing appears, disappears and comes back.
-  const meaningSource = meaningLang === 'en' ? popupText : popupAr
+  // a name card is answered by its own line, never by a translation of the name
+  const meaningSource = wordHit?.name ? '' : meaningLang === 'en' ? popupText : popupAr
   const meaningFrom = meaningLang === 'en' ? 'de' : 'ar'
   const meaningKey = `${meaningLang}|${meaningSource}`
   const [meaning, setMeaning] = useState<{ key: string; text: string; fallback?: boolean }>({ key: '', text: '' })
@@ -1598,7 +1602,11 @@ export default function ScanReader({
                 // the Word tab prints the word itself, never the punctuation the
                 // sentence wrapped around it ("Büro." reads "Büro", a2-kb/85)
                 tok = tok.replace(/^[^\p{L}\p{N}]+/u, '').replace(/[^\p{L}\p{N}]+$/u, '') || tok
-                speakWord(tok, w.text)
+                // a name is never spoken: reading a screen name out in German is nonsense,
+                // and every TTS request spends the owner's ElevenLabs characters. The card
+                // has no speaker for a name either, so nothing asks for a clip.
+                const named: NameKind | null = tapName(tok, w.text)
+                if (!named) speakWord(tok, w.text)
                 const hasSentence = (page.sentences ?? []).some((s) => (s.words ?? []).includes(w.id) || s.text.includes(w.text))
                 const open = (gg: Record<string, string> | null) => {
                   // a box that carries sentence parts opens on the sentence that was tapped
@@ -1660,10 +1668,14 @@ export default function ScanReader({
                     // contain the same "(4)" gap marker (a2-kb/132 reviewer)
                     const parenNum = /^[([]\s*[0-9]+\s*[)\]]$/.test(tok)
                     if (parenNum && boxAr) { setWordHit({ text: tok, ar: boxAr }); setForceSent(false); return true }
+                    // a printed name or a screen name is not a dictionary miss: the books
+                    // print fans as Mike07, Tor3000 and LeoB. (a2-kb/103) and name people
+                    // all through their pages, and "no entry" on those reads as the
+                    // dictionary failing on a word. The card says what it is instead.
                     // no dictionary entry for this token: the box opens as its sentence, but the
                     // Word tab stays, saying there is no entry. A popup with one pill made a
                     // reader hunt for a tab that was never there (K7 reviewer, a2-kb/85).
-                    setWordHit({ text: tok, ar: '' })
+                    setWordHit({ text: tok, ar: '', name: named ?? undefined })
                     if (boxAr || hasSentence) { setForceSent(true); return true } // labeled sentence view, global mode untouched
                     // a box that holds a real word still answers the tap: the card shows the
                     // word and says there is no entry, instead of the tap dying on a name
@@ -1705,7 +1717,7 @@ export default function ScanReader({
                     onClick={() => { setForceSent(false); setTab('word') }}
                     className={`rounded px-2 py-0.5 ${effectiveTab === 'word' ? 'bg-white/20 font-semibold' : 'text-white/60'}`}
                   >
-                    {t('modeWord')}
+                    {t(wordHit?.name ? 'modeName' : 'modeWord')}
                   </button>
                 )}
                 {showSentence && (
@@ -1731,26 +1743,35 @@ export default function ScanReader({
                 <>
                   <div className="text-[13px] font-semibold leading-snug">{popupText}</div>
                   <div className={`mt-1 text-[13px] leading-snug text-amber-200 ${meaningLang === 'ar' || meaningIsFallback ? 'ar' : ''}`}>
-                    {wordHit && !wordHit.ar ? <span className="opacity-70">{t('noGloss')}</span> : shownMeaning || <span className="opacity-60">…</span>}
+                    {wordHit?.name ? (
+                      <span className="opacity-70">{t(wordHit.name === 'handle' ? 'handleGloss' : 'nameGloss')}</span>
+                    ) : wordHit && !wordHit.ar ? (
+                      <span className="opacity-70">{t('noGloss')}</span>
+                    ) : (
+                      shownMeaning || <span className="opacity-60">…</span>
+                    )}
                   </div>
                 </>
               )}
               {/* the English and German glosses come from machine translation, not the book */}
-              {meaningLang !== 'ar' && !meaningIsFallback && (
+              {meaningLang !== 'ar' && !meaningIsFallback && !wordHit?.name && (
                 <div className={`mt-0.5 text-[11px] leading-snug text-white/55 ${lc}`}>{t('machineTranslation')}</div>
               )}
-              <button
-                onClick={() => speak(speechText, speechText)}
-                aria-label={t('listen')}
-                title={t('listen')}
-                className={`mt-2 grid h-9 w-9 place-items-center rounded-full ${spoken === speechText ? 'bg-emerald-600 text-white' : 'bg-white/15 text-white hover:bg-white/25'}`}
-              >
-                <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7">
-                  <path d="M4 9.5h3l4.5-3.5v12L7 14.5H4z" strokeLinejoin="round" />
-                  <path d="M15.5 9a4 4 0 0 1 0 6" strokeLinecap="round" />
-                  <path d="M18 6.5a7.5 7.5 0 0 1 0 11" strokeLinecap="round" />
-                </svg>
-              </button>
+              {/* a name card plays nothing: a speaker on it would be a dead button */}
+              {!wordHit?.name && (
+                <button
+                  onClick={() => speak(speechText, speechText)}
+                  aria-label={t('listen')}
+                  title={t('listen')}
+                  className={`mt-2 grid h-9 w-9 place-items-center rounded-full ${spoken === speechText ? 'bg-emerald-600 text-white' : 'bg-white/15 text-white hover:bg-white/25'}`}
+                >
+                  <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7">
+                    <path d="M4 9.5h3l4.5-3.5v12L7 14.5H4z" strokeLinejoin="round" />
+                    <path d="M15.5 9a4 4 0 0 1 0 6" strokeLinecap="round" />
+                    <path d="M18 6.5a7.5 7.5 0 0 1 0 11" strokeLinecap="round" />
+                  </svg>
+                </button>
+              )}
             </div>
           )}
 
