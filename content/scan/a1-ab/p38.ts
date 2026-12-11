@@ -47,7 +47,7 @@ export const p38: ScanPage = {
     { id: 'b37', x: 217, y: 1436, w: 218, h: 16, text: 'im Januar, im Februar ...', ar: 'في يناير، في فبراير ...' },
     { id: 'b38', x: 601, y: 1382, w: 47, h: 16, text: 'Was?', ar: 'إيه؟' },
     { id: 'b39', x: 602, y: 1409, w: 315, h: 16, text: 'Fahrrad fahren, Fußball/... spielen,', ar: 'ركوب العجلة، لعب كورة/... ،' },
-    { id: 'b40', x: 601, y: 1437, w: 331, h: 16, text: 'schwimmen, reisen, fotografieren ...', ar: 'سباحة، سفر، تصوير ...' },
+    { id: 'b40', x: 601, y: 1436, w: 331, h: 16, text: 'schwimmen, reisen, fotografieren ...', ar: 'سباحة، سفر، تصوير ...' },
   ],
   audio: [],
   fields: [],

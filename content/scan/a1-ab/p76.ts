@@ -47,7 +47,7 @@ export const p76: ScanPage = {
     { id: 'b37', x: 182, y: 773, w: 100, h: 17, text: 'Saftschorle', ar: 'عصير بالصودا' },
     { id: 'b38', x: 360, y: 771, w: 36, h: 18, text: '0,5 l', ar: '—' },
     { id: 'b39', x: 473, y: 771, w: 53, h: 16, text: '3,80 €', ar: '—' },
-    { id: 'b40', x: 594, y: 537, w: 431, h: 17, text: 'A Notieren Sie Ihre Antworten. Hören Sie dann', ar: 'أ. سجّلوا إجاباتكم. اسمعوا بعدين' },
+    { id: 'b40', x: 594, y: 536, w: 431, h: 18, text: 'A Notieren Sie Ihre Antworten. Hören Sie dann', ar: 'أ. سجّلوا إجاباتكم. اسمعوا بعدين' },
     { id: 'b41', x: 618, y: 563, w: 271, h: 17, text: 'den Kellner und sprechen Sie.', ar: 'الجرسون واتكلموا.' },
     { id: 'b42', x: 618, y: 604, w: 365, h: 18, text: 'Guten Abend! Was möchten Sie trinken?', ar: 'مساء الخير! حضرتك عايز تشرب إيه؟' },
     { id: 'b43', x: 617, y: 684, w: 228, h: 20, text: 'Und was essen Sie, bitte?', ar: 'وهتاكل إيه، لو سمحت؟' },
