@@ -11,7 +11,7 @@ export const p84: ScanPage = {
     { id: 'goal', x: 205, y: 94, w: 209, h: 25, text: 'Ortsangaben machen', ar: 'توصّف الأماكن والاتجاهات' },
     { id: 'ttl', x: 201, y: 171, w: 327, h: 41, text: 'Wohin gehst du?', ar: 'رايح فين؟' },
     { id: 'i5a', x: 201, y: 226, w: 704, h: 39, text: 'Ein Arbeitstag wie immer. Hören Sie das Gespräch. Was passt? Markieren Sie.', ar: 'يوم شغل زي كل يوم. اسمعوا الحوار. إيه الصح؟ علّموا.' },
-    { id: 'a1', x: 209, y: 271, w: 443, h: 30, text: '1. Tom und Julia sind Kollegen / keine Kollegen.', ar: '١. توم وجوليا زمايل / مش زمايل.' },
+    { id: 'a1', x: 209, y: 279, w: 443, h: 19, text: '1. Tom und Julia sind Kollegen / keine Kollegen.', ar: '١. توم وجوليا زمايل / مش زمايل.' },
     { id: 'a2', x: 209, y: 300, w: 413, h: 30, text: '2. Sie sind auf dem Weg nach Hause / zur Arbeit.', ar: '٢. هما في طريقهم للبيت / للشغل.' },
     { id: 'a3', x: 209, y: 330, w: 451, h: 30, text: '3. Sie sprechen über ihren Arbeitstag / ihr Wochenende.', ar: '٣. بيتكلموا عن يوم شغلهم / الويك إند بتاعهم.' },
     { id: 'i5b', x: 201, y: 388, w: 856, h: 33, text: 'Hören Sie noch einmal. Kreuzen Sie an: richtig oder falsch? Korrigieren Sie die falschen Sätze.', ar: 'اسمعوا تاني. علّموا: صح ولا غلط؟ وصحّحوا الجمل الغلط.' },

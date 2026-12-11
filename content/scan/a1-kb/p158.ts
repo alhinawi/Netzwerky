@@ -10,7 +10,7 @@ export const p158: ScanPage = {
   words: [
     { id: 'hdr', x: 209, y: 96, w: 193, h: 28, text: 'Grammatikübersicht', ar: 'مراجعة القواعد' },
     { id: 't1', x: 151, y: 200, w: 182, h: 41, text: 'Adjektive', ar: 'الصفات' },
-    { id: 's1', x: 154, y: 259, w: 131, h: 28, text: 'sein + Adjektiv', ar: 'sein + صفة' },
+    { id: 's1', x: 154, y: 261, w: 131, h: 16, text: 'sein + Adjektiv', ar: 'sein + صفة' },
     { id: 'ref1', x: 1066, y: 261, w: 58, h: 25, text: 'K3, K9', ar: 'فصلان ٣، ٩' },
     { id: 'tb1', x: 154, y: 286, w: 438, h: 127, text: 'Die Wohnung ist teuer. | Die Wohnung ist nicht billig. | Die Wohnung ist sehr teuer. | Die Wohnung ist zu teuer.', ar: 'الشقة غالية. | الشقة مش رخيصة. | الشقة غالية جدًا. | الشقة غالية أوي.' },
     { id: 't2', x: 151, y: 502, w: 190, h: 41, text: 'Pronomen', ar: 'الضمائر' },

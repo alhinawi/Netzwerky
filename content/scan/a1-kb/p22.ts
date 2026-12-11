@@ -43,7 +43,7 @@ export const p22: ScanPage = {
     { id: 'tC', x: 822, y: 1050, w: 375, h: 105, text: 'C Ich bin ____ bei „Taxi-Zentral“. Ich fahre 68.000 Kilometer pro Jahr - und lese 100 Bücher. Ich warte viel und lese! Am Freitag habe ich frei.', ar: 'ج أنا ____ في «تاكسي-تسينترال». بسوق ٦٨٠٠٠ كيلومتر في السنة - وبقرأ ١٠٠ كتاب. بستنى كتير وبقرأ! الجمعة أجازة.' },
     { id: 'tD', x: 822, y: 1200, w: 378, h: 150, text: 'D Ich bin ____ und arbeite in einem Krankenhaus. Das Krankenhaus hat 480 Zimmer, hier arbeiten 920 Ärzte und Krankenpfleger und wir haben Platz für 1.250 Patienten. Wir arbeiten auch nachts und am Wochenende.', ar: 'د أنا ____ وبشتغل في مستشفى. المستشفى فيه ٤٨٠ أوضة، وبيشتغل فيه ٩٢٠ دكتور وممرض، وفيه مكان لـ١٢٥٠ مريض. بنشتغل كمان بالليل والويك إند.' },
     { id: 'i7b', x: 210, y: 1392, w: 760, h: 50, text: 'b Unterstreichen Sie alle Zahlen in den Texten in 7a. Welche Zahl passt zu welchem Wort? Notieren Sie. Hören Sie dann und sprechen Sie nach.', ar: 'ب خطّ تحت كل الأرقام في نصوص ٧أ. أنهي رقم يناسب أنهي كلمة؟ اكتب. وبعدين اسمع وكرّر.' },
-    { id: 'z1', x: 212, y: 1468, w: 140, h: 26, text: 'zweiundzwanzig', ar: '٢٢' },
+    { id: 'z1', x: 212, y: 1470, w: 140, h: 16, text: 'zweiundzwanzig', ar: '٢٢' },
     { id: 'z2', x: 212, y: 1493, w: 145, h: 26, text: 'vierundzwanzig', ar: '٢٤' },
     { id: 'z3', x: 212, y: 1519, w: 150, h: 26, text: 'sechsundvierzig', ar: '٤٦' },
     { id: 'z4', x: 212, y: 1544, w: 130, h: 26, text: '(ein)hundert', ar: '١٠٠' },

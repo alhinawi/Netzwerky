@@ -27,7 +27,7 @@ export const p122: ScanPage = {
     { id: 'i11c', x: 204, y: 705, w: 592, h: 58, text: 'Was sagen Sie wann? Lesen Sie das Gespräch in 11a noch einmal und ergänzen Sie.', ar: 'بتقولوا إيه إمتى؟ اقروا المكالمة في 11a مرة كمان وكمّلوا.' },
     { id: 'tip-t', x: 897, y: 667, w: 165, h: 28, text: 'Telefonieren', ar: 'التليفون' },
     { id: 'tip', x: 897, y: 695, w: 323, h: 80, text: 'Notieren Sie Sätze und Wörter für typische Situationen am Telefon. Lernen Sie sie auswendig.', ar: 'اكتبوا جمل وكلمات للمواقف المعتادة على التليفون. احفظوها عن ظهر قلب.' },
-    { id: 'tel-t', x: 231, y: 828, w: 151, h: 30, text: 'Am Telefon', ar: 'على التليفون' },
+    { id: 'tel-t', x: 231, y: 834, w: 151, h: 16, text: 'Am Telefon', ar: 'على التليفون' },
     { id: 'tel1', x: 231, y: 856, w: 330, h: 28, text: 'Sie melden sich am Telefon:', ar: 'بتعرّف نفسك على التليفون:' },
     { id: 'tel1r', x: 598, y: 856, w: 275, h: 28, text: 'Guten Tag, mein Name ist …', ar: 'نهارك سعيد، اسمي …' },
     { id: 'tel2', x: 231, y: 897, w: 330, h: 50, text: 'Sie möchten eine bestimmte Person sprechen:', ar: 'عايز تكلم شخص معين:' },

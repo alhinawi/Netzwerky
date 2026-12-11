@@ -24,7 +24,7 @@ export const p157: ScanPage = {
     { id: 'tb4', x: 143, y: 1071, w: 870, h: 154, text: 'der Mantel: Welcher Mantel? | Welchen Mantel? | Mit welchem Mantel? | das Kleid: Welches Kleid? | Welches Kleid? | Mit welchem Kleid? | die Jacke: Welche Jacke? | Welche Jacke? | Mit welcher Jacke? | die Schuhe: Welche Schuhe? | Welche Schuhe? | Mit welchen Schuhen?', ar: 'البالطو: أنهي بالطو؟ | الفستان | الجاكيت | الجزم: أنهي …؟ وبأنهي …؟ (Mantel بالطو، Kleid فستان، Jacke جاكيت، Schuhe جزم)' },
     { id: 's5', x: 140, y: 1259, w: 193, h: 28, text: 'Demonstrativartikel', ar: 'أداة الإشارة' },
     { id: 'ref5', x: 1084, y: 1259, w: 36, h: 25, text: 'K11', ar: 'فصل ١١' },
-    { id: 's5b', x: 140, y: 1287, w: 179, h: 28, text: 'dieser, dieses, diese', ar: 'ده، ده (محايد)، دي' },
+    { id: 's5b', x: 140, y: 1291, w: 179, h: 16, text: 'dieser, dieses, diese', ar: 'ده، ده (محايد)، دي' },
     { id: 'tb5', x: 143, y: 1314, w: 870, h: 154, text: 'der Mantel: dieser Mantel | diesen Mantel | mit diesem Mantel | das Kleid: dieses Kleid | dieses Kleid | mit diesem Kleid | die Jacke: diese Jacke | diese Jacke | mit dieser Jacke | die Schuhe: diese Schuhe | diese Schuhe | mit diesen Schuhen', ar: 'البالطو ده، الفستان ده، الجاكيت ده، الجزم دي: في الفاعل والمفعول ومع حرف الجر mit' },
   ],
   audio: [],

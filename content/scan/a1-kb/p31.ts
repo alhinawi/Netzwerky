@@ -16,7 +16,7 @@ export const p31: ScanPage = {
     { id: 'gl1', x: 231, y: 409, w: 360, h: 24, text: 'maskulin · Das ist ein Hafen.', ar: 'مذكّر · ده ميناء.' },
     { id: 'gl2', x: 231, y: 449, w: 360, h: 24, text: 'neutrum · Das ist ein Hotel.', ar: 'محايد · ده فندق.' },
     { id: 'gl3', x: 231, y: 489, w: 360, h: 24, text: 'feminin · Das ist eine Straße.', ar: 'مؤنث · دي شارع.' },
-    { id: 'gl4', x: 231, y: 528, w: 360, h: 24, text: 'Plural · Das sind – Schiffe.', ar: 'جمع · دول مراكب.' },
+    { id: 'gl4', x: 231, y: 528, w: 360, h: 18, text: 'Plural · Das sind – Schiffe.', ar: 'جمع · دول مراكب.' },
     { id: 'gl5', x: 231, y: 551, w: 200, h: 22, text: 'neu / nicht bekannt', ar: 'جديد / مش معروف' },
     { id: 'gr1', x: 722, y: 409, w: 430, h: 24, text: 'Das ist ___ Hafen von Hamburg.', ar: 'ده ميناء هامبورج (معروف → der).' },
     { id: 'gr2', x: 722, y: 449, w: 430, h: 24, text: '___ Hotel heißt „Alster“.', ar: 'الفندق اسمه „ألستر“ (→ Das).' },

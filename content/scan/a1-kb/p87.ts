@@ -37,7 +37,7 @@ export const p87: ScanPage = {
     { id: 'j2', x: 498, y: 1200, w: 392, h: 25, text: '2. Sehen Sie auch das Fußballspiel heute Abend?', ar: '٢. هتتفرجوا على ماتش الكورة النهارده بالليل؟' },
     { id: 'j3', x: 498, y: 1233, w: 282, h: 25, text: '3. Und wie war Ihr Wochenende?', ar: '٣. وكان إيه الويك إند بتاعكم؟' },
     { id: 'j4', x: 498, y: 1269, w: 275, h: 25, text: '4. Mögen Sie eigentlich Sport?', ar: '٤. بتحبوا الرياضة؟' },
-    { id: 'j5', x: 498, y: 1296, w: 327, h: 25, text: '5. Wie geht es Ihren Eltern/Kindern/…?', ar: '٥. أهلك/ولادك عاملين إيه؟' },
+    { id: 'j5', x: 498, y: 1309, w: 327, h: 19, text: '5. Wie geht es Ihren Eltern/Kindern/…?', ar: '٥. أهلك/ولادك عاملين إيه؟' },
     { id: 'j6', x: 498, y: 1314, w: 561, h: 25, text: '6. Ach, jetzt regnet es schon wieder. Das ist schrecklich, oder?', ar: '٦. آه، بتمطر تاني. ده فظيع، مش كده؟' },
     { id: 'j7', x: 498, y: 1332, w: 523, h: 25, text: '7. Endlich Freitag! Und was machen Sie am Wochenende?', ar: '٧. أخيراً الجمعة! وهتعملوا إيه في الويك إند؟' },
     { id: 'j8', x: 498, y: 1359, w: 241, h: 25, text: '8. Wie alt sind Ihre Kinder?', ar: '٨. ولادكم عندهم كام سنة؟' },
