@@ -64,7 +64,7 @@ export default function ScanReader({
   const [answers, setAnswers] = useState<Answers>({})
   const [results, setResults] = useState<Results>({})
   /** one line of plain feedback under the page */
-  const [msg, setMsg] = useState<{ k: 'noneYet' | 'score' | 'entered' | 'ungraded'; ok: boolean; right?: number; n?: number } | null>(null)
+  const [msg, setMsg] = useState<{ k: 'noneYet' | 'score' | 'entered' | 'ungraded'; ok: boolean; right?: number; n?: number; u?: number; ex?: number } | null>(null)
   /** per exercise: how many answers were right, shown next to its check button; ungraded
       counts the item's boxes the book leaves open, which never enter ok/answered */
   const [scores, setScores] = useState<Record<string, { ok: number; answered: number; open: number; ungraded?: number; gradable?: number }>>({})
@@ -625,10 +625,15 @@ export default function ScanReader({
     // a worked example printed on the page is answered by the book: it is never graded and
     // never counted, so a student clicking the printed option is not marked wrong for it
     let gradable = 0
+    const exampleItems = new Set<string>()
+    const ungradedItems = new Set<string>()
     for (const f of fields) {
       if (f.kind !== 'check') continue
-      if (f.example) continue
-      if (f.ungraded) { ungraded++; continue }
+      // one printed item can span several boxes (two columns, two options): count by the
+      // item number so the footer says how many items, not how many boxes
+      const itemKey = ((f.label || f.id).match(/(\d+)(?!.*\d)/) || [f.label || f.id])[0]
+      if (f.example) { exampleItems.add(itemKey); continue }
+      if (f.ungraded) { ungradedItems.add(itemKey); continue }
       gradable++
       const key = (f.label || f.id).replace(/\s*(richtig|falsch)\s*$/i, '')
       pairs.set(key, [...(pairs.get(key) ?? []), f])
@@ -668,7 +673,7 @@ export default function ScanReader({
         if (good) ok++
       })
     }
-    return { res, ok, answered, open, ungraded, gradable }
+    return { res, ok, answered, open, ungraded, gradable, examples: exampleItems.size, ungradedItems: ungradedItems.size }
   }
 
   /** 3 -> ٣, so the Arabic half of a message reads naturally */
@@ -693,7 +698,7 @@ export default function ScanReader({
   useEffect(() => () => window.clearTimeout(shakeTimer.current), [])
 
   const checkGroup = (key: string, fields: typeof page.fields, matchings: typeof page.matchings) => {
-    const { res, ok, answered, open, ungraded, gradable } = grade(fields, matchings)
+    const { res, ok, answered, open, ungraded, gradable, examples, ungradedItems } = grade(fields, matchings)
     setResults((prev) => ({ ...prev, ...res }))
     setScores((prev) => ({ ...prev, [key]: { ok, answered, open, ungraded, gradable } }))
     if (answered === 0) {
@@ -701,7 +706,7 @@ export default function ScanReader({
       // also holds an item the book leaves open
       if (gradable > 0) { setMsg({ k: 'noneYet', ok: false }); doShake(); return }
       // the item is open in the book itself: say so, no right/wrong and no shake
-      if (ungraded > 0) { setMsg({ k: 'ungraded', ok: false, n: ungraded }); return }
+      if (ungradedItems > 0) { setMsg({ k: 'ungraded', ok: false, n: ungradedItems, u: ungradedItems, ex: examples }); return }
       // free-writing blanks have no answer key, so nothing is graded: say how many were filled, no right/wrong
       const typed = fields.filter((f) => f.kind !== 'check' && !f.answer && (answers[f.id] || '').trim()).length
       if (typed > 0) { setMsg({ k: 'entered', ok: false, n: typed }); return }
@@ -710,7 +715,7 @@ export default function ScanReader({
       return
     }
     const good = ok === answered
-    setMsg({ k: 'score', ok: good, right: ok, n: answered })
+    setMsg({ k: 'score', ok: good, right: ok, n: answered, u: ungradedItems, ex: examples })
     if (good) { playCorrect(); celebrate() }
     else { playWrong(); doShake() }
   }
@@ -1462,47 +1467,6 @@ export default function ScanReader({
               </button>
             )
           })}
-          {exerciseGroups.map((g) => {
-            const sc = scores[g.key]
-            const ungraded = sc?.ungraded ?? 0
-            // a mixed exercise that has nothing answered yet asks for a selection; the
-            // ungraded chip only appears once there is a score to sit beside, or when the
-            // whole exercise is ungraded and there is nothing to answer
-            if (!sc || (sc.answered === 0 && (ungraded === 0 || (sc.gradable ?? 0) > 0))) return null
-            // an item the book leaves open: its own chip, never a 0/1 that reads as wrong
-            if (sc.answered === 0) {
-              return (
-                <span
-                  key={'sc-' + g.key}
-                  className="pointer-events-none absolute z-20 rounded bg-slate-600 px-1 font-bold text-white"
-                  style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: 'clamp(10px, 2.4vw, 13px)', lineHeight: 1.15 }}
-                >
-                  {t('ungraded')}
-                </span>
-              )
-            }
-            const good = sc.ok === sc.answered
-            return (
-              <>
-                <span
-                  key={'sc-' + g.key}
-                  className={`pointer-events-none absolute z-20 rounded px-1 font-bold ${good ? 'bg-emerald-600 text-white' : 'bg-nw text-white'}`}
-                  style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: 'clamp(11px, 2.6vw, 14px)', lineHeight: 1.15 }}
-                >
-                  {sc.ok}/{sc.answered}
-                </span>
-                {ungraded > 0 && (
-                  <span
-                    key={'scu-' + g.key}
-                    className="pointer-events-none absolute z-20 rounded bg-slate-600 px-1 font-semibold text-white"
-                    style={{ left: pct(W - 140, W), top: pct(g.y + 52, H), fontSize: 'clamp(10px, 2.3vw, 12px)', lineHeight: 1.15 }}
-                  >
-                    {t('ungraded')}
-                  </span>
-                )}
-              </>
-            )
-          })}
 
           {(page.patches ?? []).map((b, i) => (
             <div key={`patch-${i}`} className="pointer-events-none absolute bg-white" style={boxStyle(b)} />
@@ -1525,7 +1489,8 @@ export default function ScanReader({
                 <button
                   key={f.id}
                   onClick={(e) => { e.stopPropagation(); save(f.id, on ? '' : 'x') }}
-                  aria-label={f.label || f.id}
+                  aria-label={f.example ? `${f.label || f.id} (${t('example')})` : (f.label || f.id)}
+                  aria-describedby={f.example ? `exd-${f.id}` : undefined}
                   aria-pressed={on}
                   data-ungraded={f.ungraded ? '1' : undefined}
                   className={`absolute z-10 grid place-items-center rounded-sm border-2 ${
@@ -1542,6 +1507,7 @@ export default function ScanReader({
                   style={boxStyle(f)}
                 >
                   {on && <svg viewBox="0 0 24 24" className="h-full w-full" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" /></svg>}
+                  {f.example && <span id={`exd-${f.id}`} className="sr-only">{t('example')}</span>}
                 </button>
               )
             }
@@ -2024,6 +1990,11 @@ export default function ScanReader({
               <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.6"><circle cx="12" cy="12" r="9" /><path d="M12 7.5v6" strokeLinecap="round" /><path d="M12 16.5h.01" strokeLinecap="round" /></svg>
             )}
             <span dir="auto" className={lc}>{msg.k === 'score' ? tr(lang, 'score', { ok: msg.right ?? 0, n: msg.n ?? 0 }) : msg.k === 'entered' ? tr(lang, 'entered', { n: msg.n ?? 0 }) : msg.k === 'ungraded' ? t('ungraded') : t('noneYet')}</span>
+            {msg.k === 'score' && ((msg.u ?? 0) > 0 || (msg.ex ?? 0) > 0) && (
+              <span dir="auto" className="text-[11px] font-medium opacity-80">
+                {[(msg.u ?? 0) > 0 ? `${msg.u} ${t('ungraded')}` : null, (msg.ex ?? 0) > 0 ? `${msg.ex} ${t('example')}` : null].filter(Boolean).join(' · ')}
+              </span>
+            )}
           </div>
         )}
         <div className={`mx-auto max-w-[1180px] px-3 pt-2 ${audioSpots.length ? '' : 'hidden'}`}>
