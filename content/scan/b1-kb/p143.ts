@@ -31,7 +31,7 @@ export const p143: ScanPage = {
     { id: 'b21', x: 81, y: 769, w: 499, h: 26, text: 'zogen sie wieder aus. Von 1681 bis 1694 lebte auch', ar: 'كانوا يسيبوا السكن. من ١٦٨١ لـ ١٦٩٤ عاش برضه' },
     { id: 'b22', x: 81, y: 797, w: 499, h: 26, text: 'Franz Mozart, der Urgroßvater von Wolfgang Amadeus', ar: 'فرانز موتسارت، جد فولفجانج أماديوس' },
     { id: 'b23', x: 81, y: 825, w: 223, h: 25, text: 'Mozart, in der Fuggerei.', ar: 'موتسارت الأكبر، في الفوجراي.' },
-    { id: 'b24', x: 80, y: 1135, w: 499, h: 28, text: 'C Die Wohnungen sind jeweils 60 Quadratmeter groß,', ar: 'ج: الشقق مساحتها ٦٠ متر مربع كل واحدة،' },
+    { id: 'b24', x: 80, y: 1140, w: 499, h: 19, text: 'C Die Wohnungen sind jeweils 60 Quadratmeter groß,', ar: 'ج: الشقق مساحتها ٦٠ متر مربع كل واحدة،' },
     { id: 'b25', x: 79, y: 1162, w: 501, h: 26, text: 'was in der Entstehungszeit ziemlich groß war. Die', ar: 'وده كان كبير جدًا في وقت بنائها.' },
     { id: 'b26', x: 79, y: 1190, w: 501, h: 26, text: 'Fuggerei mit acht Gassen, einer „Stadtmauer“ aus', ar: 'الفوجراي فيها تمن حواري، وسور مدينة من' },
     { id: 'b27', x: 79, y: 1218, w: 499, h: 22, text: 'Stein, drei Toren und einer Kirche ist wie eine Stadt in', ar: 'الحجر، وتلات بوابات وكنيسة، زي مدينة جوه' },

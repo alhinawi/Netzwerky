@@ -14,7 +14,7 @@ export const p58: ScanPage = {
     { id: 'b4', x: 230, y: 211, w: 129, h: 17, text: 'Vermuten Sie.', ar: 'خمّن.' },
     { id: 'b5', x: 431, y: 273, w: 545, h: 43, text: 'Grüne Geschäftsideen', ar: 'أفكار مشاريع خضرا' },
     { id: 'b6', x: 248, y: 334, w: 915, h: 25, text: 'Start-ups sind Unternehmen, die meist junge Menschen neu gründen. Allein in Deutschland sind 25', ar: 'الشركات الناشئة هي شركات بيأسسها شباب جديد في أغلب الأحوال. في ألمانيا لوحدها ٢٥' },
-    { id: 'b7', x: 249, y: 361, w: 915, h: 32, text: 'Prozent der Neugründungen sogenannte „grüne" Start-ups, die mit ihrer Geschäftsidee versuchen,', ar: 'في المية من الشركات الجديدة شركات ناشئة "خضرا" زي ما بيسموها، بتحاول بفكرة مشروعها' },
+    { id: 'b7', x: 249, y: 365, w: 915, h: 20, text: 'Prozent der Neugründungen sogenannte „grüne" Start-ups, die mit ihrer Geschäftsidee versuchen,', ar: 'في المية من الشركات الجديدة شركات ناشئة "خضرا" زي ما بيسموها، بتحاول بفكرة مشروعها' },
     { id: 'b8', x: 247, y: 388, w: 470, h: 24, text: 'etwas für die Umwelt zu tun und nachhaltig zu sein.', ar: 'تعمل حاجة عشان البيئة وتكون مستدامة.' },
     { id: 'b9', x: 247, y: 440, w: 100, h: 20, text: '1 SIRPLUS', ar: '١ SIRPLUS' },
     { id: 'b10', x: 246, y: 471, w: 580, h: 21, text: '18 Millionen Tonnen Lebensmittel werfen wir allein in Deutsch-', ar: '١٨ مليون طن أكل بنرميهم في ألمانيا لوحدها' },

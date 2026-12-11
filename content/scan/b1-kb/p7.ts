@@ -10,7 +10,7 @@ export const p7: ScanPage = {
   words: [
     { id: 'b1', x: 55, y: 106, w: 311, h: 55, text: '10 Miteinander', ar: '10 مع بعض' },
     { id: 'b2', x: 1077, y: 106, w: 69, h: 55, text: '116', ar: '١١٦' },
-    { id: 'b3', x: 75, y: 168, w: 951, h: 27, text: 'über soziales Engagement sprechen | Vorgänge beschreiben | über ein soziales Projekt schreiben |', ar: 'الكلام عن العمل الاجتماعي | وصف أحداث | الكتابة عن مشروع اجتماعي |' },
+    { id: 'b3', x: 75, y: 171, w: 951, h: 22, text: 'über soziales Engagement sprechen | Vorgänge beschreiben | über ein soziales Projekt schreiben |', ar: 'الكلام عن العمل الاجتماعي | وصف أحداث | الكتابة عن مشروع اجتماعي |' },
     { id: 'b4', x: 75, y: 194, w: 806, h: 28, text: 'einen Artikel über ein Projekt verstehen | über Institutionen in der Stadt sprechen |', ar: 'فهم مقال عن مشروع | الكلام عن مؤسسات في المدينة |' },
     { id: 'b5', x: 76, y: 224, w: 701, h: 24, text: 'Informationen über die EU verstehen | eine kurze Präsentation halten', ar: 'فهم معلومات عن الاتحاد الأوروبي | تقديم عرض قصير' },
     { id: 'b6', x: 74, y: 276, w: 622, h: 24, text: 'Wortschatz  Gesellschaftliche Werte | Europa | Politik', ar: 'المفردات: القيم الاجتماعية | أوروبا | السياسة' },

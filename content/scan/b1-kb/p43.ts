@@ -37,7 +37,7 @@ export const p43: ScanPage = {
     { id: 'b27', x: 258, y: 762, w: 30, h: 22, text: '5', ar: '٥' },
     { id: 'b28', x: 288, y: 765, w: 886, h: 21, text: 'Die East Side Gallery ist eine meiner absoluten Lieblingssehenswürdigkeiten. Hier steht', ar: 'إيست سايد جاليري من أكتر الأماكن اللي بحبها. هنا موجود' },
     { id: 'b29', x: 207, y: 792, w: 885, h: 22, text: 'das längste Stück Berliner Mauer, das es noch gibt (1.316 Meter lang). Die East Side Gallery ist ein', ar: 'أطول قطعة لسه موجودة من سور برلين (طولها 1316 متر). إيست سايد جاليري عبارة عن' },
-    { id: 'b30', x: 207, y: 818, w: 916, h: 30, text: '„Open Air Museum“: Im Frühjahr 1990 haben 118 Künstler/innen aus 21 Ländern die Mauer bemalt', ar: '"متحف في الهواء الطلق": في ربيع 1990 رسم 118 فنان وفنانة من 21 دولة على السور' },
+    { id: 'b30', x: 207, y: 820, w: 916, h: 17, text: '„Open Air Museum“: Im Frühjahr 1990 haben 118 Künstler/innen aus 21 Ländern die Mauer bemalt', ar: '"متحف في الهواء الطلق": في ربيع 1990 رسم 118 فنان وفنانة من 21 دولة على السور' },
     { id: 'b31', x: 207, y: 847, w: 915, h: 20, text: '– und das sehe ich mir immer wieder gerne an.', ar: '- وده بحب أتفرج عليه كل مرة من جديد.' },
     { id: 'b32', x: 142, y: 912, w: 24, h: 26, text: 'c', ar: 'ج' },
     { id: 'b33', x: 172, y: 912, w: 949, h: 18, text: 'Welchen Ort finden Sie am interessantesten? Was würden Sie am liebsten sehen? Warum? Wählen Sie', ar: 'أنهي مكان عجبكم أكتر؟ إيه اللي تحبوا تشوفوه أكتر؟ ليه؟ اختاروا' },

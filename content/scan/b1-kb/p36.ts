@@ -24,7 +24,7 @@ export const p36: ScanPage = {
     { id: 'b14', x: 560, y: 507, w: 143, h: 17, text: 'Schulabschluss:', ar: 'المؤهل الدراسي:' },
     { id: 'b15', x: 190, y: 574, w: 24, h: 28, text: 'c', ar: 'ج' },
     { id: 'b16', x: 226, y: 578, w: 827, h: 24, text: 'Sehen Sie die Szene noch einmal. Was erzählt Doha von früher? Wählen und notieren Sie.', ar: 'اتفرجوا على المشهد مرة تانية. ضحى بتحكي إيه عن زمان؟ اختاروا واكتبوا.' },
-    { id: 'b17', x: 225, y: 611, w: 836, h: 32, text: 'als Streberin gelten | gesund leben | schwach sein | sich ängstlich fühlen | fit werden |', ar: 'تتشاف كمجتهدة قوي | تعيش بصحة | تكون ضعيفة | تحس بالخوف | تبقى فت |' },
+    { id: 'b17', x: 225, y: 614, w: 836, h: 21, text: 'als Streberin gelten | gesund leben | schwach sein | sich ängstlich fühlen | fit werden |', ar: 'تتشاف كمجتهدة قوي | تعيش بصحة | تكون ضعيفة | تحس بالخوف | تبقى فت |' },
     { id: 'b18', x: 225, y: 639, w: 775, h: 26, text: 'bessere Noten bekommen | die eigene Stärke finden | Unterstützung bekommen |', ar: 'تجيب درجات أحسن | تلاقي قوتها | تلاقي دعم |' },
     { id: 'b19', x: 225, y: 666, w: 658, h: 23, text: 'Freunde treffen | nicht gut genug sein | Probleme in der Schule haben', ar: 'تقابل أصحاب | مش كويسة كفاية | عندها مشاكل في المدرسة' },
     { id: 'b20', x: 229, y: 700, w: 80, h: 22, text: 'früher', ar: 'زمان' },

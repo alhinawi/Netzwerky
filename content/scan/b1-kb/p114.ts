@@ -64,7 +64,7 @@ export const p114: ScanPage = {
     { id: 'b54', x: 723, y: 1195, w: 445, h: 23, text: 'die noch viel größer war, und befahl ihr, das', ar: 'أكبر بكتير، وأمرها تغزل' },
     { id: 'b55', x: 723, y: 1223, w: 445, h: 23, text: 'Stroh auch in einer Nacht zu Gold zu spinnen.', ar: 'القش دهب برضه في ليلة واحدة.' },
     { id: 'b56', x: 723, y: 1250, w: 445, h: 22, text: 'Das Mädchen weinte. Da kam wieder das kleine', ar: 'البنت عيّطت. فجه تاني الرجّل الصغير' },
-    { id: 'b57', x: 723, y: 1278, w: 445, h: 23, text: 'Männchen und sprach: ‚Was gibst du mir, wenn', ar: 'وقال: ‚هتديني إيه لو' },
+    { id: 'b57', x: 723, y: 1282, w: 445, h: 17, text: 'Männchen und sprach: ‚Was gibst du mir, wenn', ar: 'وقال: ‚هتديني إيه لو' },
     { id: 'b58', x: 723, y: 1300, w: 445, h: 26, text: 'ich dir das Stroh zu Gold spinne?‘ „Meinen Ring‘,', ar: 'غزلتلك القش دهب؟‘ „خاتمي„,' },
     { id: 'b59', x: 723, y: 1331, w: 445, h: 23, text: 'antwortete das Mädchen. Das Männchen nahm', ar: 'ردت البنت. الرجّل خد' },
     { id: 'b60', x: 723, y: 1358, w: 445, h: 26, text: 'den Ring, fing wieder an zu spinnen und hatte', ar: 'الخاتم، وبدأ يغزل تاني و' },

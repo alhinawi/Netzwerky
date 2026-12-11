@@ -11,7 +11,7 @@ export const p23: ScanPage = {
     { id: 'b1', x: 393, y: 52, w: 611, h: 25, text: 'Gründe und Gegengründe ausdrücken, einen Kommentar schreiben', ar: 'نعبّر عن أسباب وأسباب مضادة، نكتب تعليق' },
     { id: 'b2', x: 117, y: 133, w: 827, h: 25, text: '7 a Lesen Sie die Kommentare zum Artikel. Welche sind positiv (+), welche kritisch (-)?', ar: '7 أ اقرأوا التعليقات على المقال. أنهي إيجابي (+) وأنهي ناقد (-)؟' },
     { id: 'b3', x: 179, y: 209, w: 150, h: 25, text: 'A. Schwab', ar: 'A. Schwab' },
-    { id: 'b4', x: 342, y: 208, w: 700, h: 19, text: 'So ein Smart Home können sich wegen der hohen Kosten nicht alle', ar: 'بيت ذكي زي ده مش كل الناس تقدر عليه بسبب التكلفة العالية' },
+    { id: 'b4', x: 342, y: 203, w: 700, h: 26, text: 'So ein Smart Home können sich wegen der hohen Kosten nicht alle', ar: 'بيت ذكي زي ده مش كل الناس تقدر عليه بسبب التكلفة العالية' },
     { id: 'b5', x: 342, y: 226, w: 660, h: 29, text: 'leisten. Und was ist, wenn es mal keinen Strom gibt?', ar: 'وإيه اللي يحصل لو الكهرباء قطعت مرة؟' },
     { id: 'b7', x: 1027, y: 231, w: 18, h: 18, text: 'B', ar: 'ب' },
     { id: 'b8', x: 210, y: 286, w: 110, h: 25, text: 'Julius M.V.', ar: 'Julius M.V.' },

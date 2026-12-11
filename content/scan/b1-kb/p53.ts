@@ -49,7 +49,7 @@ export const p53: ScanPage = {
     { id: 'b39', x: 919, y: 817, w: 110, h: 24, text: 'werden', ar: 'سوف / يصير' },
     { id: 'b40', x: 124, y: 847, w: 854, h: 26, text: 'ich könnte müsste dürfte wollte sollte wäre hätte würde', ar: 'تصريف أنا في الفرضية' },
     { id: 'b41', x: 123, y: 873, w: 873, h: 27, text: 'du könntest müsstest dürftest wolltest solltest wärst hättest würdest', ar: 'تصريف انتَ في الفرضية' },
-    { id: 'b42', x: 123, y: 902, w: 855, h: 28, text: 'er/es/sie könnte müsste dürfte wollte sollte wäre hätte würde', ar: 'تصريف هو/هي في الفرضية' },
+    { id: 'b42', x: 123, y: 906, w: 855, h: 18, text: 'er/es/sie könnte müsste dürfte wollte sollte wäre hätte würde', ar: 'تصريف هو/هي في الفرضية' },
     { id: 'b43', x: 114, y: 929, w: 876, h: 28, text: 'wir könnten müssten dürften wollten sollten wären hätten würden', ar: 'تصريف إحنا في الفرضية' },
     { id: 'b44', x: 121, y: 957, w: 866, h: 28, text: 'ihr könntet müsstet dürftet wolltet solltet wärt hättet würdet', ar: 'تصريف انتوا في الفرضية' },
     { id: 'b45', x: 112, y: 985, w: 878, h: 26, text: 'sie/Sie könnten müssten dürften wollten sollten wären hätten würden', ar: 'تصريف هم/حضرتكم في الفرضية' },

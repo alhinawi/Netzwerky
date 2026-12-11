@@ -21,7 +21,7 @@ export const p81: ScanPage = {
     { id: 't4', x: 188, y: 1339, w: 63, h: 26, text: 'Urlaub', ar: 'إجازة' },
     { id: 't5', x: 188, y: 1366, w: 75, h: 26, text: 'Gefühle', ar: 'مشاعر' },
     { id: 'i1d', x: 188, y: 1412, w: 852, h: 66, text: 'Wen treffen Sie wie oft? Was machen Sie gemeinsam? Worüber sprechen Sie? Sprechen Sie in Gruppen.', ar: 'بتقابلوا مين وكل قد إيه؟ بتعملوا إيه سوا؟ بتتكلموا عن إيه؟ اتكلموا في مجموعات.' },
-    { id: 'b1', x: 358, y: 1478, w: 482, h: 28, text: 'Ich treffe oft Leute, die mit mir studieren. Wir lernen', ar: 'أنا كتير بقابل ناس بيدرسوا معايا. إحنا بنذاكر سوا' },
+    { id: 'b1', x: 358, y: 1481, w: 482, h: 18, text: 'Ich treffe oft Leute, die mit mir studieren. Wir lernen', ar: 'أنا كتير بقابل ناس بيدرسوا معايا. إحنا بنذاكر سوا' },
     { id: 'b2', x: 378, y: 1504, w: 442, h: 28, text: 'zusammen, aber wir sprechen auch oft über …', ar: 'بس كمان بنتكلم كتير عن …' },
   ],
   audio: [],

@@ -12,7 +12,7 @@ export const p62: ScanPage = {
     { id: 'title', x: 227, y: 131, w: 234, h: 39, text: 'Foodsharing', ar: 'فودشيرينج (مشاركة الأكل)' },
     { id: 'i14a1', x: 151, y: 179, w: 610, h: 24, text: '14 a Lesen Sie die Aussage. Warum ist das Ihrer Meinung nach so?', ar: '١٤ أ اقرأوا المقولة. ليه بيحصل كده برأيكم؟' },
     { id: 'i14a2', x: 227, y: 209, w: 160, h: 22, text: 'Sprechen Sie in Gruppen.', ar: 'اتكلموا في جروبات.' },
-    { id: 'q1', x: 296, y: 255, w: 420, h: 24, text: 'In Geschäften, Mensen und Bäckereien wirft', ar: 'في المحلات والمطاعم الجامعية والمخابز بيرمُوا' },
+    { id: 'q1', x: 296, y: 249, w: 420, h: 18, text: 'In Geschäften, Mensen und Bäckereien wirft', ar: 'في المحلات والمطاعم الجامعية والمخابز بيرمُوا' },
     { id: 'q2', x: 296, y: 277, w: 371, h: 24, text: 'man viel Essen weg, das man noch genießen kann.', ar: 'أكل كتير لسه يتاكل عادي.' },
     { id: 'q3', x: 296, y: 307, w: 385, h: 24, text: 'In einer deutschen Großstadt sind das mehrere', ar: 'وفي مدينة ألمانية كبيرة الكمية دي بتملى' },
     { id: 'q4', x: 296, y: 332, w: 151, h: 24, text: 'Lkw-Ladungen pro Tag.', ar: 'كام شاحنة نقل في اليوم.' },

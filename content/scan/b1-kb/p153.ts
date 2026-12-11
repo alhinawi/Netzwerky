@@ -12,7 +12,7 @@ export const p153: ScanPage = {
     { id: 'b2', x: 1054, y: 152, w: 46, h: 19, text: 'B1 K9', ar: 'B١ الفصل ٩' },
     { id: 'b3', x: 132, y: 160, w: 242, h: 25, text: 'Stellung von nicht im Satz', ar: 'مكان "nicht" في الجملة' },
     { id: 'b4', x: 144, y: 204, w: 386, h: 23, text: '1. a Wenn nicht den ganzen Satz verneint,', ar: '١ أ لما "nicht" بتنفي الجملة كلها،' },
-    { id: 'b5', x: 186, y: 229, w: 354, h: 27, text: 'steht es möglichst am Ende des Satzes:', ar: 'بتبقى لو أمكن في آخر الجملة:' },
+    { id: 'b5', x: 186, y: 233, w: 354, h: 17, text: 'steht es möglichst am Ende des Satzes:', ar: 'بتبقى لو أمكن في آخر الجملة:' },
     { id: 'b6', x: 578, y: 225, w: 227, h: 26, text: 'Das Bild gefällt mir nicht.', ar: 'الصورة مش عاجباني.' },
     { id: 'b7', x: 165, y: 255, w: 359, h: 27, text: 'Aber: In der Satzverneinung steht nicht …', ar: 'بس: في نفي الجملة بتبقى "nicht" …' },
     { id: 'b8', x: 166, y: 284, w: 246, h: 23, text: 'b vor dem zweiten Verbteil:', ar: 'ب قبل الجزء التاني من الفعل:' },

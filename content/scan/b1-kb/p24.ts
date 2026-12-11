@@ -11,7 +11,7 @@ export const p24: ScanPage = {
     { id: 'b1', x: 232, y: 52, w: 627, h: 25, text: 'Werbeanzeigen vergleichen, die eigene Meinung zu Werbung äußern', ar: 'نقارن إعلانات، نعبّر عن رأينا في الإعلانات' },
     { id: 'b2', x: 232, y: 131, w: 455, h: 43, text: 'Schöne bunte Werbung?', ar: 'إعلانات جميلة وملونة؟' },
     { id: 'b3', x: 167, y: 179, w: 1002, h: 33, text: '9 a Wo und für welche Produkte haben Sie in letzter Zeit Werbung gesehen/gehört? Sammeln Sie im Kurs.', ar: '9 أ فين ولأنهي منتجات شفتوا أو سمعتوا إعلانات الفترة اللي فاتت؟ جمّعوا في الحصة.' },
-    { id: 'b4', x: 217, y: 219, w: 225, h: 34, text: 'wo? im Radio …', ar: 'فين؟ في الراديو ...' },
+    { id: 'b4', x: 217, y: 224, w: 225, h: 21, text: 'wo? im Radio …', ar: 'فين؟ في الراديو ...' },
     { id: 'b5', x: 230, y: 250, w: 256, h: 24, text: 'wofür? Lebensmittel …', ar: 'لإيه؟ أكل ...' },
     { id: 'b6', x: 181, y: 304, w: 14, h: 30, text: 'b', ar: 'ب' },
     { id: 'b7', x: 202, y: 304, w: 557, h: 30, text: 'Sehen Sie die Werbeanzeigen an. Wofür ist die Werbung?', ar: 'بصوا على الإعلانات. الإعلان عن إيه؟' },

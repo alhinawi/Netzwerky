@@ -41,7 +41,7 @@ export const p139: ScanPage = {
     { id: 'b31', x: 205, y: 1227, w: 601, h: 29, text: 'Welche Unterlagen brauche ich für die Kontoeröffnung?', ar: 'إيه الأوراق المطلوبة عشان أفتح حساب؟' },
     { id: 'b32', x: 207, y: 1256, w: 898, h: 23, text: 'Füllen Sie das Formular aus und unterschreiben Sie es. Schicken Sie das (2) __________', ar: 'املأ الاستمارة ووقّعها. ابعت الاستمارة (٢) __________' },
     { id: 'b33', x: 207, y: 1284, w: 531, h: 25, text: 'Formular und eine Kopie Ihres Ausweises per Post an uns.', ar: 'ونسخة من البطاقة بتاعتك بالبريد لينا.' },
-    { id: 'b34', x: 205, y: 1317, w: 309, h: 28, text: 'Kann ich Bargeld einzahlen?', ar: 'أقدر أودع كاش؟' },
+    { id: 'b34', x: 205, y: 1320, w: 309, h: 22, text: 'Kann ich Bargeld einzahlen?', ar: 'أقدر أودع كاش؟' },
     { id: 'b35', x: 207, y: 1343, w: 866, h: 26, text: 'Sie können selbstverständlich auch Bargeld einzahlen. Die (3) __________ Beträge', ar: 'تقدر طبعًا تودع كاش برضه. والمبالغ (٣) __________' },
     { id: 'b36', x: 205, y: 1372, w: 484, h: 25, text: 'werden umgehend auf Ihrem Konto gutgeschrieben.', ar: 'بتتسجّل فورًا في حسابك.' },
     { id: 'b37', x: 148, y: 1430, w: 780, h: 25, text: 'd Arbeiten Sie zu zweit und formulieren Sie abwechselnd Fragen und Antworten.', ar: 'د: اشتغلوا في ثنائيات وكوّنوا أسئلة وإجابات بالتبادل.' },

@@ -39,7 +39,7 @@ export const p84: ScanPage = {
     { id: 'gt1', x: 795, y: 1124, w: 364, h: 26, text: 'Nebensätze mit seit/seitdem, während,', ar: 'جمل فرعية بـ seit/seitdem وwährend' },
     { id: 'gt2', x: 795, y: 1149, w: 91, h: 26, text: 'bis, bevor', ar: 'وbis وbevor' },
     { id: 'g1', x: 795, y: 1179, w: 407, h: 26, text: 'Seit/Seitdem du arbeitest, bist du gestresst.', ar: 'من ساعة ما بتشتغل، إنت متوتر.' },
-    { id: 'g2', x: 795, y: 1207, w: 387, h: 26, text: 'Während ich aufräume, kochst du für uns.', ar: 'وأنا بروّق، إنت بتطبخ لينا.' },
+    { id: 'g2', x: 795, y: 1210, w: 387, h: 18, text: 'Während ich aufräume, kochst du für uns.', ar: 'وأنا بروّق، إنت بتطبخ لينا.' },
     { id: 'g3', x: 795, y: 1231, w: 311, h: 26, text: 'Wir warten, bis du zurückkommst.', ar: 'إحنا مستنيين لحد ما ترجع.' },
     { id: 'g4', x: 795, y: 1262, w: 379, h: 26, text: 'Sie trinken Kaffee, bevor Julia telefoniert.', ar: 'هم بيشربوا قهوة قبل ما جوليا تتكلم في التليفون.' },
     { id: 'ex1', x: 215, y: 1314, w: 594, h: 34, text: '1. Florian kommt nach Hause, bevor das Essen fertig ist.', ar: '١. فلوريان بيرجع البيت قبل ما الأكل يخلص.' },

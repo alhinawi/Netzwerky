@@ -17,7 +17,7 @@ export const p103: ScanPage = {
     { id: 'b7', x: 185, y: 325, w: 340, h: 22, text: 'D Ich war nicht heute im Museum.', ar: 'د أنا ماروحتش المتحف النهاردة.' },
     { id: 'b8', x: 185, y: 367, w: 250, h: 22, text: 'E Sie waren nicht dort.', ar: 'هـ هم ماكانوش هناك.' },
     { id: 'b9', x: 185, y: 406, w: 300, h: 22, text: 'F Das Bild gefällt mir nicht.', ar: 'و الصورة مش بتعجبني.' },
-    { id: 'b10', x: 715, y: 149, w: 250, h: 24, text: 'Stellung von nicht im Satz', ar: 'مكان nicht في الجملة' },
+    { id: 'b10', x: 715, y: 152, w: 250, h: 20, text: 'Stellung von nicht im Satz', ar: 'مكان nicht في الجملة' },
     { id: 'b11', x: 715, y: 172, w: 440, h: 23, text: '1. a Wenn nicht den ganzen Satz verneint, steht', ar: '١. أ لما nicht بتنفي الجملة كلها، بتيجي' },
     { id: 'b12', x: 757, y: 201, w: 315, h: 24, text: 'es möglichst am Ende des Satzes.', ar: 'في الآخر قد ما تقدر.' },
     { id: 'b13', x: 736, y: 227, w: 385, h: 22, text: 'Aber: In der Satzverneinung steht nicht ...', ar: 'بس: في نفي الجملة بتيجي nicht ...' },
