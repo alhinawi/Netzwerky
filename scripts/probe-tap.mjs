@@ -3,6 +3,7 @@
 // contains the point, and the popup state, so before/after runs compare like for like.
 // usage: node scripts/probe-tap.mjs <targets.json> <out.jsonl> [concurrency] [maxPerPage]
 import { chromium } from 'playwright'
+import { blockAudio } from './block-audio.mjs'
 import fs from 'node:fs'
 const [,, targetsFile, outFile, concArg, maxArg] = process.argv
 const conc = Number(concArg || 4)
@@ -23,10 +24,11 @@ const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args
 async function worker() {
   while (next < jobs.length) {
     const { t, width } = jobs[next++]
-    const ctx = await b.newContext({ viewport: { width, height: width < 600 ? 800 : 950 }, isMobile: width < 600, hasTouch: width < 600 })
+    const ctx = await b.newContext({ viewport: { width, height: width < 600 ? 800 : 950 }, isMobile: width < 600, hasTouch: width < 600, serviceWorkers: 'block' })
+    await blockAudio(ctx, globalThis.__tts || (globalThis.__tts = []))
     const page = await ctx.newPage()
     try {
-      await page.goto(`https://netzwerky.pages.dev/read/${t.book}/${t.page}/?cb=${Date.now()}`, { waitUntil: 'networkidle', timeout: 25000 })
+      await page.goto(`${process.env.BASE || 'https://netzwerky.pages.dev'}/read/${t.book}/${t.page}/?cb=${Date.now()}`, { waitUntil: 'networkidle', timeout: 25000 })
       await page.waitForSelector('.tap-grow', { timeout: 15000 })
       await page.waitForTimeout(100)
       for (const p of t.points.slice(0, maxPerPage)) {
@@ -40,9 +42,18 @@ async function worker() {
           return { cx: q2.left + x * s2, cy: q2.top + y * s2, left: q2.left, top: q2.top, s: s2 }
         }, { x: p.x, y: p.y, PW: t.width })
         if (!at) { out.write(JSON.stringify({ book: t.book, page: t.page, width, name: p.name, winner: null, why: 'noimg' }) + '\n'); continue }
+        // clear any open popup first: a second tap on the box that is already active
+        // closes it again, which would read as a dead tap
+        const neutral = await page.evaluate(({ top }) => {
+          const q = [...document.querySelectorAll('img')].sort((a, b) => b.naturalWidth - a.naturalWidth)[0].getBoundingClientRect()
+          return { x: q.left + 6, y: Math.max(4, q.top + 6) }
+        }, { top: at.top })
+        if (width < 600) await page.touchscreen.tap(neutral.x, neutral.y)
+        else await page.mouse.click(neutral.x, neutral.y)
+        await page.waitForTimeout(40)
         if (width < 600) await page.touchscreen.tap(at.cx, at.cy)
         else await page.mouse.click(at.cx, at.cy)
-        await page.waitForTimeout(60)
+        await page.waitForTimeout(90)
         const win = await page.evaluate(({ left, top, s, x, y }) => {
           const act = [...document.querySelectorAll('.tap-grow')].find((e) => e.className.includes('ring-2'))
           if (!act) return null
@@ -63,4 +74,5 @@ async function worker() {
 }
 await Promise.all(Array.from({ length: conc }, () => worker()))
 out.end()
+console.error(JSON.stringify({ blockedTts: (globalThis.__tts || []).length }))
 await b.close()
