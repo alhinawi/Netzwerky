@@ -77,8 +77,8 @@ export const p105: ScanPage = {
     { id: 'a8c', x: 66, y: 993, w: 76, h: 76, src: ['/audio/a1/kb/NWn_A1_KB_Audio_2-030.mp3'], label: '8c' },
   ],
   fields: [
-    { id: 'f7a-1c', group: 'g7a', x: 228, y: 304, w: 23, h: 22, kind: 'check' },
-    { id: 'f7a-1v', group: 'g7a', x: 294, y: 304, w: 23, h: 22, kind: 'check' },
+    { id: 'f7a-1c', group: 'g7a', x: 228, y: 304, w: 23, h: 22, kind: 'check', example: true },
+    { id: 'f7a-1v', group: 'g7a', x: 294, y: 304, w: 23, h: 22, kind: 'check', example: true },
     { id: 'f7a-2c', group: 'g7a', x: 228, y: 334, w: 23, h: 22, kind: 'check' },
     { id: 'f7a-2v', group: 'g7a', x: 294, y: 334, w: 23, h: 22, kind: 'check', answer: 'x' },
     { id: 'f7a-3c', group: 'g7a', x: 228, y: 362, w: 23, h: 22, kind: 'check', answer: 'x' },

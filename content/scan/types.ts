@@ -30,6 +30,9 @@ export type ScanField = Box & {
       shows it as ungraded and keeps it out of the exercise total (never inferred from a
       missing key: only the boxes marked here are ungraded) */
   ungraded?: boolean
+  /** a worked example printed on the page: the book answers it, so the reader never grades
+      it and never counts it as an answer the student has to give */
+  example?: boolean
   label?: string
   kind?: 'text' | 'select' | 'check'
   options?: string[]

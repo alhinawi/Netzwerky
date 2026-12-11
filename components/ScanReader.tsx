@@ -67,7 +67,7 @@ export default function ScanReader({
   const [msg, setMsg] = useState<{ k: 'noneYet' | 'score' | 'entered' | 'ungraded'; ok: boolean; right?: number; n?: number } | null>(null)
   /** per exercise: how many answers were right, shown next to its check button; ungraded
       counts the item's boxes the book leaves open, which never enter ok/answered */
-  const [scores, setScores] = useState<Record<string, { ok: number; answered: number; open: number; ungraded?: number }>>({})
+  const [scores, setScores] = useState<Record<string, { ok: number; answered: number; open: number; ungraded?: number; gradable?: number }>>({})
   const [activeWord, setActiveWord] = useState<string | null>(null)
   const [tab, setTab] = useState<'word' | 'sentence'>('word')
   const [zoom, setZoom] = useState(1)
@@ -622,9 +622,14 @@ export default function ScanReader({
     // an item the book leaves open carries ungraded on its boxes: it is counted apart and
     // never graded, and a keyless box that is not marked stays exactly as it was
     let ungraded = 0
+    // a worked example printed on the page is answered by the book: it is never graded and
+    // never counted, so a student clicking the printed option is not marked wrong for it
+    let gradable = 0
     for (const f of fields) {
       if (f.kind !== 'check') continue
+      if (f.example) continue
       if (f.ungraded) { ungraded++; continue }
+      gradable++
       const key = (f.label || f.id).replace(/\s*(richtig|falsch)\s*$/i, '')
       pairs.set(key, [...(pairs.get(key) ?? []), f])
     }
@@ -663,7 +668,7 @@ export default function ScanReader({
         if (good) ok++
       })
     }
-    return { res, ok, answered, open, ungraded }
+    return { res, ok, answered, open, ungraded, gradable }
   }
 
   /** 3 -> ٣, so the Arabic half of a message reads naturally */
@@ -688,10 +693,13 @@ export default function ScanReader({
   useEffect(() => () => window.clearTimeout(shakeTimer.current), [])
 
   const checkGroup = (key: string, fields: typeof page.fields, matchings: typeof page.matchings) => {
-    const { res, ok, answered, open, ungraded } = grade(fields, matchings)
+    const { res, ok, answered, open, ungraded, gradable } = grade(fields, matchings)
     setResults((prev) => ({ ...prev, ...res }))
-    setScores((prev) => ({ ...prev, [key]: { ok, answered, open, ungraded } }))
+    setScores((prev) => ({ ...prev, [key]: { ok, answered, open, ungraded, gradable } }))
     if (answered === 0) {
+      // nothing gradable answered yet: ask for a selection first, even where the exercise
+      // also holds an item the book leaves open
+      if (gradable > 0) { setMsg({ k: 'noneYet', ok: false }); doShake(); return }
       // the item is open in the book itself: say so, no right/wrong and no shake
       if (ungraded > 0) { setMsg({ k: 'ungraded', ok: false, n: ungraded }); return }
       // free-writing blanks have no answer key, so nothing is graded: say how many were filled, no right/wrong
@@ -1457,7 +1465,10 @@ export default function ScanReader({
           {exerciseGroups.map((g) => {
             const sc = scores[g.key]
             const ungraded = sc?.ungraded ?? 0
-            if (!sc || (sc.answered === 0 && ungraded === 0)) return null
+            // a mixed exercise that has nothing answered yet asks for a selection; the
+            // ungraded chip only appears once there is a score to sit beside, or when the
+            // whole exercise is ungraded and there is nothing to answer
+            if (!sc || (sc.answered === 0 && (ungraded === 0 || (sc.gradable ?? 0) > 0))) return null
             // an item the book leaves open: its own chip, never a 0/1 that reads as wrong
             if (sc.answered === 0) {
               return (
