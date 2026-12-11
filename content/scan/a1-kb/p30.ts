@@ -54,12 +54,12 @@ export const p30: ScanPage = {
     { id: 'a2gg', x: 700, y: 280, w: 40, h: 36, src: ['/audio/a1/kb/NWn_A1_KB_Audio_1-027.mp3'], label: 'Gut gesagt: grüßen (1.27)' },
   ],
   fields: [
-    { id: 'f1', group: '2a', kind: 'check', x: 640, y: 300, w: 22, h: 22 },
+    { id: 'f1', group: '2a', kind: 'check', x: 640, y: 300, w: 22, h: 22, answer: 'x' },
     { id: 'f2', group: '2a', kind: 'check', x: 640, y: 329, w: 22, h: 22 },
-    { id: 'f3', group: '2a', kind: 'check', x: 640, y: 355, w: 22, h: 22 },
+    { id: 'f3', group: '2a', kind: 'check', x: 640, y: 355, w: 22, h: 22, answer: 'x' },
     { id: 'f4', group: '2a', kind: 'check', x: 640, y: 381, w: 22, h: 22 },
-    { id: 'f5', group: '2a', kind: 'check', x: 640, y: 407, w: 22, h: 22 },
-    { id: 'f6', group: '2a', kind: 'check', x: 640, y: 436, w: 22, h: 22 },
+    { id: 'f5', group: '2a', kind: 'check', x: 640, y: 407, w: 22, h: 22, answer: 'x' },
+    { id: 'f6', group: '2a', kind: 'check', x: 640, y: 436, w: 22, h: 22, answer: 'x' },
   ],
   matchings: [],
   groups: [
