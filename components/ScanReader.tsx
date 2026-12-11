@@ -1500,8 +1500,8 @@ export default function ScanReader({
                     // like the solid slate of an item the book leaves open
                     f.example
                       ? on
-                        ? 'border-dashed border-amber-700 bg-amber-200 text-amber-900'
-                        : 'border-dashed border-amber-600 bg-amber-50/70'
+                        ? 'border-solid border-amber-700 bg-amber-200 text-amber-900'
+                        : 'border-solid border-amber-600 bg-amber-50/70'
                       : f.ungraded
                       ? on
                         ? 'border-slate-400 bg-slate-200 text-slate-600'
@@ -1515,6 +1515,9 @@ export default function ScanReader({
                   style={boxStyle(f)}
                 >
                   {on && <svg viewBox="0 0 24 24" className="h-full w-full" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" /></svg>}
+                  {/* an unticked example shows a solid centre, which still reads when the box is
+                      only a few pixels across; colour alone would not */}
+                  {f.example && !on && <span aria-hidden className="block h-full w-full rounded-full bg-amber-700" />}
                   {f.example && <span id={`exd-${f.id}`} className="sr-only">{t('example')}</span>}
                 </button>
               )
@@ -1989,7 +1992,7 @@ export default function ScanReader({
           </div>
         )}
         {msg && (
-          <div className={`flex items-center justify-center gap-1.5 border-b px-3 py-1.5 text-[12px] font-semibold ${msg.k === 'ungraded' ? 'border-slate-300 bg-slate-50 text-slate-700' : msg.ok ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-nw/20 bg-nw-soft text-nw-dark'}`}>
+          <div dir={lang === 'ar' ? 'rtl' : 'ltr'} className={`flex items-center justify-center gap-1.5 border-b px-3 py-1.5 text-[12px] font-semibold ${msg.k === 'ungraded' ? 'border-slate-300 bg-slate-50 text-slate-700' : msg.ok ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-nw/20 bg-nw-soft text-nw-dark'}`}>
             {msg.k === 'ungraded' ? (
               <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.6"><circle cx="12" cy="12" r="9" /><path d="M8 12h8" strokeLinecap="round" /></svg>
             ) : msg.ok ? (
