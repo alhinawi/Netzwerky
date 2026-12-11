@@ -45,7 +45,7 @@ export const p120: ScanPage = {
     { id: 't3', x: 592, y: 1311, w: 165, h: 28, text: 'nach Berlin', ar: 'لبرلين' },
     { id: 'n4', x: 369, y: 1351, w: 83, h: 28, text: 'Lea', ar: 'ليا' },
     { id: 't4', x: 592, y: 1351, w: 165, h: 28, text: 'nach Spanien', ar: 'لأسبانيا' },
-    { id: 'n5', x: 369, y: 1391, w: 83, h: 28, text: 'Sie', ar: 'إنتوا' },
+    { id: 'n5', x: 369, y: 1391, w: 83, h: 28, text: 'Sie', ar: 'هي / هم / إنتوا' },
     { id: 't5', x: 592, y: 1391, w: 248, h: 28, text: 'zwei Jahre in Spanien', ar: 'سنتين في أسبانيا' },
     { id: 'n6', x: 369, y: 1431, w: 55, h: 28, text: 'Es', ar: 'ـ' },
     { id: 't6', x: 592, y: 1431, w: 110, h: 28, text: 'nichts', ar: 'ولا حاجة' },
