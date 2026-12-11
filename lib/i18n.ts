@@ -155,7 +155,9 @@ const en: Dict = {
   modeSentence: 'Sentence',
   modeWordAria: 'Word mode, tap for sentence mode',
   modeSentenceAria: 'Sentence mode, tap for word mode',
-  noGloss: 'No dictionary entry for this word.',
+  // the meaning slot is Arabic content in every language: an English sentence here read
+  // as a defect in the middle of an Arabic book (QA, a2-kb/103)
+  noGloss: 'مفيش معنى للكلمة دي في القاموس.',
   transcript: 'Transcript',
   noteNoPrint: 'The book prints no script for this recording.',
   noteSoundScene: 'Sound scene with no spoken text.',
