@@ -22,6 +22,7 @@ import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { noteFor, trackIdOf, transcriptFor } from '@/content/transcripts'
 import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
+import { pagePoint } from '@/lib/tapPoint'
 import { rememberLastPage } from '@/lib/lastPage'
 
 type LibBook = {
@@ -1552,8 +1553,7 @@ export default function ScanReader({
                 if (e.detail !== 0 && host) {
                   const hr = host.getBoundingClientRect()
                   if (hr.width > 0 && hr.height > 0) {
-                    const px = ((e.clientX - hr.left) / hr.width) * W
-                    const py = ((e.clientY - hr.top) / hr.height) * H
+                    const { px, py } = pagePoint(e.clientX, e.clientY, hr, W, H)
                     const win = tapWinner(px, py)
                     if (win && win !== w.id) {
                       const el = host.querySelector(`[data-word-id="${CSS.escape(win)}"]`) as HTMLElement | null
