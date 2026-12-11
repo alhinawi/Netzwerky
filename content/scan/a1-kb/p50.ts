@@ -13,7 +13,7 @@ export const p50: ScanPage = {
     { id: 't10a', x: 150, y: 168, w: 498, h: 20, text: 'Eine Mindmap machen. Arbeiten Sie in Gruppen und machen Sie Plakate.', ar: 'نعمل خريطة ذهنية. اشتغلوا في مجموعات واعملوا بوسترات.' },
     { id: 'mm-brot', x: 203, y: 228, w: 72, h: 20, text: 'das Brot', ar: 'das Brot (العيش)' },
     { id: 'mm-wasser', x: 573, y: 240, w: 92, h: 20, text: 'das Wasser', ar: 'das Wasser (المية)' },
-    { id: 'mm-lm', x: 220, y: 288, w: 122, h: 40, text: 'Lebensmittel', ar: 'Lebensmittel (أكل/مؤن)' },
+    { id: 'mm-lm', x: 220, y: 288, w: 122, h: 40, text: 'Lebensmittel', ar: 'أكل / مؤن' },
     { id: 'mm-get', x: 610, y: 306, w: 104, h: 42, text: 'Getränke', ar: 'Getränke (مشروبات)' },
     { id: 'mm-c', x: 363, y: 380, w: 178, h: 48, text: 'Essen und Trinken', ar: 'الأكل والشرب' },
     { id: 'mm-ges', x: 220, y: 488, w: 108, h: 42, text: 'Geschäfte', ar: 'Geschäfte (محلات)' },

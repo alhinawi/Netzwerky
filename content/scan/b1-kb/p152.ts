@@ -20,7 +20,7 @@ export const p152: ScanPage = {
     { id: 'b10', x: 498, y: 278, w: 125, h: 22, text: 'nicht ins Kino', ar: 'مش للسينما' },
     { id: 'b11', x: 691, y: 280, w: 59, h: 25, text: 'gehen.', ar: 'نروح.' },
     { id: 'b12', x: 166, y: 307, w: 34, h: 21, text: 'Wir', ar: 'إحنا' },
-    { id: 'b13', x: 361, y: 309, w: 53, h: 21, text: 'holen', ar: 'هنجيب' },
+    { id: 'b13', x: 361, y: 309, w: 53, h: 21, text: 'holen', ar: 'يجيب / يحضر' },
     { id: 'b14', x: 497, y: 311, w: 47, h: 22, text: 'Sofia', ar: 'صوفيا' },
     { id: 'b15', x: 691, y: 314, w: 25, h: 21, text: 'ab.', ar: '(من المكان).' },
     { id: 'b16', x: 166, y: 341, w: 73, h: 21, text: 'Gestern', ar: 'إمبارح' },

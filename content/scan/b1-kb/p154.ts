@@ -13,7 +13,7 @@ export const p154: ScanPage = {
     { id: 'b3', x: 808, y: 159, w: 316, h: 22, text: 'A2 K1, K3, K4, K7, K10 B1 K1, K2, K5, K7', ar: 'A٢ الفصول ١ و٣ و٤ و٧ و١٠ B١ الفصول ١ و٢ و٥ و٧' },
     { id: 'b4', x: 167, y: 194, w: 95, h: 24, text: 'Hauptsatz', ar: 'الجملة الرئيسية' },
     { id: 'b5', x: 530, y: 198, w: 97, h: 21, text: 'Nebensatz', ar: 'الجملة الفرعية' },
-    { id: 'b6', x: 167, y: 227, w: 36, h: 20, text: 'Ben', ar: 'بن' },
+    { id: 'b6', x: 167, y: 227, w: 36, h: 20, text: 'Ben', ar: 'بِن (اسم)' },
     { id: 'b7', x: 273, y: 227, w: 37, h: 21, text: 'lädt', ar: 'بيعزم' },
     { id: 'b8', x: 349, y: 228, w: 148, h: 25, text: 'die Freunde ein,', ar: 'أصحابه،' },
     { id: 'b9', x: 528, y: 230, w: 39, h: 21, text: 'weil', ar: 'لأن' },

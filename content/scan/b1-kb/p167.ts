@@ -31,7 +31,7 @@ export const p167: ScanPage = {
     { id: 'b87', x: 272, y: 401, w: 24, h: 12, text: 'sie', ar: 'هي (Akkusativ)' },
     { id: 'b88', x: 409, y: 393, w: 23, h: 16, text: 'ihr', ar: 'ليها' },
     { id: 'b89', x: 137, y: 429, w: 28, h: 11, text: 'wir', ar: 'إحنا' },
-    { id: 'b90', x: 272, y: 428, w: 31, h: 12, text: 'uns', ar: 'إحنا (Akkusativ)' },
+    { id: 'b90', x: 272, y: 428, w: 31, h: 12, text: 'uns', ar: 'إحنا (مفعول به) / نفسنا' },
     { id: 'b91', x: 409, y: 425, w: 30, h: 11, text: 'uns', ar: 'لينا' },
     { id: 'b92', x: 137, y: 451, w: 24, h: 16, text: 'ihr', ar: 'إنتو' },
     { id: 'b93', x: 272, y: 451, w: 41, h: 16, text: 'euch', ar: 'إنتو (Akkusativ)' },

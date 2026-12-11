@@ -4,6 +4,9 @@ import path from 'node:path'
 const roots = ['content/scan/a1-kb', 'content/scan/a2-kb', 'content/scan/b1-kb']
 const gloss = {}
 const seen = new Set()
+// boxes the rules below refuse to index, with the reason, printed at the end
+const skipped = new Map()
+const noteSkip = (key, why) => { if (!skipped.has(key)) skipped.set(key, why) }
 for (const dir of roots) {
   for (const f of fs.readdirSync(dir)) {
     if (!/^p\d+\.ts$/.test(f)) continue
@@ -23,7 +26,11 @@ for (const dir of roots) {
         // (a2-kb appendix separable-verb fragments like "ein" -> "laden, er lädt ein, ...")
         // must not become word glosses; tatweel-only placeholders are no gloss either
         // (U+0640 sits inside the Arabic block, so strip it before testing)
-        if (!/[\u0600-\u06FF]/.test(meaning.replace(/\u0640/g, ''))) return
+        // A gloss has to carry at least one Arabic letter. Punctuation-only boxes
+        // ("\u061F"), Latin-only grammar labels ("Pr\u00e4teritum\u060C Perfekt") and
+        // Arabic-Indic digits alone ("B\u0661") are printed fragments or labels, not
+        // translations, and must not become word glosses.
+        if (!/[\u0621-\u064A]/.test(meaning.replace(/\u0640/g, ''))) { noteSkip(de, 'no Arabic letter'); return }
         const words = de.split(/\s+/).filter(Boolean)
         const bare = (w) => w.toLowerCase().replace(/[^a-zäöüß0-9-]/g, '')
         // single-word keys only for clean words: fragment boxes like
@@ -69,7 +76,7 @@ const extra = {
   mit: 'مع / بـ',
   zu: 'لـ / إلى',
   ab: 'من / ابتداءً من',
-  weg: 'بعيد / مش موجود',
+  weg: 'الطريق / بعيد / مش موجود',
   um: 'حوالين / عند (الساعة)',
   fern: 'بعيد',
   statt: 'بدلًا من',
@@ -515,7 +522,7 @@ const extraK5b = {
   'ersten': 'الأول',
   'ganzen': 'كل الـ / طول الـ',
   'hast': 'عندك',
-  'ihrem': 'بتاعته / بتاعتها / بتاعتك',
+  'ihrem': 'بتاعته / بتاعتها / بتاعتك / بتاعهم',
   'ihren': 'بتوعهم / في (Dativ)',
   'ihrer': 'بتاعتهم / بتاعتها',
   'keinen': 'مفيش / ولا',
@@ -533,17 +540,35 @@ for (const [k, v] of Object.entries(extraK5)) {
 }
 fs.mkdirSync('public', { recursive: true })
 
-// The committed file is one entry per line, not minified: a minified rewrite shows
-// up as an eleven-thousand-line diff for a three-word edit. Keep this shape byte for
-// byte, including no trailing newline, so an unchanged build produces no diff at all.
-const serialize = (g) =>
-  '{\n' + Object.entries(g).map(([k, v]) => JSON.stringify(k) + ': ' + JSON.stringify(v)).join(',\n') + '\n}'
 const outPath = 'public/glossary.json'
-const next = serialize(gloss)
 const prev = fs.existsSync(outPath) ? fs.readFileSync(outPath, 'utf8') : ''
 const parse = (t) => { try { return JSON.parse(t) } catch { return null } }
 const prevObj = parse(prev)
-const nextCount = Object.keys(gloss).length
+
+// Union, not replace: a rebuild must never lose an entry. A key that the page data,
+// the official glossary and the tables above do not produce is kept exactly as it is
+// on disk, in its existing order, and every preserved key is printed so the
+// preservation is visible in the run. Existing keys stay first and new keys go last,
+// so a rebuild reads as a small diff rather than a reordering.
+const final = {}
+const preserved = []
+if (prevObj) {
+  for (const [k, v] of Object.entries(prevObj)) {
+    if (k in gloss) final[k] = gloss[k]
+    else { final[k] = v; preserved.push(k) }
+  }
+  for (const [k, v] of Object.entries(gloss)) if (!(k in final)) final[k] = v
+} else {
+  Object.assign(final, gloss)
+}
+
+// The committed file is one entry per line, not minified: a minified rewrite shows up
+// as an eleven-thousand-line diff for a three-word edit. Keep this shape byte for
+// byte, including no trailing newline, so an unchanged build produces no diff at all.
+const serialize = (g) =>
+  '{\n' + Object.entries(g).map(([k, v]) => JSON.stringify(k) + ': ' + JSON.stringify(v)).join(',\n') + '\n}'
+const next = serialize(final)
+const nextCount = Object.keys(final).length
 const prevCount = prevObj ? Object.keys(prevObj).length : 0
 const force = process.argv.includes('--force')
 const strict = process.argv.includes('--strict')
@@ -554,22 +579,29 @@ if (prevObj && nextCount < prevCount * 0.9) {
   process.exit(2)
 }
 
+const added = Object.keys(final).filter((k) => !prevObj || !(k in prevObj)).length
+const dropped = prevObj ? Object.keys(prevObj).filter((k) => !(k in final)).length : 0
+const changed = prevObj ? Object.keys(final).filter((k) => k in prevObj && prevObj[k] !== final[k]).length : 0
+
 if (next === prev) {
   console.log(`public/glossary.json up to date, ${nextCount} entries`)
 } else {
-  const added = Object.keys(gloss).filter((k) => !prevObj || !(k in prevObj)).length
-  const removed = prevObj ? Object.keys(prevObj).filter((k) => !(k in gloss)).length : 0
-  const changed = prevObj ? Object.keys(gloss).filter((k) => k in prevObj && prevObj[k] !== gloss[k]).length : 0
   // Guard two: never replace the committed file in place. Write beside it and say what
   // would change; a person has to pass --force to install it.
   fs.writeFileSync(outPath + '.new', next)
   if (!force) {
-    console.error(`public/glossary.json is out of date: ${added} keys added, ${removed} removed, ${changed} values changed.`)
+    console.error(`public/glossary.json is out of date: ${added} keys added, ${dropped} dropped, ${changed} values changed, ${preserved.length} preserved.`)
     console.error(`the new build is in ${outPath}.new and has NOT been installed. Re-run with --force to replace it.`)
     process.exit(2)
   }
   fs.renameSync(outPath + '.new', outPath)
-  console.log(`public/glossary.json written: ${added} keys added, ${removed} removed, ${changed} values changed, ${nextCount} entries`)
+  console.log(`public/glossary.json written: ${added} keys added, ${dropped} dropped, ${changed} values changed, ${preserved.length} preserved, ${nextCount} entries`)
+}
+if (preserved.length) {
+  console.error(`preserved ${preserved.length} keys the build does not produce (kept from the file on disk): ${preserved.join(', ')}`)
+}
+if (skipped.size) {
+  console.error(`skipped ${skipped.size} boxes that are not glosses: ${[...skipped].map(([k, why]) => `${k} [${why}]`).join(', ')}`)
 }
 // REMINDER: when this output changes, bump the nw-gloss-vN cache key in components/ScanReader.tsx
 

@@ -40,7 +40,7 @@ export const p69: ScanPage = {
     { id: 'w29', x: 150, y: 908, w: 300, h: 30, text: '6. Heute habe ich Geburtstag.', ar: '٦. النهارده عيد ميلادي.' },
     { id: 'w30', x: 992, y: 706, w: 73, h: 28, text: 'werden', ar: 'سوف/هـ (فعل المستقبل)' },
     { id: 'w31', x: 992, y: 735, w: 28, h: 26, text: 'ich', ar: 'أنا' },
-    { id: 'w32', x: 1106, y: 735, w: 62, h: 26, text: 'werde', ar: 'هـ (أنا)' },
+    { id: 'w32', x: 1106, y: 735, w: 62, h: 26, text: 'werde', ar: 'هيبقى' },
     { id: 'w33', x: 992, y: 763, w: 28, h: 26, text: 'du', ar: 'إنت' },
     { id: 'w34', x: 1106, y: 763, w: 49, h: 26, text: 'wirst', ar: 'هـ (إنت)' },
     { id: 'w35', x: 992, y: 792, w: 86, h: 26, text: 'er/es/sie', ar: 'هو/هي' },
