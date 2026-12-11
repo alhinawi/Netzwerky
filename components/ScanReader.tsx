@@ -1542,9 +1542,14 @@ export default function ScanReader({
               onClick={(e) => {
                 e.stopPropagation()
                 // the tap belongs to the box under the finger, not to whichever element
-                // happened to receive the event: resolve the point and hand it over
-                if (e.detail !== 0 && e.currentTarget.offsetParent) {
-                  const host = e.currentTarget.offsetParent as HTMLElement
+                // happened to receive the event: resolve the point and hand it over.
+                // The point is measured against the page element itself, the box the
+                // printed coordinates are laid out in: its rect already carries the
+                // scroll of every ancestor, so a page wrapper that scrolls (a max-height
+                // or an overflow change on .paper) cannot shift the point off the word.
+                // offsetParent would only be that element while it stays positioned.
+                const host = sheetRef.current
+                if (e.detail !== 0 && host) {
                   const hr = host.getBoundingClientRect()
                   if (hr.width > 0 && hr.height > 0) {
                     const px = ((e.clientX - hr.left) / hr.width) * W
