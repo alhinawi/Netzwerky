@@ -22,7 +22,7 @@ const loadTs = (file) => {
   return mod.exports
 }
 
-const { pagePoint } = loadTs('lib/tapPoint.ts')
+const { pagePoint, tapRect } = loadTs('lib/tapPoint.ts')
 const page = loadTs('content/scan/a2-kb/p103.ts').p103
 const W = page.width, H = page.height
 
@@ -74,6 +74,44 @@ for (const [label, scrollTop, scrollLeft] of [['scrollTop 0', 0, 0], ['scrollTop
   check('the miss is the wrapper scroll in page units', Math.abs((goodPy - stalePy) - (SCROLL * H) / renderH) < 0.01,
     `${(goodPy - stalePy).toFixed(1)} printed units for ${SCROLL} rendered px`)
 }
+
+// Regression: a container with internal scroll has a stale top, while its base
+// scan image's rect follows the scroll. A tap just inside a target's top edge must
+// still map into the target; the old container rect maps it to the line above.
+const a1 = loadTs('content/scan/a1-kb/p72.ts').p72
+const a2 = page
+const edgeCase = (pg, id, width, height, scrollTop) => {
+  const targetBox = pg.words.find((b) => b.id === id)
+  const prev = pg.words.find((b) => b.y + b.h === targetBox.y && b.x < targetBox.x + targetBox.w && b.x + b.w > targetBox.x)
+  const renderW = width
+  const renderH = renderW * pg.height / pg.width
+  const container = { left: 0, top: 100, width: renderW, height: renderH }
+  const scan = { ...container, top: container.top - scrollTop }
+  const clientX = scan.left + ((targetBox.x + targetBox.w / 2) / pg.width) * scan.width
+  const clientY = scan.top + (targetBox.y / pg.height) * scan.height + 1
+  const rect = tapRect(container, scan)
+  const { px, py } = pagePoint(clientX, clientY, rect, pg.width, pg.height)
+  const hits = pg.words.filter((b) => px >= b.x && px <= b.x + b.w && py >= b.y && py <= b.y + b.h)
+  const old = pagePoint(clientX, clientY, container, pg.width, pg.height)
+  const oldHits = pg.words.filter((b) => old.px >= b.x && old.px <= b.x + b.w && old.py >= b.y && old.py <= b.y + b.h)
+  check(`${pg.book} ${pg.printed} at ${width}px scroll ${scrollTop}: edge tap hits ${id}`, hits.some((b) => b.id === id),
+    `image rect -> ${hits.map((b) => b.id).join(',') || 'nothing'}`)
+  check(`${pg.book} ${pg.printed} at ${width}px scroll ${scrollTop}: container rect reproduces miss`, !oldHits.some((b) => b.id === id),
+    `container rect -> ${oldHits.map((b) => b.id).join(',') || 'nothing'}${prev ? ` (previous box ${prev.id})` : ''}`)
+}
+for (const [w, h, scroll] of [[360, 640, 10], [320, 568, 9]]) {
+  edgeCase(a1, 'v2', w, h, scroll)
+  edgeCase(a2, 'n5b', w, h, scroll)
+}
+const fallbackContainer = { left: 0, top: 0, width: 100, height: 200 }
+check('missing image falls back to a valid container rect', tapRect(fallbackContainer, null) === fallbackContainer, 'fallback')
+check('zero-width image falls back to a valid container rect', tapRect(fallbackContainer, { left: 0, top: 0, width: 0, height: 100 }) === fallbackContainer, 'fallback')
+check('zero-height image falls back to a valid container rect', tapRect(fallbackContainer, { left: 0, top: 0, width: 100, height: 0 }) === fallbackContainer, 'fallback')
+const rest = { left: 0, top: 0, width: 100, height: 200 }
+const atRest = tapRect(rest, { ...rest })
+const restPoint = pagePoint(25, 40, rest, 100, 200)
+const scanPoint = pagePoint(25, 40, atRest, 100, 200)
+check('base scan rect identical at rest is a no-op', restPoint.px === scanPoint.px && restPoint.py === scanPoint.py, 'same rendered coordinates')
 
 console.log(failed ? `\n${failed} check(s) failed` : '\nall tap-point checks passed')
 process.exit(failed ? 1 : 0)
