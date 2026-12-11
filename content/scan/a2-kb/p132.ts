@@ -55,7 +55,7 @@ export const p132: ScanPage = {
     { id: 'w44', x: 680, y: 718, w: 516, h: 20, text: 'keinen Luxus. Unser Leben ist anstrengend, aber nicht', ar: 'رفاهية. حياتنا متعبة، بس مش' },
     { id: 'w45', x: 680, y: 741, w: 476, h: 30, text: 'stressig. Und das genießen wir“, so Flora Ketterer.', ar: 'مجهدة. وإحنا بنستمتع بده»، بتقول فلورا كيتيرر.' },
     { id: 'w46', x: 521, y: 1278, w: 501, h: 44, text: 'Unser einfaches Leben', ar: 'حياتنا البسيطة' },
-    { id: 'w47', x: 1046, y: 1238, w: 66, h: 32, text: 'Home', ar: 'Home' },
+    { id: 'w47', x: 1046, y: 1238, w: 66, h: 32, text: 'Home', ar: 'الرئيسية' },
     { id: 'w48', x: 1046, y: 1194, w: 136, h: 32, text: 'Das sind wir', ar: 'إحنا مين' },
     { id: 'w49', x: 1046, y: 1149, w: 141, h: 32, text: 'Schwarzwald', ar: 'الغابة السوداء' },
     { id: 'w50', x: 1046, y: 1111, w: 51, h: 32, text: 'Obst', ar: 'فاكهة' },

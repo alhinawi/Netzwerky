@@ -49,7 +49,7 @@ export const p73: ScanPage = {
     { id: 'w39', x: 218, y: 632, w: 62, h: 18, text: 'werde', ar: 'هكون' },
     { id: 'w40', x: 311, y: 628, w: 189, h: 21, text: 'oft in der Bibliothek', ar: 'كتير في المكتبة' },
     { id: 'w41', x: 531, y: 628, w: 47, h: 19, text: 'sein.', ar: 'أكون.' },
-    { id: 'w42', x: 127, y: 663, w: 70, h: 23, text: 'Angelo', ar: 'Angelo' },
+    { id: 'w42', x: 127, y: 663, w: 70, h: 23, text: 'Angelo', ar: 'أنجيلو' },
     { id: 'w43', x: 217, y: 665, w: 46, h: 17, text: 'wird', ar: 'هيكون' },
     { id: 'w44', x: 311, y: 662, w: 176, h: 23, text: 'einen Spaziergang', ar: 'مشوار' },
     { id: 'w45', x: 531, y: 660, w: 82, h: 19, text: 'machen.', ar: 'يعمل.' },

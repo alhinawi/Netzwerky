@@ -143,7 +143,7 @@ export const p163: ScanPage = {
     { id: 's38', text: 'Ortsangaben: Präpositionen mit Akkusativ', ar: 'أماكن: حروف جر مع Akkusativ', words: ['w38'] },
     { id: 's39', text: 'A2 K7', ar: 'A2 ف٧', words: ['w39'] },
     { id: 's40', text: 'Wohin?', ar: 'رايح فين؟', words: ['w40'] },
-    { id: 's41', text: 'durch', ar: 'durch', words: ['w41'] },
+    { id: 's41', text: 'durch', ar: 'durch: خلال / عبر', words: ['w41'] },
     { id: 's42', text: 'Sie geht durch den Park.', ar: 'هي بتمشي من خلال الحديقة.', words: ['w42'] },
     { id: 's43', text: 'Wechselpräpositionen mit Akkusativ oder Dativ', ar: 'حروف جر بتاخد Akkusativ أو Dativ حسب المعنى', words: ['w43'] },
     { id: 's44', text: 'A1 K7, K9 A2 K10', ar: 'A1 ف٧ و٩ و A2 ف١٠', words: ['w44'] },
