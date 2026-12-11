@@ -21,7 +21,7 @@ export const p152: ScanPage = {
     { id: 'lbl2', x: 151, y: 713, w: 413, h: 25, text: 'Position 1 | Position 2', ar: 'الموضع ١ | الموضع ٢' },
     { id: 'r2', x: 138, y: 750, w: 550, h: 28, text: 'Im Aussagesatz steht das Subjekt vor oder nach dem Verb.', ar: 'في الجملة الخبرية الفاعل بييجي قبل الفعل أو بعده.' },
     { id: 's3', x: 138, y: 815, w: 124, h: 28, text: 'W-Fragen', ar: 'أسئلة الاستفهام (W)' },
-    { id: 'ref3', x: 956, y: 815, w: 162, h: 25, text: 'K1, K5, K6, K10, K12', ar: 'فصول ١، ٥، ٦، ١٠، ١٢' },
+    { id: 'ref3', x: 956, y: 804, w: 162, h: 17, text: 'K1, K5, K6, K10, K12', ar: 'فصول ١، ٥، ٦، ١٠، ١٢' },
     { id: 'tb3', x: 144, y: 839, w: 640, h: 182, text: 'Wie heißen Sie? | Welche Sprachen sprichst du? | Wen hast du zur Party eingeladen? | Wann kannst du kommen? | Was bringst du mit?', ar: 'اسم حضرتك إيه؟ | بتتكلم أنهي لغات؟ | عزمت مين على الحفلة؟ | تقدر تيجي امتى؟ | هتجيب إيه معاك؟' },
     { id: 'tb3r', x: 837, y: 839, w: 275, h: 182, text: 'Ich heiße Oliver Hansen. | Spanisch und Deutsch. | Meine Freunde. | Um acht. | Ich bringe einen Kuchen mit.', ar: 'اسمي أوليفر هانسن. | إسباني وألماني. | صحابي. | الساعة ٨. | هجيب معايا كيكة.' },
     { id: 'lbl3', x: 149, y: 1035, w: 605, h: 25, text: 'Position 1 | Position 2 | Satzende', ar: 'الموضع ١ | الموضع ٢ | آخر الجملة' },

@@ -28,7 +28,7 @@ export const p162: ScanPage = {
     { id: 'xwa', x: 265, y: 725, w: 115, h: 20, text: 'Wortakzent', ar: 'النَّبْر (تشديد الصوت في الكلمة)' },
     { id: 'xk', x: 488, y: 728, w: 72, h: 20, text: 'Kapitel', ar: 'الفصل' },
     { id: 'd1', x: 820, y: 318, w: 290, h: 30, text: 'Balkon, der, -e', ar: 'البلكونة' },
-    { id: 'd2', x: 820, y: 353, w: 290, h: 30, text: 'Bauch, der, -¨e', ar: 'البطن' },
+    { id: 'd2', x: 820, y: 352, w: 290, h: 18, text: 'Bauch, der, -¨e', ar: 'البطن' },
     { id: 'd3', x: 820, y: 380, w: 290, h: 17, text: 'bald', ar: 'قريب / عن قريب' },
     { id: 'd4', x: 820, y: 408, w: 290, h: 58, text: 'bekommen, er bekommt, hat bekommen', ar: 'يستلم / ياخد' },
     { id: 'd5', x: 820, y: 463, w: 290, h: 48, text: 'alle (Die S-Bahn fährt alle 10 Minuten.)', ar: 'كل (القطار بيتحرك كل ١٠ دقايق)' },

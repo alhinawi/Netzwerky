@@ -34,7 +34,7 @@ export const p98: ScanPage = {
     { id: 'i16a', x: 209, y: 1404, w: 660, h: 30, text: 'Der arme Luca. Sehen Sie Szene 20. Was ist richtig? Kreuzen Sie an.', ar: 'لوكا المسكين. شوفوا المشهد 20. إيه الصح؟ علّموا.' },
     { id: 't161', x: 213, y: 1449, w: 605, h: 24, text: '1. Die Freunde möchten Luca weiter helfen. / nicht mehr helfen.', ar: '١. الأصحاب عايزين يساعدوا لوكا أكتر. / مش عايزين يساعدوه تاني.' },
     { id: 't162', x: 213, y: 1476, w: 564, h: 24, text: '2. Luca geht es nicht sehr schlecht. / sehr schlecht.', ar: '٢. لوكا حالته مش وحشة أوي. / حالته وحشة جداً.' },
-    { id: 't163', x: 213, y: 1503, w: 729, h: 24, text: '3. Luca bleibt auf dem Sofa. / steht auf und geht zu seinen Freunden.', ar: '٣. لوكا بيفضل على الكنبة. / بيقوم ويروح لأصحابه.' },
+    { id: 't163', x: 213, y: 1503, w: 729, h: 18, text: '3. Luca bleibt auf dem Sofa. / steht auf und geht zu seinen Freunden.', ar: '٣. لوكا بيفضل على الكنبة. / بيقوم ويروح لأصحابه.' },
     { id: 't164', x: 213, y: 1523, w: 674, h: 28, text: '4. Luca versteht den Spaß. / versteht den Spaß nicht.', ar: '٤. لوكا فاهم الهزار. / مش فاهم الهزار.' },
     { id: 'i16b', x: 213, y: 1577, w: 660, h: 30, text: 'Arbeiten Sie zu viert. Verteilen Sie die Rollen und spielen Sie Szene 18–20.', ar: 'اشتغلوا أربعة أربعة. وزّعوا الأدوار ومثّلوا المشاهد 18-20.' },
   ],
