@@ -10,9 +10,9 @@
     "pretypecheck": "node scripts/build-registry.mjs && node scripts/build-transcripts.mjs",
     "typecheck": "tsc --noEmit",
     "start": "next start",
-    "check:overlaps": "node scripts/validate-scan-overlaps.mjs",
+    "check:tap-loss": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-tap-loss.mjs",
   "check:glossary": "node scripts/validate-glossary.mjs",
-  "check": "npm run check:overlaps && npm run check:glossary && npm run check:tap-point && npm run check:names",
+  "check": "npm run check:tap-loss && npm run check:glossary && npm run check:tap-point && npm run check:names",
   "check:tts-allow": "node scripts/check-tts-allow.mjs",
   "check:tap-point": "node scripts/test-tap-point.mjs",
   "check:names": "node scripts/test-names.mjs"

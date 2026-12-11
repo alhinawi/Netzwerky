@@ -611,9 +611,9 @@ if (skipped.size) {
 // Pass --strict to make a failing gate fatal.
 const { execFileSync } = await import('node:child_process')
 let gateFailed = false
-for (const script of ['scripts/validate-glossary.mjs', 'scripts/validate-scan-overlaps.mjs']) {
+for (const script of ['scripts/validate-glossary.mjs', 'scripts/validate-tap-loss.mjs']) {
   try {
-    const out = execFileSync('node', [script], { encoding: 'utf8' })
+    const out = execFileSync('node', ['--disable-warning=MODULE_TYPELESS_PACKAGE_JSON', script], { encoding: 'utf8' })
     console.log(out.trim())
   } catch (e) {
     gateFailed = true
