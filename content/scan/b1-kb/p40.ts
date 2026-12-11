@@ -32,7 +32,7 @@ export const p40: ScanPage = {
     { id: 'b22', x: 1004, y: 1170, w: 48, h: 40, text: '19', ar: '١٩' },
     { id: 'b23', x: 897, y: 1294, w: 48, h: 40, text: '20', ar: '٢٠' },
     { id: 'b24', x: 1094, y: 1365, w: 28, h: 22, text: '21', ar: '٢١' },
-    { id: 'b25', x: 812, y: 455, w: 150, h: 24, text: 'SIGMA DELTA PLUS', ar: 'SIGMA DELTA PLUS' },
+    { id: 'b25', x: 812, y: 455, w: 150, h: 24, text: 'SIGMA DELTA PLUS', ar: 'سيجما دلتا بلس' },
     { id: 'b26', x: 963, y: 1300, w: 148, h: 40, text: 'Atmen Sie durch!', ar: 'خدوا نفس!' },
     { id: 'b27', x: 210, y: 1539, w: 408, h: 32, text: '1. So geht das nicht! Wenn Sie grillen, ...', ar: '١. كده ماينفعش! لما حضرتكم بتشووا، ...' },
   ],

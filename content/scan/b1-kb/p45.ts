@@ -24,7 +24,7 @@ export const p45: ScanPage = {
     { id: 'b15', x: 181, y: 1227, w: 685, h: 26, text: 'Hören Sie noch einmal. Arbeiten Sie zu viert. Jede/r wählt', ar: 'اسمعوا تاني. اشتغلوا في مجموعات من أربعة. كل واحد يختار' },
     { id: 'b16', x: 180, y: 1260, w: 677, h: 26, text: 'einen Beruf und macht Notizen dazu. Informieren Sie sich', ar: 'وظيفة ويكتب ملاحظات عنها. بعدين' },
     { id: 'b17', x: 180, y: 1290, w: 170, h: 24, text: 'dann gegenseitig.', ar: 'قولوا لبعض اللي عرفتوه.' },
-    { id: 'b18', x: 771, y: 1305, w: 140, h: 22, text: 'Lena Mersa, 35', ar: 'Lena Mersa, 35' },
+    { id: 'b18', x: 771, y: 1305, w: 140, h: 22, text: 'Lena Mersa, 35', ar: 'لينا ميرسا، 35' },
     { id: 'b19', x: 181, y: 1326, w: 370, h: 24, text: 'Mechatronikerin: schwere Arbeit, ...', ar: 'فنية ميكاترونيكس: شغل تقيل، ...' },
     { id: 'b20', x: 52, y: 1380, w: 32, h: 18, text: '9–11', ar: '٩–١١' },
     { id: 'b21', x: 139, y: 1381, w: 595, h: 26, text: '3 Was ist in Ihrem (Wunsch-)Beruf wichtig? Was muss man', ar: '٣ إيه المهم في وظيفتك (وظيفة أحلامك)؟ لازم الواحد' },
