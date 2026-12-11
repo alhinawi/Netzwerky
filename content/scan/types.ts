@@ -26,6 +26,10 @@ export type ScanField = Box & {
   group: string
   /** expected answer; leave empty when the official key does not cover the item */
   answer?: string
+  /** an item the book leaves open: no official key covers either option, so the reader
+      shows it as ungraded and keeps it out of the exercise total (never inferred from a
+      missing key: only the boxes marked here are ungraded) */
+  ungraded?: boolean
   label?: string
   kind?: 'text' | 'select' | 'check'
   options?: string[]
