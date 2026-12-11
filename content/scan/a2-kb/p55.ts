@@ -15,7 +15,7 @@ export const p55: ScanPage = {
     { id: 'w5', x: 151, y: 1402, w: 93, h: 21, text: 'Person 3:', ar: 'الشخص ٣:' },
     { id: 'w6', x: 106, y: 1471, w: 21, h: 25, text: 'd', ar: 'د' },
     { id: 'w7', x: 149, y: 1459, w: 656, h: 38, text: 'Was ist für Sie noch wichtig in einer Stadt? Sammeln Sie im Kurs.', ar: 'إيه كمان مهم بالنسبالكم في المدينة؟ اجمعوا أفكار في الكورس.' },
-    { id: 'w8', x: 170, y: 1529, w: 387, h: 33, text: 'Ich finde eine Universität sehr wichtig.', ar: 'أنا شايف إن الجامعة مهمة جدًا.' },
+    { id: 'w8', x: 170, y: 1533, w: 387, h: 24, text: 'Ich finde eine Universität sehr wichtig.', ar: 'أنا شايف إن الجامعة مهمة جدًا.' },
     { id: 'w9', x: 171, y: 1559, w: 356, h: 30, text: 'Da können die Leute studieren und …', ar: 'هناك الناس يقدروا يدرسوا و …' },
     { id: 'w10', x: 677, y: 1557, w: 349, h: 24, text: 'Eine Stadt braucht eine Feuerwehr.', ar: 'المدينة محتاجة فرقة مطافي.' },
     { id: 'w11', x: 755, y: 1588, w: 191, h: 22, text: 'Und Parks, denn …', ar: 'وحدائق، لأن …' },

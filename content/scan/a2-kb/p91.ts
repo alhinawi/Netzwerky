@@ -30,9 +30,9 @@ export const p91: ScanPage = {
     { id: 'vid', x: 38, y: 1485, w: 38, h: 24, text: 'Video 20', ar: 'فيديو 20' },
     { id: 't2a', x: 158, y: 1470, w: 870, h: 40, text: 'Sprechen Sie zu zweit. Machen Sie Notizen und berichten Sie im Kurs von Ihrem Partner /', ar: 'اتكلموا اتنين اتنين. اكتبوا ملاحظات وقولوا للكورس عن شريككم /' },
     { id: 't2b', x: 158, y: 1515, w: 155, h: 30, text: 'Ihrer Partnerin.', ar: 'شريكتكم.' },
-    { id: 'b0', x: 158, y: 1552, w: 466, h: 34, text: '- Was haben Sie wann gelernt (zwei Beispiele)?', ar: '- إيه اللي اتعلمته وإمتى (مثالين)؟' },
-    { id: 'b1', x: 158, y: 1583, w: 288, h: 34, text: '- Wie haben Sie das gelernt?', ar: '- اتعلمته إزاي؟' },
-    { id: 'b2', x: 158, y: 1612, w: 388, h: 34, text: '- Was war einfach? Was war schwierig?', ar: '- إيه كان سهل؟ وإيه كان صعب؟' },
+    { id: 'b0', x: 158, y: 1552, w: 466, h: 30, text: '- Was haben Sie wann gelernt (zwei Beispiele)?', ar: '- إيه اللي اتعلمته وإمتى (مثالين)؟' },
+    { id: 'b1', x: 158, y: 1591, w: 288, h: 21, text: '- Wie haben Sie das gelernt?', ar: '- اتعلمته إزاي؟' },
+    { id: 'b2', x: 158, y: 1615, w: 388, h: 28, text: '- Was war einfach? Was war schwierig?', ar: '- إيه كان سهل؟ وإيه كان صعب؟' },
     { id: 'b3', x: 158, y: 1640, w: 452, h: 34, text: '- Was möchten Sie gern noch lernen? Warum?', ar: '- إيه اللي عايز تتعلمه كمان؟ ليه؟' },
   ],
   audio: [

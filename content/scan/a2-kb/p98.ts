@@ -9,7 +9,7 @@ export const p98: ScanPage = {
   height: 1735,
   words: [
     { id: 'w1', x: 207, y: 57, w: 165, h: 20, text: 'hören und sehen', ar: 'سمع وشوف' },
-    { id: 'w2', x: 209, y: 139, w: 358, h: 41, text: 'Die Netzwerk-WG', ar: 'سكن الطلبة "نتزفرك"' },
+    { id: 'w2', x: 209, y: 141, w: 358, h: 38, text: 'Die Netzwerk-WG', ar: 'سكن الطلبة "نتزفرك"' },
     { id: 'w3', x: 209, y: 173, w: 631, h: 60, text: 'Wie lernen Sie Wörter? Markieren Sie und sprechen Sie im Kurs.', ar: 'إزاي بتتعلّم الكلمات؟ علّم واتكلم في الكورس.' },
     { id: 'w4', x: 226, y: 262, w: 283, h: 26, text: '1. im Kurs mit anderen lernen', ar: '١. أتعلّم في الكورس مع ناس تانيين' },
     { id: 'w5', x: 618, y: 233, w: 238, h: 54, text: '7. Videos/Filme sehen', ar: '٧. أتفرّج على فيديوهات/أفلام' },

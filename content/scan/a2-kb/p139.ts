@@ -45,7 +45,7 @@ export const p139: ScanPage = {
     { id: 'q3', x: 918, y: 651, w: 182, h: 23, text: 'Ärgert dich etwas?', ar: 'فيه حاجة مضايقاك؟' },
     { id: 'q4', x: 775, y: 683, w: 73, h: 22, text: 'So was!', ar: 'يا سلام!' },
     { id: 'q4b', x: 918, y: 678, w: 282, h: 25, text: 'Das ist ja eine Überraschung.', ar: 'دي مفاجأة بقى.' },
-    { id: 'ic5', x: 35, y: 826, w: 26, h: 26, text: '🔊', ar: 'صوت' },
+    { id: 'ic5', x: 35, y: 827, w: 26, h: 22, text: '🔊', ar: 'صوت' },
     { id: 'ic5b', x: 55, y: 826, w: 26, h: 26, text: '💬', ar: 'حوار' },
     { id: 'n5a', x: 88, y: 826, w: 40, h: 28, text: '5 a', ar: '٥ أ' },
     { id: 't5', x: 152, y: 827, w: 523, h: 26, text: 'Aussprache: Rückfragen. Hören Sie und lesen Sie mit.', ar: 'النطق: الأسئلة الرجعية. اسمعوا واقروا معاهم.' },

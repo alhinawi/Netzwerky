@@ -10,7 +10,7 @@ export const p62: ScanPage = {
   words: [
     { id: 'h5', x: 35, y: 41, w: 32, h: 28, text: '5', ar: '٥' },
     { id: 'h1', x: 190, y: 54, w: 168, h: 26, text: 'hören und sehen', ar: 'سمع وشوف' },
-    { id: 'ti', x: 192, y: 138, w: 368, h: 50, text: 'Die Netzwerk-WG', ar: 'شقة نتسفيرك المشتركة' },
+    { id: 'ti', x: 192, y: 145, w: 368, h: 37, text: 'Die Netzwerk-WG', ar: 'شقة نتسفيرك المشتركة' },
     { id: 'v12', x: 62, y: 204, w: 38, h: 28, text: '12', ar: '١٢' },
     { id: 'n10', x: 107, y: 203, w: 36, h: 28, text: '10', ar: '١٠' },
     { id: 'a10', x: 150, y: 203, w: 18, h: 28, text: 'a', ar: 'أ' },

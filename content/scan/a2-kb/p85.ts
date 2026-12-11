@@ -23,7 +23,7 @@ export const p85: ScanPage = {
     { id: 'w13', x: 121, y: 1020, w: 900, h: 62, text: 'b Arbeiten Sie zu zweit. Welche Informationen finden Sie zu den Lösungsvorschlägen im Text? Machen Sie Notizen.', ar: 'ب اشتغلوا اتنين مع بعض. أنهي معلومات هتلاقوها عن الحلول المقترحة في النص؟ اكتبوا ملاحظات.' },
     { id: 'w14', x: 125, y: 1114, w: 990, h: 64, text: 'c Wechseln Sie den Partner / die Partnerin und diskutieren Sie über die verschiedenen Lösungsvorschläge. Was ist positiv, was negativ?', ar: 'ج غيّروا الزميل واتناقشوا في الحلول المقترحة المختلفة. إيه الإيجابي وإيه السلبي؟' },
     { id: 'w15', x: 190, y: 1244, w: 95, h: 22, text: 'allgemein', ar: 'عمومًا' },
-    { id: 'w16', x: 479, y: 1237, w: 65, h: 22, text: 'positiv', ar: 'إيجابي' },
+    { id: 'w16', x: 479, y: 1239, w: 65, h: 21, text: 'positiv', ar: 'إيجابي' },
     { id: 'w17', x: 802, y: 1233, w: 70, h: 22, text: 'negativ', ar: 'سلبي' },
     { id: 'w18', x: 192, y: 1268, w: 268, h: 24, text: 'Ich bin der Meinung, dass ...', ar: 'أنا رأيي إن ...' },
     { id: 'w19', x: 192, y: 1298, w: 172, h: 22, text: 'Ich meine, dass ...', ar: 'أنا شايف إن ...' },

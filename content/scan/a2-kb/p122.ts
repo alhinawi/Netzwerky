@@ -100,7 +100,7 @@ export const p122: ScanPage = {
     { id: 'o8', x: 930, y: 1528, w: 282, h: 21, text: 'Ich habe auch schon gehört,', ar: 'أنا كمان سمعت' },
     { id: 'o9', x: 948, y: 1563, w: 81, h: 13, text: 'dass …', ar: 'إن …' },
     { id: 'n11d', x: 210, y: 1619, w: 26, h: 28, text: 'd', ar: 'د' },
-    { id: 'rc1', x: 247, y: 1632, w: 875, h: 36, text: 'Recherchieren Sie Informationen zu Haustieren in Ihrem Land und vergleichen Sie mit den', ar: 'ابحث عن معلومات عن الحيوانات الأليفة في بلدك وقارنها بـ' },
+    { id: 'rc1', x: 247, y: 1627, w: 875, h: 71, text: 'Recherchieren Sie Informationen zu Haustieren in Ihrem Land und vergleichen Sie mit den', ar: 'ابحث عن معلومات عن الحيوانات الأليفة في بلدك وقارنها بـ' },
     { id: 'rc2', x: 247, y: 1656, w: 747, h: 45, text: 'Informationen in 11b. Präsentieren Sie drei interessante Ergebnisse im Kurs.', ar: 'المعلومات في 11b. قدّم تلات نتايج مثيرة في الكورس.' },
   ],
   audio: [

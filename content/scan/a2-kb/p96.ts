@@ -9,7 +9,7 @@ export const p96: ScanPage = {
   height: 1735,
   words: [
     { id: 'w1', x: 210, y: 57, w: 232, h: 22, text: 'ein Interview verstehen', ar: 'فهم مقابلة' },
-    { id: 'w2', x: 211, y: 146, w: 399, h: 38, text: 'Voneinander lernen', ar: 'نتعلّم من بعض' },
+    { id: 'w2', x: 211, y: 149, w: 399, h: 33, text: 'Voneinander lernen', ar: 'نتعلّم من بعض' },
     { id: 'w3', x: 212, y: 175, w: 1017, h: 58, text: 'Sehen Sie die Fotos an und lesen Sie die Texte. Welche Informationen über das Projekt bekommen Sie?', ar: 'بُص على الصور واقرا النصوص. إيه المعلومات اللي بتاخدها عن المشروع؟' },
     { id: 'w4', x: 231, y: 264, w: 491, h: 46, text: 'Nachbarn für Nachbarn', ar: 'جيران لجيرانهم' },
     { id: 'w5', x: 808, y: 258, w: 338, h: 47, text: 'Wir machen das Leben in', ar: 'إحنا بنخلّي الحياة في' },

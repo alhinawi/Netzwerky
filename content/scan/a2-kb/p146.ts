@@ -21,7 +21,7 @@ export const p146: ScanPage = {
     { id: 'w10', x: 64, y: 499, w: 279, h: 28, text: 'lösen Sie sie.', ar: 'حلّوها.' },
     { id: 'w11', x: 521, y: 267, w: 362, h: 28, text: 'Sie und das andere Paar dürfen jede', ar: 'إنتو والزوج التاني مسموح لكم تحلوا كل' },
     { id: 'w12', x: 521, y: 295, w: 362, h: 28, text: 'Aufgabe nur einmal lösen.', ar: 'مهمة مرة واحدة بس.' },
-    { id: 'w13', x: 521, y: 350, w: 362, h: 28, text: 'Wenn Sie die Aufgabe richtig lösen,', ar: 'لو حليتوا المهمة صح،' },
+    { id: 'w13', x: 521, y: 353, w: 362, h: 24, text: 'Wenn Sie die Aufgabe richtig lösen,', ar: 'لو حليتوا المهمة صح،' },
     { id: 'w14', x: 521, y: 377, w: 362, h: 28, text: 'bleiben Sie stehen. Wenn Sie die Auf-', ar: 'هتفضلوا مكانكم. لو حليتوها' },
     { id: 'w15', x: 521, y: 405, w: 362, h: 28, text: 'gabe falsch lösen, gehen Sie ein Feld', ar: 'غلط، هترجعوا خانة' },
     { id: 'w16', x: 521, y: 433, w: 139, h: 28, text: 'zurück.', ar: 'لورا.' },

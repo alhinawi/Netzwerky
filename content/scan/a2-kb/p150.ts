@@ -10,7 +10,7 @@ export const p150: ScanPage = {
   height: 1755,
   words: [
     { id: 'w1', x: 192, y: 39, w: 195, h: 47, text: 'Plattform', ar: 'منصة (مراجعة)' },
-    { id: 'w2', x: 195, y: 145, w: 348, h: 50, text: 'Poesie und Prosa', ar: 'شعر ونثر' },
+    { id: 'w2', x: 195, y: 152, w: 348, h: 34, text: 'Poesie und Prosa', ar: 'شعر ونثر' },
     { id: 'w3', x: 128, y: 203, w: 50, h: 33, text: '7 a', ar: '٧ أ' },
     { id: 'w4', x: 200, y: 184, w: 904, h: 31, text: 'Wohnen. Hören und lesen Sie die Gedichte. Wählen Sie je ein Foto, das besonders gut zu', ar: 'السكن. اسمعوا واقروا القصايد. اختاروا لكل قصيدة صورة بتناسبها أوي.' },
     { id: 'w5', x: 200, y: 225, w: 362, h: 31, text: 'dem Gedicht passt. Begründen Sie.', ar: 'وضّحوا السبب.' },

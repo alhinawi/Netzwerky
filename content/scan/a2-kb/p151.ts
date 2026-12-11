@@ -28,7 +28,7 @@ export const p151: ScanPage = {
     { id: 'w17', x: 133, y: 558, w: 469, h: 30, text: 'Wann/Wo fühlen Sie sich daheim? Erzählen Sie.', ar: 'إمتى/فين بتحسوا إنكم في بيتكم؟ احكوا.' },
     { id: 'w18', x: 110, y: 597, w: 898, h: 30, text: 'Ich wohne im siebten Stock. Immer wenn ich nach Hause komme, drücke ich auf den Knopf', ar: 'أنا ساكن في الدور السابع. كل ما أرجع البيت بدوس على زرار الأسانسير.' },
     { id: 'w19', x: 152, y: 627, w: 828, h: 30, text: 'für den Lift. Wenn der Lift da ist, macht es „Bing!“. Dann weiß ich: Ich bin zu Hause.', ar: 'لما الأسانسير يوصل بيقول "بينج!". ساعتها أعرف: أنا في البيت.' },
-    { id: 'w20', x: 428, y: 696, w: 732, h: 30, text: 'Wenn ich nach Hause komme, ziehe ich als Erstes meine Lieblingshose an.', ar: 'لما أرجع البيت، أول حاجة ألبس بنطلوني المفضل.' },
+    { id: 'w20', x: 428, y: 701, w: 732, h: 19, text: 'Wenn ich nach Hause komme, ziehe ich als Erstes meine Lieblingshose an.', ar: 'لما أرجع البيت، أول حاجة ألبس بنطلوني المفضل.' },
     { id: 'w21', x: 476, y: 724, w: 690, h: 30, text: 'Sie ist schon sehr alt und nicht sehr schön, aber super bequem.', ar: 'هو قديم أوي ومش حلو أوي، بس مريح جداً.' },
     { id: 'w22', x: 99, y: 804, w: 41, h: 30, text: 'c', ar: 'ج' },
     { id: 'w23', x: 138, y: 804, w: 773, h: 30, text: 'Daheim bin ich, wenn ... Scheiben Sie drei Sätze.', ar: 'أنا في بيتي لما ... اكتبوا ٣ جمل. (مكتوب Scheiben في الكتاب كما هو)' },

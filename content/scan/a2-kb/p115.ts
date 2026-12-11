@@ -31,7 +31,7 @@ export const p115: ScanPage = {
     { id: 't20', x: 577, y: 1205, w: 400, h: 15, text: 'dass er so viele hohe Berge gesehen hat.', ar: 'إنه شاف جبال عالية كتير أوي.' },
     { id: 't21', x: 577, y: 1238, w: 417, h: 16, text: 'dass die Wanderung in Meran zu Ende war.', ar: 'إن المشي خلص في ميران.' },
     { id: 't22', x: 108, y: 1325, w: 18, h: 13, text: 'C', ar: 'ج' },
-    { id: 't23', x: 148, y: 1301, w: 964, h: 40, text: 'Recherchieren Sie zu zweit einen Wanderweg. Machen Sie eine Info-Box wie im Beispiel bei Bild A.', ar: 'ابحثوا اتنين اتنين عن طريق مشي. اعملوا بوكس معلومات زي المثال في صورة A.' },
+    { id: 't23', x: 148, y: 1297, w: 964, h: 72, text: 'Recherchieren Sie zu zweit einen Wanderweg. Machen Sie eine Info-Box wie im Beispiel bei Bild A.', ar: 'ابحثوا اتنين اتنين عن طريق مشي. اعملوا بوكس معلومات زي المثال في صورة A.' },
     { id: 't24', x: 148, y: 1333, w: 661, h: 35, text: 'Stellen Sie die Route und zwei Stationen vor. Zeigen Sie auch Fotos.', ar: 'قدّموا المسار ومحطتين. وروا صور كمان.' },
     { id: 't25', x: 172, y: 1453, w: 152, h: 13, text: 'Fakten nennen', ar: 'اذكر حقائق' },
     { id: 't26', x: 172, y: 1478, w: 307, h: 15, text: 'Der Weg führt von … nach …', ar: 'الطريق بيوصل من … لـ …' },
