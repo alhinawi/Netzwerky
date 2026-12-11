@@ -1493,8 +1493,16 @@ export default function ScanReader({
                   aria-describedby={f.example ? `exd-${f.id}` : undefined}
                   aria-pressed={on}
                   data-ungraded={f.ungraded ? '1' : undefined}
+                  data-example={f.example ? '1' : undefined}
                   className={`absolute z-10 grid place-items-center rounded-sm border-2 ${
-                    f.ungraded
+                    // a printed example: a dashed edge as well as its own colour, so it reads
+                    // as "the book did this one" without relying on colour, and never looks
+                    // like the solid slate of an item the book leaves open
+                    f.example
+                      ? on
+                        ? 'border-dashed border-amber-700 bg-amber-200 text-amber-900'
+                        : 'border-dashed border-amber-600 bg-amber-50/70'
+                      : f.ungraded
                       ? on
                         ? 'border-slate-400 bg-slate-200 text-slate-600'
                         : 'border-neutral-400 bg-white/70'
