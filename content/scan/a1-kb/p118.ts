@@ -36,7 +36,7 @@ export const p118: ScanPage = {
     { id: 'g5', x: 761, y: 1452, w: 316, h: 20, text: 'Partizip II: regelmäßige Verben', ar: 'التصريف التاني: الأفعال المنتظمة' },
     { id: 'g6', x: 761, y: 1482, w: 193, h: 17, text: 'machen gemacht', ar: 'يعمل / عمل' },
     { id: 'g7', x: 761, y: 1508, w: 303, h: 16, text: 'ebenso: planen, holen, schmecken …', ar: 'نفس الشيء: يخطط، يجيب، يكون طعمه …' },
-    { id: 'g8', x: 761, y: 1516, w: 193, h: 28, text: 'reden geredet', ar: 'يتكلم / اتكلم' },
+    { id: 'g8', x: 761, y: 1537, w: 193, h: 17, text: 'reden geredet', ar: 'يتكلم / اتكلم' },
     { id: 'g9', x: 761, y: 1538, w: 275, h: 28, text: 'ebenso: arbeiten, warten …', ar: 'نفس الشيء: يشتغل، يستنى …' },
   ],
   audio: [],

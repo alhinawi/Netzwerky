@@ -24,7 +24,7 @@ export const p95: ScanPage = {
     { id: 'b4', x: 193, y: 805, w: 495, h: 16, text: '4. Den Hustensaft müssen Sie abends nehmen.', ar: '٤. شربات الكحة لازم تاخده بالليل.' },
     { id: 'b5', x: 193, y: 833, w: 440, h: 16, text: '5. Sie dürfen kurz duschen, das geht.', ar: '٥. ممكن تاخد دش سريع، ده ينفع.' },
     { id: 'b6', x: 193, y: 860, w: 454, h: 16, text: '6. Sie dürfen viel trinken. Tee ist gut.', ar: '٦. ممكن تشرب كتير. الشاي كويس.' },
-    { id: 'b7', x: 193, y: 868, w: 647, h: 28, text: '7. Mit Fieber dürfen Sie nicht baden oder Ihre Haare waschen.', ar: '٧. وانت عندك سخونية ممنوع تستحمى أو تغسل شعرك.' },
+    { id: 'b7', x: 193, y: 887, w: 647, h: 15, text: '7. Mit Fieber dürfen Sie nicht baden oder Ihre Haare waschen.', ar: '٧. وانت عندك سخونية ممنوع تستحمى أو تغسل شعرك.' },
     { id: 'b8', x: 193, y: 892, w: 660, h: 28, text: '8. Nehmen Sie zweimal täglich eine Tablette gegen die Schmerzen.', ar: '٨. خد قرص مرتين في اليوم ضد الألم.' },
     { id: 'b9', x: 193, y: 916, w: 578, h: 30, text: '9. Sie dürfen nicht arbeiten. Bleiben Sie zu Hause.', ar: '٩. ممنوع تشتغل. اقعد في البيت.' },
     { id: 'gm1', x: 881, y: 658, w: 337, h: 30, text: 'müssen – nicht dürfen – dürfen', ar: 'لازم – ممنوع – مسموح' },
