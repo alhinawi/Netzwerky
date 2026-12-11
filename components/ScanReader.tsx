@@ -22,7 +22,7 @@ import ALS_OVERRIDES from '@/content/scan/als-gloss.json'
 import { noteFor, trackIdOf, transcriptFor } from '@/content/transcripts'
 import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
-import { pagePoint } from '@/lib/tapPoint'
+import { pagePoint, tapRect } from '@/lib/tapPoint'
 import { tapName, type NameKind } from '@/lib/names'
 import { rememberLastPage } from '@/lib/lastPage'
 
@@ -1548,14 +1548,17 @@ export default function ScanReader({
                 e.stopPropagation()
                 // the tap belongs to the box under the finger, not to whichever element
                 // happened to receive the event: resolve the point and hand it over.
-                // The point is measured against the page element itself, the box the
-                // printed coordinates are laid out in: its rect already carries the
-                // scroll of every ancestor, so a page wrapper that scrolls (a max-height
-                // or an overflow change on .paper) cannot shift the point off the word.
-                // offsetParent would only be that element while it stays positioned.
+                // The base scan image moves with the container's internal scroll, so
+                // its rect keeps the printed point aligned with the word. If the scan
+                // has not loaded (or failed), use the container rect as a safe fallback.
                 const host = sheetRef.current
                 if (e.detail !== 0 && host) {
-                  const hr = host.getBoundingClientRect()
+                  const containerRect = host.getBoundingClientRect()
+                  const scan = pageImg.current
+                  const scanRect = scan?.complete && scan.naturalWidth > 0
+                    ? scan.getBoundingClientRect()
+                    : null
+                  const hr = tapRect(containerRect, scanRect)
                   if (hr.width > 0 && hr.height > 0) {
                     const { px, py } = pagePoint(e.clientX, e.clientY, hr, W, H)
                     const win = tapWinner(px, py)
