@@ -1475,7 +1475,7 @@ export default function ScanReader({
                 <span
                   key={'sc-' + g.key}
                   className="pointer-events-none absolute z-20 rounded bg-slate-600 px-1 font-bold text-white"
-                  style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: pct(26, W), lineHeight: 1.1 }}
+                  style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: 'clamp(10px, 2.4vw, 13px)', lineHeight: 1.15 }}
                 >
                   {t('ungraded')}
                 </span>
@@ -1487,7 +1487,7 @@ export default function ScanReader({
                 <span
                   key={'sc-' + g.key}
                   className={`pointer-events-none absolute z-20 rounded px-1 font-bold ${good ? 'bg-emerald-600 text-white' : 'bg-nw text-white'}`}
-                  style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: pct(30, W), lineHeight: 1.1 }}
+                  style={{ left: pct(W - 140, W), top: pct(g.y + 12, H), fontSize: 'clamp(11px, 2.6vw, 14px)', lineHeight: 1.15 }}
                 >
                   {sc.ok}/{sc.answered}
                 </span>
@@ -1495,7 +1495,7 @@ export default function ScanReader({
                   <span
                     key={'scu-' + g.key}
                     className="pointer-events-none absolute z-20 rounded bg-slate-600 px-1 font-semibold text-white"
-                    style={{ left: pct(W - 140, W), top: pct(g.y + 52, H), fontSize: pct(22, W), lineHeight: 1.1 }}
+                    style={{ left: pct(W - 140, W), top: pct(g.y + 52, H), fontSize: 'clamp(10px, 2.3vw, 12px)', lineHeight: 1.15 }}
                   >
                     {t('ungraded')}
                   </span>
