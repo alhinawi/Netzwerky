@@ -1503,7 +1503,10 @@ export default function ScanReader({
             )
           })}
 
-          {showWords && page.words.map((w) => (
+          {/* smallest box wins the point: the finger is on the small word, so it is
+              painted last and its tap area sits above a taller box that also covers
+              the point. DOM order is the hit order for the grown tap areas. */}
+          {showWords && [...page.words].sort((a, b) => b.w * b.h - a.w * a.h).map((w) => (
             <button
               key={w.id}
               onClick={(e) => {
