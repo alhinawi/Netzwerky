@@ -23,6 +23,7 @@ import { noteFor, trackIdOf, transcriptFor } from '@/content/transcripts'
 import OfflineLessonButton, { OfflineBookSummary } from '@/components/OfflineLesson'
 import { CHECK_POS } from '@/lib/checkpos'
 import { pagePoint, tapRect } from '@/lib/tapPoint'
+import { tapPadFor, tapTargetsFor, tapWinner } from '@/lib/tapWinner'
 import { tapName, type NameKind } from '@/lib/names'
 import { rememberLastPage } from '@/lib/lastPage'
 
@@ -1008,65 +1009,17 @@ export default function ScanReader({
   // Printed word and sentence boxes are only a few rendered px tall on a phone. Each one
   // grows an invisible tap area to the midpoint of the gap to its nearest neighbour on
   // every side, so neighbours meet exactly and never overlap. A side with no neighbour
-  // grows by a small fixed amount.
-  const tapPad = useMemo(() => {
-    const rects = (page.words ?? []).map((w) => ({ id: w.id, x: w.x, y: w.y, w: w.w, h: w.h }))
-    const out = new Map<string, { t: number; b: number; l: number; r: number }>()
-    const MAX_GAP = 26 // content units, about 8 rendered px at phone width
-    for (const r of rects) {
-      let up = MAX_GAP, down = MAX_GAP, left = MAX_GAP, right = MAX_GAP
-      for (const o of rects) {
-        if (o.id === r.id) continue
-        const vOverlap = Math.min(r.x + r.w, o.x + o.w) - Math.max(r.x, o.x)
-        const hOverlap = Math.min(r.y + r.h, o.y + o.h) - Math.max(r.y, o.y)
-        if (vOverlap > 0) {
-          if (o.y + o.h <= r.y + 0.5) up = Math.min(up, r.y - (o.y + o.h))
-          else if (o.y >= r.y + r.h - 0.5) down = Math.min(down, o.y - (r.y + r.h))
-        }
-        if (hOverlap > 0) {
-          if (o.x + o.w <= r.x + 0.5) left = Math.min(left, r.x - (o.x + o.w))
-          else if (o.x >= r.x + r.w - 0.5) right = Math.min(right, o.x - (r.x + r.w))
-        }
-      }
-      out.set(r.id, {
-        t: Math.max(0, up) / 2 / Math.max(1, r.h),
-        b: Math.max(0, down) / 2 / Math.max(1, r.h),
-        l: Math.max(0, left) / 2 / Math.max(1, r.w),
-        r: Math.max(0, right) / 2 / Math.max(1, r.w),
-      })
-    }
-    return out
-  }, [page.words])
+  // grows by a small fixed amount. The pad geometry and the resolution of a tap point to
+  // its box live in lib/tapWinner, so the pre-deploy check
+  // (scripts/validate-scan-overlaps.mjs) resolves every box's centre with this same code.
+  const tapPad = useMemo(() => tapPadFor(page.words ?? []), [page.words])
 
   // Tap resolution, independent of DOM order. A point can sit inside more than one
   // grown tap area. If a box's own printed rect contains the point, that box is what
   // the finger is on, and among those the shorter line wins; only when no rect
   // contains it do the grown areas decide, smallest first. Ties keep the later box in
   // document order, which is what paint order used to give.
-  const tapTargets = useMemo(() => (page.words ?? []).map((w) => {
-    const p = tapPad.get(w.id) ?? { t: 0, b: 0, l: 0, r: 0 }
-    const x0 = w.x - p.l * w.w, y0 = w.y - p.t * w.h
-    const x1 = w.x + w.w + p.r * w.w, y1 = w.y + w.h + p.b * w.h
-    // a box with no word in it (a marker, a bare number, a rule) opens nothing, so it
-    // must not take the point from a real word underneath it
-    const live = /[a-zäöüßA-ZÄÖÜ0-9]/.test(w.text) || !!(w.ar && w.ar.trim().toLowerCase() !== w.text.trim().toLowerCase())
-    return { id: w.id, live, x: w.x, y: w.y, rw: w.w, rh: w.h, x0, y0, x1, y1, area: (x1 - x0) * (y1 - y0) }
-  }), [page.words, tapPad])
-
-  const tapWinner = (px: number, py: number): string | null => {
-    let own: (typeof tapTargets)[number] | null = null
-    let padded: (typeof tapTargets)[number] | null = null
-    for (const t of tapTargets) {
-      if (!t.live) continue
-      if (px >= t.x && px <= t.x + t.rw && py >= t.y && py <= t.y + t.rh) {
-        if (!own || t.rh < own.rh || (t.rh === own.rh && t.area <= own.area)) own = t
-      }
-      if (px >= t.x0 && px <= t.x1 && py >= t.y0 && py <= t.y1) {
-        if (!padded || t.area <= padded.area) padded = t
-      }
-    }
-    return (own ?? padded)?.id ?? null
-  }
+  const tapTargets = useMemo(() => tapTargetsFor(page.words ?? [], tapPad), [page.words, tapPad])
 
   const boxStyle = (b: { x: number; y: number; w: number; h: number }) => ({
     left: pct(b.x, W), top: pct(b.y, H), width: pct(b.w, W), height: pct(b.h, H),
@@ -1589,7 +1542,7 @@ export default function ScanReader({
                   const hr = tapRect(containerRect, scanRect)
                   if (hr.width > 0 && hr.height > 0) {
                     const { px, py } = pagePoint(e.clientX, e.clientY, hr, W, H)
-                    const win = tapWinner(px, py)
+                    const win = tapWinner(tapTargets, px, py)
                     if (win && win !== w.id) {
                       const el = host.querySelector(`[data-word-id="${CSS.escape(win)}"]`) as HTMLElement | null
                       if (el) { el.click(); return }

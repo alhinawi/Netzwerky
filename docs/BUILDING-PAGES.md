@@ -137,10 +137,12 @@ pronoun that goes with it.** The sentence already prints its subject
 has learned a mistake. Ask "what does this form mean", never "which person is
 it", on every choice exercise from here on.
 
-**The option box comes after the line box in the page's `words` array.** A tap goes
-to the last box in the array that contains the point, so a child placed after its
-parent wins that point and the option gives the form while the rest of the line
-gives the sentence. Put the line box first, its option boxes straight after it.
+**The option box comes after the line box in the page's `words` array.** A tap
+belongs to the box whose printed rect holds the point, and when a point sits in two
+printed rects the shorter line wins (an exact tie goes to the later box in the
+array). An option box is shorter than the line it sits in, so it takes its own
+printed word while the rest of the line gives the sentence. Put the line box first,
+its option boxes straight after it.
 
 ## Word-search (letter soup) exercises
 
@@ -193,30 +195,38 @@ the same slug at runtime, so you only have to generate files for new text:
 python3 scripts/gen_audio.py     # idempotent: skips texts that already have a file
 ```
 
-## The two gates, and running them before you ship
+## The gates, and running them before you ship
 
 Both are scripts, neither runs by itself:
 
 ```bash
-npm run check:overlaps   # node scripts/validate-scan-overlaps.mjs
+npm run check:tap-loss   # node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-tap-loss.mjs
 npm run check:glossary   # node scripts/validate-glossary.mjs
-npm run check            # both
+npm run check            # every gate
 ```
 
-**Overlap gate.** Fails on two tap defects: a box whose center is covered by a box
-that renders later in the same page (the later box wins the tap, so the reader gets
-the neighbour's popup), and an overlapping pair where the earlier box clears the
-later one by less than 4 page-px (at phone scale that rounds into the neighbour).
-Fix by separating the boxes onto their printed lines, never by shrinking a box off
-its ink. It reads every book under `content/scan`, and prints the count per root so
-no book is silently outside the gate.
+**Tap-loss gate.** Asks the reader's own resolver which box owns a tap, then feeds it
+every box's own centre on every page of every book, and flags a box only when the
+answer is not itself: the student aimed at the middle of a printed word and got a
+neighbour's popup. That is the one tap defect a student can feel, so it is the only
+thing the gate reports, and it names every flagged box with its page and id instead of
+handing back a number to chase. The resolver and the pad geometry live in
+`lib/tapWinner.ts`, which `ScanReader` imports, so the check and the reader resolve a
+point with the same code; the gate also re-proves that order on synthetic cases, and
+fails if `ScanReader` stops importing the module. A tap off-centre can still land in a
+neighbour's printed rect and belong to it, and anything drawn over a word box (a play
+button, a blank, the open popup) takes the tap before the resolver runs, so the gate
+covers neither by design. It imports the page files and the resolver as TypeScript, so
+it needs Node 22.18 or newer. Fix a flagged box by putting it back on its own printed
+ink band, never by shrinking it off its ink.
 
 **Glossary gate.** Fails on a box whose gloss echoes the printed word back, on a
 footer page number or running head carrying a box, and on a gloss that is only
 punctuation or an ellipsis.
 
 Neither gate is wired into `prebuild` or a workflow, and both are red today: the
-overlap gate at 18 (all in `a1-ab`), the glossary gate at 252 (mostly `a1-ab`).
+tap-loss gate names 92 boxes (a2-kb 73, b1-kb 16, a1-kb 2, a1-ab 1), the glossary gate
+251 (mostly `a1-ab`).
 Wiring them in now would fail every deploy, so they stay a step the builder runs.
 Run both before you open a PR, and put the two counts in the PR body.
 

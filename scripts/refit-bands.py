@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """refit-bands.py - put scan boxes on their own printed ink band.
 
-For each box named by the overlap gate (scripts/validate-scan-overlaps.mjs) on a
-page, measure the box's own ink band on the 900 px webp and propose
+For each box named by the tap-loss gate (scripts/validate-tap-loss.mjs) on a page,
+measure the box's own ink band on the 900 px webp and propose
     y = floor(band top), h = max(16, ceil(band bottom) - floor(band top) + 1)
 so the box covers its printed line, its centre sits on that line, and the gap the
-reader's tap pad needs opens up. x and w never change.
+reader's tap pad needs opens up. x and w never change. The gate is the authority on
+what a tap defect is; this tool keeps its own centre-vs-grown-rect pairing to group
+boxes for repair.
 
 Usage:
   refit-bands.py report <book> [pages...]      # gate pairs + measured bands + proposal
