@@ -16,7 +16,7 @@ export const p156: ScanPage = {
     { id: 'b6', x: 837, y: 207, w: 226, h: 26, text: 'Ich habe vergessen, dich', ar: 'نسيت أكلّمك' },
     { id: 'b7', x: 166, y: 223, w: 66, h: 21, text: 'Verben', ar: 'الأفعال' },
     { id: 'b8', x: 367, y: 231, w: 412, h: 28, text: 'vergessen, versuchen, vorhaben, vorschlagen …', ar: 'ينسى، يحاول، ناوي، يقترح …' },
-    { id: 'b9', x: 835, y: 235, w: 95, h: 21, text: 'anzurufen.', ar: 'في التليفون.' },
+    { id: 'b9', x: 835, y: 235, w: 95, h: 21, text: 'anzurufen.', ar: 'يتصل بـ (تليفونيًا)' },
     { id: 'b10', x: 166, y: 261, w: 165, h: 25, text: 'nach Adjektiven +', ar: 'بعد الصفات +' },
     { id: 'b11', x: 367, y: 275, w: 437, h: 19, text: 'anstrengend, gut, interessant, langweilig, schön,', ar: 'متعب، كويس، مثير للاهتمام، ممل، حلو،' },
     { id: 'b12', x: 836, y: 273, w: 266, h: 28, text: 'Es ist langweilig, den ganzen', ar: 'ممل إنك طول' },
