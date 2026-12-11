@@ -22,7 +22,6 @@ export const p15: ScanPage = {
     { id: 'b12', x: 255, y: 636, w: 101, h: 19, text: 'Tim Rogers', ar: 'تيم روجرز' },
     { id: 'b13', x: 231, y: 663, w: 35, h: 16, text: 'USA', ar: 'أمريكا' },
     { id: 'b14', x: 231, y: 690, w: 81, h: 16, text: 'New York', ar: 'نيويورك' },
-    { id: 'b15', x: 981, y: 694, w: 17, h: 11, text: 'B', ar: 'ب' },
     { id: 'b16', x: 994, y: 694, w: 129, h: 16, text: 'Nadja Simnowa', ar: 'ندجا سيمنوفا' },
     { id: 'b17', x: 1068, y: 667, w: 78, h: 15, text: 'Russland', ar: 'روسيا' },
     { id: 'b18', x: 1079, y: 639, w: 67, h: 16, text: 'Moskau', ar: 'موسكو' },
