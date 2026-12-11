@@ -25,7 +25,7 @@ export const p128: ScanPage = {
     { id: 'i4a', x: 138, y: 815, w: 722, h: 30, text: '4 a · Die Entscheidung. Lesen Sie das Gespräch und ergänzen Sie die Regel.', ar: '٤ أ · القرار. اقرا المحادثة وكمّل القاعدة.' },
     { id: 'd1', x: 204, y: 856, w: 399, h: 28, text: 'Sieh mal, der Mantel ist doch toll, oder?', ar: 'بص كده، الطوب حلو أوي، مش كده؟' },
     { id: 'd2', x: 204, y: 883, w: 165, h: 28, text: 'Welcher Mantel?', ar: 'أنهي طوب؟' },
-    { id: 'd3', x: 204, y: 911, w: 138, h: 28, text: 'Na, dieser hier.', ar: 'ده اللي هنا.' },
+    { id: 'd3', x: 204, y: 915, w: 138, h: 16, text: 'Na, dieser hier.', ar: 'ده اللي هنا.' },
     { id: 'd4', x: 204, y: 938, w: 413, h: 50, text: 'Findest du? Also, ich finde diese Jacke hier daneben viel besser.', ar: 'رايك إيه؟ يعني أنا شايف الجاكيتة اللي جنبها دي أحسن بكتير.' },
     { id: 'd5', x: 204, y: 988, w: 413, h: 50, text: 'Welche Jacke meinst du? Diese??? Nein, die ist nicht schön.', ar: 'أنهي جاكيتة قصدك؟ دي؟؟؟ لأ، دي مش حلوة.' },
     { id: 'd6', x: 204, y: 1037, w: 413, h: 50, text: 'Ach, Andreas! Du findest echt gar nichts schön!', ar: 'يا أندرياس! إنت بجد مش عاجبك أي حاجة!' },

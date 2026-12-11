@@ -12,7 +12,7 @@ export const p60: ScanPage = {
     { id: 't', x: 204, y: 176, w: 583, h: 41, text: 'Kann ich einen Termin haben?', ar: 'ممكن ميعاد؟' },
     { id: 't13a', x: 202, y: 231, w: 674, h: 28, text: 'Termin beim Arzt. Hören Sie das Gespräch. Ordnen Sie die Aussagen zu.', ar: 'ميعاد عند الدكتور. اسمعوا الحوار. وصّلوا الجمل.' },
     { id: 'l1', x: 206, y: 272, w: 461, h: 69, text: '1. Guten Tag, Praxis Dr. Steinig, Svetlana Keller. Was kann ich für Sie tun?', ar: '١. صباح الخير، عيادة د. شتاينيش، سفيتلانا كيلر. أقدر أساعدك بإيه؟' },
-    { id: 'l2', x: 206, y: 355, w: 475, h: 27, text: '2. Können Sie am Freitag um 10:45 Uhr kommen?', ar: '٢. تقدري تيجي الجمعة الساعة 10:45؟' },
+    { id: 'l2', x: 206, y: 362, w: 475, h: 17, text: '2. Können Sie am Freitag um 10:45 Uhr kommen?', ar: '٢. تقدري تيجي الجمعة الساعة 10:45؟' },
     { id: 'l3', x: 206, y: 373, w: 461, h: 61, text: '3. Nein, leider nicht, am Montag ist nichts frei. Geht es am Mittwoch um 11:30 Uhr?', ar: '٣. لأ، للأسف مش ينفع، الاتنين مفيش حاجة فاضية. ينفع الأربع الساعة 11:30؟' },
     { id: 'l4', x: 206, y: 432, w: 461, h: 61, text: '4. Also Mittwoch um 11:30 Uhr. Wie ist noch mal Ihr Name, bitte?', ar: '٤. طيب الأربع الساعة 11:30. اسمك تاني إيه لو سمحتي؟' },
     { id: 'l5', x: 206, y: 556, w: 461, h: 66, text: '5. Danke, Frau Dobart. Bis Mittwoch. Auf Wiederhören.', ar: '٥. شكرًا يا مدام دوبارت. نشوفك الأربع. مع السلامة.' },

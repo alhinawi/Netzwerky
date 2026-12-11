@@ -42,7 +42,7 @@ export const p121: ScanPage = {
     { id: 'w4b', x: 1015, y: 1406, w: 69, h: 28, text: 'Hund', ar: 'كلب' },
     { id: 'i10b', x: 204, y: 1475, w: 358, h: 33, text: 'Hören Sie und sprechen Sie nach.', ar: 'اسمعوا وكرروا ورايا.' },
     { id: 'h1', x: 206, y: 1516, w: 413, h: 28, text: '1. Hallo Hanna, hast du heute Abend Zeit?', ar: '1. أهلًا هانا، عندك وقت النهارده بالليل؟' },
-    { id: 'h2', x: 206, y: 1544, w: 399, h: 28, text: '2. Hans hat heute zu Hause gearbeitet.', ar: '2. هانس اشتغل من البيت النهارده.' },
+    { id: 'h2', x: 206, y: 1553, w: 399, h: 16, text: '2. Hans hat heute zu Hause gearbeitet.', ar: '2. هانس اشتغل من البيت النهارده.' },
     { id: 'h3', x: 206, y: 1571, w: 482, h: 28, text: '3. Herr Huber arbeitet im Hotel „Hilber" in Hamburg.', ar: '3. السيد هوبر بيشتغل في فندق "هيلبر" في هامبورج.' },
   ],
   audio: [

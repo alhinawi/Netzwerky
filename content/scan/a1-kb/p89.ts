@@ -14,7 +14,7 @@ export const p89: ScanPage = {
     { id: 'h2', x: 132, y: 282, w: 140, h: 25, text: 'Briefstandards', ar: 'أساسيات الخطاب' },
     { id: 'an', x: 132, y: 310, w: 413, h: 85, text: 'Anrede: Liebe Frau …, / Lieber Herr …, Sehr geehrte Frau …, / Sehr geehrter Herr …,', ar: 'التحية الافتتاحية: عزيزتي السيدة …، / عزيزي السيد …، · السيدة المحترمة …، / السيد المحترم …،' },
     { id: 'gr', x: 667, y: 310, w: 227, h: 85, text: 'Grüße: Viele Grüße. Mit freundlichen Grüßen', ar: 'تحيات الختام: تحيات كتير · مع أطيب التحيات' },
-    { id: 'h3', x: 132, y: 420, w: 195, h: 25, text: 'Small Talk machen', ar: 'تعمل دردشة خفيفة' },
+    { id: 'h3', x: 132, y: 427, w: 195, h: 16, text: 'Small Talk machen', ar: 'تعمل دردشة خفيفة' },
     { id: 'w1', x: 132, y: 444, w: 853, h: 52, text: 'über das Wetter sprechen: Heute ist es wieder heiß. Ach, jetzt regnet es schon wieder. Das ist schrecklich, oder?', ar: 'تتكلم عن الطقس: الجو النهارده حر تاني. · آه، بتمطر تاني. ده فظيع، مش كده؟' },
     { id: 'w2', x: 132, y: 501, w: 743, h: 47, text: 'über Sport sprechen: Mögen Sie auch Sport? Sehen Sie auch das Fußballspiel heute Abend?', ar: 'تتكلم عن الرياضة: بتحبوا الرياضة؟ · هتتفرجوا على ماتش الكورة النهارده بالليل؟' },
     { id: 'w3', x: 132, y: 553, w: 550, h: 44, text: 'über die Familie sprechen: Wie geht es Ihren Eltern/Kindern/…? Wie alt sind Ihre Kinder?', ar: 'تتكلم عن العيلة: أهلك/ولادك عاملين إيه؟ · ولادكم عندهم كام سنة؟' },

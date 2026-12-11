@@ -14,7 +14,7 @@ export const p109: ScanPage = {
     { id: 's1b', x: 135, y: 256, w: 358, h: 25, text: 'Die Wohnung ist zu teuer/laut/klein.', ar: 'الشقة غالية/مزعجة/صغيرة أوي.' },
     { id: 's1c', x: 135, y: 282, w: 234, h: 25, text: 'Die Wohnung ist sehr hell.', ar: 'الشقة منوّرة جدًا.' },
     { id: 's1d', x: 135, y: 311, w: 248, h: 25, text: 'Die Wohnung ist nicht groß.', ar: 'الشقة مش كبيرة.' },
-    { id: 'sec2', x: 135, y: 363, w: 316, h: 30, text: 'eine Einladung beantworten', ar: 'ترد على دعوة' },
+    { id: 'sec2', x: 135, y: 371, w: 316, h: 16, text: 'eine Einladung beantworten', ar: 'ترد على دعوة' },
     { id: 'sc', x: 135, y: 391, w: 220, h: 28, text: 'Sie können kommen.', ar: 'تقدروا تيجوا.' },
     { id: 'scn', x: 671, y: 391, w: 248, h: 28, text: 'Sie können nicht kommen.', ar: 'مش هتقدروا تيجوا.' },
     { id: 'sm1', x: 531, y: 418, w: 206, h: 25, text: 'Liebe …, lieber …,', ar: 'عزيزي …، عزيزتي …،' },

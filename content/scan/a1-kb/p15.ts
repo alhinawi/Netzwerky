@@ -13,7 +13,7 @@ export const p15: ScanPage = {
     { id: 'saki', x: 443, y: 575, w: 268, h: 106, text: 'Saki Tanaka wohnt in Berlin. Sie kommt aus Japan, aus Tokio. Sie spricht Japanisch und Deutsch. Sie lernt Englisch.', ar: 'ساكي تاناكا ساكنة في برلين. هي من اليابان، من طوكيو. بتتكلم ياباني وألماني. وبتتعلم إنجليزي.' },
     { id: 'kateb', x: 806, y: 520, w: 305, h: 106, text: 'Kateb Brahim kommt aus Algerien. Er spricht Arabisch, Französisch und lernt Deutsch. Er wohnt in Paris.', ar: 'كاتب إبراهيم من الجزائر. بيتكلم عربي وفرنساوي وبيتعلم ألماني. ساكن في باريس.' },
     { id: 'ib', x: 195, y: 718, w: 330, h: 28, text: 'b Ergänzen Sie Land oder Sprache.', ar: 'كمّل: البلد أو اللغة.' },
-    { id: 'wl1', x: 200, y: 764, w: 900, h: 26, text: 'Deutsch | Deutschland | Englisch | Portugiesisch | Frankreich | Italien | Japanisch | Polen', ar: 'ألماني | ألمانيا | إنجليزي | برتغالي | فرنسا | إيطاليا | ياباني | بولندا' },
+    { id: 'wl1', x: 200, y: 769, w: 900, h: 21, text: 'Deutsch | Deutschland | Englisch | Portugiesisch | Frankreich | Italien | Japanisch | Polen', ar: 'ألماني | ألمانيا | إنجليزي | برتغالي | فرنسا | إيطاليا | ياباني | بولندا' },
     { id: 'wl2', x: 200, y: 789, w: 490, h: 26, text: 'Russland | Spanisch | Türkisch | Arabisch | Deutsch', ar: 'روسيا | إسباني | تركي | عربي | ألماني' },
     { id: 'th1', x: 205, y: 846, w: 85, h: 24, text: 'Land', ar: 'بلد' },
     { id: 'th2', x: 435, y: 846, w: 115, h: 24, text: 'Sprache', ar: 'لغة' },

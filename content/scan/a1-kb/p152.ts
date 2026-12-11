@@ -26,7 +26,7 @@ export const p152: ScanPage = {
     { id: 'tb3r', x: 837, y: 839, w: 275, h: 182, text: 'Ich heiße Oliver Hansen. | Spanisch und Deutsch. | Meine Freunde. | Um acht. | Ich bringe einen Kuchen mit.', ar: 'اسمي أوليفر هانسن. | إسباني وألماني. | صحابي. | الساعة ٨. | هجيب معايا كيكة.' },
     { id: 'lbl3', x: 149, y: 1035, w: 605, h: 25, text: 'Position 1 | Position 2 | Satzende', ar: 'الموضع ١ | الموضع ٢ | آخر الجملة' },
     { id: 'r3', x: 138, y: 1073, w: 660, h: 28, text: 'In der W-Frage steht das W-Wort auf Position 1. Das konjugierte Verb steht auf Position 2.', ar: 'في سؤال الاستفهام أداة الاستفهام في الموضع ١ والفعل المتصرف في الموضع ٢.' },
-    { id: 's4', x: 138, y: 1112, w: 162, h: 28, text: 'Ja-/Nein-Fragen', ar: 'أسئلة أيوه/لأ' },
+    { id: 's4', x: 138, y: 1120, w: 162, h: 19, text: 'Ja-/Nein-Fragen', ar: 'أسئلة أيوه/لأ' },
     { id: 'ref4', x: 956, y: 1112, w: 162, h: 25, text: 'K2, K5, K6, K7, K10', ar: 'فصول ٢، ٥، ٦، ٧، ١٠' },
     { id: 'tb4', x: 144, y: 1139, w: 640, h: 176, text: 'Gehen wir ins Kino? | Haben Sie Frau Petrovic angerufen? | Musst du heute nicht arbeiten? | Kommt ihr am Samstag mit?', ar: 'نروح السينما؟ | اتصلتوا بالسيدة بيتروفيتش؟ | مش لازم تشتغل النهارده؟ | جايين معانا يوم السبت؟' },
     { id: 'tb4r', x: 837, y: 1139, w: 179, h: 176, text: 'Ja. | Nein, leider nicht. | Doch. | Ja, gern.', ar: 'أيوه. | لأ، للأسف. | بلى. | أيوه، بكل سرور.' },

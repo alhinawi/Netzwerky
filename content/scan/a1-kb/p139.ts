@@ -24,7 +24,7 @@ export const p139: ScanPage = {
     { id: 'r1', x: 458, y: 1123, w: 300, h: 28, text: 'A Es gibt viele gute Restaurants.', ar: 'أ في مطاعم كويسة كتير.' },
     { id: 'r2', x: 458, y: 1153, w: 275, h: 55, text: 'B Wir haben viel gesehen und gemacht.', ar: 'ب إحنا شوفنا وعملنا حاجات كتير.' },
     { id: 'r3', x: 458, y: 1208, w: 227, h: 28, text: 'C Man kann viel machen.', ar: 'ج ممكن الواحد يعمل حاجات كتير.' },
-    { id: 'r4', x: 458, y: 1236, w: 186, h: 28, text: 'D Kunst gefällt mir.', ar: 'د الفن بيعجبني.' },
+    { id: 'r4', x: 458, y: 1234, w: 186, h: 20, text: 'D Kunst gefällt mir.', ar: 'د الفن بيعجبني.' },
     { id: 's5b', x: 199, y: 1263, w: 537, h: 36, text: '1 C · Die Stadt ist toll, denn man kann viel machen.', ar: '١ ج · المدينة جميلة لأن ممكن الواحد يعمل حاجات كتير.' },
     { id: 'gbox', x: 795, y: 1043, w: 440, h: 131, text: 'Sätze verbinden: denn. Warum? Die Stadt ist toll, denn man kann viel machen.', ar: 'ربط الجمل بـ denn (لأن). ليه؟ المدينة جميلة لأن ممكن الواحد يعمل حاجات كتير.' },
     { id: 'i6a', x: 193, y: 1325, w: 537, h: 110, text: '6 a · In welche Stadt in D-A-CH möchten Sie fahren? Arbeiten Sie zu zweit. Recherchieren Sie Informationen: Welche Sehenswürdigkeiten gibt es? Was kann man in der Stadt machen? Berichten Sie.', ar: '٦ أ · تحب تروح أنهي مدينة في ألمانيا والنمسا وسويسرا؟ اشتغلوا في ثنائي. دوّروا على معلومات: فيه أنهي معالم سياحية؟ ممكن الواحد يعمل إيه في المدينة؟ احكوا.' },

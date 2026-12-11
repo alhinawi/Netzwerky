@@ -9,7 +9,7 @@ export const p154: ScanPage = {
   height: 1753,
   words: [
     { id: 'hdr', x: 209, y: 96, w: 182, h: 28, text: 'Grammatikübersicht', ar: 'مراجعة القواعد' },
-    { id: 's1', x: 149, y: 204, w: 172, h: 28, text: 'besondere Verben', ar: 'أفعال خاصة' },
+    { id: 's1', x: 149, y: 207, w: 172, h: 16, text: 'besondere Verben', ar: 'أفعال خاصة' },
     { id: 'tb1', x: 154, y: 228, w: 475, h: 204, text: 'sein: ich bin, du bist, er/es/sie ist, wir sind, ihr seid, sie/Sie sind | haben: ich habe, du hast, er/es/sie hat, wir haben, ihr habt, sie/Sie haben | werden: ich werde, du wirst, er/es/sie wird, wir werden, ihr werdet, sie/Sie werden', ar: 'sein يكون: أنا أكون، إنت تكون، هو/هي يكون، إحنا نكون، إنتو تكونوا، هم/حضرتك يكونوا | haben يملك: عندي، عندك، عنده/عندها، عندنا، عندكم، عندهم | werden يصير/سوف' },
     { id: 'tb1r', x: 636, y: 237, w: 399, h: 72, text: 'Hallo, ich bin Georg. Wer bist du? Ich habe heute Zeit. Hast du auch Zeit? Sofia wird 30.', ar: 'أهلا، أنا جيورج. إنت مين؟ أنا فاضي النهارده. إنت فاضي برضه؟ صوفيا هتبقى ٣٠ سنة.' },
     { id: 'wissen', x: 636, y: 344, w: 399, h: 72, text: '! wissen: ich weiß, du weißt, er/es/sie weiß, wir wissen, ihr wisst, sie/Sie wissen', ar: '! wissen يعرف: أنا أعرف، إنت تعرف، هو/هي يعرف، إحنا نعرف، إنتو تعرفوا، هم/حضرتك يعرفوا' },

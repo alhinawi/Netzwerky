@@ -17,7 +17,7 @@ export const p85: ScanPage = {
     { id: 'e5', x: 589, y: 245, w: 360, h: 28, text: '5. zu / Freunde / am Abend / ich / fahren / .', ar: '٥. إلى / أصحابي / بالليل / أنا / أروح.' },
     { id: 'e6', x: 589, y: 275, w: 399, h: 28, text: '6. zusammen / wir / in / das Restaurant / essen / .', ar: '٦. مع بعض / إحنا / في / المطعم / ناكل.' },
     { id: 'i5f', x: 201, y: 341, w: 550, h: 30, text: 'Gehen Sie durch den Kursraum. Fragen und antworten Sie.', ar: 'امشوا في الفصل. اسألوا وجاوبوا.' },
-    { id: 'fv1', x: 204, y: 372, w: 942, h: 25, text: 'der Supermarkt | die Ärztin | der Zahnarzt | die Chefin | das Rathaus | die Schule | die Lehrerin |', ar: 'السوبرماركت | دكتورة | دكتور الأسنان | المديرة | مجلس المدينة | المدرسة | المدرّسة |' },
+    { id: 'fv1', x: 204, y: 381, w: 942, h: 18, text: 'der Supermarkt | die Ärztin | der Zahnarzt | die Chefin | das Rathaus | die Schule | die Lehrerin |', ar: 'السوبرماركت | دكتورة | دكتور الأسنان | المديرة | مجلس المدينة | المدرسة | المدرّسة |' },
     { id: 'fv2', x: 204, y: 396, w: 942, h: 25, text: 'die Bank | das Geschäft | die Bäckerei | die Post | der Hausmeister | das Theater | das Kino | …', ar: 'البنك | المحل | الفرن | البريد | عمّ الصيانة | المسرح | السينما | …' },
     { id: 'b1', x: 217, y: 443, w: 330, h: 77, text: 'Wohin gehst du? — Ich gehe zum Supermarkt.', ar: 'رايح فين؟ · رايح السوبرماركت.' },
     { id: 'b2', x: 557, y: 443, w: 237, h: 77, text: 'Wo warst du? — Ich war beim Arzt.', ar: 'كنت فين؟ · كنت عند الدكتور.' },

@@ -30,7 +30,7 @@ export const p20: ScanPage = {
     { id: 'gc1', x: 855, y: 1078, w: 300, h: 24, text: 'arbeiten / lesen / sprechen', ar: 'يشتغل / يقرا / يتكلم' },
     { id: 'gc2', x: 890, y: 1195, w: 110, h: 24, text: 'du arbeitest', ar: 'انت بتشتغل' },
     { id: 'gc3', x: 830, y: 1220, w: 120, h: 24, text: 'er arbeitet', ar: 'هو بيشتغل' },
-    { id: 'ic', x: 200, y: 1372, w: 900, h: 62, text: 'c Arbeiten Sie zu dritt. Person A nennt ein Verb im Infinitiv, Person B nennt ein Personalpronomen (ich, du …). Person C nennt die Form. Dann nennt Person C ein anderes Verb.', ar: 'اشتغلوا ثلاثي: الأول يقول الفعل في المصدر، والتاني يقول الضمير، والتالت يقول التصريف. وبعدين التالت يختار فعل جديد.' },
+    { id: 'ic', x: 200, y: 1371, w: 900, h: 46, text: 'c Arbeiten Sie zu dritt. Person A nennt ein Verb im Infinitiv, Person B nennt ein Personalpronomen (ich, du …). Person C nennt die Form. Dann nennt Person C ein anderes Verb.', ar: 'اشتغلوا ثلاثي: الأول يقول الفعل في المصدر، والتاني يقول الضمير، والتالت يقول التصريف. وبعدين التالت يختار فعل جديد.' },
     { id: 'clist', x: 198, y: 1343, w: 935, h: 52, text: 'kochen | schwimmen | tanzen | reisen | singen | joggen | fotografieren | gehen | lesen | wohnen | heißen | kommen | sprechen', ar: 'يطبخ | يعوم | يرقص | يسافر | يغني | يجري | يصوّر | يروح | يقرا | يسكن | اسمه | يجي | يتكلم' },
     { id: 'cex', x: 235, y: 1422, w: 560, h: 28, text: 'singen – ihr – ihr singt', ar: 'يغني – انتوا – انتوا بتغنوا' },
     { id: 'id', x: 200, y: 1500, w: 900, h: 26, text: 'd Und Sie? Was machen Sie gern? Sprechen Sie mit fünf Personen und notieren Sie die Hobbys.', ar: 'وانت؟ بتحب تعمل إيه؟ اتكلم مع خمسة أشخاص واكتب الهوايات.' },

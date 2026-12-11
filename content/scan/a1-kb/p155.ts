@@ -9,7 +9,7 @@ export const p155: ScanPage = {
   height: 1753,
   words: [
     { id: 'hdr', x: 828, y: 89, w: 193, h: 28, text: 'Grammatikübersicht', ar: 'مراجعة القواعد' },
-    { id: 's1', x: 127, y: 195, w: 85, h: 28, text: 'Partizip II', ar: 'التصريف التالت' },
+    { id: 's1', x: 127, y: 200, w: 85, h: 19, text: 'Partizip II', ar: 'التصريف التالت' },
     { id: 'tb1L', x: 131, y: 220, w: 378, h: 186, text: 'regelmäßige Verben: ge…(e)t — machen gemacht, arbeiten gearbeitet | Verben auf -ieren: …t — studieren studiert, telefonieren telefoniert', ar: 'الأفعال المنتظمة: ge…(e)t — machen عمل، arbeiten اشتغل | الأفعال المنتهية بـ -ieren: …t — studieren ذاكر، telefonieren اتكلم في التليفون' },
     { id: 'tb1R', x: 516, y: 220, w: 396, h: 186, text: 'unregelmäßige Verben: ge…en — fahren gefahren, bleiben geblieben, finden gefunden, gehen gegangen', ar: 'الأفعال الشاذة: ge…en — fahren راح، bleiben فضل، finden لقى، gehen مشي/راح' },
     { id: 'tb1note', x: 929, y: 303, w: 103, h: 118, text: 'Eine Liste mit unregelmäßigen Verben finden Sie im Anhang.', ar: 'فيه قايمة بالأفعال الشاذة في الملحق.' },
