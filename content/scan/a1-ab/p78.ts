@@ -44,7 +44,7 @@ export const p78: ScanPage = {
     { id: 'b35', x: 212, y: 1182, w: 422, h: 17, text: 'Von Rock bis Klassik, von Pop bis House, wir haben alles!', ar: 'من الروك للكلاسيك، من البوب للهاوس، عندنا كل حاجة!' },
     { id: 'b36', x: 254, y: 1211, w: 314, h: 18, text: 'Alle CDs reduziert! Schon ab 2 Euro!', ar: 'كل السي ديهات مخفضة! من ٢ يورو!' },
     { id: 'b37', x: 241, y: 1252, w: 364, h: 19, text: 'Musik-Hansa · Goethestr. 5 · 10117 Berlin', ar: 'مزيكا-هانزا · جيته شتراسه ٥ · ١٠١١٧ برلين' },
-    { id: 'b38', x: 695, y: 1132, w: 10, h: 16, text: 'B', ar: 'B' },
+    { id: 'b38', x: 693, y: 1132, w: 12, h: 16, text: 'B', ar: 'B' },
     { id: 'b39', x: 713, y: 1152, w: 391, h: 20, text: 'Der Konzert-Sommer kann kommen!', ar: 'صيف الحفلات جاي!' },
     { id: 'b40', x: 677, y: 1186, w: 436, h: 21, text: 'Alle Informationen zu Bands, Terminen,', ar: 'كل المعلومات عن الفرق والمواعيد،' },
     { id: 'b41', x: 807, y: 1214, w: 202, h: 20, text: 'Ticketpreisen unter', ar: 'وأسعار التذاكر على' },
