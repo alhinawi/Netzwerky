@@ -12,8 +12,9 @@
     "start": "next start",
     "check:overlaps": "node scripts/validate-scan-overlaps.mjs",
   "check:glossary": "node scripts/validate-glossary.mjs",
-  "check": "npm run check:overlaps && npm run check:glossary",
-  "check:tts-allow": "node scripts/check-tts-allow.mjs"
+  "check": "npm run check:overlaps && npm run check:glossary && npm run check:tap-point",
+  "check:tts-allow": "node scripts/check-tts-allow.mjs",
+  "check:tap-point": "node scripts/test-tap-point.mjs"
   },
   "dependencies": {
     "hono": "^4.9.7",
