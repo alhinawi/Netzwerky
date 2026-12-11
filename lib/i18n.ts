@@ -414,17 +414,16 @@ const ar: Dict = {
 export type Key = keyof typeof de
 const dicts: Record<Lang, Dict> = { de, en, ar }
 
-const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩'
-const arNum = (v: string | number) => String(v).replace(/[0-9]/g, (d) => AR_DIGITS[Number(d)])
-
-/** t(lang, key, {n: 3}) fills {n}; Arabic gets Arabic-Indic digits for counts. */
+/** t(lang, key, {n: 3}) fills {n}. Counts stay in Western digits in every language,
+ *  Arabic included: his rule for what he shows students is English digits inside
+ *  Arabic text, so the Arabic line reads with the same digits as the numbers beside it. */
 export function tr(lang: Lang, key: Key, params?: Record<string, string | number>): string {
   const s = dicts[lang][key] ?? de[key]
   if (!params) return s
   return s.replace(/\{(\w+)\}/g, (_, k) => {
     const v = params[k]
     if (v === undefined) return ''
-    return lang === 'ar' && (k === 'ok' || k === 'n') && typeof v === 'number' && (key === 'score' || key === 'entered') ? arNum(v) : String(v)
+    return String(v)
   })
 }
 
