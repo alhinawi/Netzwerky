@@ -114,7 +114,7 @@ export const p157: ScanPage = {
     { id: 'b104', x: 1013, y: 1111, w: 65, h: 18, text: 'wissen', ar: 'بيعرفوا' },
     { id: 'b105', x: 229, y: 1114, w: 598, h: 32, text: 'ebenso: an|fangen, ein|fallen, ein|laden, raten, schlafen, waschen …', ar: 'كمان: يبدأ، يخطر على البال، يعزم، يخمّن، ينام، يغسل …' },
     { id: 'b106', x: 1001, y: 1163, w: 107, h: 22, text: 'A1 K1, K2, K6', ar: 'A١ الفصول ١ و٢ و٦' },
-    { id: 'b107', x: 133, y: 1177, w: 145, h: 22, text: 'sein und haben', ar: 'sein وhaben (يكون ويملك)' },
+    { id: 'b107', x: 133, y: 1177, w: 145, h: 22, text: 'sein und haben', ar: 'يكون ويملك' },
     { id: 'b108', x: 272, y: 1211, w: 40, h: 22, text: 'sein', ar: 'يكون' },
     { id: 'b109', x: 536, y: 1207, w: 59, h: 21, text: 'haben', ar: 'يملك' },
     { id: 'b110', x: 274, y: 1240, w: 73, h: 20, text: 'Präsens', ar: 'المضارع' },

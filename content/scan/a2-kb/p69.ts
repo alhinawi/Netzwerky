@@ -13,7 +13,7 @@ export const p69: ScanPage = {
     { id: 'w2', x: 60, y: 138, w: 42, h: 34, text: '8 a', ar: '٨ أ' },
     { id: 'w3', x: 127, y: 140, w: 990, h: 34, text: 'Unterstreichen Sie die Formen von werden in den Texten von 7a und ergänzen Sie sie in der Regel.', ar: 'حطّوا خط تحت أشكال werden في نصوص 7a وكمّلوها في القاعدة.' },
     { id: 'w4', x: 127, y: 170, w: 348, h: 34, text: 'Vergleichen Sie mit Ihrer Sprache.', ar: 'قارنوا بلغتكم.' },
-    { id: 'w5', x: 160, y: 275, w: 72, h: 28, text: 'werden', ar: 'werden (يصبح)' },
+    { id: 'w5', x: 160, y: 275, w: 72, h: 28, text: 'werden', ar: 'يصبح' },
     { id: 'w6', x: 162, y: 312, w: 78, h: 30, text: 'Präsens', ar: 'المضارع' },
     { id: 'w7', x: 768, y: 316, w: 122, h: 30, text: 'Ihre Sprache', ar: 'لغتكم' },
     { id: 'w8', x: 180, y: 346, w: 178, h: 30, text: 'werden + Nomen:', ar: 'werden + اسم:' },
