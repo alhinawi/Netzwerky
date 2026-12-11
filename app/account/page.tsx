@@ -83,7 +83,7 @@ export default function AccountPage() {
             : code === 'name'
               ? 'اكتب اسمك (حرفين على الأقل).'
               : code === 'password'
-                ? 'الباسورد لازم ٨ حروف على الأقل.'
+                ? 'الباسورد لازم 8 حروف على الأقل.'
                 : 'حصلت مشكلة، جرّب تاني.',
       )
     } finally {
@@ -225,7 +225,7 @@ export default function AccountPage() {
       )}
 
       <section className="mt-8">
-        <h2 className="mb-3 text-sm font-semibold text-neutral-700">أول ١٠ · Top 10</h2>
+        <h2 className="mb-3 text-sm font-semibold text-neutral-700">أول 10 · Top 10</h2>
         {board === null ? (
           <div aria-busy="true" className="overflow-hidden rounded-2xl border border-neutral-200 bg-white">
             {Array.from({ length: 5 }).map((_, i) => (
