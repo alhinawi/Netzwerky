@@ -61,10 +61,10 @@ export const p129: ScanPage = {
     { id: 'f-ankommen', x: 984, y: 878, w: 117, h: 30, kind: 'text', group: 'g5b' },
     { id: 'f-zurueck', x: 1025, y: 922, w: 138, h: 30, kind: 'text', group: 'g5b' },
     { id: 'f-umtauschen', x: 984, y: 960, w: 117, h: 30, kind: 'text', group: 'g5b' },
-    { id: 'f-r1a', x: 506, y: 1238, w: 28, h: 28, kind: 'check', group: 'g6a' },
+    { id: 'f-r1a', x: 506, y: 1238, w: 28, h: 28, kind: 'check', answer: 'x', group: 'g6a' },
     { id: 'f-r1b', x: 658, y: 1238, w: 28, h: 28, kind: 'check', group: 'g6a' },
     { id: 'f-r2a', x: 541, y: 1271, w: 28, h: 28, kind: 'check', group: 'g6a' },
-    { id: 'f-r2b', x: 692, y: 1271, w: 28, h: 28, kind: 'check', group: 'g6a' },
+    { id: 'f-r2b', x: 692, y: 1271, w: 28, h: 28, kind: 'check', answer: 'x', group: 'g6a' },
   ],
   matchings: [],
   groups: [
