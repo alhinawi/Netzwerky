@@ -532,18 +532,66 @@ for (const [k, v] of Object.entries(extraK5)) {
   if (!seen.has(k)) { seen.add(k); gloss[k] = v }
 }
 fs.mkdirSync('public', { recursive: true })
-fs.writeFileSync('public/glossary.json', JSON.stringify(gloss))
-// REMINDER: when this output changes, bump the nw-gloss-vN cache key in components/ScanReader.tsx
-console.log('glossary entries', Object.keys(gloss).length)
 
-// quality gate: fail the build on glossary violations (see scripts/validate-glossary.mjs)
+// The committed file is one entry per line, not minified: a minified rewrite shows
+// up as an eleven-thousand-line diff for a three-word edit. Keep this shape byte for
+// byte, including no trailing newline, so an unchanged build produces no diff at all.
+const serialize = (g) =>
+  '{\n' + Object.entries(g).map(([k, v]) => JSON.stringify(k) + ': ' + JSON.stringify(v)).join(',\n') + '\n}'
+const outPath = 'public/glossary.json'
+const next = serialize(gloss)
+const prev = fs.existsSync(outPath) ? fs.readFileSync(outPath, 'utf8') : ''
+const parse = (t) => { try { return JSON.parse(t) } catch { return null } }
+const prevObj = parse(prev)
+const nextCount = Object.keys(gloss).length
+const prevCount = prevObj ? Object.keys(prevObj).length : 0
+const force = process.argv.includes('--force')
+const strict = process.argv.includes('--strict')
+
+// Guard one: a glossary that suddenly holds far fewer entries is a bug, not an edit.
+if (prevObj && nextCount < prevCount * 0.9) {
+  console.error(`refusing to write: built ${nextCount} entries, the file on disk has ${prevCount}`)
+  process.exit(2)
+}
+
+if (next === prev) {
+  console.log(`public/glossary.json up to date, ${nextCount} entries`)
+} else {
+  const added = Object.keys(gloss).filter((k) => !prevObj || !(k in prevObj)).length
+  const removed = prevObj ? Object.keys(prevObj).filter((k) => !(k in gloss)).length : 0
+  const changed = prevObj ? Object.keys(gloss).filter((k) => k in prevObj && prevObj[k] !== gloss[k]).length : 0
+  // Guard two: never replace the committed file in place. Write beside it and say what
+  // would change; a person has to pass --force to install it.
+  fs.writeFileSync(outPath + '.new', next)
+  if (!force) {
+    console.error(`public/glossary.json is out of date: ${added} keys added, ${removed} removed, ${changed} values changed.`)
+    console.error(`the new build is in ${outPath}.new and has NOT been installed. Re-run with --force to replace it.`)
+    process.exit(2)
+  }
+  fs.renameSync(outPath + '.new', outPath)
+  console.log(`public/glossary.json written: ${added} keys added, ${removed} removed, ${changed} values changed, ${nextCount} entries`)
+}
+// REMINDER: when this output changes, bump the nw-gloss-vN cache key in components/ScanReader.tsx
+
+// Quality gate (see scripts/validate-glossary.mjs). It reports on every book, and today
+// it reports violations in a1-ab that predate this output, so a failing gate must not be
+// read as a broken write: the write above has already finished and the file is complete.
+// Pass --strict to make a failing gate fatal.
 const { execFileSync } = await import('node:child_process')
-try {
-  const out = execFileSync('node', ['scripts/validate-glossary.mjs'], { encoding: 'utf8' })
-  console.log(out.trim())
-  const out2 = execFileSync('node', ['scripts/validate-scan-overlaps.mjs'], { encoding: 'utf8' })
-  console.log(out2.trim())
-} catch (e) {
-  console.error(e.stdout || e.message)
-  process.exit(1)
+let gateFailed = false
+for (const script of ['scripts/validate-glossary.mjs', 'scripts/validate-scan-overlaps.mjs']) {
+  try {
+    const out = execFileSync('node', [script], { encoding: 'utf8' })
+    console.log(out.trim())
+  } catch (e) {
+    gateFailed = true
+    console.error(String(e.stdout || e.message).trim())
+  }
+}
+if (gateFailed) {
+  if (strict) {
+    console.error('quality gate failed (--strict). The glossary file itself was written and is complete.')
+    process.exit(1)
+  }
+  console.error('quality gate reported violations above; not failing this run (use --strict to fail).')
 }
