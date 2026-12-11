@@ -301,6 +301,17 @@ const keyDead = (status) => status === 401 || status === 402 || status === 403 |
 /** One global Gate instance; absent binding is a hard error, never an open door. */
 const gateFor = (env) => (env.GATE ? env.GATE.get(env.GATE.idFromName('global')) : null)
 
+// The cache key is the normalized text, so Tor, Tore, tor and Tor. share one entry and one
+// synthesis. The synthesis itself always uses the text as it was asked for, so the voice is the
+// one the book prints. Punctuation is dropped rather than turned into words, because a spoken
+// comma is a pause the model adds by itself.
+const normalizeForCache = (t) =>
+  t
+    .toLowerCase()
+    .replace(/[.,!?;:„“”"'’‚‘«»()\[\]{}…–—]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim() || t
+
 async function tts(env, url, request, ctx) {
   const raw = (url.searchParams.get('text') || '')
     .replace(/[\u0000-\u001f\u007f]/g, ' ')
@@ -310,13 +321,17 @@ async function tts(env, url, request, ctx) {
   if (raw.length > MAX_CHARS) return json({ error: 'text too long', max: MAX_CHARS }, 413)
   const text = raw
 
+  // One entry per distinct spoken form, not per spelling: the key is normalized, the
+  // synthesis below uses `text` untouched. A hit says which kind it was, so a stale entry
+  // can never look like a fresh synthesis.
+  const keyText = normalizeForCache(text)
   const cacheKey = new Request(
-    `https://tts-cache.internal/${CACHE_VERSION}/${VOICE_ID}/${encodeURIComponent(text)}`,
+    `https://tts-cache.internal/${CACHE_VERSION}/${VOICE_ID}/${encodeURIComponent(keyText)}`,
   )
   const cached = await caches.default.match(cacheKey)
   if (cached) {
     const out = new Response(cached.body, cached)
-    out.headers.set('X-TTS-Cache', 'hit')
+    out.headers.set('X-TTS-Cache', keyText === text ? 'hit' : 'hit-normalized')
     return out
   }
 
