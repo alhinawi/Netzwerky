@@ -13,7 +13,7 @@ export const p10: ScanPage = {
     { id: 'b3', x: 165, y: 143, w: 13, h: 14, text: 'e', ar: 'هـ' },
     { id: 'b4', x: 205, y: 141, w: 290, h: 20, text: 'Welche Form ist richtig? Kreuzen Sie an.', ar: 'أنهي صيغة صح؟ علّموا.' },
     { id: 'b5', x: 205, y: 176, w: 912, h: 26, text: '1. Ich heißen / heißt / heiße Pia und ich kommt / komme / kommen aus Hamburg.', ar: '١. أنا اسمي بيا وأنا جاي من هامبورج.' },
-    { id: 'b6', x: 205, y: 204, w: 467, h: 28, text: '2. Hamburg bin / ist / sind in Deutschland.', ar: '٢. هامبورج في ألمانيا.' },
+    { id: 'b6', x: 205, y: 204, w: 467, h: 26, text: '2. Hamburg bin / ist / sind in Deutschland.', ar: '٢. هامبورج في ألمانيا.' },
     { id: 'b7', x: 205, y: 231, w: 438, h: 20, text: '3. ○ Wo wohnen / wohnst / wohnt du?', ar: '٣. ○ إنت ساكن فين؟' },
     { id: 'b8', x: 230, y: 258, w: 457, h: 20, text: '● Ich wohne / wohnen / wohnt in Zürich.', ar: '● أنا ساكن في زيوريخ.' },
     { id: 'b9', x: 205, y: 285, w: 343, h: 20, text: '4. ○ Wer bist / ist / sind Sie?', ar: '٤. ○ حضرتك مين؟' },
