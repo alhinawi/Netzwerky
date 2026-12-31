@@ -151,6 +151,10 @@ export default function ScanReader({
     try { document.cookie = `${LANG_KEY}=${l}; path=/; max-age=31536000; samesite=lax` } catch {}
   }
   const t = (k: Key, params?: Record<string, string | number>) => (lang ? tr(lang, k, params) : '')
+  // Accessible names do not wait for the language: an unhydrated button with no name is
+  // announced as just "button", which is worse than the wrong language. These carry the
+  // German wording until the client knows the visitor's, and are never painted.
+  const ta = (k: Key, params?: Record<string, string | number>) => (lang ? tr(lang, k, params) : tr('de', k, params))
   const setMeaningLang = (l: MeaningLang) => {
     setMeaningLangState(l)
     try { localStorage.setItem(MEANING_KEY, l) } catch {}
@@ -1274,7 +1278,7 @@ export default function ScanReader({
       <div className="sticky top-0 z-30 border-b border-neutral-200 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-[1180px] items-center gap-2 px-3 py-2">
           <div className="flex shrink-0 items-center gap-2">
-          <button onClick={() => setNavOpen(true)} aria-label={t('library')} className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-600">
+          <button onClick={() => setNavOpen(true)} aria-label={ta('library')} className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-600">
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M4 6h16M4 12h16M4 18h16" strokeLinecap="round" /></svg>
           </button>
           <button onClick={() => router.push(`/book/${page.book}/`)} className="flex shrink-0 items-baseline gap-1 text-[15px] font-extrabold tracking-tight text-neutral-900">
@@ -1284,7 +1288,7 @@ export default function ScanReader({
           <div className="relative min-w-0 flex-1">
             <button
               onClick={() => setChapterMenu((v) => !v)}
-              aria-label={t('chapterPick')}
+              aria-label={ta('chapterPick')}
               aria-expanded={chapterMenu}
               className="flex w-full items-center justify-between gap-1.5 rounded-md border border-neutral-300 bg-[#f7f3e8] px-2.5 py-1.5 text-[12px] font-medium text-neutral-700"
             >
@@ -1307,7 +1311,7 @@ export default function ScanReader({
             )}
           </div>
           <div className="flex shrink-0 items-center">
-            <a href={`${page.image}${ver}`} target="_blank" rel="noreferrer" aria-label={t('original')} className={`whitespace-nowrap rounded-md border border-neutral-300 px-2 py-1.5 text-[12px] text-neutral-600 ${lc}`}>
+            <a href={`${page.image}${ver}`} target="_blank" rel="noreferrer" aria-label={ta('original')} className={`whitespace-nowrap rounded-md border border-neutral-300 px-2 py-1.5 text-[12px] text-neutral-600 ${lc}`}>
               {t('original')} ↗
             </a>
           </div>
@@ -1318,7 +1322,7 @@ export default function ScanReader({
             <button
               key={n}
               onClick={() => { setLayout(n); setZoom(1) }}
-              aria-label={n === 1 ? t('layout1') : n === 2 ? t('layout2') : t('layout4')}
+              aria-label={n === 1 ? ta('layout1') : n === 2 ? ta('layout2') : ta('layout4')}
               className={`rounded px-2 py-0.5 ${layout === n ? 'bg-nw text-white' : 'text-neutral-600 hover:bg-neutral-100'}`}
             >
               <svg viewBox="0 0 20 16" className="h-3.5 w-4" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -1439,7 +1443,7 @@ export default function ScanReader({
               <button
                 key={'chk-' + g.key}
                 onClick={(e) => { e.stopPropagation(); checkGroup(g.key, g.fields, g.matchings) }}
-                aria-label={t('checkTask', { k: g.key })}
+                aria-label={ta('checkTask', { k: g.key })}
                 className={`absolute z-20 grid place-items-center rounded-full border-2 ${done ? (good ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-nw bg-nw text-white') : sc && (sc.ungraded ?? 0) > 0 ? 'border-slate-400 bg-slate-200 text-slate-600' : 'border-nw bg-white/95 text-nw'}`}
                 style={{ left: pct(bx, W), top: pct(by, H), width: pct(D, W), aspectRatio: '1 / 1' }}
               >
@@ -1474,7 +1478,7 @@ export default function ScanReader({
                 <button
                   key={f.id}
                   onClick={(e) => { e.stopPropagation(); save(f.id, on ? '' : 'x') }}
-                  aria-label={f.example ? `${f.label || f.id} (${t('example')})` : (f.label || f.id)}
+                  aria-label={f.example ? `${f.label || f.id} (${ta('example')})` : (f.label || f.id)}
                   aria-describedby={f.example ? `exd-${f.id}` : undefined}
                   aria-pressed={on}
                   data-ungraded={f.ungraded ? '1' : undefined}
@@ -1716,7 +1720,7 @@ export default function ScanReader({
               data-word-id={w.id}
               className={`tap-grow absolute rounded-sm transition ${activeWord === w.id ? 'bg-amber-200/60 ring-2 ring-amber-400' : 'hover:bg-amber-100/50'}`}
               style={{ ...boxStyle(w), '--tap-t': `${(tapPad.get(w.id)?.t ?? 0) * 100}%`, '--tap-b': `${(tapPad.get(w.id)?.b ?? 0) * 100}%`, '--tap-l': `${(tapPad.get(w.id)?.l ?? 0) * 100}%`, '--tap-r': `${(tapPad.get(w.id)?.r ?? 0) * 100}%` } as React.CSSProperties}
-              aria-label={t('meaning', { w: w.text })}
+              aria-label={ta('meaning', { w: w.text })}
             />
           ))}
 
@@ -1744,7 +1748,7 @@ export default function ScanReader({
                     {t('modeSentence')}
                   </button>
                 )}
-                <button onClick={() => { setActiveWord(null); setForceSent(false) }} aria-label={t('close')} className="ml-auto rounded px-1.5 text-white/60 hover:text-white">×</button>
+                <button onClick={() => { setActiveWord(null); setForceSent(false) }} aria-label={ta('close')} className="ml-auto rounded px-1.5 text-white/60 hover:text-white">×</button>
               </div>
               {sentenceView ? (
                 <>
@@ -1777,7 +1781,7 @@ export default function ScanReader({
               {!wordHit?.name && (
                 <button
                   onClick={() => speak(speechText, speechText)}
-                  aria-label={t('listen')}
+                  aria-label={ta('listen')}
                   title={t('listen')}
                   className={`mt-2 grid h-9 w-9 place-items-center rounded-full ${spoken === speechText ? 'bg-emerald-600 text-white' : 'bg-white/15 text-white hover:bg-white/25'}`}
                 >
@@ -1890,7 +1894,7 @@ export default function ScanReader({
                     type="button"
                     onClick={toggleTrAr}
                     aria-pressed={trAr}
-                    aria-label={t('translation')}
+                    aria-label={ta('translation')}
                     className="-my-2 grid min-h-11 min-w-11 place-items-center"
                   >
                     {/* 44px hit box; on = filled, off = outlined with a struck-through label */}
@@ -1927,7 +1931,7 @@ export default function ScanReader({
                 ) : transcript ? (
                   <span className="truncate text-[11px] text-neutral-400">{transcript.label}</span>
                 ) : null}
-                <button onClick={toggleTr} aria-label={t('transcriptClose')} className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-neutral-400 hover:bg-neutral-200">
+                <button onClick={toggleTr} aria-label={ta('transcriptClose')} className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-neutral-400 hover:bg-neutral-200">
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2"><path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /></svg>
                 </button>
               </div>
@@ -1946,7 +1950,7 @@ export default function ScanReader({
                             time: only the first of them carries it, one time per moment */}
                         {i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start) ? fmt(g.start) : '\u00A0'}
                         {loading !== null && trSeek.current === g.start && (i === 0 || fmt(g.start) !== fmt(transcript.segments[i - 1].start)) && (
-                          <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label={t('rowLoading')} />
+                          <span className="block h-2.5 w-2.5 animate-spin rounded-full border border-neutral-300 border-t-nw" aria-label={ta('rowLoading')} />
                         )}
                       </span>
                       <span className={`block text-[14px] leading-snug ${i === trActive ? 'font-semibold text-nw-dark' : 'text-neutral-800'}`}>{g.de}</span>
@@ -1957,7 +1961,7 @@ export default function ScanReader({
                       type="button"
                       onClick={() => toggleLoop(g)}
                       aria-pressed={looping(g)}
-                      aria-label={looping(g) ? t('loopSentenceOff') : t('loopSentence')}
+                      aria-label={looping(g) ? ta('loopSentenceOff') : ta('loopSentence')}
                       className="grid min-h-11 w-11 shrink-0 place-items-center self-center"
                     >
                       {/* 44px hit box, ~30px visible control */}
@@ -2001,7 +2005,7 @@ export default function ScanReader({
                 <button
                   onClick={toggleTr}
                   aria-pressed={trOpen}
-                  aria-label={t('transcriptOpen')}
+                  aria-label={ta('transcriptOpen')}
                   className={`shrink-0 rounded border px-1.5 py-0.5 text-[11px] font-semibold ${lc} ${trOpen ? 'border-nw bg-nw text-white' : 'border-neutral-300 text-neutral-600'}`}
                 >
                   {t('transcript')}
@@ -2030,7 +2034,7 @@ export default function ScanReader({
                 if (!el || !playing) { const first = audioSpots[0]; if (first) play(first.src, first.label, first.srcLabels); return }
                 if (el.paused) { void el.play().catch(() => {}); setPaused(false); pausedRef.current = false } else { el.pause(); setPaused(true); pausedRef.current = true }
               }}
-              aria-label={loading ? t('loadingCancel') : paused ? t('play') : t('pause')}
+              aria-label={loading ? ta('loadingCancel') : paused ? ta('play') : ta('pause')}
               className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-neutral-300 text-neutral-500"
             >
               {loading ? <span className="block h-4 w-4 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-500" /> : paused || !playing ? <span className="ml-0.5 block h-0 w-0 border-y-[7px] border-l-[11px] border-y-transparent border-l-neutral-500" /> : <span className="block h-3 w-3 bg-neutral-500" />}
@@ -2038,7 +2042,7 @@ export default function ScanReader({
             <button
               type="button"
               onClick={toggleRate}
-              aria-label={rate === 1 ? t('speed1') : t('speedSlow')}
+              aria-label={rate === 1 ? ta('speed1') : ta('speedSlow')}
               className="grid h-11 min-w-11 shrink-0 place-items-center"
             >
               <span className={`grid h-[30px] min-w-[38px] place-items-center rounded-lg px-1.5 text-[12px] font-semibold tabular-nums ${rate === 1 ? 'border border-neutral-300 text-neutral-500' : 'bg-nw text-white'}`}>{rate === 1 ? '1×' : '0.75×'}</span>
@@ -2047,7 +2051,7 @@ export default function ScanReader({
               type="button"
               onClick={toggleTrackLoop}
               aria-pressed={trackLoop}
-              aria-label={trackLoop ? t('loopTrackOff') : t('loopTrack')}
+              aria-label={trackLoop ? ta('loopTrackOff') : ta('loopTrack')}
               className="grid h-11 w-11 shrink-0 place-items-center"
             >
               <span className={`grid h-[30px] w-[30px] place-items-center rounded-lg ${trackLoop ? 'bg-nw text-white' : 'text-neutral-400'}`}>
@@ -2055,7 +2059,7 @@ export default function ScanReader({
               </span>
             </button>
             <input
-              type="range" min={0} max={1000} value={Math.round(progress * 1000)} aria-label={t('progress')}
+              type="range" min={0} max={1000} value={Math.round(progress * 1000)} aria-label={ta('progress')}
               onChange={(e) => { const el = audio.current; if (!el || !el.duration) return; el.currentTime = (Number(e.target.value) / 1000) * el.duration }}
               className="h-1.5 min-w-[80px] flex-1 accent-nw"
             />
@@ -2064,12 +2068,12 @@ export default function ScanReader({
         <div className="border-t border-neutral-200">
           <div className="mx-auto grid max-w-[1180px] grid-cols-[1fr_auto_1fr] items-center gap-1 px-1 py-1.5 min-[360px]:px-1.5 sm:px-2">
             <div className="flex min-w-0 items-center justify-start gap-1">
-            <button onClick={() => setProfileOpen(true)} aria-label={t('profile')} className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-neutral-300 text-neutral-500 sm:h-10 sm:w-10">
+            <button onClick={() => setProfileOpen(true)} aria-label={ta('profile')} className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-neutral-300 text-neutral-500 sm:h-10 sm:w-10">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7"><circle cx="12" cy="8.5" r="3.2" /><path d="M5.5 19c1.2-3.2 3.6-4.6 6.5-4.6s5.3 1.4 6.5 4.6" strokeLinecap="round" /></svg>
             </button>
             <button
               onClick={() => { const on = !sound; setSound(on); setSoundOn(on) }}
-              aria-label={sound ? t('soundOff') : t('soundOn')}
+              aria-label={sound ? ta('soundOff') : ta('soundOn')}
               aria-pressed={sound}
               className={`grid h-9 w-9 shrink-0 place-items-center rounded-md border ${sound ? 'border-nw text-nw' : 'border-neutral-300 text-neutral-400'}`}
             >
@@ -2080,19 +2084,19 @@ export default function ScanReader({
             </button>
             </div>
             <div className="flex items-center justify-center gap-1">
-            <button onClick={() => go(prev)} disabled={!prev} aria-label={t('prevPage')} className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500 disabled:opacity-30">
+            <button onClick={() => go(prev)} disabled={!prev} aria-label={ta('prevPage')} className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500 disabled:opacity-30">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M14 5l-7 7 7 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
             <button
               onClick={() => setPagesOpen((v) => !v)}
-              aria-label={t('pagePick')}
+              aria-label={ta('pagePick')}
               aria-expanded={pagesOpen}
               className="flex w-[3.25rem] shrink-0 items-center justify-center gap-0.5 rounded-md border border-neutral-300 py-1.5 text-[12.5px] text-neutral-700 sm:w-[3.75rem] sm:text-[13px]"
             >
               {page.printed}
               <span className={`text-[9px] text-neutral-400 transition-transform ${pagesOpen ? 'rotate-180' : ''}`}>▴</span>
             </button>
-            <button onClick={() => go(next)} disabled={!next} aria-label={t('nextPage')} className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500 disabled:opacity-30 sm:h-10 sm:w-10">
+            <button onClick={() => go(next)} disabled={!next} aria-label={ta('nextPage')} className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500 disabled:opacity-30 sm:h-10 sm:w-10">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M10 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
             </div>
@@ -2100,7 +2104,7 @@ export default function ScanReader({
             <button onClick={() => { setShowWords(true); setTab(tab === 'word' ? 'sentence' : 'word'); setActiveWord(null) }}
               aria-pressed={tab === 'sentence'} aria-label={tab === 'word' ? t('modeWordAria') : t('modeSentenceAria')}
               className={`h-9 min-w-11 shrink-0 rounded-md border px-1.5 text-[12.5px] min-[360px]:min-w-12 font-semibold sm:min-w-14 sm:text-[13px] ${lc} ${tab === 'word' ? 'border-nw bg-nw text-white' : 'border-neutral-300 bg-white text-neutral-700'}`}>{tab === 'word' ? t('modeWord') : t('modeSentence')}</button>
-            <button onClick={reset} aria-label={t('reset')} className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500">
+            <button onClick={reset} aria-label={ta('reset')} className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-neutral-300 text-neutral-500">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M4 10a8 8 0 1 1 2.3 6.3" strokeLinecap="round" /><path d="M4 5v5h5" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
             </div>
@@ -2108,12 +2112,12 @@ export default function ScanReader({
         </div>
       </div>
       {navOpen && (
-        <div className="fixed inset-0 z-40" role="dialog" aria-label={t('library')}>
+        <div className="fixed inset-0 z-40" role="dialog" aria-label={ta('library')}>
           <div className="absolute inset-0 bg-black/30" onClick={() => setNavOpen(false)} />
           <div className="absolute left-0 top-0 flex h-full w-[86%] max-w-[320px] flex-col bg-white shadow-2xl">
             <div className="flex items-center justify-between border-b border-neutral-200 px-4 py-3">
               <span dir="ltr" className="text-[19px] font-black tracking-tight text-neutral-900">Netzwerk<span className="text-nw">.</span></span>
-              <button onClick={() => setNavOpen(false)} aria-label={t('close')} className="grid h-9 w-9 place-items-center rounded-full border border-neutral-300 text-lg text-neutral-600">×</button>
+              <button onClick={() => setNavOpen(false)} aria-label={ta('close')} className="grid h-9 w-9 place-items-center rounded-full border border-neutral-300 text-lg text-neutral-600">×</button>
             </div>
             <div className="flex-1 overflow-y-auto px-4 py-3">
               <div className={`mb-2 text-[12px] font-semibold text-neutral-400 ${lc}`}>{t('chooseYourBook')}</div>
@@ -2188,12 +2192,12 @@ export default function ScanReader({
       )}
 
       {profileOpen && (
-        <div className="fixed inset-0 z-40" role="dialog" aria-label={t('profile')}>
+        <div className="fixed inset-0 z-40" role="dialog" aria-label={ta('profile')}>
           <div className="absolute inset-0 bg-black/30" onClick={() => setProfileOpen(false)} />
           <div className="absolute bottom-[92px] left-1/2 max-h-[72vh] w-[94vw] max-w-[520px] -translate-x-1/2 overflow-y-auto rounded-2xl border border-neutral-200 bg-white p-4 shadow-2xl">
             <div className="mb-3 flex items-center justify-between">
               <span className={`text-[15px] font-semibold text-neutral-800 ${lc}`}>{t('profile')}</span>
-              <button onClick={() => setProfileOpen(false)} aria-label={t('close')} className="text-lg text-neutral-500">×</button>
+              <button onClick={() => setProfileOpen(false)} aria-label={ta('close')} className="text-lg text-neutral-500">×</button>
             </div>
             <ProfileAccount lang={lang ?? 'de'} />
             <div className="mb-3 border-t border-neutral-200 pt-2">
@@ -2202,7 +2206,7 @@ export default function ScanReader({
                 <span className={`text-[13px] text-neutral-700 ${lc}`}>{t('soundRow')}</span>
                 <button
                   onClick={() => { const on = !sound; setSound(on); setSoundOn(on) }}
-                  aria-label={t('soundAria')}
+                  aria-label={ta('soundAria')}
                   aria-pressed={sound}
                   className={`relative h-6 w-11 rounded-full transition-colors ${sound ? 'bg-nw' : 'bg-neutral-300'}`}
                 >
@@ -2213,7 +2217,7 @@ export default function ScanReader({
                 <span className={`text-[13px] text-neutral-700 ${lc}`}>{t('autoplayRow')}</span>
                 <button
                   onClick={() => { const on = !ap; setAutoplay(on); setAp(on); if (!on) { speakTok.current++; try { pron.current?.pause(); window.speechSynthesis.cancel() } catch {} } }}
-                  aria-label={t('autoplayAria')}
+                  aria-label={ta('autoplayAria')}
                   aria-pressed={ap}
                   className={`relative h-6 w-11 rounded-full transition-colors ${ap ? 'bg-nw' : 'bg-neutral-300'}`}
                 >
@@ -2224,7 +2228,7 @@ export default function ScanReader({
                 <span className={`text-[13px] text-neutral-700 ${lc}`}>{t('feedbackRow')}</span>
                 <button
                   onClick={() => { const on = !fb; setFeedback(on); setFb(on) }}
-                  aria-label={t('feedbackAria')}
+                  aria-label={ta('feedbackAria')}
                   aria-pressed={fb}
                   className={`relative h-6 w-11 rounded-full transition-colors ${fb ? 'bg-nw' : 'bg-neutral-300'}`}
                 >
@@ -2233,7 +2237,7 @@ export default function ScanReader({
               </div>
               <div className="py-2">
                 <div className={`mb-1 text-[12px] font-semibold text-neutral-400 ${lc}`}>{t('language')}</div>
-                <div className="flex gap-2" role="group" aria-label={t('language')}>
+                <div className="flex gap-2" role="group" aria-label={ta('language')}>
                   {LANGS.map((l) => (
                     <button
                       key={l}
@@ -2251,7 +2255,7 @@ export default function ScanReader({
                     interface: Arabic is the curated gloss that ships with the pages,
                     English and German come from the machine translation */}
                 <div className={`mb-1 mt-3 text-[12px] font-semibold text-neutral-400 ${lc}`}>{t('meaningLang')}</div>
-                <div className="flex gap-2" role="group" aria-label={t('meaningLang')}>
+                <div className="flex gap-2" role="group" aria-label={ta('meaningLang')}>
                   {(['ar', 'en', 'de'] as MeaningLang[]).map((l) => (
                     <button
                       key={l}
@@ -2273,12 +2277,12 @@ export default function ScanReader({
       )}
 
       {pagesOpen && (
-        <div className="fixed inset-0 z-40" role="dialog" aria-label={t('pagePick')}>
+        <div className="fixed inset-0 z-40" role="dialog" aria-label={ta('pagePick')}>
           <div className="absolute inset-0 bg-black/20" onClick={() => setPagesOpen(false)} />
           <div className="absolute bottom-[120px] left-1/2 max-h-[55vh] w-[94vw] max-w-[560px] -translate-x-1/2 overflow-y-auto rounded-2xl border border-neutral-200 bg-white p-3 shadow-2xl">
             <div className="mb-2 flex items-center justify-between">
               <span className={`text-[13px] font-semibold text-neutral-700 ${lc}`}>{t('pagePick')}</span>
-              <button onClick={() => setPagesOpen(false)} aria-label={t('close')} className="text-lg text-neutral-500">×</button>
+              <button onClick={() => setPagesOpen(false)} aria-label={ta('close')} className="text-lg text-neutral-500">×</button>
             </div>
             <div className="grid grid-cols-6 gap-1.5">
               {pages.map((n) => (

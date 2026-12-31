@@ -22,6 +22,8 @@ export default function PremiumCover() {
   const lang = useGeoLang()
   // no interface word before the language is known (see useGeoLang)
   const tr0 = (k: Key) => (lang ? tr(lang, k) : '')
+  // the visible word waits for the language; the name a screen reader needs does not
+  const trA = (k: Key) => (lang ? tr(lang, k) : tr('de', k))
   const [bookId, setBookId] = useState('a1-kb')
   const [libOpen, setLibOpen] = useState(false)
   const [loaded, setLoaded] = useState(false)
@@ -57,7 +59,7 @@ export default function PremiumCover() {
         style={{ ['--lvl' as string]: LEVEL[book.level].lvl, ['--lvl-deep' as string]: LEVEL[book.level].deep } as React.CSSProperties}
       >
         <div className="premiumCoverMasthead">
-          <button type="button" className="coverLibrary" onClick={() => setLibOpen(true)}>☰ {tr0('library')}</button>
+          <button type="button" className="coverLibrary" aria-label={trA('library')} onClick={() => setLibOpen(true)}>☰ {tr0('library')}</button>
           <span className="premiumCoverLevel">{book.level}</span>
         </div>
         <figure className="premiumCoverArt">
@@ -85,7 +87,7 @@ export default function PremiumCover() {
           <div className="coverSocials" aria-label="Contact and social links"><CoverSocials /></div>
         </div>
         {book.ready ? (
-          <button type="button" className="coverOpen" onClick={open}>{tr0('openBook')} ←</button>
+          <button type="button" className="coverOpen" aria-label={trA('openBook')} onClick={open}>{tr0('openBook')} ←</button>
         ) : (
           <button type="button" className="coverOpen" disabled>{tr0('comingSoon')}</button>
         )}
