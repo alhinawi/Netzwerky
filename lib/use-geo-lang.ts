@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { applyGeoDefault, detectLang } from './lang-default'
+import { applyGeoDefault, detectLang, firstPaintLang } from './lang-default'
 import type { Lang } from './i18n'
 
 /** One lookup per page load, shared by every widget that asks: the cover and the
@@ -27,8 +27,10 @@ function countryLang(): Promise<Lang | null> {
  *  replaces it when the answer arrives. Nothing on screen waits for that answer, a
  *  failure leaves the device guess standing, and the result is applied for this visit
  *  only: the country is never written to storage or to a cookie. */
-export function useGeoLang(): Lang {
-  const [lang, setLang] = useState<Lang>('de')
+export function useGeoLang(): Lang | null {
+  // null until the client knows the language: the static HTML then carries no interface
+  // words at all, so the cover cannot open in German and swap to Arabic a second later.
+  const [lang, setLang] = useState<Lang | null>(null)
   useEffect(() => {
     setLang(detectLang())
     let live = true

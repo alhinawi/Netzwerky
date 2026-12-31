@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import PwaManager from '@/components/Pwa'
 import SignInGate from '@/components/SignInGate'
+import { firstPaintScript } from '@/lib/lang-default'
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -39,8 +40,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="de">
+    // suppressHydrationWarning: the head script below writes lang and data-nw-lang on
+    // <html> before React runs, which is the point of it
+    <html lang="de" suppressHydrationWarning>
       <body>
+        {/* The page is a static export, so the HTML leaves the build in one language.
+            This runs before the first paint and settles the visitor's language, so the
+            document is not German for the seconds the bundle takes on a slow phone. */}
+        <script dangerouslySetInnerHTML={{ __html: firstPaintScript() }} />
         <PwaManager />
         <SignInGate />
         {children}
