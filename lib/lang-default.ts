@@ -1,4 +1,4 @@
-import { LANG_KEY, isLang, type Lang } from './i18n'
+import { LANG_KEY, LANGS, isLang, type Lang } from './i18n'
 
 /** Interface language of a first visit: where the visitor is, then what the device
  *  speaks, then English. A choice the visitor made is never overridden.
@@ -9,7 +9,7 @@ import { LANG_KEY, isLang, type Lang } from './i18n'
  *  time zone stays right. The zones below cover the countries the owner named plus
  *  the rest of the German- and Arabic-speaking world; everything else opens in
  *  English, which is the most common language left over. */
-const TZ_LANG: Record<string, Lang> = {
+export const TZ_LANG: Record<string, Lang> = {
   // German-speaking
   'Europe/Berlin': 'de', 'Europe/Vienna': 'de', 'Europe/Zurich': 'de', 'Europe/Luxembourg': 'de',
   'Europe/Liechtenstein': 'de', 'Europe/Busingen': 'de', 'Europe/Vaduz': 'de',
@@ -48,6 +48,8 @@ const deviceLang = (): Lang | null => {
 
 /** The language this visit should open in. Runs in the browser only. */
 export function detectLang(): Lang {
+  const painted = firstPaintLang()
+  if (painted) return painted
   try {
     const stored = localStorage.getItem(LANG_KEY)
     if (isLang(stored)) return stored
@@ -116,3 +118,40 @@ let langCache: Lang | null = null
 export function rememberLang(l: Lang) { langCache = l }
 
 export function cachedLang(): Lang | null { return langCache }
+
+/** The language the page already settled before its first paint. The head script below
+ *  reads the same sources in the same order as detectLang(), so what it wrote on <html>
+ *  is what this visit is showing; reading it first keeps the chrome from painting
+ *  German and flipping a second later (reviewer, 2026-12-06). */
+export function firstPaintLang(): Lang | null {
+  try {
+    const v = document.documentElement.getAttribute('data-nw-lang')
+    if (isLang(v)) return v
+  } catch {
+    /* no document: the server pass */
+  }
+  return null
+}
+
+/** The decision above as a string of JavaScript, for the head of a static page.
+ *
+ *  The site is a static export, so the server cannot read the visitor's cookie: the
+ *  HTML leaves the build with one language. The script settles the real one before the
+ *  first paint, with no request and without waiting for the bundle, and writes it on
+ *  <html> so the document's lang is right for the whole visit. It is generated from
+ *  this module's own table, so the script and detectLang() cannot drift apart. */
+export function firstPaintScript(): string {
+  const langs = JSON.stringify(LANGS)
+  const tz = JSON.stringify(TZ_LANG)
+  const key = JSON.stringify(LANG_KEY)
+  return (
+    '(function(){try{var d=document.documentElement,L=' + langs + ',TZ=' + tz + ',l=null;' +
+    'try{var s=localStorage.getItem(' + key + ');if(s&&L.indexOf(s)>=0)l=s}catch(e){}' +
+    'if(!l){try{var m=document.cookie.match(/(?:^|;\\s*)nw-lang=([a-z]{2})/);if(m&&L.indexOf(m[1])>=0)l=m[1]}catch(e){}}' +
+    'if(!l){try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(z&&TZ[z])l=TZ[z]}catch(e){}}' +
+    'if(!l){try{var a=navigator.languages||[navigator.language];for(var i=0;i<a.length;i++){var b=String(a[i]).toLowerCase().split("-")[0];if(L.indexOf(b)>=0){l=b;break}}}catch(e){}}' +
+    'if(!l)l="en";' +
+    'd.setAttribute("data-nw-lang",l);d.lang=l;' +
+    '}catch(e){}})()'
+  )
+}
