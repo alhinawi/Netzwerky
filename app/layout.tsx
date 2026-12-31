@@ -48,9 +48,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             This runs before the first paint and settles the visitor's language, so the
             document is not German for the seconds the bundle takes on a slow phone. */}
         <script dangerouslySetInnerHTML={{ __html: firstPaintScript() }} />
-        <noscript>
-          <style>{`.nw-i18n{visibility:visible!important}`}</style>
-        </noscript>
         <PwaManager />
         <SignInGate />
         {children}

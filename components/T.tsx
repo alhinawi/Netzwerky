@@ -8,5 +8,5 @@ import { useGeoLang } from '@/lib/use-geo-lang'
  *  the browser. */
 export default function T({ k, p }: { k: Key; p?: Record<string, string | number> }) {
   const lang = useGeoLang()
-  return <>{tr(lang, k, p)}</>
+  return <>{lang ? tr(lang, k, p) : ''}</>
 }

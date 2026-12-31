@@ -7,7 +7,7 @@ import { useRouter } from 'next/navigation'
 import type { ScanPage } from '@/content/scan/types'
 import { celebrate } from '@/lib/celebrate'
 import { tr, LANG_KEY, LANGS, isLang, type Lang, type Key } from '@/lib/i18n'
-import { applyGeoDefault, cachedLang, detectLang, rememberLang } from '@/lib/lang-default'
+import { applyGeoDefault, cachedLang, detectLang, firstPaintLang, rememberLang } from '@/lib/lang-default'
 import { machineTranslate, cachedTranslation, readMeaningLang, MEANING_KEY, type MeaningLang } from '@/lib/meaning/machine'
 import { audioUrl, seekableSrc } from '@/lib/audio'
 import { scanVer, scanQ, scanSrcSet } from '@/lib/scanVersion'
@@ -123,7 +123,13 @@ export default function ScanReader({
   // reading the stored language in the initializer made React throw a hydration text
   // mismatch (#418) for every ar/en visitor. The stored choice is applied in a layout
   // effect, before the first paint, so there is no German flash and no mismatch.
-  const [lang, setLangState] = useState<Lang>('de')
+  // No language until the client knows it, so the static HTML carries no chrome words at
+  // all. That is the fix for the flash: the page used to ship German labels and swap them
+  // for Arabic when the bundle landed, which on a slow phone is seconds of German. Now the
+  // words are simply absent until the first client render knows the language, and then they
+  // appear in it. Server and client agree on "no language", so nothing mismatches, and the
+  // layout effect below runs before the first paint.
+  const [lang, setLangState] = useState<Lang | null>(null)
   // the language a tapped word or sentence is explained in: curated Arabic, or a
   // machine translation into English/German, cached on the device
   const [meaningLang, setMeaningLangState] = useState<MeaningLang>('ar')
@@ -136,7 +142,7 @@ export default function ScanReader({
     setMeaningLangState(readMeaningLang() ?? 'ar')
     void applyGeoDefault((l) => { rememberLang(l); setLangState(l); setMeaningLangState(readMeaningLang() ?? 'ar') })
   }, [])
-  useEffect(() => { document.documentElement.lang = lang }, [lang])
+  useEffect(() => { if (lang) document.documentElement.lang = lang }, [lang])
   const setLang = (l: Lang) => {
     rememberLang(l)
     setLangState(l)
@@ -144,7 +150,7 @@ export default function ScanReader({
     // the cookie is what a first paint without JavaScript can read
     try { document.cookie = `${LANG_KEY}=${l}; path=/; max-age=31536000; samesite=lax` } catch {}
   }
-  const t = (k: Key, params?: Record<string, string | number>) => tr(lang, k, params)
+  const t = (k: Key, params?: Record<string, string | number>) => (lang ? tr(lang, k, params) : '')
   const setMeaningLang = (l: MeaningLang) => {
     setMeaningLangState(l)
     try { localStorage.setItem(MEANING_KEY, l) } catch {}
@@ -1979,7 +1985,7 @@ export default function ScanReader({
             ) : (
               <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.6"><circle cx="12" cy="12" r="9" /><path d="M12 7.5v6" strokeLinecap="round" /><path d="M12 16.5h.01" strokeLinecap="round" /></svg>
             )}
-            <span dir="auto" className={lc}>{msg.k === 'score' ? tr(lang, 'score', { ok: msg.right ?? 0, n: msg.n ?? 0 }) : msg.k === 'entered' ? tr(lang, 'entered', { n: msg.n ?? 0 }) : msg.k === 'ungraded' ? t('ungraded') : t('noneYet')}</span>
+            <span dir="auto" className={lc}>{msg.k === 'score' ? t('score', { ok: msg.right ?? 0, n: msg.n ?? 0 }) : msg.k === 'entered' ? t('entered', { n: msg.n ?? 0 }) : msg.k === 'ungraded' ? t('ungraded') : t('noneYet')}</span>
             {msg.k === 'score' && ((msg.u ?? 0) > 0 || (msg.ex ?? 0) > 0) && (
               <span dir="auto" className="text-[11px] font-medium opacity-80">
                 {[(msg.u ?? 0) > 0 ? `${msg.u} ${t('ungraded')}` : null, (msg.ex ?? 0) > 0 ? `${msg.ex} ${t('example')}` : null].filter(Boolean).join(' · ')}
@@ -2140,7 +2146,7 @@ export default function ScanReader({
               <div className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-neutral-500">
                 {kindLabel(library.find((b) => b.id === page.book)?.kind)} · {level}
               </div>
-              <OfflineBookSummary book={page.book} lang={lang} className="mb-2" />
+              <OfflineBookSummary book={page.book} lang={lang ?? 'de'} className="mb-2" />
               <div className="space-y-1">
                 {chapters.map((c) => {
                   const list = pageChapters.filter((x) => x.chapter === c.n).map((x) => x.printed)
@@ -2163,7 +2169,7 @@ export default function ScanReader({
                         </span>
                         <span className="shrink-0 text-[11px] text-neutral-500">{list[0]}–{list[list.length - 1]}</span>
                       </button>
-                      <OfflineLessonButton book={page.book} n={String(c.n)} lang={lang} />
+                      <OfflineLessonButton book={page.book} n={String(c.n)} lang={lang ?? 'de'} />
                     </div>
                   )
                 })}
@@ -2189,7 +2195,7 @@ export default function ScanReader({
               <span className={`text-[15px] font-semibold text-neutral-800 ${lc}`}>{t('profile')}</span>
               <button onClick={() => setProfileOpen(false)} aria-label={t('close')} className="text-lg text-neutral-500">×</button>
             </div>
-            <ProfileAccount lang={lang} />
+            <ProfileAccount lang={lang ?? 'de'} />
             <div className="mb-3 border-t border-neutral-200 pt-2">
               <div className={`mb-1 text-[12px] font-semibold text-neutral-400 ${lc}`}>{t('settings')}</div>
               <div className="flex items-center justify-between py-2">
